@@ -3,6 +3,18 @@ const path = require('path');
 
 const CANONICAL_HOST = 'https://www.playnewapps.store';
 
+// Thin-content pages set to noindex (AdSense review, Dec 2026) — excluded from
+// the sitemap until they are expanded to substantial, original content.
+// Keep in sync with the noindex robots meta on these pages.
+const NOINDEX_SLUGS = new Set([
+  '/hacoo-coupons', '/envato-coupons', '/flyfi-coupons', '/notta-ai-coupons',
+  '/temu-coupons', '/war-thunder-coupons', '/wondershare-filmora-coupons',
+  '/grammarly-coupons', '/adobe-coupons', '/hostinger-coupons',
+  '/kinemaster-review', '/grammarly-review', '/nordvpn-review',
+  '/genshin-impact-review', '/cod-mobile-review', '/procreate-review',
+  '/capcut-pro-review', '/lumafusion-pro-review'
+]);
+
 function getFileLastmod(filepath) {
   try {
     const fullPath = path.join(__dirname, filepath);
@@ -72,6 +84,13 @@ function generateSitemapXML() {
         parsed.pathname = parsed.pathname.slice(0, -5);
       }
       url = parsed.toString();
+    } catch (e) {
+      // ignore
+    }
+
+    // Exclude noindexed thin-content pages from the sitemap
+    try {
+      if (NOINDEX_SLUGS.has(new URL(url).pathname)) return;
     } catch (e) {
       // ignore
     }

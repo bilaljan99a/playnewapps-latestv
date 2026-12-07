@@ -40,7 +40,10 @@ export async function onRequest(context) {
                        path.includes('bloons') ||
                        (path.endsWith('.apk') && !path.startsWith('/assets/'));
 
-  if (isDirect410 || isBloggerDatePath || isBloggerSystemPath || isOldApkPath) {
+  // 3b. Removed store page (traffic-bot product removed Dec 2026 for AdSense policy compliance)
+  const isRemovedPage = path === '/top-of-the-results-coupons' || path === '/top-of-the-results-coupons.html';
+
+  if (isDirect410 || isBloggerDatePath || isBloggerSystemPath || isOldApkPath || isRemovedPage) {
     const html410 = `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -64,7 +67,7 @@ export async function onRequest(context) {
     <div class="card">
         <div class="badge">HTTP Status 410 Gone</div>
         <h1>410 Gone</h1>
-        <p>This legacy blog post has been permanently removed and is no longer available on PlayNewApps.</p>
+        <p>This page has been permanently removed and is no longer available on PlayNewApps.</p>
         <a href="/">Go to Homepage</a>
     </div>
 </body>
