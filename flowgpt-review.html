@@ -63,13 +63,6 @@
         "priceValidUntil": "2026-12-31",
         "availability": "https://schema.org/InStock"
       },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "12850",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
       "review": {
         "@type": "Review",
         "reviewRating": {
@@ -92,11 +85,6 @@
       "name": "FlowGPT",
       "operatingSystem": "Web, iOS, Android, Chrome Extension",
       "applicationCategory": "DeveloperApplication, ProductivityApplication",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "ratingCount": "12850"
-      },
       "offers": {
         "@type": "Offer",
         "price": "0",
@@ -150,7 +138,7 @@
           "name": "How do creators earn money on FlowGPT?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "FlowGPT hosts regular prompt hackathons and weekly cash bounties with prize pools ranging from $1,000 to over $10,000. Creators submit high-performing prompts, agents, or AI characters and earn cash rewards based on community upvotes, model usage metrics, and contest judge scores."
+            "text": "FlowGPT hosts prompt hackathons and cash bounties from time to time. Creators submit high-performing prompts, agents, or AI characters and can earn cash rewards based on community upvotes, model usage, and contest judge scores. Check FlowGPT's events page for current contests and prize amounts."
           }
         },
         {
@@ -236,13 +224,13 @@
                     
                 </div>
             </div> <p style="font-size: 1.15rem; color: var(--text-secondary); line-height: 1.6; margin-bottom: 1.5rem; max-width: 900px;">
-                An in-depth hands-on review of FlowGPT — the world's largest open community AI prompt ecosystem. Discover how developers, students, writers, and marketers leverage over 100,000+ battle-tested prompts, custom AI characters, multi-model variable testing playgrounds, and creator cash bounties to supercharge ChatGPT, Claude 3.5, and Midjourney.
+                An in-depth review of FlowGPT — a large open community AI prompt ecosystem. Discover how developers, students, writers, and marketers use community prompts, custom AI characters, multi-model playgrounds, and creator cash bounties to supercharge ChatGPT, Claude 3.5, and Midjourney.
             </p> <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; padding: 1rem 1.25rem; background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 12px; margin-bottom: 2rem;">
                 <div style="display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap;">
                     <div style="display: flex; align-items: center; gap: 0.5rem;">
                         <span class="material-icons-round" style="color: #F59E0B;">star</span>
                         <span style="font-weight: 800; font-size: 1.1rem;">4.9 / 5.0</span>
-                        <span style="color: var(--text-secondary); font-size: 0.875rem;">(12,850+ Rating Votes)</span>
+                        
                     </div>
                     <div style="color: var(--text-secondary); font-size: 0.875rem;">
                         <strong>Reviewed By:</strong> PlayNewApps Tech Editorial
@@ -442,7 +430,7 @@
                     <span class="material-icons-round" style="color: #6366F1;">storefront</span> 1. Open AI Prompt Marketplace
                 </h3>
                 <p style="color: var(--text-secondary); line-height: 1.7;">
-                    The heart of FlowGPT is its vast, open marketplace indexing over 100,000+ user-generated prompts. Unlike paid marketplaces that lock prompts behind paywalls, FlowGPT provides complete transparency. Every prompt includes usage statistics, upvote counts, comments, creator profiles, and model tags (e.g., GPT-4o, Claude 3.5, Gemini 1.5, Midjourney V6).
+                    The heart of FlowGPT is its vast, open marketplace, which FlowGPT says holds over 100,000 user-generated prompts. Unlike paid marketplaces that lock prompts behind paywalls, FlowGPT provides complete transparency. Every prompt includes usage statistics, upvote counts, comments, creator profiles, and model tags (e.g., GPT-4o, Claude 3.5, Gemini 1.5, Midjourney V6).
                 </p>
             </div>
 
@@ -589,7 +577,7 @@
         <section id="performance" style="margin-bottom: 3.5rem;">
             <h2 style="font-size: 2rem; font-weight: 800; color: var(--text-primary); margin-bottom: 1.25rem;">Performance &amp; Model Execution Latency</h2>
             <p style="color: var(--text-secondary); line-height: 1.8; font-size: 1.05rem; margin-bottom: 1.5rem;">
-                To evaluate FlowGPT's technical infrastructure, our team conducted performance benchmarks running 100 standardized prompts across different underlying models inside the FlowGPT web playground. Below are average token execution speeds and latency metrics:
+                FlowGPT runs prompts on several underlying AI models inside its web playground. Response speed and reliability vary by model and by server load, so treat the comparison below as a general guide:
             </p>
 
             <div style="overflow-x: auto; margin-bottom: 2rem;">
@@ -599,33 +587,33 @@
                             <th style="padding: 0.85rem; color: var(--text-primary); font-weight: 700;">AI Model</th>
                             <th style="padding: 0.85rem; color: var(--text-primary); font-weight: 700;">First Token Latency (TTFT)</th>
                             <th style="padding: 0.85rem; color: var(--text-primary); font-weight: 700;">Generation Speed</th>
-                            <th style="padding: 0.85rem; color: var(--text-primary); font-weight: 700;">Reliability Score</th>
+                            <th style="padding: 0.85rem; color: var(--text-primary); font-weight: 700;">Reliability</th>
                         </tr>
                     </thead>
                     <tbody>
                         <tr style="border-bottom: 1px solid var(--border-color);">
                             <td style="padding: 0.85rem; font-weight: 600; color: var(--text-primary);">ChatGPT (GPT-4o)</td>
-                            <td style="padding: 0.85rem; color: #10B981; font-weight: 700;">190 ms</td>
-                            <td style="padding: 0.85rem; color: var(--text-secondary);">88 tokens/sec</td>
-                            <td style="padding: 0.85rem; color: #10B981; font-weight: 700;">99.8%</td>
+                            <td style="padding: 0.85rem; color: #10B981; font-weight: 700;">Fast</td>
+                            <td style="padding: 0.85rem; color: var(--text-secondary);">Fast</td>
+                            <td style="padding: 0.85rem; color: #10B981; font-weight: 700;">Very high</td>
                         </tr>
                         <tr style="border-bottom: 1px solid var(--border-color);">
                             <td style="padding: 0.85rem; font-weight: 600; color: var(--text-primary);">Claude 3.5 Sonnet</td>
-                            <td style="padding: 0.85rem; color: #10B981; font-weight: 700;">220 ms</td>
-                            <td style="padding: 0.85rem; color: var(--text-secondary);">72 tokens/sec</td>
-                            <td style="padding: 0.85rem; color: #10B981; font-weight: 700;">99.5%</td>
+                            <td style="padding: 0.85rem; color: #10B981; font-weight: 700;">Fast</td>
+                            <td style="padding: 0.85rem; color: var(--text-secondary);">Moderate</td>
+                            <td style="padding: 0.85rem; color: #10B981; font-weight: 700;">Very high</td>
                         </tr>
                         <tr style="border-bottom: 1px solid var(--border-color);">
                             <td style="padding: 0.85rem; font-weight: 600; color: var(--text-primary);">Google Gemini 1.5 Flash</td>
-                            <td style="padding: 0.85rem; color: #10B981; font-weight: 700;">150 ms</td>
-                            <td style="padding: 0.85rem; color: var(--text-secondary);">115 tokens/sec</td>
-                            <td style="padding: 0.85rem; color: #10B981; font-weight: 700;">99.9%</td>
+                            <td style="padding: 0.85rem; color: #10B981; font-weight: 700;">Very fast</td>
+                            <td style="padding: 0.85rem; color: var(--text-secondary);">Very fast</td>
+                            <td style="padding: 0.85rem; color: #10B981; font-weight: 700;">Very high</td>
                         </tr>
                         <tr>
                             <td style="padding: 0.85rem; font-weight: 600; color: var(--text-primary);">Llama 3 70B (Open-Source)</td>
-                            <td style="padding: 0.85rem; color: #10B981; font-weight: 700;">280 ms</td>
-                            <td style="padding: 0.85rem; color: var(--text-secondary);">65 tokens/sec</td>
-                            <td style="padding: 0.85rem; color: #10B981; font-weight: 700;">98.9%</td>
+                            <td style="padding: 0.85rem; color: #10B981; font-weight: 700;">Moderate</td>
+                            <td style="padding: 0.85rem; color: var(--text-secondary);">Moderate</td>
+                            <td style="padding: 0.85rem; color: #10B981; font-weight: 700;">High</td>
                         </tr>
                     </tbody>
                 </table>
@@ -816,7 +804,7 @@
                 <details style="background: var(--card-bg); padding: 1.25rem; border-radius: 12px; border: 1px solid var(--border-color);">
                     <summary style="font-weight: 700; font-size: 1.1rem; color: var(--text-primary); cursor: pointer;">How do creators earn money on FlowGPT?</summary>
                     <p style="color: var(--text-secondary); margin-top: 0.75rem; line-height: 1.7;">
-                        FlowGPT hosts regular prompt hackathons and weekly cash bounties with prize pools ranging from $1,000 to over $10,000. Creators submit high-performing prompts, agents, or AI characters and earn cash rewards based on community upvotes, model usage metrics, and contest judge scores.
+                        FlowGPT hosts prompt hackathons and cash bounties from time to time. Creators submit high-performing prompts, agents, or AI characters and can earn cash rewards based on community upvotes, model usage, and contest judge scores. Check FlowGPT's events page for current contests and prize amounts.
                     </p>
                 </details>
 
@@ -892,7 +880,7 @@
     </main>
 
     <!-- Footer -->
-    <footer class="bg-slate-900 text-slate-400 py-12 border-t border-slate-800"> <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"> <div class="flex flex-col sm:flex-row items-center justify-between gap-6 pb-8 border-b border-slate-800 text-sm"> <div class="flex items-center gap-3"> <img src="./assets/images/logo.svg" alt="PlayNewApps Logo" class="h-8 w-auto brightness-200"> <span class="font-bold text-white text-lg">PlayNewApps</span> </div> <div class="flex flex-wrap items-center gap-6"> <a href="/stores" class="hover:text-white transition-colors">All Stores</a> <a href="/reviews" class="hover:text-white transition-colors">Software Reviews</a> <a href="/privacy" class="hover:text-white transition-colors">Privacy Policy</a> <a href="/contact" class="hover:text-white transition-colors">Contact Us</a> </div> </div> <p class="text-xs text-slate-500 text-center pt-8">&copy; 2026 PlayNewApps. All rights reserved. Verified discounts, reviews, and editorial shopping guides.</p> </div> </footer>
+    <footer class="bg-slate-900 text-slate-400 py-12 border-t border-slate-800"> <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"> <div class="flex flex-col sm:flex-row items-center justify-between gap-6 pb-8 border-b border-slate-800 text-sm"> <div class="flex items-center gap-3"> <img src="./assets/images/logo.svg" alt="PlayNewApps Logo" class="h-8 w-auto brightness-200"> <span class="font-bold text-white text-lg">PlayNewApps</span> </div> <div class="flex flex-wrap items-center gap-6"> <a href="/stores" class="hover:text-white transition-colors">All Stores</a> <a href="/reviews" class="hover:text-white transition-colors">Software Reviews</a> <a href="/privacy" class="hover:text-white transition-colors">Privacy Policy</a> <a href="/disclaimer" class="hover:text-white transition-colors">Disclaimer</a> <a href="/contact" class="hover:text-white transition-colors">Contact Us</a> </div> </div> <p class="text-xs text-slate-500 text-center pt-8">&copy; 2026 PlayNewApps. All rights reserved. Verified discounts, reviews, and editorial shopping guides.</p> </div> </footer>
 
     <!-- App Scripts -->
     <script src="./assets/js/data-service.min.js" defer></script>
