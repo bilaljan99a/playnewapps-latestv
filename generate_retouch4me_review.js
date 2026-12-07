@@ -269,13 +269,6 @@ const articleHtml = `
             "priceValidUntil": "2026-12-31",
             "availability": "https://schema.org/InStock"
           },
-          "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.9",
-            "reviewCount": "8450",
-            "bestRating": "5",
-            "worstRating": "1"
-          },
           "review": {
             "@type": "Review",
             "reviewRating": {
@@ -298,11 +291,6 @@ const articleHtml = `
           "name": "Retouch4me",
           "operatingSystem": "Windows, macOS",
           "applicationCategory": "MultimediaApplication, DesignApplication",
-          "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.9",
-            "ratingCount": "8450"
-          },
           "offers": {
             "@type": "Offer",
             "price": "124.00",

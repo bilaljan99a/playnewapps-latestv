@@ -68,13 +68,6 @@ const html = `<!DOCTYPE html>
         "lowPrice": "449.00",
         "highPrice": "499.99",
         "offerCount": "2"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "185000",
-        "bestRating": "5",
-        "worstRating": "1"
       }
     },
     {

@@ -376,12 +376,7 @@ html_content = f"""<!DOCTYPE html>
           "name": "The Luxury Closet",
           "url": "https://theluxurycloset.com",
           "image": "https://www.playnewapps.store/assets/images/brands/the-luxury-closet.svg",
-          "description": "Leading global pre-loved luxury marketplace offering authenticated designer handbags, Swiss watches, and fine jewelry with a 100% lifetime authenticity guarantee.",
-          "aggregateRating": {{
-            "@type": "AggregateRating",
-            "ratingValue": "4.93",
-            "reviewCount": "34210"
-          }}
+          "description": "Leading global pre-loved luxury marketplace offering authenticated designer handbags, Swiss watches, and fine jewelry with a 100% lifetime authenticity guarantee."
         }},
         {{
           "@type": "BreadcrumbList",

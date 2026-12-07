@@ -71,11 +71,6 @@ content = """<!DOCTYPE html>
             "priceCurrency": "USD",
             "lowPrice": "0.00",
             "highPrice": "58.00"
-          },
-          "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.9",
-            "reviewCount": "3120"
           }
         },
         {

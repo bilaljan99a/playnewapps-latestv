@@ -66,13 +66,6 @@ content = """<!DOCTYPE html>
         "lowPrice": "449.99",
         "highPrice": "599.99",
         "offerCount": "2"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "89400",
-        "bestRating": "5",
-        "worstRating": "1"
       }
     },
     {

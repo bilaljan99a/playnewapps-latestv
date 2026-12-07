@@ -114,6 +114,7 @@ export async function onRequest(context) {
     '/deals': '/deal',
     '/privacy-policy': '/privacy',
     '/privacy.html': '/privacy',
+    '/disclaimer.html': '/disclaimer',
     '/terms-of-service': '/terms',
     '/terms.html': '/terms',
     '/disclosure': '/affiliate',

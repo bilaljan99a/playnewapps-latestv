@@ -92,12 +92,7 @@ html_content = """<!DOCTYPE html>
           "name": "ApplicantAlly",
           "image": "https://playnewapps.store/assets/images/brands/applicantally-icon.svg",
           "url": "https://xqjeo.com/g/p8sdxttwkob68b264a7630360631df/",
-          "description": "ApplicantAlly is an AI-powered desktop live interview copilot for Windows and macOS offering stealth screen overlay, sub-second latency, and STAR resume RAG.",
-          "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.9",
-            "reviewCount": "3120"
-          }
+          "description": "ApplicantAlly is an AI-powered desktop live interview copilot for Windows and macOS offering stealth screen overlay, sub-second latency, and STAR resume RAG."
         },
         {
           "@type": "FAQPage",

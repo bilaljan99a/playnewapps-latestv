@@ -63,13 +63,6 @@ const html = `<!DOCTYPE html>
       "author": {
         "@type": "Organization",
         "name": "Microsoft"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.7",
-        "reviewCount": "220000",
-        "bestRating": "5",
-        "worstRating": "1"
       }
     },
     {

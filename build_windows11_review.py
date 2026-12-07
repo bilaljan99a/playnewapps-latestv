@@ -63,13 +63,6 @@ content = """<!DOCTYPE html>
         "price": "0.00",
         "priceCurrency": "USD",
         "description": "Free upgrade for eligible Windows 10 PCs. Standalone license from $139.99."
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.7",
-        "reviewCount": "194000",
-        "bestRating": "5",
-        "worstRating": "1"
       }
     },
     {

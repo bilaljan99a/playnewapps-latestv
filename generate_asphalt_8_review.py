@@ -205,13 +205,6 @@ html_content = """<!DOCTYPE html>
         "@type": "Organization",
         "name": "Gameloft",
         "url": "https://www.gameloft.com"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.7",
-        "reviewCount": "9420000",
-        "bestRating": "5",
-        "worstRating": "1"
       }
     },
     {
