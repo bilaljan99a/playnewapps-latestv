@@ -18,7 +18,7 @@ When adding or generating a new Store / Coupon page (e.g. `[brand]-coupons.html`
   - **Standardized RetailMeNot Coupon Card Components:**
     - Top header bar: `Verified` pill + `CODE` / `SALE` type badge + `[X]% OFF` discount pill.
     - Left side: Big bold purple discount hero badge (e.g. `20% OFF`, `85% OFF`, `+3 MO FREE`).
-    - Center info box: Clean hyperlinked deal title with official affiliate URL + Social proof line (`thumb_up [X]% Success • [X] interested users`).
+    - Center info box: Clean hyperlinked deal title with official affiliate URL. No fabricated engagement stats anywhere — no success %, no interested-users / used counts, no vote counts, no invented ratings — in HTML, JS templates, or data files.
     - Action box: Fully hidden code mask (`••••••••`) with purple `Show Code` copy button OR direct blue `Get Deal` affiliate button.
     - Footer accordion: `Show Details (+)` expandable toggle with info icon and clear offer description. Hidden by default.
 - **Main Body (Below Coupons):**
@@ -86,7 +86,7 @@ When creating dedicated in-depth software, app, or game review pages (e.g. `[bra
 ---
 
 ## 4. Data & File Integrity
-- Never delete existing stores, reviews, or scripts.
+- A store, review, or page may be removed when it violates AdSense policy (e.g. traffic manipulation, piracy, deceptive claims). Never delete scripts.
 - Ensure all images have valid SVG/PNG paths and proper dimensions (`width`, `height`, `loading="lazy"`).
 - Always verify the app with `compile_applet` and `lint_applet` after creating or editing pages.
 

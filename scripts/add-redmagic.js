@@ -19,7 +19,6 @@ const redmagicStore = {
   "storeUrl": "/redmagic-coupons.html",
   "affiliateLink": BASE_AFFILIATE,
   "rating": 4.9,
-  "votes": 128400,
   "seoTitle": "REDMAGIC Coupon Codes, Promo Deals & Gaming Hardware Discounts (2026)",
   "seoDescription": "Save up to $40 OFF and 40% OFF REDMAGIC gaming smartphones, Nova gaming tablets, 4K gaming monitors, coolers, and mechanical keyboards with verified 2026 promo codes.",
   "about": "REDMAGIC (by Nubia Technology) is the global leader in high-performance esports smartphones and gaming hardware. Powered by Qualcomm Snapdragon flagship chipsets, patented ICE active turbofan cooling systems, true notchless under-display camera displays, and responsive shoulder triggers, REDMAGIC delivers desktop-grade mobile gaming supremacy worldwide.",
@@ -98,9 +97,6 @@ const redmagicCoupons = [
     "url": makeDeepLink("https://global.redmagic.gg/pages/redmagic-4k-gaming-monitor"),
     "expiryDate": "2026-12-31",
     "expiry": "2026-12-31",
-    "votes": 4820,
-    "votesCount": 4820,
-    "successPercentage": 100,
     "status": "active",
     "terms": "Valid on official REDMAGIC 4K Gaming Monitor orders. Mouse pad automatically added upon code application.",
     "store": {
@@ -126,9 +122,6 @@ const redmagicCoupons = [
     "url": makeDeepLink("https://global.redmagic.gg/pages/redmagic-7-series"),
     "expiryDate": "2026-12-31",
     "expiry": "2026-12-31",
-    "votes": 3610,
-    "votesCount": 3610,
-    "successPercentage": 99,
     "status": "active",
     "terms": "Applies to eligible REDMAGIC 7 series device configurations at official store checkout.",
     "store": {
@@ -154,9 +147,6 @@ const redmagicCoupons = [
     "url": makeDeepLink("https://global.redmagic.gg/pages/redmagic-mechanical-keyboard"),
     "expiryDate": "2026-12-31",
     "expiry": "2026-12-31",
-    "votes": 2980,
-    "votesCount": 2980,
-    "successPercentage": 100,
     "status": "active",
     "terms": "Direct instant discount applied automatically at checkout. While promotional inventory lasts.",
     "store": {
@@ -182,9 +172,6 @@ const redmagicCoupons = [
     "url": makeDeepLink("https://global.redmagic.gg/products/redmagic-gaming-mouse-pad"),
     "expiryDate": "2026-12-31",
     "expiry": "2026-12-31",
-    "votes": 2450,
-    "votesCount": 2450,
-    "successPercentage": 98,
     "status": "active",
     "terms": "Valid on standalone and bundled REDMAGIC gaming mouse pad purchases.",
     "store": {
@@ -210,9 +197,6 @@ const redmagicCoupons = [
     "url": makeDeepLink("https://global.redmagic.gg/products/redmagic-gaming-mouse"),
     "expiryDate": "2026-12-31",
     "expiry": "2026-12-31",
-    "votes": 2180,
-    "votesCount": 2180,
-    "successPercentage": 99,
     "status": "active",
     "terms": "No promo code required. Discount automatically calculated in official cart.",
     "store": {
@@ -238,9 +222,6 @@ const redmagicCoupons = [
     "url": makeDeepLink("https://global.redmagic.gg/pages/redmagic-mechanical-keyboard"),
     "expiryDate": "2026-12-31",
     "expiry": "2026-12-31",
-    "votes": 1870,
-    "votesCount": 1870,
-    "successPercentage": 97,
     "status": "active",
     "terms": "Valid across full mechanical keyboard series.",
     "store": {
@@ -266,9 +247,6 @@ const redmagicCoupons = [
     "url": makeDeepLink("https://global.redmagic.gg/pages/redmagic-turbo-cooler"),
     "expiryDate": "2026-12-31",
     "expiry": "2026-12-31",
-    "votes": 3140,
-    "votesCount": 3140,
-    "successPercentage": 100,
     "status": "active",
     "terms": "Compatible with all iOS and Android gaming smartphones.",
     "store": {
@@ -294,9 +272,6 @@ const redmagicCoupons = [
     "url": makeDeepLink("https://global.redmagic.gg/products/redmagic-9-pro"),
     "expiryDate": "2026-12-31",
     "expiry": "2026-12-31",
-    "votes": 2760,
-    "votesCount": 2760,
-    "successPercentage": 99,
     "status": "active",
     "terms": "Select the Gamepad 1 bundle option on the REDMAGIC 9 Pro product page.",
     "store": {
@@ -322,9 +297,6 @@ const redmagicCoupons = [
     "url": makeDeepLink("https://global.redmagic.gg/products/redmagic-9-pro"),
     "expiryDate": "2026-12-31",
     "expiry": "2026-12-31",
-    "votes": 2510,
-    "votesCount": 2510,
-    "successPercentage": 99,
     "status": "active",
     "terms": "Applies directly when selecting the VC Cooler 5 Pro bundle option.",
     "store": {
@@ -350,9 +322,6 @@ const redmagicCoupons = [
     "url": makeDeepLink("https://global.redmagic.gg/products/redmagic-9-pro"),
     "expiryDate": "2026-12-31",
     "expiry": "2026-12-31",
-    "votes": 1940,
-    "votesCount": 1940,
-    "successPercentage": 98,
     "status": "active",
     "terms": "Select Gamepad 2 bundle configuration during phone ordering.",
     "store": {
@@ -378,9 +347,6 @@ const redmagicCoupons = [
     "url": makeDeepLink("https://global.redmagic.gg/products/redmagic-9-pro"),
     "expiryDate": "2026-12-31",
     "expiry": "2026-12-31",
-    "votes": 1680,
-    "votesCount": 1680,
-    "successPercentage": 98,
     "status": "active",
     "terms": "Direct bundle discount applied at checkout.",
     "store": {
@@ -406,9 +372,6 @@ const redmagicCoupons = [
     "url": makeDeepLink("https://global.redmagic.gg/products/redmagic-9-pro"),
     "expiryDate": "2026-12-31",
     "expiry": "2026-12-31",
-    "votes": 1520,
-    "votesCount": 1520,
-    "successPercentage": 99,
     "status": "active",
     "terms": "Bundle discount available on phone product page.",
     "store": {
@@ -434,9 +397,6 @@ const redmagicCoupons = [
     "url": makeDeepLink("https://global.redmagic.gg/pages/redmagic-astra-2-gaming-tablet"),
     "expiryDate": "2026-12-31",
     "expiry": "2026-12-31",
-    "votes": 3490,
-    "votesCount": 3490,
-    "successPercentage": 100,
     "status": "active",
     "terms": "Official global warranty and regional warehouse priority fulfillment included.",
     "store": {

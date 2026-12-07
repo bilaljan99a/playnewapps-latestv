@@ -11,8 +11,6 @@ const deals = [
     description: "Apply this verified SUNSKY promo code at checkout to claim an exclusive 15% discount on iPhone 16 Pro Max, 16 Pro, 16 Plus, and iPhone 16 dual-color lichi grain PU leather phone cases in Orange, Black, Green, and White.",
     url: "https://dorinebeaumont.com/g/7npkd4cs1ib68b264a76869a299fda/?ulp=https://www.sunsky-online.com/product/default!link.do?itemNo=EDA007027104A",
     verified: true,
-    successRate: 99,
-    usersCount: 3840
   },
   {
     id: "deal-sunsky-2",
@@ -24,8 +22,6 @@ const deals = [
     description: "Take an instant 15% discount on heavy-duty TPU hybrid PC armor cases featuring a 360-degree rotating metal ring kickstand and hidden card slot for Google Pixel 9 Pro XL, Pixel 9 Pro, and Pixel 9.",
     url: "https://dorinebeaumont.com/g/7npkd4cs1ib68b264a76869a299fda/?ulp=https://www.sunsky-online.com/product/default!link.do?itemNo=EDA007027201D",
     verified: true,
-    successRate: 98,
-    usersCount: 3120
   },
   {
     id: "deal-sunsky-3",
@@ -37,8 +33,6 @@ const deals = [
     description: "Unlock 15% savings on luxury calf-texture phone cases with shock-absorbent black camera frames for iPhone 16 Pro Max, 16 Pro, 16 Plus, and iPhone 16 across Black, Pink, Blue, Brown, and Red colorways.",
     url: "https://dorinebeaumont.com/g/7npkd4cs1ib68b264a76869a299fda/?ulp=https://www.sunsky-online.com/product/default!link.do?itemNo=EDA007027301A",
     verified: true,
-    successRate: 99,
-    usersCount: 2980
   },
   {
     id: "deal-sunsky-4",
@@ -50,8 +44,6 @@ const deals = [
     description: "Enjoy 15% off ultra-soft dual-color skin-feel protective cases engineered with high-strength MagSafe magnetic wireless charging arrays for Google Pixel 9 Pro XL and Pixel 9.",
     url: "https://dorinebeaumont.com/g/7npkd4cs1ib68b264a76869a299fda/?ulp=https://www.sunsky-online.com/product/default!link.do?itemNo=EDA007027401C",
     verified: true,
-    successRate: 97,
-    usersCount: 2450
   },
   {
     id: "deal-sunsky-5",
@@ -63,8 +55,6 @@ const deals = [
     description: "Receive 15% off precision DIY woodworking penmaking lathe collet chucks with Morse taper shank or straight shank fittings designed for vibration-free pen turning.",
     url: "https://dorinebeaumont.com/g/7npkd4cs1ib68b264a76869a299fda/?ulp=https://www.sunsky-online.com/product/default!link.do?itemNo=TBD0605166901A",
     verified: true,
-    successRate: 96,
-    usersCount: 1690
   },
   {
     id: "deal-sunsky-6",
@@ -76,8 +66,6 @@ const deals = [
     description: "Save up to 25% on weekly factory-fresh arrivals spanning smart home accessories, fast GaN wall chargers, active stylus pens, and automotive diagnostics at factory-direct pricing.",
     url: "https://dorinebeaumont.com/g/7npkd4cs1ib68b264a76869a299fda/?ulp=https://www.sunsky-online.com/marketing/newArrivals",
     verified: true,
-    successRate: 99,
-    usersCount: 5870
   },
   {
     id: "deal-sunsky-7",
@@ -89,8 +77,6 @@ const deals = [
     description: "Take advantage of SUNSKY transparent volume discounts with automatic price breaks scaling from 1 item to 1,000+ pieces, saving up to 35% on mobile repair parts and phone accessories.",
     url: "https://dorinebeaumont.com/g/7npkd4cs1ib68b264a76869a299fda/?ulp=https://www.sunsky-online.com",
     verified: true,
-    successRate: 100,
-    usersCount: 8420
   },
   {
     id: "deal-sunsky-8",
@@ -102,8 +88,6 @@ const deals = [
     description: "Access turnkey blind dropshipping with zero membership fees. Packages ship directly to your customers with your business name on labels and zero SUNSKY branding.",
     url: "https://dorinebeaumont.com/g/7npkd4cs1ib68b264a76869a299fda/?ulp=https://www.sunsky-online.com",
     verified: true,
-    successRate: 100,
-    usersCount: 9650
   },
   {
     id: "deal-sunsky-9",
@@ -115,8 +99,6 @@ const deals = [
     description: "Browse thousands of deeply discounted liquidation and overstock consumer gadgets, iPad keyboard cases, smart watch bands, and cables at up to 70% off retail.",
     url: "https://dorinebeaumont.com/g/7npkd4cs1ib68b264a76869a299fda/?ulp=https://www.sunsky-online.com",
     verified: true,
-    successRate: 98,
-    usersCount: 4920
   },
   {
     id: "deal-sunsky-10",
@@ -128,8 +110,6 @@ const deals = [
     description: "Register a new buyer account on SUNSKY and apply this coupon code at checkout to take $5 off your initial electronics purchase of $50 or more.",
     url: "https://dorinebeaumont.com/g/7npkd4cs1ib68b264a76869a299fda/?ulp=https://www.sunsky-online.com",
     verified: true,
-    successRate: 97,
-    usersCount: 3410
   }
 ];
 
@@ -180,13 +160,6 @@ function generateDealCard(d) {
                         <a href="${d.url}" target="_blank" rel="noopener sponsored">${d.title}</a>
                     </h3>
                     <div class="flex flex-wrap items-center gap-3 mt-2 text-xs text-slate-500">
-                        <span class="inline-flex items-center gap-1 text-emerald-600 font-medium">
-                            <span class="material-icons-round text-sm">thumb_up</span>
-                            ${d.successRate}% Success
-                        </span>
-                        <span>•</span>
-                        <span>${Number(d.usersCount).toLocaleString()} shoppers used</span>
-                        <span>•</span>
                         <span class="text-slate-400">Official SUNSKY Store</span>
                     </div>
                 </div>

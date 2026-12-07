@@ -462,14 +462,6 @@ const html = `<!DOCTYPE html>
                                     Receive an instant $20 discount on any sneaker or apparel purchase totaling $150 or more with this verified promo code.
                                 </p>
                                 <div class="flex flex-wrap items-center gap-4 text-xs text-slate-500 mt-3 font-medium">
-                                    <span class="flex items-center gap-1 text-emerald-600 font-semibold">
-                                        <span class="material-icons-round text-sm">thumb_up</span> 99% Success
-                                    </span>
-                                    <span>•</span>
-                                    <span class="flex items-center gap-1">
-                                        <span class="material-icons-round text-sm">people</span> 5,410 interested users
-                                    </span>
-                                    <span>•</span>
                                     <span class="text-slate-400">Expires Dec 31, 2026</span>
                                 </div>
                             </div>
@@ -526,14 +518,6 @@ const html = `<!DOCTYPE html>
                                     Download the official KICKS CREW app and unlock 15% off your inaugural mobile sneaker checkout.
                                 </p>
                                 <div class="flex flex-wrap items-center gap-4 text-xs text-slate-500 mt-3 font-medium">
-                                    <span class="flex items-center gap-1 text-emerald-600 font-semibold">
-                                        <span class="material-icons-round text-sm">thumb_up</span> 98% Success
-                                    </span>
-                                    <span>•</span>
-                                    <span class="flex items-center gap-1">
-                                        <span class="material-icons-round text-sm">people</span> 4,290 interested users
-                                    </span>
-                                    <span>•</span>
                                     <span class="text-slate-400">Expires Dec 31, 2026</span>
                                 </div>
                             </div>
@@ -590,14 +574,6 @@ const html = `<!DOCTYPE html>
                                     Shop marked-down Nike, Jordan, adidas, and New Balance styles in the limited-time seasonal clearance event.
                                 </p>
                                 <div class="flex flex-wrap items-center gap-4 text-xs text-slate-500 mt-3 font-medium">
-                                    <span class="flex items-center gap-1 text-emerald-600 font-semibold">
-                                        <span class="material-icons-round text-sm">thumb_up</span> 99% Success
-                                    </span>
-                                    <span>•</span>
-                                    <span class="flex items-center gap-1">
-                                        <span class="material-icons-round text-sm">people</span> 7,820 interested users
-                                    </span>
-                                    <span>•</span>
                                     <span class="text-slate-400">Limited Stock Available</span>
                                 </div>
                             </div>
@@ -651,14 +627,6 @@ const html = `<!DOCTYPE html>
                                     Take an instant $10 off your entire order on any authentic pair of sneakers or streetwear apparel.
                                 </p>
                                 <div class="flex flex-wrap items-center gap-4 text-xs text-slate-500 mt-3 font-medium">
-                                    <span class="flex items-center gap-1 text-emerald-600 font-semibold">
-                                        <span class="material-icons-round text-sm">thumb_up</span> 97% Success
-                                    </span>
-                                    <span>•</span>
-                                    <span class="flex items-center gap-1">
-                                        <span class="material-icons-round text-sm">people</span> 3,120 interested users
-                                    </span>
-                                    <span>•</span>
                                     <span class="text-slate-400">Expires Dec 31, 2026</span>
                                 </div>
                             </div>
@@ -715,14 +683,6 @@ const html = `<!DOCTYPE html>
                                     Save 25% on authentic streetwear hoodies, tees, track pants, and caps from premier fashion labels.
                                 </p>
                                 <div class="flex flex-wrap items-center gap-4 text-xs text-slate-500 mt-3 font-medium">
-                                    <span class="flex items-center gap-1 text-emerald-600 font-semibold">
-                                        <span class="material-icons-round text-sm">thumb_up</span> 96% Success
-                                    </span>
-                                    <span>•</span>
-                                    <span class="flex items-center gap-1">
-                                        <span class="material-icons-round text-sm">people</span> 2,190 interested users
-                                    </span>
-                                    <span>•</span>
                                     <span class="text-slate-400">Expires Dec 31, 2026</span>
                                 </div>
                             </div>
@@ -779,14 +739,6 @@ const html = `<!DOCTYPE html>
                                     Enjoy door-to-door insured worldwide courier delivery with tracking at zero additional cost on selected pairs.
                                 </p>
                                 <div class="flex flex-wrap items-center gap-4 text-xs text-slate-500 mt-3 font-medium">
-                                    <span class="flex items-center gap-1 text-emerald-600 font-semibold">
-                                        <span class="material-icons-round text-sm">thumb_up</span> 100% Success
-                                    </span>
-                                    <span>•</span>
-                                    <span class="flex items-center gap-1">
-                                        <span class="material-icons-round text-sm">people</span> 6,890 interested users
-                                    </span>
-                                    <span>•</span>
                                     <span class="text-slate-400">Featured Releases Only</span>
                                 </div>
                             </div>
@@ -840,14 +792,6 @@ const html = `<!DOCTYPE html>
                                     Upgrade your daily rotation with 10% savings on trending New Balance 990v6, 2002R, and ASICS Gel-Kayano models.
                                 </p>
                                 <div class="flex flex-wrap items-center gap-4 text-xs text-slate-500 mt-3 font-medium">
-                                    <span class="flex items-center gap-1 text-emerald-600 font-semibold">
-                                        <span class="material-icons-round text-sm">thumb_up</span> 98% Success
-                                    </span>
-                                    <span>•</span>
-                                    <span class="flex items-center gap-1">
-                                        <span class="material-icons-round text-sm">people</span> 3,540 interested users
-                                    </span>
-                                    <span>•</span>
                                     <span class="text-slate-400">Expires Dec 31, 2026</span>
                                 </div>
                             </div>
@@ -904,14 +848,6 @@ const html = `<!DOCTYPE html>
                                     Exclusive 15% discount on Rigorer Austin Reaves AR1 colorways and elite performance court sneakers.
                                 </p>
                                 <div class="flex flex-wrap items-center gap-4 text-xs text-slate-500 mt-3 font-medium">
-                                    <span class="flex items-center gap-1 text-emerald-600 font-semibold">
-                                        <span class="material-icons-round text-sm">thumb_up</span> 99% Success
-                                    </span>
-                                    <span>•</span>
-                                    <span class="flex items-center gap-1">
-                                        <span class="material-icons-round text-sm">people</span> 2,840 interested users
-                                    </span>
-                                    <span>•</span>
                                     <span class="text-slate-400">Expires Dec 31, 2026</span>
                                 </div>
                             </div>

@@ -14,7 +14,6 @@ const eurowingsStore = {
   storeUrl: "/eurowings-coupons.html",
   affiliateLink: affiliateLink,
   rating: 4.5,
-  votes: 94200,
   seoTitle: "Eurowings Promo Codes, Flight Deals & Discounts (2026)",
   seoDescription: "Save on European flights below €35 with verified Eurowings deals. Explore 140+ destinations across Germany, Spain, Italy, and Scandinavia with Miles & More loyalty perks.",
   about: "Eurowings is the value carrier of the Lufthansa Group, offering nonstop point-to-point flights connecting more than 140 destinations across Europe, North Africa, and the Mediterranean with modern Airbus aircraft.",
@@ -89,7 +88,6 @@ const eurowingsCoupons = [
     featured: true,
     link: affiliateLink,
     expiryDate: "2026-12-31",
-    votes: 4280,
     terms: "Valid on select European routes. Fares apply to BASIC ticket tier. Taxes and fees included."
   },
   {
@@ -105,7 +103,6 @@ const eurowingsCoupons = [
     featured: true,
     link: affiliateLink,
     expiryDate: "2026-12-31",
-    votes: 3120,
     terms: "Filter by departure airport to find mid-week flight deals."
   },
   {
@@ -121,7 +118,6 @@ const eurowingsCoupons = [
     featured: true,
     link: affiliateLink,
     expiryDate: "2026-12-31",
-    votes: 2890,
     terms: "Includes 23kg checked luggage + 8kg cabin trolley + standard seat choice."
   },
   {
@@ -137,7 +133,6 @@ const eurowingsCoupons = [
     featured: true,
     link: affiliateLink,
     expiryDate: "2026-12-31",
-    votes: 1980,
     terms: "Includes lounge access, 2x 32kg bags, empty middle seat in rows 1-3."
   },
   {
@@ -153,7 +148,6 @@ const eurowingsCoupons = [
     featured: false,
     link: affiliateLink,
     expiryDate: "2026-12-31",
-    votes: 1750,
     terms: "Enter your 15-digit Miles & More card number during flight checkout."
   },
   {
@@ -169,7 +163,6 @@ const eurowingsCoupons = [
     featured: true,
     link: affiliateLink,
     expiryDate: "2026-12-31",
-    votes: 3640,
     terms: "Departures from DUS, CGN, HAM, STR, BER. Destination revealed upon payment."
   },
   {
@@ -185,7 +178,6 @@ const eurowingsCoupons = [
     featured: false,
     link: affiliateLink,
     expiryDate: "2026-12-31",
-    votes: 2110,
     terms: "Opens 72h prior to flight departure. Apple Wallet and Google Wallet supported."
   },
   {
@@ -201,7 +193,6 @@ const eurowingsCoupons = [
     featured: false,
     link: affiliateLink,
     expiryDate: "2026-12-31",
-    votes: 1540,
     terms: "Allows 1 free date change up to 40 min before departure. Fare difference may apply."
   }
 ];

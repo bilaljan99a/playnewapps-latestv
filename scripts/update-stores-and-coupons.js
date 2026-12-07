@@ -12,7 +12,6 @@ const discoverCarsStore = {
   storeUrl: "/discovercars-coupons.html",
   affiliateLink: "https://naiawork.com/g/wqjhitsyjqb68b264a765ea594bb46/",
   rating: 4.6,
-  votes: 165400,
   seoTitle: "DiscoverCars Promo Codes, Car Rental Deals & Discounts (2026)",
   seoDescription: "Save up to 70% on worldwide car rentals with verified DiscoverCars deals. Compare 500+ suppliers across 145+ countries with full coverage and free cancellation.",
   about: "DiscoverCars is an award-winning international car rental comparison platform comparing 500+ local and multinational suppliers across 10,000+ destinations in 145+ countries, offering price match guarantees and full coverage protection.",

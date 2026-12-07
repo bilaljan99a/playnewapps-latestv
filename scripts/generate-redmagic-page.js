@@ -363,7 +363,6 @@ const pageContent = `<!DOCTYPE html>
                         <button type="button" class="deal-toggle-btn text-xs font-bold text-slate-600 hover:text-[#e01a22] flex items-center gap-1 focus:outline-none rounded px-1 py-0.5 cursor-pointer" aria-expanded="false" onclick="toggleDetails('deal-details-1')">
                             <span class="toggle-text">Show Details +</span>
                         </button>
-                        <span class="text-[11px] text-slate-500 font-medium">100% Success • 4,820 interested gamers</span>
                     </div>
                     <div id="deal-details-1" class="deal-details-content text-xs text-slate-600 space-y-2 pt-3">
                         <p><strong>Offer Details &amp; Terms:</strong></p>
@@ -406,7 +405,6 @@ const pageContent = `<!DOCTYPE html>
                         <button type="button" class="deal-toggle-btn text-xs font-bold text-slate-600 hover:text-[#e01a22] flex items-center gap-1 focus:outline-none rounded px-1 py-0.5 cursor-pointer" aria-expanded="false" onclick="toggleDetails('deal-details-2')">
                             <span class="toggle-text">Show Details +</span>
                         </button>
-                        <span class="text-[11px] text-slate-500 font-medium">99% Success • 3,610 interested gamers</span>
                     </div>
                     <div id="deal-details-2" class="deal-details-content text-xs text-slate-600 space-y-2 pt-3">
                         <p><strong>Offer Details &amp; Terms:</strong></p>
@@ -535,7 +533,6 @@ const pageContent = `<!DOCTYPE html>
                         <button type="button" class="deal-toggle-btn text-xs font-bold text-slate-600 hover:text-amber-600 flex items-center gap-1 focus:outline-none rounded px-1 py-0.5 cursor-pointer" aria-expanded="false" onclick="toggleDetails('deal-details-5')">
                             <span class="toggle-text">Show Details +</span>
                         </button>
-                        <span class="text-[11px] text-slate-500 font-medium">98% Success • Direct discount activated</span>
                     </div>
                     <div id="deal-details-5" class="deal-details-content text-xs text-slate-600 space-y-2 pt-3">
                         <p><strong>Dimensions &amp; Surface:</strong> 900mm x 400mm x 4mm esports surface optimized for both optical and laser gaming sensors.</p>

@@ -386,14 +386,6 @@ const html = `<!DOCTYPE html>
                                     Save up to 60% on advance reservations across top international holiday destinations, beach resorts, and city centers worldwide.
                                 </p>
                                 <div class="flex flex-wrap items-center gap-4 text-xs text-slate-500 mt-3 font-medium">
-                                    <span class="flex items-center gap-1 text-emerald-600 font-semibold">
-                                        <span class="material-icons-round text-sm">thumb_up</span> 99% Success
-                                    </span>
-                                    <span>•</span>
-                                    <span class="flex items-center gap-1">
-                                        <span class="material-icons-round text-sm">people</span> 3,840 interested users
-                                    </span>
-                                    <span>•</span>
                                     <span class="text-slate-400">Expires Dec 31, 2026</span>
                                 </div>
                             </div>
@@ -453,14 +445,6 @@ const html = `<!DOCTYPE html>
                                     Apply this verified promo code during checkout to unlock an extra 15% discount on selected hotels and boutique accommodations.
                                 </p>
                                 <div class="flex flex-wrap items-center gap-4 text-xs text-slate-500 mt-3 font-medium">
-                                    <span class="flex items-center gap-1 text-emerald-600 font-semibold">
-                                        <span class="material-icons-round text-sm">thumb_up</span> 98% Success
-                                    </span>
-                                    <span>•</span>
-                                    <span class="flex items-center gap-1">
-                                        <span class="material-icons-round text-sm">people</span> 2,750 interested users
-                                    </span>
-                                    <span>•</span>
                                     <span class="text-slate-400">Expires Dec 31, 2026</span>
                                 </div>
                             </div>
@@ -523,14 +507,6 @@ const html = `<!DOCTYPE html>
                                     Enjoy $50 in instant savings when you book 3 or more nights at premium 4-star and 5-star hotels with orders over $350.
                                 </p>
                                 <div class="flex flex-wrap items-center gap-4 text-xs text-slate-500 mt-3 font-medium">
-                                    <span class="flex items-center gap-1 text-emerald-600 font-semibold">
-                                        <span class="material-icons-round text-sm">thumb_up</span> 97% Success
-                                    </span>
-                                    <span>•</span>
-                                    <span class="flex items-center gap-1">
-                                        <span class="material-icons-round text-sm">people</span> 1,940 interested users
-                                    </span>
-                                    <span>•</span>
                                     <span class="text-slate-400">Expires Dec 31, 2026</span>
                                 </div>
                             </div>
@@ -593,14 +569,6 @@ const html = `<!DOCTYPE html>
                                     Discover curated last-minute deals for weekend escapes, metropolitan staycations, and spa retreats at up to 40% off standard rates.
                                 </p>
                                 <div class="flex flex-wrap items-center gap-4 text-xs text-slate-500 mt-3 font-medium">
-                                    <span class="flex items-center gap-1 text-emerald-600 font-semibold">
-                                        <span class="material-icons-round text-sm">thumb_up</span> 99% Success
-                                    </span>
-                                    <span>•</span>
-                                    <span class="flex items-center gap-1">
-                                        <span class="material-icons-round text-sm">people</span> 4,120 interested users
-                                    </span>
-                                    <span>•</span>
                                     <span class="text-slate-400">Expires Dec 31, 2026</span>
                                 </div>
                             </div>
@@ -660,14 +628,6 @@ const html = `<!DOCTYPE html>
                                     Save 10% on centrally located serviced apartments, historic city boutique hotels, and design suites in major capitals.
                                 </p>
                                 <div class="flex flex-wrap items-center gap-4 text-xs text-slate-500 mt-3 font-medium">
-                                    <span class="flex items-center gap-1 text-emerald-600 font-semibold">
-                                        <span class="material-icons-round text-sm">thumb_up</span> 98% Success
-                                    </span>
-                                    <span>•</span>
-                                    <span class="flex items-center gap-1">
-                                        <span class="material-icons-round text-sm">people</span> 2,190 interested users
-                                    </span>
-                                    <span>•</span>
                                     <span class="text-slate-400">Expires Dec 31, 2026</span>
                                 </div>
                             </div>
@@ -730,14 +690,6 @@ const html = `<!DOCTYPE html>
                                     Book risk-free accommodations with 100% free cancellation up to 24-48 hours before check-in and zero prepayment required on select rooms.
                                 </p>
                                 <div class="flex flex-wrap items-center gap-4 text-xs text-slate-500 mt-3 font-medium">
-                                    <span class="flex items-center gap-1 text-emerald-600 font-semibold">
-                                        <span class="material-icons-round text-sm">thumb_up</span> 100% Success
-                                    </span>
-                                    <span>•</span>
-                                    <span class="flex items-center gap-1">
-                                        <span class="material-icons-round text-sm">people</span> 5,420 interested users
-                                    </span>
-                                    <span>•</span>
                                     <span class="text-slate-400">Expires Dec 31, 2026</span>
                                 </div>
                             </div>
@@ -797,14 +749,6 @@ const html = `<!DOCTYPE html>
                                     Take advantage of limited-time discounts on tropical resorts, Mediterranean coastal stays, and seaside villas.
                                 </p>
                                 <div class="flex flex-wrap items-center gap-4 text-xs text-slate-500 mt-3 font-medium">
-                                    <span class="flex items-center gap-1 text-emerald-600 font-semibold">
-                                        <span class="material-icons-round text-sm">thumb_up</span> 96% Success
-                                    </span>
-                                    <span>•</span>
-                                    <span class="flex items-center gap-1">
-                                        <span class="material-icons-round text-sm">people</span> 1,680 interested users
-                                    </span>
-                                    <span>•</span>
                                     <span class="text-slate-400">Expires Dec 31, 2026</span>
                                 </div>
                             </div>
@@ -864,14 +808,6 @@ const html = `<!DOCTYPE html>
                                     New customers receive an instant $25 discount on their inaugural hotel booking when spending $150 or more.
                                 </p>
                                 <div class="flex flex-wrap items-center gap-4 text-xs text-slate-500 mt-3 font-medium">
-                                    <span class="flex items-center gap-1 text-emerald-600 font-semibold">
-                                        <span class="material-icons-round text-sm">thumb_up</span> 98% Success
-                                    </span>
-                                    <span>•</span>
-                                    <span class="flex items-center gap-1">
-                                        <span class="material-icons-round text-sm">people</span> 3,100 interested users
-                                    </span>
-                                    <span>•</span>
                                     <span class="text-slate-400">Expires Dec 31, 2026</span>
                                 </div>
                             </div>

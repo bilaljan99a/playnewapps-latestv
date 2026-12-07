@@ -12,7 +12,6 @@ const wauStore = {
   storeUrl: "/wau-coupons.html",
   affiliateLink: "https://axavl.com/g/p5q0qhi27eb68b264a76d7a7e9fcda/",
   rating: 4.9,
-  votes: 18400,
   seoTitle: "WAU Promo Codes, Beauty Tech Deals & LED Mask Coupons (2026)",
   seoDescription: "Get verified 2026 WAU promo codes, beauty device discounts & deals: Save up to 30% OFF LED phototherapy masks, microcurrent face lifters, hair multistylers & oral irrigators.",
   about: "WAU is an international premium beauty tech brand pioneering clinic-grade smart skincare, LED phototherapy face masks, microcurrent contouring devices, ionic hair styling tools, and oral wellness technology for everyday home use.",
@@ -88,8 +87,6 @@ const wauCoupons = [
     isTop: true,
     isExclusive: true,
     status: "active",
-    successPercentage: 99,
-    votesCount: 342,
     terms: "Valid on all WAU devices and cosmetics. Enter code at checkout."
   },
   {
@@ -105,8 +102,6 @@ const wauCoupons = [
     isTop: true,
     isExclusive: false,
     status: "active",
-    successPercentage: 98,
-    votesCount: 285,
     terms: "Applies to first-time orders on wauglobal.com."
   },
   {
@@ -122,8 +117,6 @@ const wauCoupons = [
     isTop: true,
     isExclusive: false,
     status: "active",
-    successPercentage: 100,
-    votesCount: 412,
     terms: "Instant markdown applied directly to bundle packages."
   },
   {
@@ -139,8 +132,6 @@ const wauCoupons = [
     isTop: true,
     isExclusive: false,
     status: "active",
-    successPercentage: 99,
-    votesCount: 198,
     terms: "Limited-time price reduction on wauglobal.com."
   },
   {
@@ -156,8 +147,6 @@ const wauCoupons = [
     isTop: false,
     isExclusive: false,
     status: "active",
-    successPercentage: 97,
-    votesCount: 220,
     terms: "Direct discount on eligible facial massagers."
   },
   {
@@ -173,8 +162,6 @@ const wauCoupons = [
     isTop: false,
     isExclusive: false,
     status: "active",
-    successPercentage: 98,
-    votesCount: 175,
     terms: "Includes styling nozzles and magnetic diffuser."
   },
   {
@@ -190,8 +177,6 @@ const wauCoupons = [
     isTop: false,
     isExclusive: false,
     status: "active",
-    successPercentage: 99,
-    votesCount: 154,
     terms: "Instant discount on WAU dental care line."
   },
   {
@@ -207,8 +192,6 @@ const wauCoupons = [
     isTop: false,
     isExclusive: false,
     status: "active",
-    successPercentage: 97,
-    votesCount: 140,
     terms: "Valid while promotional inventory lasts."
   }
 ];
