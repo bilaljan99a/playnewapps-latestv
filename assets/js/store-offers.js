@@ -117,6 +117,29 @@
     var st = (stores || []).filter(function (s) { return String(s.id).toLowerCase() === String(storeId).toLowerCase(); })[0];
     storeLogo = (st && st.logo) || (mine[0].store && mine[0].store.logo) || '';
     storeLink = (st && (st.affiliateUrl || st.affiliateLink)) || '';
+    // Single source of truth: admin store logo also drives the page header,
+    // so changing the logo in admin updates header + offers together.
+    if (storeLogo) {
+      var seen = [];
+      var mark = function (img) {
+        if (img && seen.indexOf(img) === -1) { seen.push(img); img.src = storeLogo; }
+      };
+      document.querySelectorAll('[data-store-logo], .store-logo-box img, .store-top-header-card img, .store-hero-logo').forEach(mark);
+      var h1 = document.querySelector('h1');
+      var node = h1;
+      for (var i = 0; node && i < 5; i++, node = node.parentElement) {
+        var img = node.querySelector && node.querySelector('img:not(.dropdown-item-logo):not(.logo-img)');
+        if (img && !/PlayNewApps/.test(img.alt || '')) { mark(img); break; }
+      }
+      document.querySelectorAll('img').forEach(function (img) {
+        var alt = (img.alt || '').toLowerCase();
+        if (img.classList.contains('dropdown-item-logo') || img.classList.contains('logo-img')) return;
+        if (st && alt && alt.indexOf(String(st.name || '').toLowerCase()) !== -1 && alt.indexOf('logo') !== -1 &&
+            img.getBoundingClientRect().top < 900) mark(img);
+      });
+      var og = document.querySelector('meta[property="og:image"]');
+      if (og) og.setAttribute('content', location.origin + storeLogo);
+    }
     if (!storeLogo) {
       var pageLogo = document.querySelector('.store-logo-box img, .store-top-header-card img');
       if (pageLogo) storeLogo = pageLogo.getAttribute('src') || '';

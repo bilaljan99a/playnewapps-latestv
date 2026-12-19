@@ -74,8 +74,8 @@
       var active = home.banners.filter(function (b) { return b && b.active !== false && b.image; });
       if (active.length) grid.innerHTML = active.map(bannerCard).join('');
     }
+    var byId = {};
     if (Array.isArray(stores)) {
-      var byId = {};
       stores.forEach(function (s) { byId[s.id] = s; });
       renderGrid('saudi-stores-grid', home.saudiStoreIds, byId);
       renderGrid('stores-grid', home.featuredStoreIds, byId);
@@ -87,7 +87,8 @@
       var cards = home.mostPopularOfferIds.map(function (id) {
         var c = byCoupon[id];
         if (!c || c.status === 'inactive') return '';
-        var logo = (c.store && c.store.logo) || '/assets/images/brands/default-store.svg';
+        var stRec = byId[c.storeId || (c.store && c.store.id)] || {};
+        var logo = stRec.logo || (c.store && c.store.logo) || '/assets/images/brands/default-store.svg';
         var link = c.link || c.affiliateUrl || c.url || '#';
         return '<article class="home-deal-card"><div class="home-deal-logo-box">' +
           '<img src="' + esc(logo) + '" alt="' + esc((c.store && c.store.name) || '') + ' Logo" width="140" height="48" loading="lazy" class="home-deal-logo-img" onerror="this.src=\'/assets/images/brands/default-store.svg\'"></div>' +
