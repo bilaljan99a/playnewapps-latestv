@@ -611,3 +611,33 @@ html[dir="rtl"] .brand-banner-logo-pill {
 .brand-banner-card .brand-banner-bg {
   object-position: center 30%;
 }
+
+/* unslop pass 2026-12-19 — direction: Saudi coupon guide, calm and exact;
+   world: printed coupon / price tag; moment: real store logos + discount
+   figure; signature: dashed code mask. Navy + orange identity kept,
+   orange is the one accent, chrome stays quiet. Credit: unslop by
+   Damir Sokolovsky (@heydamir), CC BY 4.0. */
+:root{--pna-ink:#14213d;--pna-accent:#ea580c;--pna-accent-dark:#c2410c;--pna-bg:#f7f5f1;--pna-card:#fff;--pna-line:rgba(20,33,61,.09);--pna-text:#1c2434;--pna-2nd:#4b5565;--pna-muted:#6b7487}
+body{background:var(--pna-bg)!important;color:var(--pna-text)}
+h1,h2,h3{font-weight:600!important;letter-spacing:0!important}
+[dir="rtl"] *{letter-spacing:0!important}
+[dir="rtl"] body{line-height:1.7}
+header{background:#fff!important;border-bottom:1px solid var(--pna-line)!important;box-shadow:none!important}
+header .flex.items-center.justify-between{gap:16px}
+.pna-lang-switcher{background:#f4f1ea;border:1px solid var(--pna-line);border-radius:8px;padding:2px;box-shadow:none;margin-inline:8px}
+.pna-lang-btn{border-radius:6px;font-weight:500;padding:6px 12px;color:var(--pna-2nd)}
+.pna-lang-btn.is-active{background:var(--pna-ink);color:#fff;box-shadow:none}
+.pna-lang-btn:focus-visible{outline:2px solid var(--pna-accent);outline-offset:2px}
+.deal-card,.coupon-card,.store-card-item{background:var(--pna-card)!important;border:1px solid var(--pna-line)!important;border-radius:12px!important;box-shadow:0 1px 2px rgba(20,33,61,.05)!important;transition:border-color .15s cubic-bezier(.22,1,.36,1)}
+.deal-card:hover,.coupon-card:hover,.store-card-item:hover{border-color:rgba(20,33,61,.22)!important;transform:none!important}
+.store-card-logo-wrap{background:#fff!important;border:1px solid var(--pna-line);border-radius:8px}
+.store-card-logo-wrap img{object-fit:contain;padding:6px}
+.pna-show-code{background:var(--pna-accent)!important;border-radius:8px!important;box-shadow:none!important}
+.pna-show-code:hover{background:var(--pna-accent-dark)!important}
+.pna-get-deal{background:var(--pna-ink)!important;border-radius:8px!important;box-shadow:none!important}
+.hidden-code-mask{border:2px dashed rgba(20,33,61,.35)!important;background:#fbf9f5!important;color:var(--pna-ink)!important;border-radius:8px!important}
+[class*="uppercase"]{text-transform:none!important;letter-spacing:0!important}
+* [style*="linear-gradient"]{background-image:none!important}
+.animate-pulse,.animate-ping{animation:none!important}
+button,a{transition:background-color .15s cubic-bezier(.22,1,.36,1),color .15s cubic-bezier(.22,1,.36,1),border-color .15s cubic-bezier(.22,1,.36,1)}
+:focus-visible{outline:2px solid var(--pna-accent);outline-offset:2px}

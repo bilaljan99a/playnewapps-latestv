@@ -3,22 +3,22 @@
    This file only sets theme variables + fallback classes; Tailwind pages get their
    utility classes swapped by normalize-theme.py, shared-CSS pages get pna-* classes. */
 :root {
-  --primary-color: #9333EA;
-  --primary-hover: #7E22CE;
+  --primary-color: #EA580C;
+  --primary-hover: #C2410C;
 }
 .pna-show-code {
-  background-color: #9333EA !important;
+  background-color: #EA580C !important;
   color: #fff !important;
 }
 .pna-show-code:hover {
-  background-color: #7E22CE !important;
+  background-color: #C2410C !important;
 }
 .pna-get-deal {
-  background-color: #2563EB !important;
+  background-color: #14213D !important;
   color: #fff !important;
 }
 .pna-get-deal:hover {
-  background-color: #1D4ED8 !important;
+  background-color: #1E3358 !important;
 }
 
 /* Standard reveal modal (coupon-reveal.js) — one look on every coupon page. */
