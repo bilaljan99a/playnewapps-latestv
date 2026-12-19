@@ -91,6 +91,7 @@
         var link = c.link || c.affiliateUrl || c.url || '#';
         return '<article class="home-deal-card"><div class="home-deal-logo-box">' +
           '<img src="' + esc(logo) + '" alt="' + esc((c.store && c.store.name) || '') + ' Logo" width="140" height="48" loading="lazy" class="home-deal-logo-img" onerror="this.src=\'/assets/images/brands/default-store.svg\'"></div>' +
+          '<div class="home-deal-store-name" style="padding:8px 16px 0;font-weight:600;font-size:14px"><a href="/' + esc(c.storeId || (c.store && c.store.id) || '') + '-coupons" style="color:#14213d;text-decoration:none">' + esc((c.store && c.store.name) || c.storeId || 'Store') + '</a></div>' +
           '<div class="home-deal-body"><div class="home-deal-badge-row">' +
           (c.discount ? '<span class="home-deal-discount-tag">' + esc(c.discount) + '</span>' : '') +
           '<span class="home-deal-verified-tag">Offer</span></div>' +

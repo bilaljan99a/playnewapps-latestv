@@ -641,3 +641,42 @@ header .flex.items-center.justify-between{gap:16px}
 .animate-pulse,.animate-ping{animation:none!important}
 button,a{transition:background-color .15s cubic-bezier(.22,1,.36,1),color .15s cubic-bezier(.22,1,.36,1),border-color .15s cubic-bezier(.22,1,.36,1)}
 :focus-visible{outline:2px solid var(--pna-accent);outline-offset:2px}
+
+/* mobile pass 2026-12-19 */
+html,body{overflow-x:hidden}
+@media (max-width:640px){
+ header .flex.items-center.justify-between{gap:8px;padding-inline:4px}
+ header img{max-height:32px}
+ .pna-lang-switcher{margin-inline:2px;flex-shrink:0}
+ .pna-lang-btn{padding:6px 8px;font-size:12px}
+ .pna-lang-label-full{display:none}
+ .pna-lang-label-short{display:inline}
+ main{padding-inline:12px!important}
+ h1{font-size:20px!important;line-height:1.35}
+ .deal-card,.coupon-card{padding:16px!important;margin-bottom:12px!important}
+ .coupon-main-body{flex-direction:column;align-items:stretch!important;gap:12px}
+ .coupon-action-box .btn,.coupon-action-box a,.code-reveal-wrapper{width:100%;justify-content:center}
+ .show-code-btn,.get-deal-btn,.pna-get-deal{width:100%;text-align:center}
+ .store-grid,.coupon-grid,.home-deals-grid{grid-template-columns:1fr!important}
+ img{max-width:100%}
+ table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+}
+@media (min-width:641px){.pna-lang-label-short{display:none}}
+
+/* offer card redesign 2026-12-19 Rabatigo-style */
+.coupon-card .coupon-main-body{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start}
+.coupon-card .coupon-discount-box{width:88px;min-height:72px;flex-shrink:0;display:flex;align-items:center;justify-content:center;background:#14213d;color:#fff;border-radius:8px;font-weight:600;text-align:center;padding:8px}
+.coupon-card .coupon-info-box{flex:1;min-width:200px}
+.coupon-card .coupon-action-box{width:100%}
+.code-reveal-wrapper{display:flex!important;gap:0!important;align-items:stretch;width:100%}
+.code-reveal-wrapper .hidden-code-mask{flex:1;display:flex;align-items:center;justify-content:center;border-radius:8px 0 0 8px!important}
+[dir="rtl"] .code-reveal-wrapper .hidden-code-mask{border-radius:0 8px 8px 0!important}
+.code-reveal-wrapper .show-code-btn{border-radius:0 8px 8px 0!important;white-space:nowrap}
+[dir="rtl"] .code-reveal-wrapper .show-code-btn{border-radius:8px 0 0 8px!important}
+.coupon-grid{display:grid}
+.coupon-card.opacity-60{order:99;opacity:.55;filter:grayscale(.4)}
+@media (max-width:640px){
+ .coupon-card .coupon-discount-box{width:72px;min-height:60px;font-size:15px}
+ .coupon-card .coupon-info-box{min-width:0}
+ .code-reveal-wrapper .show-code-btn{width:auto!important;padding-inline:20px}
+}
