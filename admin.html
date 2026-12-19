@@ -79,10 +79,13 @@ small{color:#646970}.count{float:right;font-weight:400;color:#646970;font-size:1
 .editor textarea.html{border:0;margin:0;border-radius:0 0 6px 6px;font-family:ui-monospace,monospace;font-size:12px;min-height:340px}
 .faqitem{border:1px solid #dcdcde;border-radius:6px;padding:12px 14px;margin-bottom:10px;background:#fcfcfc}
 .posctl{display:inline-flex;gap:4px;align-items:center;white-space:nowrap}
-.posctl .posnum{width:54px;margin:0;padding:3px 5px;text-align:center;font-weight:700}
-.drag-handle{cursor:grab;font-size:17px;line-height:1;color:#8c8f94;padding:3px 2px;user-select:none;-webkit-user-select:none}
-.drag-handle:hover{color:#ea580c}.drag-handle:active{cursor:grabbing}
-tr.dragging{opacity:.45}
+.posctl .posnum{width:56px;margin:0;padding:5px 4px;text-align:center;font-weight:700;border:1.5px solid #fdba74;border-radius:6px;background:#fff7ed;cursor:text}
+.posctl .posnum:hover{border-color:#f97316;background:#fff}
+.posctl .posnum:focus{outline:2px solid #f97316;outline-offset:1px;background:#fff}
+.drag-handle{display:inline-flex;align-items:center;justify-content:center;min-width:26px;min-height:30px;cursor:grab;font-size:19px;line-height:1;color:#8c8f94;padding:6px 7px;margin:-6px -3px;border-radius:6px;user-select:none;-webkit-user-select:none;touch-action:none}
+.drag-handle:hover{color:#ea580c;background:#fff7ed}.drag-handle:active{cursor:grabbing}
+tr.dragging{opacity:.5;background:#fff7ed}
+body.dragging-row,body.dragging-row *{cursor:grabbing!important;user-select:none!important;-webkit-user-select:none!important}
 tr.drop-above td{box-shadow:inset 0 3px 0 #f97316}
 tr.drop-below td{box-shadow:inset 0 -3px 0 #f97316}
 
@@ -823,8 +826,8 @@ function posCell(kind,key){
  const eff=ctx&&ctx.idx>-1?ctx.idx+1:'';
  const k=kind+'|'+encodeURIComponent(key);
  return `<span class="posctl">
- <span class="drag-handle" draggable="true" data-drag="${k}" title="Drag karke upar/neeche karen">⠿</span>
- <input class="posnum" type="number" min="1" value="${eff}" data-posnum="${k}" title="Position number likhen aur Enter dabayen (1 = sab se pehle)">
+ <span class="drag-handle" data-drag="${k}" title="Is handle ko pakar kar upar/neeche drag karen" aria-label="Drag karke order badlen">⠿</span>
+ <input class="posnum" type="number" min="1" value="${eff}" data-posnum="${k}" title="Position badalne ke liye is box mein naya number likh kar Enter dabayen (1 = sab se pehle)">
  <button type="button" class="btn alt small" data-pos-move="${k}|-1" title="Upar le jayen">↑</button>
  <button type="button" class="btn alt small" data-pos-move="${k}|1" title="Neeche le jayen">↓</button></span>`;
 }
@@ -852,6 +855,7 @@ document.addEventListener('click',e=>{
  if(to<0||to>=ctx.arr.length){msg(dir<0?'Ye pehle hi sab se upar hai.':'Ye pehle hi sab se neeche hai.','warn');return}
  applyOrder(kind,key,to);
 });
+document.addEventListener('focusin',e=>{const inp=e.target.closest&&e.target.closest('[data-posnum]');if(inp)inp.select()});
 document.addEventListener('keydown',e=>{
  const inp=e.target.closest&&e.target.closest('[data-posnum]');
  if(!inp||e.key!=='Enter')return;
@@ -870,42 +874,51 @@ document.addEventListener('change',e=>{
  if(!ctx||!Number.isInteger(n)||n<1||n-1===ctx.idx)return; // Enter already handled / no change
  applyOrder(kind,key,n-1);
 });
-/* Drag & drop rows (handle pakar kar drag karen) */
+/* Drag & drop rows: pointer-based (mouse + touch). HTML5 draggable
+   table rows mein reliable nahi tha, is liye handle pakar kar ghaseetne
+   par insertion line dikhti hai aur chhorne par order save hota hai. */
 let dragState=null;
 function clearDropMarks(){document.querySelectorAll('tr.drop-above,tr.drop-below').forEach(r=>r.classList.remove('drop-above','drop-below'))}
-document.addEventListener('dragstart',e=>{
+function endDragVisual(state){
+ clearDropMarks();document.body.classList.remove('dragging-row');
+ if(state&&state.row)state.row.classList.remove('dragging');
+}
+document.addEventListener('pointerdown',e=>{
  const h=e.target.closest&&e.target.closest('[data-drag]');if(!h)return;
+ if(e.pointerType==='mouse'&&e.button!==0)return;
+ const row=h.closest('tr');if(!row)return;
  const [kind,rawKey]=h.dataset.drag.split('|');
- dragState={kind,key:decodeURIComponent(rawKey)};
- const row=h.closest('tr');if(row)row.classList.add('dragging');
- if(e.dataTransfer){e.dataTransfer.effectAllowed='move';try{e.dataTransfer.setData('text/plain',h.dataset.drag)}catch(_){}}
+ dragState={kind,key:decodeURIComponent(rawKey),row,startY:e.clientY,active:false,targetRow:null,after:false,pointerId:e.pointerId};
+ e.preventDefault();
 });
-document.addEventListener('dragover',e=>{
- if(!dragState)return;
- const row=e.target.closest&&e.target.closest('tr[data-drag-row]');
+document.addEventListener('pointermove',e=>{
+ if(!dragState||e.pointerId!==dragState.pointerId)return;
+ if(!dragState.active){
+   if(Math.abs(e.clientY-dragState.startY)<5)return;
+   dragState.active=true;
+   dragState.row.classList.add('dragging');
+   document.body.classList.add('dragging-row');
+ }
+ e.preventDefault();
+ if(e.clientY<70)window.scrollBy(0,-14);
+ else if(e.clientY>window.innerHeight-70)window.scrollBy(0,14);
+ const el=document.elementFromPoint(e.clientX,e.clientY);
+ const row=el&&el.closest&&el.closest('tr[data-drag-row]');
+ clearDropMarks();dragState.targetRow=null;
  if(!row)return;
  const [kind]=row.dataset.dragRow.split('|');
  if(kind!==dragState.kind)return;
- e.preventDefault();
- if(e.dataTransfer)e.dataTransfer.dropEffect='move';
  const rect=row.getBoundingClientRect();
  const after=e.clientY>rect.top+rect.height/2;
- clearDropMarks();row.classList.add(after?'drop-below':'drop-above');
- row.dataset.dropAfter=after?'1':'';
+ dragState.targetRow=row;dragState.after=after;
+ row.classList.add(after?'drop-below':'drop-above');
 });
-document.addEventListener('dragleave',e=>{
- const row=e.target.closest&&e.target.closest('tr[data-drag-row]');
- if(row&&!row.contains(e.relatedTarget))row.classList.remove('drop-above','drop-below');
-});
-document.addEventListener('drop',e=>{
- if(!dragState)return;
- const row=e.target.closest&&e.target.closest('tr[data-drag-row]');
- const state=dragState;dragState=null;clearDropMarks();
- document.querySelectorAll('tr.dragging').forEach(r=>r.classList.remove('dragging'));
- if(!row)return;
- const [kind,rawKey]=row.dataset.dragRow.split('|');
+document.addEventListener('pointerup',e=>{
+ if(!dragState||e.pointerId!==dragState.pointerId)return;
+ const state=dragState;dragState=null;endDragVisual(state);
+ if(!state.active||!state.targetRow)return;
+ const [kind,rawKey]=state.targetRow.dataset.dragRow.split('|');
  if(kind!==state.kind)return;
- e.preventDefault();
  const targetKey=decodeURIComponent(rawKey);
  if(targetKey===state.key)return;
  if(kind==='offers'){
@@ -917,14 +930,14 @@ document.addEventListener('drop',e=>{
    }
  }
  const ctx=orderContext(kind,targetKey);if(!ctx||ctx.idx<0)return;
- let to=ctx.idx+(row.dataset.dropAfter?1:0);
+ let to=ctx.idx+(state.after?1:0);
  const srcCtx=orderContext(kind,state.key);
  if(srcCtx&&srcCtx.idx<to)to-=1; // source removal shifts target up
  applyOrder(kind,state.key,to);
 });
-document.addEventListener('dragend',()=>{
- dragState=null;clearDropMarks();
- document.querySelectorAll('tr.dragging').forEach(r=>r.classList.remove('dragging'));
+document.addEventListener('pointercancel',e=>{
+ if(!dragState||e.pointerId!==dragState.pointerId)return;
+ const state=dragState;dragState=null;endDragVisual(state);
 });
 
 /* ---------- Stores list ---------- */
