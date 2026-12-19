@@ -22,7 +22,7 @@
     "label": "Black Friday",
     "color": "#111827",
     "textColor": "#ffffff",
-    "enabled": true,
+    "enabled": false,
     "builtin": false,
     "position": 3
   },
