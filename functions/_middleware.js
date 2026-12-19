@@ -11,6 +11,11 @@ export async function onRequest(context) {
   const url = new URL(context.request.url);
   const path = url.pathname.toLowerCase();
 
+  // Admin users file (password hashes) must never be served publicly.
+  if (path === '/data/users.json' || path === '/data/users') {
+    return new Response('Not found', { status: 404, headers: { 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow' } });
+  }
+
   // Explicitly allow active store page for apk-files-coupons
   if (path.includes('apk-files-coupons')) {
     return context.next();

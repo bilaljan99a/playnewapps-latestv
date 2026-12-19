@@ -1,29 +1,81 @@
 // Cloudflare Pages Function for /api/admin
-// PlayNewApps custom admin backend. Secrets live ONLY in Cloudflare Pages
-// environment variables (Settings > Environment variables), never in code:
-//   ADMIN_PASSWORD_SHA256  - hex SHA-256 of the admin password
-//   ADMIN_SESSION_SECRET   - any long random string
+// PlayNewApps custom admin backend (Rabatigo/PromoGraal style panel).
+// Secrets live ONLY in Cloudflare Pages environment variables, never in code:
+//   ADMIN_USERNAME         - optional main admin username (default: bilal)
+//   ADMIN_PASSWORD_SHA256  - hex SHA-256 of the main admin password
+//   ADMIN_SESSION_SECRET   - any long random string (signs sessions)
 //   GITHUB_TOKEN           - fine-grained token, Contents read/write, this repo only
 //   GITHUB_REPO            - optional, default bilaljan99a/playnewapps-latestv
 //   GITHUB_BRANCH          - optional, default main
-const ALLOWED = new Set(['data/stores.json', 'data/coupons.json', 'data/categories.json']);
+//
+// Added users are stored in data/users.json in the repo as
+// { username, salt, hash, role, created } — hashes only, never plain
+// passwords. That path is blocked from public serving by
+// functions/_middleware.js (returns 404). The main admin always works via
+// the env vars above, so Bilal can never be locked out by the users file.
+
+const DATA_FILES = new Set([
+  'data/stores.json', 'data/coupons.json', 'data/categories.json',
+  'data/blogs.json', 'data/products.json'
+]);
+const USERS_PATH = 'data/users.json';
+const SESSION_DAYS = 7;
+
 const json = (obj, status = 200) => new Response(JSON.stringify(obj), {
   status, headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' }
 });
+
 async function sha256hex(text) {
   const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
   return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('');
 }
+function b64urlEncode(text) {
+  return btoa(unescape(encodeURIComponent(text))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+}
+function b64urlDecode(text) {
+  const s = text.replace(/-/g, '+').replace(/_/g, '/');
+  return decodeURIComponent(escape(atob(s + '='.repeat((4 - s.length % 4) % 4))));
+}
+async function hmacHex(secret, text) {
+  const key = await crypto.subtle.importKey('raw', new TextEncoder().encode(secret),
+    { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  const sig = await crypto.subtle.sign('HMAC', key, new TextEncoder().encode(text));
+  return [...new Uint8Array(sig)].map(b => b.toString(16).padStart(2, '0')).join('');
+}
+function timingSafeEqual(a, b) {
+  if (typeof a !== 'string' || typeof b !== 'string' || a.length !== b.length) return false;
+  let diff = 0;
+  for (let i = 0; i < a.length; i++) diff |= a.charCodeAt(i) ^ b.charCodeAt(i);
+  return diff === 0;
+}
 function missing(env) {
   return ['ADMIN_PASSWORD_SHA256', 'ADMIN_SESSION_SECRET', 'GITHUB_TOKEN'].filter(k => !env[k]);
 }
-async function sessionToken(env) {
-  return sha256hex(env.ADMIN_PASSWORD_SHA256 + ':' + env.ADMIN_SESSION_SECRET);
+function mainUsername(env) {
+  return String(env.ADMIN_USERNAME || 'bilal').trim().toLowerCase();
 }
-async function authed(request, env) {
+async function makeToken(env, username, role) {
+  const payload = b64urlEncode(JSON.stringify({
+    u: username, role, exp: Date.now() + SESSION_DAYS * 86400000
+  }));
+  return payload + '.' + await hmacHex(env.ADMIN_SESSION_SECRET, payload);
+}
+async function verifyToken(request, env) {
   const h = request.headers.get('Authorization') || '';
-  return h === 'Bearer ' + (await sessionToken(env));
+  if (!h.startsWith('Bearer ')) return null;
+  const token = h.slice(7);
+  const dot = token.lastIndexOf('.');
+  if (dot < 1) return null;
+  const payload = token.slice(0, dot), sig = token.slice(dot + 1);
+  const want = await hmacHex(env.ADMIN_SESSION_SECRET, payload);
+  if (!timingSafeEqual(sig, want)) return null;
+  try {
+    const data = JSON.parse(b64urlDecode(payload));
+    if (!data.u || !data.exp || data.exp < Date.now()) return null;
+    return { username: data.u, role: data.role === 'admin' ? 'admin' : 'user' };
+  } catch { return null; }
 }
+
 function gh(env, path, opts = {}) {
   const repo = env.GITHUB_REPO || 'bilaljan99a/playnewapps-latestv';
   return fetch(`https://api.github.com/repos/${repo}/contents/${path}`, {
@@ -36,44 +88,215 @@ function gh(env, path, opts = {}) {
     }
   });
 }
+async function ghGetFile(env, path) {
+  const branch = env.GITHUB_BRANCH || 'main';
+  const r = await gh(env, `${path}?ref=${branch}`);
+  if (r.status === 404) return null;
+  if (!r.ok) throw new Error('GitHub read failed: ' + r.status);
+  const data = await r.json();
+  return { sha: data.sha, text: decodeURIComponent(escape(atob(data.content.replace(/\n/g, '')))) };
+}
+async function ghPutFile(env, path, text, sha, message) {
+  const r = await gh(env, path, {
+    method: 'PUT',
+    body: JSON.stringify({
+      message: message || ('Admin update ' + path),
+      content: btoa(unescape(encodeURIComponent(text))),
+      ...(sha ? { sha } : {}),
+      branch: env.GITHUB_BRANCH || 'main'
+    })
+  });
+  if (!r.ok) throw new Error('GitHub write failed: ' + r.status + ' ' + (await r.text()).slice(0, 200));
+  const data = await r.json();
+  return { sha: data.content.sha, commit: data.commit.sha };
+}
+
+async function loadUsers(env) {
+  try {
+    const f = await ghGetFile(env, USERS_PATH);
+    if (!f) return { users: [], sha: null };
+    const parsed = JSON.parse(f.text);
+    return { users: Array.isArray(parsed) ? parsed : [], sha: f.sha };
+  } catch {
+    return { users: [], sha: null };
+  }
+}
+async function saveUsers(env, users, sha, message) {
+  return ghPutFile(env, USERS_PATH, JSON.stringify(users, null, 2) + '\n', sha, message);
+}
+function publicUser(u) {
+  return { username: u.username, role: u.role === 'admin' ? 'admin' : 'user', created: u.created || null };
+}
+async function hashPassword(password) {
+  const saltBytes = crypto.getRandomValues(new Uint8Array(16));
+  const salt = [...saltBytes].map(b => b.toString(16).padStart(2, '0')).join('');
+  return { salt, hash: await sha256hex(salt + ':' + password) };
+}
+
 export async function onRequestPost(context) {
   const { request, env } = context;
   const miss = missing(env);
   if (miss.length) return json({ ok: false, setup_needed: true, missing: miss }, 503);
   const body = await request.json().catch(() => ({}));
+
   if (body.action === 'login') {
-    const hash = await sha256hex(String(body.password || ''));
-    if (hash !== env.ADMIN_PASSWORD_SHA256.toLowerCase()) return json({ ok: false, error: 'Wrong password' }, 401);
-    return json({ ok: true, token: await sessionToken(env) });
+    const username = String(body.username || '').trim().toLowerCase();
+    const password = String(body.password || '');
+    // Main admin via env vars — always works, never locked out.
+    if (username === mainUsername(env)) {
+      const hash = await sha256hex(password);
+      if (timingSafeEqual(hash, env.ADMIN_PASSWORD_SHA256.toLowerCase())) {
+        return json({ ok: true, token: await makeToken(env, username, 'admin'), username, role: 'admin' });
+      }
+      return json({ ok: false, error: 'Wrong username or password' }, 401);
+    }
+    const { users } = await loadUsers(env);
+    const user = users.find(u => String(u.username || '').toLowerCase() === username);
+    if (user && user.salt && user.hash) {
+      const hash = await sha256hex(user.salt + ':' + password);
+      if (timingSafeEqual(hash, String(user.hash).toLowerCase())) {
+        const role = user.role === 'admin' ? 'admin' : 'user';
+        return json({ ok: true, token: await makeToken(env, username, role), username, role });
+      }
+    }
+    return json({ ok: false, error: 'Wrong username or password' }, 401);
   }
-  if (!(await authed(request, env))) return json({ ok: false, error: 'Not signed in' }, 401);
-  if (body.action === 'get') {
-    if (!ALLOWED.has(body.path)) return json({ ok: false, error: 'File not allowed' }, 400);
-    const branch = env.GITHUB_BRANCH || 'main';
-    const r = await gh(env, `${body.path}?ref=${branch}`);
-    if (!r.ok) return json({ ok: false, error: 'GitHub read failed: ' + r.status }, 502);
-    const data = await r.json();
-    const text = decodeURIComponent(escape(atob(data.content.replace(/\n/g, ''))));
-    return json({ ok: true, path: body.path, sha: data.sha, content: text });
+
+  const me = await verifyToken(request, env);
+  if (!me) return json({ ok: false, error: 'Not signed in' }, 401);
+  const isAdmin = me.role === 'admin';
+
+  try {
+    if (body.action === 'whoami') {
+      return json({ ok: true, username: me.username, role: me.role, mainAdmin: me.username === mainUsername(env) });
+    }
+
+    if (body.action === 'get') {
+      if (body.path === '_redirects') {
+        const f = await ghGetFile(env, '_redirects');
+        if (!f) return json({ ok: false, error: '_redirects not found' }, 404);
+        return json({ ok: true, path: body.path, sha: f.sha, content: f.text });
+      }
+      if (!DATA_FILES.has(body.path)) return json({ ok: false, error: 'File not allowed' }, 400);
+      const f = await ghGetFile(env, body.path);
+      if (!f) return json({ ok: false, error: 'File not found' }, 404);
+      return json({ ok: true, path: body.path, sha: f.sha, content: f.text });
+    }
+
+    if (body.action === 'put') {
+      if (body.path === '_redirects') {
+        if (!isAdmin) return json({ ok: false, error: 'Only admin can edit redirects' }, 403);
+        const text = String(body.content || '');
+        if (text.length > 200000) return json({ ok: false, error: 'Redirects file too large' }, 400);
+        const bad = text.split('\n').find(line => {
+          const t = line.trim();
+          return t && !t.startsWith('#') && !/^\/\S+\s+\/\S*\s+(301|302|307|308)$/.test(t) && !/^\/\S+\s+https?:\/\/\S+\s+(301|302|307|308)$/.test(t);
+        });
+        if (bad) return json({ ok: false, error: 'Bad redirect line: ' + bad.slice(0, 80) }, 400);
+        const res = await ghPutFile(env, '_redirects', text, body.sha, body.message || 'Admin: update redirects');
+        return json({ ok: true, ...res });
+      }
+      if (!DATA_FILES.has(body.path)) return json({ ok: false, error: 'File not allowed' }, 400);
+      try { JSON.parse(body.content); } catch { return json({ ok: false, error: 'Content is not valid JSON' }, 400); }
+      const res = await ghPutFile(env, body.path, body.content, body.sha, body.message);
+      return json({ ok: true, ...res });
+    }
+
+    if (body.action === 'activity') {
+      const repo = env.GITHUB_REPO || 'bilaljan99a/playnewapps-latestv';
+      const branch = env.GITHUB_BRANCH || 'main';
+      const r = await fetch(`https://api.github.com/repos/${repo}/commits?sha=${branch}&per_page=25`, {
+        headers: {
+          'Authorization': 'Bearer ' + env.GITHUB_TOKEN,
+          'Accept': 'application/vnd.github+json',
+          'User-Agent': 'playnewapps-admin'
+        }
+      });
+      if (!r.ok) return json({ ok: false, error: 'GitHub commits failed: ' + r.status }, 502);
+      const commits = await r.json();
+      return json({
+        ok: true,
+        commits: commits.map(c => ({
+          sha: (c.sha || '').slice(0, 7),
+          message: ((c.commit && c.commit.message) || '').split('\n')[0],
+          author: (c.commit && c.commit.author && c.commit.author.name) || '',
+          date: (c.commit && c.commit.author && c.commit.author.date) || ''
+        }))
+      });
+    }
+
+    // ---- Users & Access (admin only, except changing own password) ----
+    if (body.action === 'users_list') {
+      if (!isAdmin) return json({ ok: false, error: 'Only admin can manage users' }, 403);
+      const { users } = await loadUsers(env);
+      return json({
+        ok: true,
+        mainAdmin: { username: mainUsername(env), role: 'admin', created: null, main: true },
+        users: users.map(publicUser)
+      });
+    }
+    if (body.action === 'users_add') {
+      if (!isAdmin) return json({ ok: false, error: 'Only admin can manage users' }, 403);
+      const username = String(body.username || '').trim().toLowerCase();
+      const password = String(body.password || '');
+      const role = body.role === 'admin' ? 'admin' : 'user';
+      if (!/^[a-z0-9._-]{3,32}$/.test(username)) return json({ ok: false, error: 'Username must be 3-32 characters: letters, numbers, dot, dash, underscore' }, 400);
+      if (username === mainUsername(env)) return json({ ok: false, error: 'That is the main admin username' }, 400);
+      if (password.length < 6) return json({ ok: false, error: 'Password must be at least 6 characters' }, 400);
+      const { users, sha } = await loadUsers(env);
+      if (users.some(u => String(u.username || '').toLowerCase() === username)) {
+        return json({ ok: false, error: 'Username already exists' }, 400);
+      }
+      const { salt, hash } = await hashPassword(password);
+      users.push({ username, salt, hash, role, created: new Date().toISOString() });
+      await saveUsers(env, users, sha, 'Admin: add user ' + username);
+      return json({ ok: true, user: publicUser(users[users.length - 1]) });
+    }
+    if (body.action === 'users_delete') {
+      if (!isAdmin) return json({ ok: false, error: 'Only admin can manage users' }, 403);
+      const username = String(body.username || '').trim().toLowerCase();
+      if (username === mainUsername(env)) return json({ ok: false, error: 'Main admin cannot be deleted' }, 400);
+      if (username === me.username) return json({ ok: false, error: 'You cannot delete your own account' }, 400);
+      const { users, sha } = await loadUsers(env);
+      const next = users.filter(u => String(u.username || '').toLowerCase() !== username);
+      if (next.length === users.length) return json({ ok: false, error: 'User not found' }, 404);
+      await saveUsers(env, next, sha, 'Admin: delete user ' + username);
+      return json({ ok: true });
+    }
+    if (body.action === 'users_set_password') {
+      const username = String(body.username || me.username).trim().toLowerCase();
+      const password = String(body.password || '');
+      if (password.length < 6) return json({ ok: false, error: 'Password must be at least 6 characters' }, 400);
+      if (username === mainUsername(env)) {
+        return json({ ok: false, error: 'Main admin password is set in Cloudflare (ADMIN_PASSWORD_SHA256), not here' }, 400);
+      }
+      if (!isAdmin && username !== me.username) return json({ ok: false, error: 'Only admin can change other users' }, 403);
+      const { users, sha } = await loadUsers(env);
+      const user = users.find(u => String(u.username || '').toLowerCase() === username);
+      if (!user) return json({ ok: false, error: 'User not found' }, 404);
+      const { salt, hash } = await hashPassword(password);
+      user.salt = salt; user.hash = hash;
+      await saveUsers(env, users, sha, 'Admin: password change ' + username);
+      return json({ ok: true });
+    }
+    if (body.action === 'users_set_role') {
+      if (!isAdmin) return json({ ok: false, error: 'Only admin can manage users' }, 403);
+      const username = String(body.username || '').trim().toLowerCase();
+      if (username === me.username) return json({ ok: false, error: 'You cannot change your own role' }, 400);
+      const { users, sha } = await loadUsers(env);
+      const user = users.find(u => String(u.username || '').toLowerCase() === username);
+      if (!user) return json({ ok: false, error: 'User not found' }, 404);
+      user.role = body.role === 'admin' ? 'admin' : 'user';
+      await saveUsers(env, users, sha, 'Admin: role change ' + username);
+      return json({ ok: true, user: publicUser(user) });
+    }
+  } catch (err) {
+    return json({ ok: false, error: String(err && err.message || err) }, 502);
   }
-  if (body.action === 'put') {
-    if (!ALLOWED.has(body.path)) return json({ ok: false, error: 'File not allowed' }, 400);
-    try { JSON.parse(body.content); } catch { return json({ ok: false, error: 'Content is not valid JSON' }, 400); }
-    const r = await gh(env, body.path, {
-      method: 'PUT',
-      body: JSON.stringify({
-        message: body.message || ('Admin update ' + body.path),
-        content: btoa(unescape(encodeURIComponent(body.content))),
-        sha: body.sha,
-        branch: env.GITHUB_BRANCH || 'main'
-      })
-    });
-    if (!r.ok) return json({ ok: false, error: 'GitHub write failed: ' + r.status + ' ' + (await r.text()).slice(0, 200) }, 502);
-    const data = await r.json();
-    return json({ ok: true, sha: data.content.sha, commit: data.commit.sha });
-  }
+
   return json({ ok: false, error: 'Unknown action' }, 400);
 }
+
 export async function onRequestGet(context) {
   const miss = missing(context.env);
   return json({ ok: miss.length === 0, setup_needed: miss.length > 0, missing: miss });
