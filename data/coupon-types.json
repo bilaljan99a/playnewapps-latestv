@@ -31,7 +31,7 @@
     "label": "Christmas",
     "color": "#15803d",
     "textColor": "#ffffff",
-    "enabled": true,
+    "enabled": false,
     "builtin": false,
     "position": 4
   },
@@ -40,7 +40,7 @@
     "label": "New Year",
     "color": "#1d4ed8",
     "textColor": "#ffffff",
-    "enabled": true,
+    "enabled": false,
     "builtin": false,
     "position": 5
   },
