@@ -4,7 +4,7 @@
     "label": "COUPON",
     "color": "#f97316",
     "textColor": "#ffffff",
-    "enabled": true,
+    "enabled": false,
     "builtin": true,
     "position": 1
   },
@@ -13,7 +13,7 @@
     "label": "SALE",
     "color": "#122f52",
     "textColor": "#ffffff",
-    "enabled": true,
+    "enabled": false,
     "builtin": true,
     "position": 2
   },
