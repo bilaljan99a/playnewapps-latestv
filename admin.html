@@ -98,7 +98,7 @@ tr.drop-below td{box-shadow:inset 0 -3px 0 #f97316}
 .help{display:block;color:#646970;font-size:12px;line-height:1.45;margin:-7px 0 12px;font-weight:400}
 .help.inline{margin:4px 0 12px}
 .chips{display:flex;gap:7px;flex-wrap:wrap;margin:6px 0 10px}.chip{display:inline-flex;gap:7px;align-items:center;background:#fff7ed;border:1px solid #fdba74;color:#9a3412;border-radius:999px;padding:4px 6px 4px 11px;font-weight:700;font-size:12px}.chip button{border:0;background:#f97316;color:#fff;border-radius:50%;width:19px;height:19px;cursor:pointer;line-height:1}
-.cat-suggest{border:1px solid #dcdcde;border-radius:6px;background:#fff;margin:-7px 0 12px;overflow:hidden}.cat-suggest button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid #f0f0f1;background:#fff;padding:9px 11px;cursor:pointer;font:inherit}.cat-suggest button:hover{background:#fff7ed}.cat-suggest .none{padding:9px 11px;color:#646970}
+.cat-suggest{border:1px solid #dcdcde;border-radius:6px;background:#fff;margin:-7px 0 12px;overflow-y:auto;max-height:280px;box-shadow:0 8px 24px rgba(15,23,42,.12)}.cat-suggest button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid #f0f0f1;background:#fff;padding:9px 11px;cursor:pointer;font:inherit}.cat-suggest button:hover{background:#fff7ed}.cat-suggest .none{padding:9px 11px;color:#646970}
 .step-head{display:flex;gap:10px;align-items:center}.step-num{background:#f97316;color:#fff;border-radius:50%;width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;font-weight:800;flex-shrink:0}
 .attention{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}.attention button{text-align:left;background:#fff7ed;border:1px solid #fed7aa;border-radius:6px;padding:12px;cursor:pointer;font:inherit}.attention button:hover{border-color:#f97316}
 .mobile-topbar{display:none}
@@ -252,8 +252,7 @@ function wireCategoryPicker(id,selected){
   };
   const drawSuggest=()=>{
     const q=search.value.trim().toLowerCase();
-    if(q.length<1){suggest.style.display='none';suggest.innerHTML='';return}
-    const matches=allCategoryNames().filter(c=>!chosen.includes(c)&&c.toLowerCase().includes(q)).slice(0,20);
+    const matches=allCategoryNames().filter(c=>!chosen.includes(c)&&(!q||c.toLowerCase().includes(q)));
     suggest.style.display='block';
     suggest.innerHTML=matches.length?matches.map(c=>`<button type="button" data-add="${esc(c)}">+ ${esc(c)}</button>`).join('')
       :'<div class="none">Koi category nahi mili. Naam check karen, ya neeche se nayi category add karen.</div>';
@@ -261,6 +260,7 @@ function wireCategoryPicker(id,selected){
   };
   search.addEventListener('input',drawSuggest);
   search.addEventListener('focus',drawSuggest);
+  search.addEventListener('click',drawSuggest);
   document.getElementById(id+'-addnew').onclick=()=>{
     const name=newInput.value.trim();if(!name){msg('Pehle nayi category ka naam likhen.','warn');return}
     const existing=allCategoryNames().find(c=>c.toLowerCase()===name.toLowerCase());
@@ -283,8 +283,9 @@ function wireStorePicker(id){
   const search=document.getElementById(id+'-search'),suggest=document.getElementById(id+'-suggest'),hidden=document.getElementById('f-storeId');
   const draw=()=>{
     const q=search.value.trim().toLowerCase();
-    if(q.length<1){suggest.style.display='none';return}
-    const matches=DB.stores.filter(st=>st.name.toLowerCase().includes(q)||st.id.includes(q)).slice(0,20);
+    const sel=DB.stores.find(x=>x.id===hidden.value);
+    const query=(sel&&q===sel.name.toLowerCase())?'':q;
+    const matches=DB.stores.filter(st=>!query||st.name.toLowerCase().includes(query)||st.id.includes(query));
     suggest.style.display='block';
     suggest.innerHTML=matches.length?matches.map(st=>`<button type="button" data-store="${esc(st.id)}">${st.logo?`<img class="logo" style="width:26px;height:26px;vertical-align:middle;margin-right:8px" src="${esc(st.logo)}" alt="" onerror="this.style.display='none'">`:''}<b>${esc(st.name)}</b> <small>${esc(st.id)}${st.region==='Saudi Arabia'?' · Saudi Arabia':''}</small></button>`).join('')
       :'<div class="none">Koi store nahi mila. Naam check karen, ya pehle Stores section se store add karen.</div>';
@@ -295,6 +296,7 @@ function wireStorePicker(id){
   };
   search.addEventListener('input',()=>{hidden.value='';draw()});
   search.addEventListener('focus',draw);
+  search.addEventListener('click',draw);
   return ()=>hidden.value;
 }
 function storeSearchInputHTML(id,placeholder){
@@ -1470,7 +1472,7 @@ function viewOffers(v){syncListRoute();
 function offerForm(idx,presetStore,after){
   if(idx==null)openRoute('offers',{add:1,...(presetStore?{store:presetStore}:{})});else openRoute('offers',{edit:DB.coupons[idx].id||idx});
   const c=idx==null?{}:DB.coupons[idx];
-  const sid=c.storeId||(c.store&&c.store.id)||presetStore||(DB.stores[0]&&DB.stores[0].id)||'';
+  const sid=c.storeId||(c.store&&c.store.id)||presetStore||'';
   const types=enabledTypes(c.type);
   openModal(idx==null?'Add offer':'Edit offer',`
    ${idx==null?`<div class="row" style="margin-bottom:12px"><button type="button" class="btn small">Single offer</button><button type="button" class="btn alt small" id="to-multiple">Add multiple coupons</button></div>`:''}
@@ -1518,7 +1520,7 @@ function offerForm(idx,presetStore,after){
   wireImageField('offer-img','banners',()=>slugify($('#f-title').value||'offer'));
 }
 function multipleCouponsForm(presetStore){openRoute('offers',{add:'multiple',...(presetStore?{store:presetStore}:{})});
-  const sid=presetStore||(DB.stores[0]&&DB.stores[0].id)||'';
+  const sid=presetStore||'';
   const saved=window.__multiRows||null;
   const typeOpts=sel=>enabledTypes().map(t=>`<option value="${esc(t.key)}" ${t.key===sel?'selected':''}>${esc(t.label)}</option>`).join('');
   const rowHTML=(r={})=>`<tr class="multi-row">
