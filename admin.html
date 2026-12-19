@@ -23,6 +23,12 @@ a{color:#1d4ed8;text-decoration:none}a:hover{text-decoration:underline}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:14px;margin-bottom:18px}
 .card{background:#fff;border:1px solid #dcdcde;border-radius:6px;padding:16px;box-shadow:0 1px 1px rgba(0,0,0,.04)}
 .card b{font-size:28px;display:block;line-height:1.1}.card span{color:#646970;font-size:13px}
+button.card{font:inherit;text-align:left;width:100%;color:inherit}
+.card.clickable{cursor:pointer;transition:border-color .15s,box-shadow .15s,transform .15s}
+.card.clickable:hover{border-color:#f97316;box-shadow:0 4px 14px rgba(18,47,82,.14);transform:translateY(-2px)}
+.card.clickable:hover span{color:#ea580c}
+.card.clickable:focus-visible{outline:3px solid #fdba74;outline-offset:2px}
+.card .go{display:block;margin-top:8px;font-size:12px;font-weight:700;color:#ea580c}
 .card.warn b{color:#b45309}.card.bad b{color:#b91c1c}
 .panel{background:#fff;border:1px solid #dcdcde;border-radius:6px;padding:16px 18px;margin-bottom:18px;box-shadow:0 1px 1px rgba(0,0,0,.04)}
 .panel h3{margin:0 0 12px;font-size:16px}
@@ -349,21 +355,40 @@ async function viewDash(v){
   const inactive=DB.stores.filter(s=>s.status==='inactive').length;
   v.innerHTML=`<h2>Dashboard</h2><p class="sub">PlayNewApps store, offers and content at a glance. Every save is a GitHub commit, so anything can be rolled back.</p>
   <div class="cards">
-   <div class="card"><b>${DB.stores.length}</b><span>Stores</span></div>
-   <div class="card"><b>${sa}</b><span>Saudi Arabia stores</span></div>
-   <div class="card"><b>${DB.coupons.length}</b><span>Offers &amp; coupons</span></div>
-   <div class="card"><b>${DB.categories.length}</b><span>Categories</span></div>
-   <div class="card"><b>${featS}</b><span>Featured stores</span></div>
-   <div class="card"><b>${DB.products.length}</b><span>Products</span></div>
-   <div class="card ${expired?'warn':''}"><b>${expired}</b><span>Expired offers</span></div>
-   <div class="card ${noCoupons.length?'warn':''}"><b>${noCoupons.length}</b><span>Stores without offers</span></div>
-   <div class="card"><b>${inactive}</b><span>Inactive stores</span></div>
+   <button type="button" class="card clickable" data-dash="stores" title="Show all stores"><b>${DB.stores.length}</b><span>Stores</span><span class="go">View stores →</span></button>
+   <button type="button" class="card clickable" data-dash="saudi" title="Show Saudi Arabia stores"><b>${sa}</b><span>Saudi Arabia stores</span><span class="go">View Saudi stores →</span></button>
+   <button type="button" class="card clickable" data-dash="offers" title="Show all offers and coupons"><b>${DB.coupons.length}</b><span>Offers &amp; coupons</span><span class="go">View offers →</span></button>
+   <button type="button" class="card clickable" data-dash="cats" title="Show categories"><b>${DB.categories.length}</b><span>Categories</span><span class="go">View categories →</span></button>
+   <button type="button" class="card clickable" data-dash="featured" title="Show featured stores"><b>${featS}</b><span>Featured stores</span><span class="go">View featured →</span></button>
+   <button type="button" class="card clickable" data-dash="products" title="Show products"><b>${DB.products.length}</b><span>Products</span><span class="go">View products →</span></button>
+   <button type="button" class="card clickable ${expired?'warn':''}" data-dash="expired" title="Show expired offers"><b>${expired}</b><span>Expired offers</span><span class="go">View expired →</span></button>
+   <button type="button" class="card clickable ${noCoupons.length?'warn':''}" data-dash="no-offers" title="Show stores without offers"><b>${noCoupons.length}</b><span>Stores without offers</span><span class="go">View these stores →</span></button>
+   <button type="button" class="card clickable" data-dash="inactive" title="Show inactive stores"><b>${inactive}</b><span>Inactive stores</span><span class="go">View inactive →</span></button>
   </div>
   ${expired?`<div class="panel"><h3>⚠ Expired offers (${expired})</h3><p>These offers passed their expiry date. Update or delete them in Offers &amp; Coupons.</p><button class="btn alt small" id="dash-expired">Show expired offers</button></div>`:''}
-  ${noCoupons.length?`<div class="panel"><h3>Stores without offers (${noCoupons.length})</h3><p>${noCoupons.slice(0,15).map(s=>esc(s.name)).join(', ')}${noCoupons.length>15?' …':''}</p></div>`:''}
+  ${noCoupons.length?`<div class="panel"><h3>Stores without offers (${noCoupons.length})</h3><p>${noCoupons.slice(0,15).map(s=>esc(s.name)).join(', ')}${noCoupons.length>15?' …':''}</p><button class="btn alt small" id="dash-no-offers">Show stores without offers</button></div>`:''}
   <div class="panel"><h3>Recent activity</h3><div id="dash-activity">Loading...</div></div>
   <div class="panel"><h3>Truth rule</h3><p>Only add coupon codes, discounts and expiry dates you have actually checked. No invented codes, success percentages, ratings or "verified/tested" claims. Gambling, loan/credit, dating, adult and insurance offers are never published.</p></div>`;
-  const b=$('#dash-expired');if(b)b.onclick=()=>{offerFilter='expired';go('offers')};
+  const openStores=(region='',filter='')=>{
+    storeQ='';storeRegion=region;storeCat='';storeFilter=filter;storePage=0;go('stores');
+  };
+  const openOffers=(filter='')=>{
+    offerQ='';offerStore='';offerType='';offerFilter=filter;offerPage=0;go('offers');
+  };
+  const dashActions={
+    'stores':()=>openStores(),
+    'saudi':()=>openStores('Saudi Arabia'),
+    'offers':()=>openOffers(),
+    'cats':()=>go('cats'),
+    'featured':()=>openStores('','featured'),
+    'products':()=>{prodQ='';prodPage=0;go('products')},
+    'expired':()=>openOffers('expired'),
+    'no-offers':()=>openStores('','no-offers'),
+    'inactive':()=>openStores('','inactive')
+  };
+  v.querySelectorAll('[data-dash]').forEach(card=>card.onclick=()=>dashActions[card.dataset.dash]());
+  const b=$('#dash-expired');if(b)b.onclick=()=>openOffers('expired');
+  const nb=$('#dash-no-offers');if(nb)nb.onclick=()=>openStores('','no-offers');
   try{
     if(!ACTIVITY)ACTIVITY=(await api({action:'activity'})).commits;
     $('#dash-activity').innerHTML=activityTable(ACTIVITY.slice(0,8));
@@ -375,7 +400,7 @@ function activityTable(commits){
 }
 
 /* ---------- Stores list ---------- */
-let storeQ='',storePage=0,storeRegion='',storeCat='';
+let storeQ='',storePage=0,storeRegion='',storeCat='',storeFilter='';
 function allCategoryNames(){
   const set=new Set(DB.categories.map(c=>c.name));
   DB.stores.forEach(s=>(s.categories||[]).forEach(c=>set.add(c)));
@@ -384,19 +409,31 @@ function allCategoryNames(){
 function viewStores(v){
   const per=25;
   const rows=DB.stores.map((s,i)=>({s,i})).filter(({s})=>{
-    if(storeRegion&&s.region!==storeRegion)return false;
+    if(storeRegion==='__global'&&s.region)return false;
+    if(storeRegion&&storeRegion!=='__global'&&s.region!==storeRegion)return false;
     if(storeCat&&!(s.categories||[]).includes(storeCat))return false;
+    if(storeFilter==='featured'&&!isFeatured(s))return false;
+    if(storeFilter==='no-offers'&&couponCount(s.id)!==0)return false;
+    if(storeFilter==='inactive'&&s.status!=='inactive')return false;
     if(storeQ&&!(s.name+' '+s.id+' '+(s.region||'')).toLowerCase().includes(storeQ))return false;
     return true;
   }).sort((a,b)=>(a.s.position??9999)-(b.s.position??9999));
   const pages=Math.max(1,Math.ceil(rows.length/per));if(storePage>=pages)storePage=pages-1;
   const page=rows.slice(storePage*per,storePage*per+per);
   const regions=[...new Set(DB.stores.map(s=>s.region).filter(Boolean))];
-  v.innerHTML=`<h2>Stores</h2><p class="sub">${DB.stores.length} stores. Edit opens the full store editor: logo upload, page content with images, SEO, FAQs and offers.</p>
+  const filterLabel={'featured':'Featured stores','no-offers':'Stores without offers','inactive':'Inactive stores'}[storeFilter];
+  v.innerHTML=`<h2>Stores</h2><p class="sub">${rows.length} of ${DB.stores.length} stores shown${storeRegion?' · Region: '+esc(storeRegion==='__global'?'Global / English':storeRegion):''}${filterLabel?' · '+filterLabel:''}. Edit opens the full store editor: logo upload, page content with images, SEO, FAQs and offers.</p>
   <div class="panel"><div class="toolbar">
    <input id="q" placeholder="Search stores..." value="${esc(storeQ)}">
-   <select id="fregion"><option value="">All regions</option>${regions.map(r=>`<option ${storeRegion===r?'selected':''}>${esc(r)}</option>`).join('')}</select>
+   <select id="fregion"><option value="">All regions</option>
+    <option value="Saudi Arabia" ${storeRegion==='Saudi Arabia'?'selected':''}>🇸🇦 Saudi Arabia</option>
+    <option value="__global" ${storeRegion==='__global'?'selected':''}>🌍 Global / English</option>
+    ${regions.filter(r=>r!=='Saudi Arabia').map(r=>`<option value="${esc(r)}" ${storeRegion===r?'selected':''}>${esc(r)}</option>`).join('')}</select>
    <select id="fcat"><option value="">All categories</option>${allCategoryNames().map(c=>`<option ${storeCat===c?'selected':''}>${esc(c)}</option>`).join('')}</select>
+   <select id="fstorefilter"><option value="">All stores</option>
+    <option value="featured" ${storeFilter==='featured'?'selected':''}>Featured only</option>
+    <option value="no-offers" ${storeFilter==='no-offers'?'selected':''}>Without offers only</option>
+    <option value="inactive" ${storeFilter==='inactive'?'selected':''}>Inactive only</option></select>
    <span class="spacer"></span>
    <button class="btn alt" id="bulk-feat">Feature selected</button>
    <button class="btn" id="add-store">+ Add store</button></div>
@@ -407,11 +444,11 @@ function viewStores(v){
    <td><b>${esc(s.name)}</b><br><small><a href="${esc(s.storeUrl||('/'+s.id+'-coupons'))}" target="_blank">${esc(s.storeUrl||('/'+s.id+'-coupons'))}</a> · ${esc(s.id)}</small></td>
    <td>${couponCount(s.id)}</td>
    <td>${esc((s.categories||[]).slice(0,3).join(', '))}</td>
-   <td>${s.region?`<span class="pill green">${esc(s.region)}</span>`:''}</td>
+   <td>${s.region?`<span class="pill green">${esc(s.region)}</span>`:'<span class="pill">Global / English</span>'}</td>
    <td>${esc(s.position??'')}</td>
    <td>${s.status==='inactive'?'<span class="pill red">inactive</span>':'<span class="pill green">active</span>'}</td>
    <td><input type="checkbox" data-feat="${i}" ${isFeatured(s)?'checked':''}></td>
-   <td style="white-space:nowrap"><button class="btn small" data-edit="${i}">Edit</button> <button class="btn danger small" data-del="${i}">Delete</button></td></tr>`).join('')}
+   <td style="white-space:nowrap"><button class="btn small" data-edit="${i}">Edit</button> <button class="btn danger small" data-del="${i}">Delete</button></td></tr>`).join('')||'<tr><td colspan="10">No stores match this filter.</td></tr>'}
   </table></div>
   <div class="pager"><button class="btn alt small" id="prev" ${storePage===0?'disabled':''}>← Prev</button>
   <span>Page ${storePage+1} of ${pages} · ${rows.length} stores</span>
@@ -420,6 +457,7 @@ function viewStores(v){
   $('#q').oninput=e=>{storeQ=e.target.value.toLowerCase();storePage=0;render();const q=$('#q');q.focus();q.setSelectionRange(q.value.length,q.value.length)};
   $('#fregion').onchange=e=>{storeRegion=e.target.value;storePage=0;render()};
   $('#fcat').onchange=e=>{storeCat=e.target.value;storePage=0;render()};
+  $('#fstorefilter').onchange=e=>{storeFilter=e.target.value;storePage=0;render()};
   $('#prev').onclick=()=>{storePage--;render()};$('#next').onclick=()=>{storePage++;render()};
   $('#save-feat').onclick=async()=>{v.querySelectorAll('[data-feat]').forEach(c=>setFeatured(DB.stores[+c.dataset.feat],c.checked));try{await save('stores','Featured stores');render()}catch(e){msg(e.message,'err')}};
   $('#bulk-feat').onclick=async()=>{
@@ -471,10 +509,16 @@ async function storeEditor(idx){
       <div class="grid2">
        <div>${field('name','Store name',s.name,{required:true,placeholder:'e.g. noon'})}</div>
        <div>${field('id','Store id (URL slug)',s.id,{required:true,pattern:'[a-z0-9-]+',placeholder:'e.g. noon'})}</div>
+       <div><label>Region — Saudi store or Global / English?</label>
+        <select id="f-region">
+         <option value="Saudi Arabia" ${s.region==='Saudi Arabia'?'selected':''}>🇸🇦 Saudi Arabia</option>
+         <option value="" ${!s.region?'selected':''}>🌍 Global / English</option>
+         ${[...new Set(DB.stores.map(x=>x.region).filter(r=>r&&r!=='Saudi Arabia'))].map(r=>`<option value="${esc(r)}" ${s.region===r?'selected':''}>${esc(r)}</option>`).join('')}
+        </select>
+        <small style="display:block;margin:-6px 0 11px">Saudi store hai to <b>Saudi Arabia</b> select karen — phir ye Dashboard ke Saudi count, Stores ke Saudi filter aur homepage Saudi section mein aayega. English/global store ke liye <b>Global / English</b> rakhen.</small></div>
        <div>${field('website','Store website',s.website,{type:'url',placeholder:'https://...'})}</div>
        <div>${field('storeUrl','Page on this site',s.storeUrl||(s.id?'/'+s.id+'-coupons':''),{placeholder:'/noon-coupons'})}</div>
        <div>${field('affiliateLink','Affiliate link / deeplink base',s.affiliateLink||s.affiliateUrl,{type:'url',placeholder:'https://.../?ulp='})}</div>
-       <div>${field('region','Region',s.region||'',{placeholder:'Saudi Arabia (leave empty if global)'})}</div>
        <div>${field('position','Position (order, lower first)',s.position??'',{type:'number'})}</div>
        <div>${field('status','Status',s.status||'active',{type:'select',options:[{value:'active',label:'Active'},{value:'inactive',label:'Inactive'}]})}</div>
       </div>
@@ -493,6 +537,7 @@ async function storeEditor(idx){
           const chosen=[...body.querySelectorAll('[data-cat]:checked')].map(c=>c.value);
           const nc=$('#f-newcat').value.trim();if(nc&&!chosen.includes(nc))chosen.push(nc);
           const rec=isNew?{icon:'storefront',coupons:[],faqs:[],logo:'/assets/images/brands/'+id+'.svg'}:s;
+          const oldId=s.id;
           Object.assign(rec,{id,name,website:$('#f-website').value.trim(),
             storeUrl:$('#f-storeUrl').value.trim()||('/'+id+'-coupons'),
             affiliateLink:$('#f-affiliateLink').value.trim(),affiliateUrl:$('#f-affiliateLink').value.trim(),
@@ -501,7 +546,14 @@ async function storeEditor(idx){
           const pos=$('#f-position').value;if(pos!=='')rec.position=Number(pos);else delete rec.position;
           setFeatured(rec,$('#f-featured').checked);
           if(isNew){DB.stores.push(rec);idx=DB.stores.length-1}
+          // Keep homepage Saudi section in sync with the Region dropdown marking.
+          DB.homepage=DB.homepage||{};DB.homepage.saudiStoreIds=DB.homepage.saudiStoreIds||[];
+          const saudiBefore=JSON.stringify(DB.homepage.saudiStoreIds);
+          DB.homepage.saudiStoreIds=DB.homepage.saudiStoreIds.filter(x=>x!==oldId&&x!==id);
+          if(region==='Saudi Arabia')DB.homepage.saudiStoreIds.push(id);
+          const saudiChanged=JSON.stringify(DB.homepage.saudiStoreIds)!==saudiBefore;
           await save('stores',isNew?'Store added':'Store general saved');
+          if(saudiChanged)await save('homepage',region==='Saudi Arabia'?'Store added to homepage Saudi section':'Store removed from homepage Saudi section');
           renderNav();storeEditor(idx);
         }catch(e){msg(e.message,'err')}
       };
@@ -622,7 +674,8 @@ function viewOffers(v){
   const pages=Math.max(1,Math.ceil(rows.length/per));if(offerPage>=pages)offerPage=pages-1;
   const page=rows.slice(offerPage*per,offerPage*per+per);
   const types=[...new Set(DB.coupons.map(c=>String(c.type||'').toLowerCase()).filter(Boolean))].sort();
-  v.innerHTML=`<h2>Offers &amp; Coupons</h2><p class="sub">${DB.coupons.length} offers. Only add codes, discounts and expiry dates you have actually checked.</p>
+  const offerFilterLabel={'expired':'Expired offers','featured':'Featured offers','inactive':'Inactive offers'}[offerFilter];
+  v.innerHTML=`<h2>Offers &amp; Coupons</h2><p class="sub">${rows.length} of ${DB.coupons.length} offers shown${offerFilterLabel?' · '+offerFilterLabel:''}. Only add codes, discounts and expiry dates you have actually checked.</p>
   <div class="panel"><div class="toolbar">
    <input id="q" placeholder="Search offers..." value="${esc(offerQ)}">
    <select id="fstore"><option value="">All stores</option>${DB.stores.map(s=>`<option value="${esc(s.id)}" ${offerStore===s.id?'selected':''}>${esc(s.name)}</option>`).join('')}</select>
@@ -644,7 +697,7 @@ function viewOffers(v){
    <td><input type="checkbox" data-feat="${i}" ${isFeatured(c)?'checked':''}></td>
    <td style="white-space:nowrap"><button class="btn alt small" data-edit="${i}">Edit</button>
    <button class="btn alt small" data-dup="${i}">Duplicate</button>
-   <button class="btn danger small" data-del="${i}">Delete</button></td></tr>`}).join('')}
+   <button class="btn danger small" data-del="${i}">Delete</button></td></tr>`}).join('')||'<tr><td colspan="9">No offers match this filter.</td></tr>'}
   </table></div>
   <div class="pager"><button class="btn alt small" id="prev" ${offerPage===0?'disabled':''}>← Prev</button>
   <span>Page ${offerPage+1} of ${pages} · ${rows.length} offers</span>
