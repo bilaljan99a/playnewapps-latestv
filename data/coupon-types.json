@@ -31,7 +31,7 @@
     "label": "Christmas",
     "color": "#15803d",
     "textColor": "#ffffff",
-    "enabled": false,
+    "enabled": true,
     "builtin": false,
     "position": 4
   },
@@ -94,7 +94,7 @@
     "label": "Free Shipping",
     "color": "#0369a1",
     "textColor": "#ffffff",
-    "enabled": true,
+    "enabled": false,
     "builtin": false,
     "position": 11
   }
