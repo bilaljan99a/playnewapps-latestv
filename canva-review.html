@@ -214,7 +214,87 @@
 <body class="bg-gray-50 text-gray-900 font-sans antialiased">
 
     <!-- Header Navigation -->
-    <header class="bg-white border-b border-slate-200 sticky top-0 z-50"> <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"> <div class="flex items-center justify-between h-16"> <a href="/" class="flex items-center gap-3 group"> <img src="./assets/images/logo.svg" alt="PlayNewApps Logo" class="h-9 w-auto"> <span class="font-extrabold text-xl text-slate-900 group-hover:text-indigo-600 transition-colors">PlayNewApps</span> </a> <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-slate-700"> <a href="/" class="hover:text-indigo-600 transition-colors">Home</a> <a href="/stores" class="hover:text-indigo-600 transition-colors">Stores</a> <a href="/reviews" class="text-indigo-600 font-bold transition-colors">Reviews</a> <a href="/coupon" class="hover:text-indigo-600 transition-colors">Deals</a> <a href="/blog" class="hover:text-indigo-600 transition-colors">Guides</a> </nav> <div class="flex items-center gap-3"> <a href="/#search-form" class="text-slate-500 hover:text-indigo-600 transition-colors" aria-label="Search"><span class="material-icons-round">search</span></a> <a href="/stores" class="text-xs sm:text-sm font-bold bg-indigo-50 text-indigo-700 hover:bg-indigo-100 px-3.5 py-2 rounded-lg transition-colors">All Stores</a> </div> </div> </div> </header>
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="/" class="logo" aria-label="PlayNewApps Home">
+                <img src="/assets/images/logo.svg" alt="PlayNewApps Logo" class="logo-img" width="32" height="32">
+                <span>PlayNewApps</span>
+            </a>
+            <nav class="nav" id="nav" aria-label="Main Navigation">
+                <ul class="nav-list">
+                    <li><a href="/" class="nav-link">Home</a></li>
+                    <li class="nav-item dropdown" id="stores-dropdown-wrapper">
+                        <a href="/stores" class="nav-link dropdown-toggle active" aria-haspopup="true" aria-expanded="false">
+                            Stores <span class="material-icons-round dropdown-icon" aria-hidden="true">expand_more</span>
+                        </a>
+                        <div class="dropdown-menu" id="stores-dropdown-menu" aria-label="Stores Menu">
+                            <div class="dropdown-section-header">
+                                <span class="star-icon">⭐</span> Popular Stores
+                            </div>
+                            <a href="/walmart-coupons" class="dropdown-item">
+                                <img src="/assets/images/brands/walmart.svg" alt="Walmart Logo" class="dropdown-item-logo" width="24" height="24" onerror="this.src='/assets/images/brands/default-store.svg'">
+                                <span class="dropdown-item-name">Walmart</span>
+                            </a>
+                            <a href="/alibaba" class="dropdown-item">
+                                <img src="/assets/images/brands/alibaba-icon.svg" alt="Alibaba Logo" class="dropdown-item-logo" width="24" height="24" onerror="this.src='/assets/images/brands/alibaba.svg'">
+                                <span class="dropdown-item-name">Alibaba</span>
+                            </a>
+                            <a href="/aliexpress-coupons" class="dropdown-item">
+                                <img src="/assets/images/brands/aliexpress.svg" alt="AliExpress Logo" class="dropdown-item-logo" width="24" height="24" onerror="this.src='/assets/images/brands/default-store.svg'">
+                                <span class="dropdown-item-name">AliExpress</span>
+                            </a>
+                            <a href="/fiverr" class="dropdown-item">
+                                <img src="/assets/images/brands/fiverr.svg" alt="Fiverr Logo" class="dropdown-item-logo" width="24" height="24" onerror="this.src='/assets/images/brands/default-store.svg'">
+                                <span class="dropdown-item-name">Fiverr</span>
+                            </a>
+                            <a href="/wondershare-filmora-coupons" class="dropdown-item">
+                                <img src="/assets/images/brands/wondershare.svg" alt="Wondershare Logo" class="dropdown-item-logo" width="24" height="24" onerror="this.src='/assets/images/brands/default-store.svg'">
+                                <span class="dropdown-item-name">Wondershare</span>
+                            </a>
+                            <a href="/adobe-coupons" class="dropdown-item">
+                                <img src="/assets/images/brands/adobe.svg" alt="Adobe Logo" class="dropdown-item-logo" width="24" height="24" onerror="this.src='/assets/images/brands/default-store.svg'">
+                                <span class="dropdown-item-name">Adobe</span>
+                            </a>
+                            <a href="/canva-review" class="dropdown-item">
+                                <img src="/assets/images/brands/canva.svg" alt="Canva Logo" class="dropdown-item-logo" width="24" height="24" onerror="this.src='/assets/images/brands/default-store.svg'">
+                                <span class="dropdown-item-name">Canva</span>
+                            </a>
+                            <a href="/grammarly-coupons" class="dropdown-item">
+                                <img src="/assets/images/brands/grammarly.svg" alt="Grammarly Logo" class="dropdown-item-logo" width="24" height="24" onerror="this.src='/assets/images/brands/default-store.svg'">
+                                <span class="dropdown-item-name">Grammarly</span>
+                            </a>
+                            <a href="/hostinger-coupons" class="dropdown-item">
+                                <img src="/assets/images/brands/hostinger.svg" alt="Hostinger Logo" class="dropdown-item-logo" width="24" height="24" onerror="this.src='/assets/images/brands/default-store.svg'">
+                                <span class="dropdown-item-name">Hostinger</span>
+                            </a>
+                            <a href="/nordvpn-coupons" class="dropdown-item">
+                                <img src="/assets/images/brands/nordvpn.svg" alt="NordVPN Logo" class="dropdown-item-logo" width="24" height="24" onerror="this.src='/assets/images/brands/default-store.svg'">
+                                <span class="dropdown-item-name">NordVPN</span>
+                            </a>
+                            <div class="dropdown-footer">
+                                <a href="/stores" class="view-all-link">View All Stores →</a>
+                            </div>
+                        </div>
+                    </li>
+                    <li><a href="/products" class="nav-link">Products</a></li>
+                    <li><a href="/coupon" class="nav-link">Coupons</a></li>
+                    <li><a href="/reviews" class="nav-link">Reviews</a></li>
+                    <li><a href="/blog" class="nav-link">Blog</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="/#search-form" class="icon-btn" aria-label="Search">
+                    <span class="material-icons-round" aria-hidden="true">search</span>
+                </a>
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle Dark Mode">
+                    <span class="material-icons-round" aria-hidden="true">dark_mode</span>
+                </button>
+                <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Open Menu" aria-expanded="false" aria-controls="nav">
+                    <span class="material-icons-round" aria-hidden="true">menu</span>
+                </button>
+            </div>
+        </div>
+    </header>
 
     <!-- Main Container -->
     <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8" id="main-content">
