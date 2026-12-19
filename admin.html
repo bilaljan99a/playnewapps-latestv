@@ -737,6 +737,7 @@ async function viewDash(v){
   const missingLinks=DB.stores.filter(s=>!(s.affiliateLink||s.affiliateUrl)).length;
   const missingLogos=DB.stores.filter(s=>!s.logo).length;
   const draftBlogs=DB.blogs.filter(b=>b.status==='draft').length;
+  const directStores=DB.stores.filter(s=>{const n=networkRecordForStore(s);return n&&n.slug==='direct'}).length;
   v.innerHTML=`<h2>Dashboard</h2><p class="sub">PlayNewApps store, offers and content at a glance. Every save is a GitHub commit, so anything can be rolled back.</p>
   <div class="cards">
    <button type="button" class="card clickable" data-dash="stores" title="Show all stores"><b>${DB.stores.length}</b><span>Stores</span><span class="go">View stores →</span></button>
@@ -748,6 +749,9 @@ async function viewDash(v){
    <button type="button" class="card clickable ${expired?'warn':''}" data-dash="expired" title="Show expired offers"><b>${expired}</b><span>Expired offers</span><span class="go">View expired →</span></button>
    <button type="button" class="card clickable ${noCoupons.length?'warn':''}" data-dash="no-offers" title="Show stores without offers"><b>${noCoupons.length}</b><span>Stores without offers</span><span class="go">View these stores →</span></button>
    <button type="button" class="card clickable" data-dash="inactive" title="Show inactive stores"><b>${inactive}</b><span>Inactive stores</span><span class="go">View inactive →</span></button>
+   <button type="button" class="card clickable" data-dash="direct" title="Show direct stores (no affiliate link)"><b>${directStores}</b><span>Direct Stores</span><span class="go">View direct stores →</span></button>
+   <button type="button" class="card clickable ${missingLogos?'warn':''}" data-dash="logos" title="Show stores without logo"><b>${missingLogos}</b><span>Stores without logo</span><span class="go">View these stores →</span></button>
+   <button type="button" class="card clickable" data-dash="blog" title="Show blog posts"><b>${DB.blogs.length}</b><span>Blog posts</span><span class="go">View blog →</span></button>
   </div>
   <div class="panel"><h3>Needs attention</h3><div class="attention">
    <button data-attn="expired"><b>${expired} expired offers</b><br><small>Update or delete expired offers</small></button>
@@ -767,8 +771,8 @@ async function viewDash(v){
   ${noCoupons.length?`<div class="panel"><h3>Stores without offers (${noCoupons.length})</h3><p>${noCoupons.slice(0,15).map(s=>esc(s.name)).join(', ')}${noCoupons.length>15?' …':''}</p><button class="btn alt small" id="dash-no-offers">Show stores without offers</button></div>`:''}
   <div class="panel"><h3>Recent activity</h3><div id="dash-activity">Loading...</div></div>
   <div class="panel"><h3>Truth rule</h3><p>Only add coupon codes, discounts and expiry dates you have actually checked. No invented codes, success percentages, ratings or "verified/tested" claims. Gambling, loan/credit, dating, adult and insurance offers are never published.</p></div>`;
-  const openStores=(region='',filter='')=>{
-    storeQ='';storeRegion=region;storeCat='';storeFilter=filter;storePage=0;go('stores');
+  const openStores=(region='',filter='',network='')=>{
+    storeQ='';storeRegion=region;storeCat='';storeFilter=filter;storeNetwork=network;storeStatus='';storePage=0;go('stores');
   };
   const openOffers=(filter='')=>{
     offerQ='';offerStore='';offerType='';offerFilter=filter;offerPage=0;go('offers');
@@ -782,7 +786,10 @@ async function viewDash(v){
     'products':()=>{prodQ='';prodPage=0;go('products')},
     'expired':()=>openOffers('expired'),
     'no-offers':()=>openStores('','no-offers'),
-    'inactive':()=>openStores('','inactive')
+    'inactive':()=>openStores('','inactive'),
+    'direct':()=>openStores('','','direct'),
+    'logos':()=>openStores('','missing-logo'),
+    'blog':()=>{blogStatus='';go('blog')}
   };
   v.querySelectorAll('[data-dash]').forEach(card=>card.onclick=()=>dashActions[card.dataset.dash]());
   v.querySelectorAll('[data-attn]').forEach(b=>b.onclick=()=>{
@@ -2189,6 +2196,7 @@ function networkUsage(){
   });
   return usage;
 }
+let diagPage=0,diagOpen=false;
 function viewNetworks(v){syncListRoute();
   const usage=networkUsage();
   const rows=(DB.networks||[]).filter(n=>!networkQ||((n.name||'')+' '+(n.slug||'')+' '+(n.domain||'')).toLowerCase().includes(networkQ))
@@ -2196,24 +2204,34 @@ function viewNetworks(v){syncListRoute();
   v.innerHTML=`<div class="page-head"><h2>Networks</h2><button class="btn" id="add-network">+ New Network</button></div>
   <p class="sub">Affiliate networks. Store edit karke network select karen.</p>
   <div class="panel"><div class="toolbar"><input id="q" placeholder="Search networks..." value="${esc(networkQ)}"></div>
-  <table><tr><th>Name</th><th>Slug</th><th>Domain</th><th>Stores</th><th>Actions</th></tr>
+  <table><tr><th>Name</th><th>Slug</th><th>Domain</th><th>Stores</th><th>Notes/link format</th><th>Actions</th></tr>
   ${rows.map(n=>{const u=usage[n.slug]||{stores:0,links:0};return `<tr><td><b>${esc(n.name||'')}</b></td><td><code>${esc(n.slug||'')}</code></td>
-  <td>${esc(n.domain||'')}</td><td>${u.stores}</td>
+  <td>${esc(n.domain||'')}</td><td>${u.stores}</td><td style="max-width:260px">${esc(n.notes||'')}</td>
   <td style="white-space:nowrap"><button class="btn alt small" data-edit="${esc(n.slug)}">Edit</button>
-  <button class="btn danger small" data-del="${esc(n.slug)}">Delete</button></td></tr>`}).join('')||'<tr><td colspan="5">No networks match.</td></tr>'}
+  <button class="btn danger small" data-del="${esc(n.slug)}">Delete</button></td></tr>`}).join('')||'<tr><td colspan="6">No networks match.</td></tr>'}
   </table></div>
-  <div class="panel"><details><summary style="cursor:pointer;font-weight:600">Diagnostic — link domains</summary>
-  <p class="sub">Store/offer links ki websites gin kar dikhayi gayi hain taake pata chale link kahan jata hai. <code>/g/...</code> wale chhote domains Admitad ke deeplink domains hain — un stores ka network Admitad hai, domain khud network nahi hai.</p>
-  <table><tr><th>Link domain</th><th>Links</th><th>Samajh</th></tr>
+  <div class="panel"><details ${diagOpen?'open':''} id="diag-details"><summary style="cursor:pointer;font-weight:600">Diagnostic — link domains</summary>
+  <p class="sub">Link domains gin kar dikhaye gaye hain. <code>/g/...</code> wale Admitad deeplink domains hain, network nahi.</p>
   ${(()=>{const counts={};const admitad=new Set();
     const scan=(url)=>{const h=hostOf(url||'');if(!h)return;counts[h]=(counts[h]||0)+1;
       if(/\/g\/[a-z0-9]+68b264a76/.test(url||''))admitad.add(h)};
     DB.stores.forEach(st=>scan(st.affiliateLink||st.affiliateUrl));
     DB.coupons.forEach(c=>scan(c.link||c.affiliateUrl||c.url));
-    return Object.entries(counts).sort((a,b)=>b[1]-a[1]).slice(0,60)
-      .map(([h,n])=>`<tr><td><code>${esc(h)}</code></td><td>${n}</td><td>${admitad.has(h)?'Admitad deeplink domain':'Direct store / other link'}</td></tr>`).join('');
+    const all=Object.entries(counts).sort((x,y)=>y[1]-x[1]);
+    const pages=Math.max(1,Math.ceil(all.length/10));if(diagPage>=pages)diagPage=pages-1;if(diagPage<0)diagPage=0;
+    const pageRows=all.slice(diagPage*10,diagPage*10+10);
+    return `<table><tr><th>Link domain</th><th>Links</th><th>Samajh</th></tr>`+
+      pageRows.map(([h,n])=>`<tr><td><code>${esc(h)}</code></td><td>${n}</td><td>${admitad.has(h)?'Admitad deeplink domain':'Direct store / other link'}</td></tr>`).join('')+
+      `</table><div style="display:flex;gap:.6rem;align-items:center;margin-top:.7rem">
+      <button class="btn alt small" id="diag-prev" ${diagPage===0?'disabled':''}>← Prev</button>
+      <span>Page ${diagPage+1} of ${pages} (${all.length} domains)</span>
+      <button class="btn alt small" id="diag-next" ${diagPage>=pages-1?'disabled':''}>Next →</button></div>`;
   })()}
-  </table></details></div>`;
+  </details></div>`;
+  const dd=$('#diag-details');if(dd)dd.ontoggle=()=>{diagOpen=dd.open};
+  const dp=$('#diag-prev'),dn=$('#diag-next');
+  if(dp)dp.onclick=()=>{diagPage--;diagOpen=true;render()};
+  if(dn)dn.onclick=()=>{diagPage++;diagOpen=true;render()};
   $('#q').oninput=e=>{networkQ=e.target.value.toLowerCase();render();const q=$('#q');q.focus();q.setSelectionRange(q.value.length,q.value.length)};
   $('#add-network').onclick=()=>networkForm(null);
   v.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>networkForm(b.dataset.edit));
