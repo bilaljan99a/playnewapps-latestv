@@ -22,7 +22,7 @@
     "label": "PRINTABLE",
     "color": "#16a34a",
     "textColor": "#ffffff",
-    "enabled": true,
+    "enabled": false,
     "builtin": true,
     "position": 3
   },
