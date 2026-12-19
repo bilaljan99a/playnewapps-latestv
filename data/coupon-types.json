@@ -67,7 +67,7 @@
     "label": "REWARDS",
     "color": "#334155",
     "textColor": "#ffffff",
-    "enabled": true,
+    "enabled": false,
     "builtin": false,
     "position": 8
   }
