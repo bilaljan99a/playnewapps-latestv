@@ -7966,7 +7966,19 @@
     "affiliateLink": "https://rzekl.com/g/9y2j6lirzeb68b264a7616525dc3e8/?i=3",
     "isTop": true,
     "status": "active",
-    "expiryDate": "2026-08-07"
+    "expiryDate": "2027-12-31",
+    "storeId": "aliexpress",
+    "type": "code",
+    "discountType": "percent",
+    "discountValue": "",
+    "link": "https://rzekl.com/g/1e8d114494b68b264a7616525dc3e8/?ulp=https://ar.aliexpress.com/",
+    "affiliateUrl": "https://rzekl.com/g/1e8d114494b68b264a7616525dc3e8/?ulp=https://ar.aliexpress.com/",
+    "url": "https://rzekl.com/g/1e8d114494b68b264a7616525dc3e8/?ulp=https://ar.aliexpress.com/",
+    "category": "Shopping",
+    "terms": "",
+    "image": "",
+    "featured": false,
+    "isFeatured": false
   },
   {
     "id": "aliexpress-afa9",
