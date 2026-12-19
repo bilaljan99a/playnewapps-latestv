@@ -67,7 +67,7 @@
     "label": "National Day",
     "color": "#166534",
     "textColor": "#ffffff",
-    "enabled": true,
+    "enabled": false,
     "builtin": false,
     "position": 8
   },
@@ -85,7 +85,7 @@
     "label": "Back to School",
     "color": "#b45309",
     "textColor": "#ffffff",
-    "enabled": true,
+    "enabled": false,
     "builtin": false,
     "position": 10
   },
