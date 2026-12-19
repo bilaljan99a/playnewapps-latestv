@@ -16,7 +16,7 @@
 
   const DEFAULT_GREETING = {
     role: 'model',
-    text: "👋 Hi! I'm your **PlayNewApps Smart Shopping & Support Assistant**.\n\nI can help you find any product, tech gadget, kids toys, or home gear on **Amazon** with verified discounts, or help you with promo codes and store deals. What are you looking for today?",
+    text: "👋 Hi! I'm your **PlayNewApps Smart Shopping & Support Assistant**.\n\nI can help you find any product, tech gadget, kids toys, or home gear on **Amazon** with discounts, or help you with promo codes and store deals. What are you looking for today?",
     time: formatTime(new Date())
   };
 
