@@ -42,7 +42,7 @@ When adding or generating a new Store / Coupon page (e.g. `[brand]-coupons.html`
 - **Canonical & Meta Tags:** Explicit canonical URL, OpenGraph tags, Twitter Card tags, and meta descriptions.
 
 ### C. Visuals & Media
-- **Official Assets Only:** Use verified official logos, official platform screenshots and real product/store photos. **No AI-generated or abstract filler images and no generated SVG infographic banners** (Bilal, 19 Dec 2026) - if no real authentic image is available, use no image. Every content page carries a real reference image (official logo/product/store photo) and, where useful, an official YouTube video embed from the brand's own channel.
+- **Official Assets Only:** Use verified official logos, official platform screenshots and real product/store photos. **No AI-generated or abstract filler images and no generated SVG infographic banners** (Bilal, 19 Dec 2026) - if no real authentic image is available, use no image. Content images must be real reference images (product, app screenshot or how-to) where useful - never the store logo repeated inside the content body (Bilal, 19 Dec 2026) and, where useful, an official YouTube video embed from the brand's own channel.
 - **Official Video Resources:** Embed or link official tutorials, product overviews, or video guides where available.
 
 ### D. Automatic Sitemap Inclusion
