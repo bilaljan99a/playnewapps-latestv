@@ -1,570 +1,192 @@
 [
   {
-    "name": "Apps",
-    "slug": "apps",
+    "name": "Fashion",
+    "slug": "fashion",
     "position": 1
   },
   {
-    "name": "Software",
-    "slug": "software",
+    "name": "Beauty & Personal Care",
+    "slug": "beauty-personal-care",
     "position": 2
-  },
-  {
-    "id": "productivity",
-    "name": "Productivity",
-    "icon": "check_circle",
-    "count": 30,
-    "slug": "productivity",
-    "position": 3
-  },
-  {
-    "name": "PC Tools",
-    "slug": "pc-tools",
-    "position": 4
-  },
-  {
-    "name": "Software & Apps",
-    "slug": "software-apps",
-    "position": 5
-  },
-  {
-    "name": "AI Tools",
-    "slug": "ai-tools",
-    "position": 6
-  },
-  {
-    "name": "Travel",
-    "slug": "travel",
-    "position": 7
-  },
-  {
-    "name": "Gaming",
-    "slug": "gaming",
-    "position": 8
-  },
-  {
-    "name": "Digital Services",
-    "slug": "digital-services",
-    "position": 9
-  },
-  {
-    "name": "Office & Business",
-    "slug": "office-business",
-    "position": 10
-  },
-  {
-    "name": "Fashion & Apparel",
-    "slug": "fashion-apparel",
-    "position": 11
-  },
-  {
-    "name": "Security & VPN",
-    "slug": "security-vpn",
-    "position": 12
-  },
-  {
-    "name": "Shopping",
-    "slug": "shopping",
-    "position": 13
-  },
-  {
-    "name": "Cybersecurity",
-    "slug": "cybersecurity",
-    "position": 14
   },
   {
     "name": "Electronics",
     "slug": "electronics",
-    "position": 15
+    "position": 3
   },
   {
-    "name": "Saudi Arabia",
-    "slug": "saudi-arabia",
-    "position": 16
+    "name": "Mobile Phones & Accessories",
+    "slug": "mobile-phones-accessories",
+    "position": 4
   },
   {
-    "name": "Entertainment",
-    "slug": "entertainment",
-    "position": 17
+    "name": "Home & Kitchen",
+    "slug": "home-kitchen",
+    "position": 5
   },
   {
-    "name": "Computers & Technology",
-    "slug": "computers-technology",
-    "position": 18
+    "name": "Grocery & Food",
+    "slug": "grocery-food",
+    "position": 6
   },
   {
-    "name": "Education & Online Learning",
-    "slug": "education-online-learning",
-    "position": 19
-  },
-  {
-    "name": "Health & Beauty",
-    "slug": "health-beauty",
-    "position": 20
-  },
-  {
-    "name": "Mobile & Accessories",
-    "slug": "mobile-accessories",
-    "position": 21
-  },
-  {
-    "name": "Creative Tools",
-    "slug": "creative-tools",
-    "position": 22
-  },
-  {
-    "name": "Finance & Shopping Tools",
-    "slug": "finance-shopping-tools",
-    "position": 23
-  },
-  {
-    "name": "Home & Garden",
-    "slug": "home-garden",
-    "position": 24
+    "name": "Baby & Kids",
+    "slug": "baby-kids",
+    "position": 7
   },
   {
     "name": "Sports & Fitness",
     "slug": "sports-fitness",
-    "position": 25
+    "position": 8
   },
   {
-    "name": "Action & Combat",
-    "slug": "action-combat",
-    "position": 26
+    "name": "Travel",
+    "slug": "travel",
+    "position": 9
   },
   {
-    "name": "Airlines",
-    "slug": "airlines",
-    "position": 27
+    "name": "Software & Apps",
+    "slug": "software-apps",
+    "position": 10
   },
   {
-    "name": "Fashion",
-    "slug": "fashion",
-    "position": 28
-  },
-  {
-    "name": "Free-to-Play Games",
-    "slug": "free-to-play-games",
-    "position": 29
-  },
-  {
-    "name": "Software & SaaS",
-    "slug": "software-saas",
-    "position": 30
+    "name": "AI Tools",
+    "slug": "ai-tools",
+    "position": 11
   },
   {
     "name": "VPN & Security",
     "slug": "vpn-security",
-    "position": 31
+    "position": 12
   },
   {
-    "name": "Vacation Packages",
-    "slug": "vacation-packages",
-    "position": 32
-  },
-  {
-    "name": "Automotive",
-    "slug": "automotive",
-    "position": 33
-  },
-  {
-    "name": "Developer Tools",
-    "slug": "developer-tools",
-    "position": 34
-  },
-  {
-    "name": "Kids & Family",
-    "slug": "kids-family",
-    "position": 35
-  },
-  {
-    "name": "Security & Privacy",
-    "slug": "security-privacy",
-    "position": 36
-  },
-  {
-    "name": "Software & Security",
-    "slug": "software-security",
-    "position": 37
-  },
-  {
-    "name": "Travel Tools",
-    "slug": "travel-tools",
-    "position": 38
-  },
-  {
-    "name": "Video Editing",
-    "slug": "video-editing",
-    "position": 39
-  },
-  {
-    "name": "Design & Graphics",
-    "slug": "design-graphics",
-    "position": 40
+    "name": "Web Hosting",
+    "slug": "web-hosting",
+    "position": 13
   },
   {
     "name": "Education",
     "slug": "education",
-    "position": 41
+    "position": 14
   },
   {
-    "name": "Fine Jewelry",
-    "slug": "fine-jewelry",
-    "position": 42
+    "name": "Health & Wellness",
+    "slug": "health-wellness",
+    "position": 15
   },
   {
-    "name": "Flight Deals",
-    "slug": "flight-deals",
-    "position": 43
-  },
-  {
-    "name": "Flights",
-    "slug": "flights",
-    "position": 44
-  },
-  {
-    "name": "Food & Grocery",
-    "slug": "food-grocery",
-    "position": 45
-  },
-  {
-    "name": "Free-to-Play",
-    "slug": "free-to-play",
-    "position": 46
-  },
-  {
-    "name": "Gaming Deals",
-    "slug": "gaming-deals",
-    "position": 47
-  },
-  {
-    "name": "Graphic Design",
-    "slug": "graphic-design",
-    "position": 48
-  },
-  {
-    "name": "Hotel Booking",
-    "slug": "hotel-booking",
-    "position": 49
-  },
-  {
-    "name": "Internet Tools",
-    "slug": "internet-tools",
-    "position": 50
-  },
-  {
-    "name": "Online Travel Agency",
-    "slug": "online-travel-agency",
-    "position": 51
-  },
-  {
-    "name": "PC & Console Games",
-    "slug": "pc-console-games",
-    "position": 52
-  },
-  {
-    "name": "PC & Consoles",
-    "slug": "pc-consoles",
-    "position": 53
-  },
-  {
-    "name": "PC Games",
-    "slug": "pc-games",
-    "position": 54
-  },
-  {
-    "name": "Password Managers",
-    "slug": "password-managers",
-    "position": 55
+    "name": "Automotive",
+    "slug": "automotive",
+    "position": 16
   },
   {
     "name": "Pets",
     "slug": "pets",
-    "position": 56
+    "position": 17
   },
   {
-    "name": "Photo & Design",
-    "slug": "photo-design",
-    "position": 57
+    "name": "Gaming",
+    "slug": "gaming",
+    "position": 18
   },
   {
-    "name": "Privacy & Security",
-    "slug": "privacy-security",
-    "position": 58
+    "name": "Entertainment",
+    "slug": "entertainment",
+    "position": 19
   },
   {
-    "name": "Privacy Software",
-    "slug": "privacy-software",
-    "position": 59
-  },
-  {
-    "name": "Privacy Tools",
-    "slug": "privacy-tools",
-    "position": 60
-  },
-  {
-    "name": "Streaming & P2P",
-    "slug": "streaming-p2p",
-    "position": 61
-  },
-  {
-    "name": "Theme Parks",
-    "slug": "theme-parks",
-    "position": 62
-  },
-  {
-    "name": "Tours & Activities",
-    "slug": "tours-activities",
-    "position": 63
-  },
-  {
-    "name": "VPN & DNS",
-    "slug": "vpn-dns",
-    "position": 64
-  },
-  {
-    "name": "Web Hosting & Domains",
-    "slug": "web-hosting-domains",
-    "position": 65
-  },
-  {
-    "id": "action",
-    "name": "Action Games",
-    "icon": "sports_martial_arts",
-    "count": 18,
-    "slug": "action-games",
-    "position": 66
-  },
-  {
-    "name": "Brazilian Corsets & Cinchers",
-    "slug": "brazilian-corsets-cinchers",
-    "position": 67
-  },
-  {
-    "name": "Camping & Hiking",
-    "slug": "camping-hiking",
-    "position": 68
-  },
-  {
-    "name": "Car Rentals",
-    "slug": "car-rentals",
-    "position": 69
-  },
-  {
-    "name": "Carrom Sets",
-    "slug": "carrom-sets",
-    "position": 70
-  },
-  {
-    "name": "Commercial Equipment",
-    "slug": "commercial-equipment",
-    "position": 71
-  },
-  {
-    "name": "Crokinole Tournament Boards",
-    "slug": "crokinole-tournament-boards",
-    "position": 72
-  },
-  {
-    "name": "DDR5 Gaming RAM",
-    "slug": "ddr5-gaming-ram",
-    "position": 73
-  },
-  {
-    "name": "Day Tours & Guided Sightseeing",
-    "slug": "day-tours-guided-sightseeing",
-    "position": 74
-  },
-  {
-    "name": "Department Store",
-    "slug": "department-store",
-    "position": 75
-  },
-  {
-    "name": "Electronics & Wholesale Dropshipping",
-    "slug": "electronics-wholesale-dropshipping",
-    "position": 76
-  },
-  {
-    "name": "Fashion & Luxury",
-    "slug": "fashion-luxury",
-    "position": 77
-  },
-  {
-    "name": "Finance",
-    "slug": "finance",
-    "position": 78
-  },
-  {
-    "name": "Flight Bookings",
-    "slug": "flight-bookings",
-    "position": 79
-  },
-  {
-    "name": "Full Body Shapewear",
-    "slug": "full-body-shapewear",
-    "position": 80
-  },
-  {
-    "name": "Genealogy & Family History",
-    "slug": "genealogy-family-history",
-    "position": 81
-  },
-  {
-    "name": "Guitar Wall Mounts",
-    "slug": "guitar-wall-mounts",
-    "position": 82
-  },
-  {
-    "name": "Healthcare & Medical",
-    "slug": "healthcare-medical",
-    "position": 83
-  },
-  {
-    "name": "Hotels & Accommodations",
-    "slug": "hotels-accommodations",
-    "position": 84
+    "name": "Shopping",
+    "slug": "shopping",
+    "position": 20
   },
   {
     "name": "Jewelry & Watches",
     "slug": "jewelry-watches",
-    "position": 85
+    "position": 21
   },
   {
-    "name": "Media Players",
-    "slug": "media-players",
-    "position": 86
+    "name": "Office & Business",
+    "slug": "office-business",
+    "position": 22
   },
   {
-    "name": "Mobile Gaming",
-    "slug": "mobile-gaming",
-    "position": 87
+    "name": "Finance",
+    "slug": "finance",
+    "position": 23
   },
   {
-    "name": "Movies & TV Shows",
-    "slug": "movies-tv-shows",
-    "position": 88
+    "name": "Design & Creative",
+    "slug": "design-creative",
+    "position": 24
   },
   {
-    "name": "Musical Accessories",
-    "slug": "musical-accessories",
-    "position": 89
+    "name": "Computers & Technology",
+    "slug": "computers-technology",
+    "position": 25
   },
   {
-    "name": "Outdoor Gear",
-    "slug": "outdoor-gear",
-    "position": 90
+    "name": "Saudi Arabia",
+    "slug": "saudi-arabia",
+    "position": 26
   },
   {
-    "name": "PC Components & DIY",
-    "slug": "pc-components-diy",
-    "position": 91
+    "name": "Black Friday",
+    "slug": "black-friday",
+    "position": 27
   },
   {
-    "name": "Phone Cases & Accessories",
-    "slug": "phone-cases-accessories",
-    "position": 92
+    "name": "Cyber Monday",
+    "slug": "cyber-monday",
+    "position": 28
   },
   {
-    "name": "Smart Watches & Wearables",
-    "slug": "smart-watches-wearables",
-    "position": 93
+    "name": "Christmas",
+    "slug": "christmas",
+    "position": 29
   },
   {
-    "name": "Sneakers & Streetwear",
-    "slug": "sneakers-streetwear",
-    "position": 94
+    "name": "New Year Sale",
+    "slug": "new-year-sale",
+    "position": 30
   },
   {
-    "name": "Spa & Wellness",
-    "slug": "spa-wellness",
-    "position": 95
+    "name": "Ramadan",
+    "slug": "ramadan",
+    "position": 31
   },
   {
-    "name": "Steam Keys",
-    "slug": "steam-keys",
-    "position": 96
+    "name": "National Day",
+    "slug": "national-day",
+    "position": 32
   },
   {
-    "name": "Streaming & Entertainment",
-    "slug": "streaming-entertainment",
-    "position": 97
+    "name": "White Friday",
+    "slug": "white-friday",
+    "position": 33
   },
   {
-    "name": "Theme Parks & Attraction Tickets",
-    "slug": "theme-parks-attraction-tickets",
-    "position": 98
+    "name": "Back to School",
+    "slug": "back-to-school",
+    "position": 34
   },
   {
-    "name": "Tools & Hardware",
-    "slug": "tools-hardware",
-    "position": 99
+    "name": "Valentine's Day",
+    "slug": "valentine-s-day",
+    "position": 35
   },
   {
-    "name": "Trading & Investing",
-    "slug": "trading-investing",
-    "position": 100
+    "name": "Mother's Day",
+    "slug": "mother-s-day",
+    "position": 36
   },
   {
-    "name": "Travel & Hotels",
-    "slug": "travel-hotels",
-    "position": 101
+    "name": "Prime Day",
+    "slug": "prime-day",
+    "position": 37
   },
   {
-    "name": "Two-Piece Sets & Blazers",
-    "slug": "two-piece-sets-blazers",
-    "position": 102
-  },
-  {
-    "id": "vpn",
-    "name": "VPN Services",
-    "icon": "vpn_key",
-    "count": 8,
-    "slug": "vpn-services",
-    "position": 103
-  },
-  {
-    "name": "Video Games & CD Keys",
-    "slug": "video-games-cd-keys",
-    "position": 104
-  },
-  {
-    "name": "Women's Clothing",
-    "slug": "women-s-clothing",
-    "position": 105
-  },
-  {
-    "name": "Women's Fashion & Clothing",
-    "slug": "women-s-fashion-clothing",
-    "position": 106
-  },
-  {
-    "name": "iPhone Cases",
-    "slug": "iphone-cases",
-    "position": 107
-  },
-  {
-    "id": "design",
-    "name": "Design Tools",
-    "icon": "brush",
-    "count": 15,
-    "slug": "design-tools",
-    "position": 108
-  },
-  {
-    "id": "rpg",
-    "name": "Role Playing",
-    "icon": "sports_esports",
-    "count": 24,
-    "slug": "role-playing",
-    "position": 109
-  },
-  {
-    "id": "video-editors",
-    "name": "Video Editors",
-    "icon": "movie",
-    "count": 12,
-    "slug": "video-editors",
-    "position": 110
+    "name": "Halloween",
+    "slug": "halloween",
+    "position": 38
   }
 ]
