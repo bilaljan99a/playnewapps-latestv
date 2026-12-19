@@ -217,14 +217,12 @@ function enabledTypes(current){
 }
 let pendingSlideAdd=false;
 function categoryPickerHTML(id,selected){
-  return `<label>Categories — store kis qisam ka hai?</label>
-  <small class="help">Neeche search box mein 2–3 letters type karen, matching categories show hongi. Click karne se category chip ban kar add ho jayegi. Chip par × dabane se remove ho jayegi. Example: “fas” type karen to Fashion aayega. Sirf website par maujood categories show hoti hain.</small>
+  return `<label>Categories</label>
   <div class="chips" id="${id}-chips"></div>
-  <input type="text" id="${id}-search" placeholder="Category search karen — example: fas, vpn, soft" autocomplete="off">
+  <input type="text" id="${id}-search" placeholder="Category search..." autocomplete="off">
   <div class="cat-suggest" id="${id}-suggest" style="display:none"></div>
-  <div class="row" style="margin-bottom:12px"><input type="text" id="${id}-new" placeholder="Nayi category ka naam (sirf agar search mein na mile)" style="flex:1;margin:0;min-width:220px">
-  <button type="button" class="btn alt small" id="${id}-addnew">+ Nayi category add karen</button></div>
-  <small class="help inline">Nayi category sirf tab add karen jab asal mein nayi qisam ho. Save dabane par ye Categories list mein bhi ban jayegi.</small>`;
+  <div class="row" style="margin-bottom:12px"><input type="text" id="${id}-new" placeholder="New category name" style="flex:1;margin:0;min-width:220px">
+  <button type="button" class="btn alt small" id="${id}-addnew">+ Add category</button></div>`;
 }
 function wireCategoryPicker(id,selected){
   let chosen=[...(selected||[])];
@@ -233,7 +231,7 @@ function wireCategoryPicker(id,selected){
         suggest=document.getElementById(id+'-suggest'),newInput=document.getElementById(id+'-new');
   const drawChips=()=>{
     chips.innerHTML=chosen.length?chosen.map((c,i)=>`<span class="chip">${esc(c)}<button type="button" data-remove="${i}" title="Remove">×</button></span>`).join('')
-      :'<small>Abhi koi category select nahi. Neeche search karke add karen.</small>';
+      :'';
     chips.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{chosen.splice(+b.dataset.remove,1);drawChips();drawSuggest()});
   };
   const drawSuggest=()=>{
@@ -260,10 +258,9 @@ function wireCategoryPicker(id,selected){
 }
 function storePickerHTML(id,selectedId){
   const sel=DB.stores.find(x=>x.id===selectedId);
-  return `<label>Store — ye offer kis store ka hai?</label>
-  <small class="help">Store ka naam type karen, matching stores show honge, click karke select karen. Example: “edraw” type karen to Edrawsoft aayega.</small>
+  return `<label>Store *</label>
   <input type="hidden" name="storeId" id="f-storeId" value="${esc(selectedId||'')}">
-  <input type="text" id="${id}-search" value="${esc(sel?sel.name:'')}" placeholder="Store search karen — example: edraw, noon, metro" autocomplete="off">
+  <input type="text" id="${id}-search" value="${esc(sel?sel.name:'')}" placeholder="Store search..." autocomplete="off">
   <div class="cat-suggest" id="${id}-suggest" style="display:none"></div>`;
 }
 function wireStorePicker(id){
@@ -277,7 +274,7 @@ function wireStorePicker(id){
       :'<div class="none">Koi store nahi mila. Naam check karen, ya pehle Stores section se store add karen.</div>';
     suggest.querySelectorAll('[data-store]').forEach(b=>b.onclick=()=>{
       const st=DB.stores.find(x=>x.id===b.dataset.store);
-      hidden.value=st.id;search.value=st.name;suggest.style.display='none';
+      hidden.value=st.id;search.value=st.name;suggest.style.display='none';document.dispatchEvent(new CustomEvent('pna-store-selected',{detail:st}));
     });
   };
   search.addEventListener('input',()=>{hidden.value='';draw()});
@@ -329,7 +326,7 @@ async function uploadImage(file,folder,baseName){
   return d.path;
 }
 function imageFieldHTML(id,label,value,wide,help){
-  return `<label>${esc(label)}</label><small class="help inline">${esc(help||'Ye image website par is item ke saath dikhegi. Computer/phone se upload karen, ya image ka link/path paste karen. Example: /assets/images/brands/noon.svg')}</small><div class="imgfield">
+  return `<label>${esc(label)}</label><small class="help inline">${esc(help||'')}</small><div class="imgfield">
    <img class="prev ${wide?'wide':''}" id="${id}-prev" src="${esc(value||'/assets/images/brands/default-store.svg')}" alt="" onerror="this.src='/assets/images/brands/default-store.svg'">
    <div class="ctl">
     <div class="row"><input type="file" id="${id}-file" accept="image/png,image/jpeg,image/webp,image/svg+xml,image/gif,image/x-icon">
@@ -600,18 +597,19 @@ const FIELD_HELP={
 };
 function fieldHelp(name,label,opts){
   if(opts.help)return opts.help;
-  if(name==='code'&&label==='Type')return FIELD_HELP.code2;
-  return FIELD_HELP[name]||('Ye field website par “'+label+'” ke tor par istemal hoga. Samajh na aaye to khaali/default rehne den.');
+  if(/slug/i.test(name)||/slug/i.test(label))return 'URL wala naam, example: noon-coupons';
+  if(/link|deeplink|url/i.test(name))return 'Format: https://.../?ulp=https://store-page';
+  return '';
 }
 function field(name,label,value,opts={}){
   label=PLAIN_LABELS[label]||label;
-  const help=`<small class="help">${esc(fieldHelp(name,label,opts))}</small>`;
+  const _h=fieldHelp(name,label,opts);const help=_h?`<small class="help">${esc(_h)}</small>`:'';
   const count=opts.limit?`<span class="count" id="f-${name}-count"></span>`:'';
   const list=opts.list?` list="dl-${name}"`:'';
   const datalist=opts.list?`<datalist id="dl-${name}">${opts.list.map(x=>`<option value="${esc(x)}"></option>`).join('')}</datalist>`:'';
   if(opts.type==='textarea')return `<label>${esc(label)}${count}</label>${help}<textarea name="${name}" id="f-${name}" rows="${opts.rows||3}" ${opts.required?'required':''} placeholder="${esc(opts.placeholder||'')}">${esc(value??'')}</textarea>`;
   if(opts.type==='select')return `<label>${esc(label)}</label>${help}<select name="${name}" id="f-${name}">${opts.options.map(o=>`<option value="${esc(o.value)}" ${String(o.value)===String(value)?'selected':''}>${esc(o.label)}</option>`).join('')}</select>`;
-  if(opts.type==='checkbox')return `<p><label><input type="checkbox" name="${name}" id="f-${name}" ${value?'checked':''}> ${esc(label)}</label><small class="help inline">${esc(fieldHelp(name,label,opts))}</small></p>`;
+  if(opts.type==='checkbox')return `<p><label><input type="checkbox" name="${name}" id="f-${name}" ${value?'checked':''}> ${esc(label)}</label>${fieldHelp(name,label,opts)?`<small class="help inline">${esc(fieldHelp(name,label,opts))}</small>`:''}</p>`;
   return `<label>${esc(label)}${count}</label>${help}<input type="${opts.type||'text'}" name="${name}" id="f-${name}" value="${esc(value??'')}" ${opts.required?'required':''} ${opts.pattern?`pattern="${opts.pattern}"`:''} placeholder="${esc(opts.placeholder||'')}"${list}>${datalist}`;
 }
 function wireCounts(pairs){pairs.forEach(([name,limit])=>charCount('f-'+name,limit))}
@@ -1455,6 +1453,7 @@ function offerForm(idx,presetStore,after){
   const sid=c.storeId||(c.store&&c.store.id)||presetStore||(DB.stores[0]&&DB.stores[0].id)||'';
   const types=enabledTypes(c.type);
   openModal(idx==null?'Add offer':'Edit offer',`
+   ${idx==null?`<div class="row" style="margin-bottom:12px"><button type="button" class="btn small">Single offer</button><button type="button" class="btn alt small" id="to-multiple">Add multiple coupons</button></div>`:''}
    <div class="grid2">
     <div>${storePickerHTML('offer-store',sid)}</div>
     <div>${field('type','Coupon type',typeKey(c.type||'sale'),{type:'select',options:types.map(t=>({value:t.key,label:t.label}))})}</div>
@@ -1464,11 +1463,8 @@ function offerForm(idx,presetStore,after){
    <div class="grid2">
     <div>${field('code','Code (only if real and checked)',c.code||'')}</div>
     <div>${field('discount','Discount label (only if real)',c.discount||'',{placeholder:'e.g. 20% OFF'})}</div>
-    <div>${field('discountType','Discount type',c.discountType||'percent',{type:'select',options:[{value:'percent',label:'Percent %'},{value:'amount',label:'Amount $'},{value:'free',label:'Free / gift'},{value:'other',label:'Other'}]})}</div>
-    <div>${field('discountValue','Discount value',c.discountValue??'',{placeholder:'e.g. 20'})}</div>
     <div>${field('expiryDate','Expiry date (only if real)',(c.expiryDate||'').slice(0,10),{type:'date'})}</div>
-    <div>${field('category','Category',c.category||'',{list:allCategoryNames(),placeholder:'Type karen, example: Fashion'})}</div>
-    <div>${field('position','Position (order)',c.position??'',{type:'number'})}</div>
+    <div>${field('category','Category',c.category||((DB.stores.find(x=>x.id===sid)||{}).categories||[])[0]||'',{list:allCategoryNames(),placeholder:'Category'})}</div>
     <div>${field('status','Status',c.status==='inactive'?'inactive':'active',{type:'select',options:[{value:'active',label:'Active'},{value:'inactive',label:'Inactive'}]})}</div>
    </div>
    ${field('link','Affiliate link / deeplink',c.link||c.affiliateUrl||c.url||'',{type:'url',required:true,placeholder:'https://.../?ulp=https://store...'})}
@@ -1484,74 +1480,101 @@ function offerForm(idx,presetStore,after){
     Object.assign(rec,{storeId:get('storeId'),
       store:{id:get('storeId'),name:st.name||get('storeId'),logo:st.logo||'/assets/images/brands/default-store.svg'},
       type:get('type'),title:get('title'),description:get('description'),code:get('code'),
-      discount:get('discount'),discountType:get('discountType'),discountValue:get('discountValue'),
+      discount:get('discount'),
       link:get('link'),affiliateUrl:get('link'),url:get('link'),category:get('category')||'Shopping',
       terms:get('terms'),status:get('status'),image:$('#offer-img').value.trim()});
     if(get('expiryDate'))rec.expiryDate=get('expiryDate');else delete rec.expiryDate;
-    if(get('position')!=='')rec.position=Number(get('position'));else delete rec.position;
     setFeatured(rec,!!fd.get('featured'));
     if(idx==null)DB.coupons.unshift(rec);
     await save('coupons',idx==null?'Offer added':'Offer updated');
     renderNav();if(after)after();else render();
   },idx==null?'Add offer & save':'Save offer',true);
   wireStorePicker('offer-store');
+  document.addEventListener('pna-store-selected',e=>{
+    const cat=document.getElementById('f-category');
+    if(cat&&e.detail&&e.detail.categories&&e.detail.categories[0])cat.value=e.detail.categories[0];
+  },{once:false});
+  const tm=$('#to-multiple');if(tm)tm.onclick=()=>multipleCouponsForm(sid);
   wireImageField('offer-img','banners',()=>slugify($('#f-title').value||'offer'));
 }
 function multipleCouponsForm(presetStore){openRoute('offers',{add:'multiple',...(presetStore?{store:presetStore}:{})});
   const sid=presetStore||(DB.stores[0]&&DB.stores[0].id)||'';
-  const rowHTML=()=>`<div class="multi-row" style="border:1px solid #e2e8f0;border-radius:12px;padding:12px;margin-bottom:10px">
-    <div class="grid2">
-     <div><label>Coupon title *</label><input class="mr-title" placeholder="Example: 20% off sitewide"></div>
-     <div><label>Code (agar code hai)</label><input class="mr-code" placeholder="Example: SAVE20"></div>
-     <div><label>Discount</label><input class="mr-discount" placeholder="Example: 20% OFF"></div>
-     <div><label>Aakhri date (sirf asli ho to)</label><input class="mr-expiry" type="date"></div>
-    </div>
-    <label>Affiliate link (khaali = upar wala common link)</label><input class="mr-link" type="url" placeholder="https://.../?ulp=https://store...">
-    <button type="button" class="btn danger small mr-remove">Ye row hatayen</button>
-   </div>`;
+  const saved=window.__multiRows||null;
+  const typeOpts=sel=>enabledTypes().map(t=>`<option value="${esc(t.key)}" ${t.key===sel?'selected':''}>${esc(t.label)}</option>`).join('');
+  const rowHTML=(r={})=>`<tr class="multi-row">
+    <td><div style="display:flex;gap:4px"><input class="mr-title" value="${esc(r.title||'')}" placeholder="Title" style="flex:1;min-width:150px"><button type="button" class="btn alt small mr-expand" data-f="title" title="Expand">⤢</button></div></td>
+    <td><input class="mr-code" value="${esc(r.code||'')}" placeholder="Code" style="min-width:90px"></td>
+    <td><select class="mr-type">${typeOpts(r.type||'coupon')}</select></td>
+    <td><input class="mr-discount" value="${esc(r.discount||'')}" placeholder="-20% / 20% OFF" style="min-width:100px"></td>
+    <td><div style="display:flex;gap:4px"><input class="mr-desc" value="${esc(r.description||'')}" placeholder="Description" style="flex:1;min-width:120px"><button type="button" class="btn alt small mr-expand" data-f="desc" title="Expand">⤢</button></div></td>
+    <td><div style="display:flex;gap:4px"><input class="mr-link" value="${esc(r.link||'')}" placeholder="Affiliate URL" style="flex:1;min-width:130px"><button type="button" class="btn alt small mr-expand" data-f="link" title="Expand">⤢</button></div></td>
+    <td><input class="mr-expiry" type="date" value="${esc(r.expiry||'')}"></td>
+    <td><button type="button" class="btn danger small mr-remove" title="Remove row">×</button></td></tr>
+   <tr class="multi-expand" style="display:none"><td colspan="8"><textarea class="mr-expand-text" rows="3" style="width:100%"></textarea></td></tr>`;
   openModal('Add multiple coupons',`
-   <p><small>Ek hi store ke kai coupons ek saath add karen. Har coupon ki apni row hai — jitni chahiye rows badhayen, aakhir mein ek hi Save dabayen. Sirf asli check kiye hue codes/discounts/dates likhen.</small></p>
+   <div class="row" style="margin-bottom:12px"><button type="button" class="btn alt small" id="to-single">Single offer</button><button type="button" class="btn small">Add multiple coupons</button></div>
    <div class="grid2">
     <div>${storePickerHTML('offer-store',sid)}</div>
-    <div>${field('type','Coupon type','sale',{type:'select',options:enabledTypes().map(t=>({value:t.key,label:t.label}))})}</div>
-    <div>${field('status','Status','active',{type:'select',options:[{value:'active',label:'Active'},{value:'inactive',label:'Inactive'}]})}</div>
-    <div>${field('category','Category','Shopping',{list:allCategoryNames(),placeholder:'Type karke search karen, example: Fashion'})}</div>
+    <div>${categoryPickerHTML('multi-cats',saved?saved.cats:[])}</div>
    </div>
-   ${field('link','Common affiliate link / deeplink (sab rows ke liye)','',{type:'url',placeholder:'https://.../?ulp=https://store...'})}
-   <div id="multi-rows">${rowHTML()}${rowHTML()}${rowHTML()}</div>
-   <button type="button" class="btn alt" id="multi-add-row">+ Ek aur coupon row</button>`,
+   <p><small>One row per coupon. Store and category apply to every row. A row affiliate URL overrides the store link. Rows with an empty title are ignored.</small></p>
+   <div style="overflow-x:auto"><table><tr><th>Title *</th><th>Code</th><th>Type</th><th>Discount *</th><th>Description</th><th>Affiliate URL</th><th>Expiry</th><th></th></tr>
+   <tbody id="multi-rows">${(saved&&saved.rows.length?saved.rows:[{},{},{}]).map(rowHTML).join('')}</tbody></table></div>
+   <button type="button" class="btn alt" id="multi-add-row" style="margin-top:10px">+ Add row</button>`,
   async fd=>{
-    const get=n=>String(fd.get(n)||'').trim();
-    if(!get('storeId'))throw new Error('Store select karen — naam type karke matching store par click karen.');
-    const st=DB.stores.find(s=>s.id===get('storeId'))||{};
+    const storeId=String(fd.get('storeId')||'').trim();
+    if(!storeId)throw new Error('Store select karen.');
+    const st=DB.stores.find(x=>x.id===storeId)||{};
+    const cats=catPicker.get();
     const rows=[...document.querySelectorAll('.multi-row')].map(r=>({
       title:r.querySelector('.mr-title').value.trim(),
       code:r.querySelector('.mr-code').value.trim(),
+      type:r.querySelector('.mr-type').value,
       discount:r.querySelector('.mr-discount').value.trim(),
-      expiry:r.querySelector('.mr-expiry').value.trim(),
-      link:r.querySelector('.mr-link').value.trim()
-    })).filter(r=>r.title||r.code||r.discount);
-    if(!rows.length)throw new Error('Kam az kam ek coupon row bharein (title zaroori hai).');
+      description:r.querySelector('.mr-desc').value.trim(),
+      link:r.querySelector('.mr-link').value.trim(),
+      expiry:r.querySelector('.mr-expiry').value.trim()
+    })).filter(r=>r.title);
+    if(!rows.length)throw new Error('Kam az kam ek row mein title likhen.');
     const recs=rows.map((r,n)=>{
-      if(!r.title)throw new Error('Row '+(n+1)+' ka title khaali hai.');
-      const link=r.link||get('link');
-      if(!link)throw new Error('Row '+(n+1)+' ke liye link chahiye — row mein ya upar common link mein.');
-      const rec={id:get('storeId')+'-'+Date.now()+'-'+n,storeId:get('storeId'),
-        store:{id:get('storeId'),name:st.name||get('storeId'),logo:st.logo||'/assets/images/brands/default-store.svg'},
-        type:get('type'),title:r.title,code:r.code,discount:r.discount,description:'',
-        category:get('category')||'Shopping',status:get('status'),link,affiliateUrl:link,url:link};
+      const link=r.link||st.affiliateUrl||st.affiliateLink||st.website||'';
+      const rec={id:storeId+'-'+Date.now()+'-'+n,storeId,
+        store:{id:storeId,name:st.name||storeId,logo:st.logo||'/assets/images/brands/default-store.svg'},
+        type:r.type,title:r.title,code:r.code,discount:r.discount,description:r.description,
+        category:cats[0]||'Shopping',categories:cats,status:'active',link,affiliateUrl:link,url:link};
       if(r.expiry)rec.expiryDate=r.expiry;
       return rec;
     });
     DB.coupons.unshift(...recs);
+    window.__multiRows=null;
     await save('coupons',recs.length+' coupons added');
     renderNav();render();
-  },'Add all coupons',true);
+  },'Publish',true);
   wireStorePicker('offer-store');
-  const wireRows=()=>document.querySelectorAll('.mr-remove').forEach(b=>b.onclick=()=>{
-    if(document.querySelectorAll('.multi-row').length<=1){msg('Kam az kam ek row rehni chahiye.','warn');return}
-    b.closest('.multi-row').remove();
-  });
+  const catPicker=wireCategoryPicker('multi-cats',saved?saved.cats:[]);
+  const collect=()=>({cats:catPicker.get(),rows:[...document.querySelectorAll('.multi-row')].map(r=>({
+    title:r.querySelector('.mr-title').value,code:r.querySelector('.mr-code').value,
+    type:r.querySelector('.mr-type').value,discount:r.querySelector('.mr-discount').value,
+    description:r.querySelector('.mr-desc').value,link:r.querySelector('.mr-link').value,
+    expiry:r.querySelector('.mr-expiry').value}))});
+  $('#to-single').onclick=()=>{window.__multiRows=collect();offerForm(null,sid)};
+  const wireRows=()=>{
+    document.querySelectorAll('.mr-remove').forEach(b=>b.onclick=()=>{
+      const rows=document.querySelectorAll('.multi-row');
+      if(rows.length<=1)return;
+      const tr=b.closest('.multi-row');const ex=tr.nextElementSibling;
+      if(ex&&ex.classList.contains('multi-expand'))ex.remove();
+      tr.remove();
+    });
+    document.querySelectorAll('.mr-expand').forEach(b=>b.onclick=()=>{
+      const tr=b.closest('.multi-row');const ex=tr.nextElementSibling;
+      const input=tr.querySelector(b.dataset.f==='title'?'.mr-title':b.dataset.f==='desc'?'.mr-desc':'.mr-link');
+      const ta=ex.querySelector('.mr-expand-text');
+      if(ex.style.display==='none'){ta.value=input.value;ex.style.display='';ta.focus();
+        ta.oninput=()=>{input.value=ta.value};}
+      else ex.style.display='none';
+    });
+  };
   wireRows();
   $('#multi-add-row').onclick=()=>{$('#multi-rows').insertAdjacentHTML('beforeend',rowHTML());wireRows()};
 }
@@ -1946,7 +1969,6 @@ function prodForm(idx){if(idx==null)openRoute('products',{add:1});else openRoute
       categorySlug:slugify(get('category')),store:get('store'),merchantName:get('store'),
       salePrice:get('salePrice'),originalPrice:get('originalPrice'),discount:get('discount'),image:$('#prod-img').value.trim(),
       affiliateUrl:get('affiliateUrl'),status:get('status')});
-    if(get('position')!=='')rec.position=Number(get('position'));else delete rec.position;
     setFeatured(rec,!!fd.get('featured'));
     if(idx==null)DB.products.unshift(rec);
     await save('products',idx==null?'Product added':'Product updated');
