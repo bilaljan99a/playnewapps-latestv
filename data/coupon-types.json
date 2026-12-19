@@ -76,7 +76,7 @@
     "label": "White Friday",
     "color": "#475569",
     "textColor": "#ffffff",
-    "enabled": true,
+    "enabled": false,
     "builtin": false,
     "position": 9
   },
