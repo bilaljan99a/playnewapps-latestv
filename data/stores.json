@@ -6672,7 +6672,9 @@
     "featured": true,
     "isFeatured": true,
     "region": "Saudi Arabia",
-    "network": "direct"
+    "network": "direct",
+    "shortDescription": "",
+    "status": "active"
   },
   {
     "id": "namshi",
