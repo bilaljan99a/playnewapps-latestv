@@ -6164,7 +6164,7 @@
         "answer": "Our editorial and verification team audits all gaming deals and coupon codes daily. Offers are marked with real-time verification timestamps, discount percentages, and user success rates so you always get working codes."
       }
     ],
-    "network": "other"
+    "network": "direct"
   },
   {
     "id": "temu",
@@ -6188,7 +6188,7 @@
     "isTop": true,
     "priority": 1,
     "region": "Saudi Arabia",
-    "network": "other"
+    "network": "direct"
   },
   {
     "id": "planet-of-hotels",
