@@ -165,12 +165,7 @@
         return '<button type="button" class="pna-offer-tab' + (state.filter === key ? ' active' : '') + '" data-filter="' + key + '">' + label + '<span class="n">' + n + '</span></button>';
       };
       container.innerHTML =
-        '<div class="pna-offer-tabs">' + tab('all', 'All', active.length) + tab('coupons', 'Coupons', nCode) + tab('offers', 'Offers', active.length - nCode) +
-          '<select class="pna-offer-sort" aria-label="Sort offers">' +
-            '<option value="position"' + (state.sort === 'position' ? ' selected' : '') + '>Sort: Featured</option>' +
-            '<option value="ending"' + (state.sort === 'ending' ? ' selected' : '') + '>Sort: Ending soon</option>' +
-            '<option value="discount"' + (state.sort === 'discount' ? ' selected' : '') + '>Sort: Biggest discount</option>' +
-          '</select></div>' +
+        '<div class="pna-offer-tabs">' + tab('all', 'All', active.length) + tab('coupons', 'Coupons', nCode) + tab('offers', 'Offers', active.length - nCode) + '</div>' +
         (shown.length ? sorted(shown).map(cardHTML).join('') : '<p style="color:#64748b;padding:8px 0 20px">No offers in this filter.</p>') +
         (expired.length
           ? '<h2 class="pna-expired-head">Expired Coupons &amp; Offers (' + expired.length + ')</h2><div class="pna-expired">' + sorted(expired).map(cardHTML).join('') + '</div>'
@@ -185,7 +180,17 @@
     cards[0].parentNode.insertBefore(container, cards[0]);
     cards.forEach(function (el) { el.remove(); });
   }
+  function removeStatusBar() {
+    document.querySelectorAll('span,div').forEach(function (el) {
+      if (el.children.length === 0 && el.textContent.trim() === 'Offers Available Today') {
+        var node = el;
+        while (node.parentElement && node.parentElement.textContent.length < 240 && !node.parentElement.querySelector('article')) node = node.parentElement;
+        if (/Updated regularly|Working|2026/.test(node.textContent)) node.remove();
+      }
+    });
+  }
   function start() {
+    removeStatusBar();
     Promise.all([
       fetch('/data/coupons.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
       fetch('/data/stores.json').then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; })
