@@ -17,7 +17,7 @@
     "license": "One-time Purchase ($29.99)",
     "updatedAt": "2026-10-23T12:00:00.000Z",
     "badges": [
-      "Verified Review",
+      "Review",
       "Editor's Choice"
     ],
     "isFeatured": true,
@@ -408,7 +408,7 @@
     "license": "Subscription ($4.99/mo)",
     "updatedAt": "2026-04-10",
     "badges": [
-      "Verified"
+      "Offer"
     ],
     "isFeatured": false,
     "isTrending": false,
@@ -598,7 +598,7 @@
     "license": "One-time Purchase ($5.99)",
     "updatedAt": "2026-10-23T12:00:00.000Z",
     "badges": [
-      "Verified Review",
+      "Review",
       "Editor's Choice",
       "Top Rated"
     ],
