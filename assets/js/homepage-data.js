@@ -42,9 +42,10 @@
   }
   Promise.all([
     fetch('/data/homepage.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
-    fetch('/data/stores.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+    fetch('/data/stores.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
+    fetch('/data/coupons.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
   ]).then(function (res) {
-    var home = res[0], stores = res[1];
+    var home = res[0], stores = res[1], coupons = res[2];
     if (!home) return;
     var grid = document.querySelector('.brand-banners-grid');
     if (grid && Array.isArray(home.banners)) {
@@ -56,6 +57,26 @@
       stores.forEach(function (s) { byId[s.id] = s; });
       renderGrid('saudi-stores-grid', home.saudiStoreIds, byId);
       renderGrid('stores-grid', home.featuredStoreIds, byId);
+    }
+    var deals = document.getElementById('most-popular-grid');
+    if (deals && Array.isArray(coupons) && Array.isArray(home.mostPopularOfferIds) && home.mostPopularOfferIds.length) {
+      var byCoupon = {};
+      coupons.forEach(function (c) { byCoupon[c.id] = c; });
+      var cards = home.mostPopularOfferIds.map(function (id) {
+        var c = byCoupon[id];
+        if (!c || c.status === 'inactive') return '';
+        var logo = (c.store && c.store.logo) || '/assets/images/brands/default-store.svg';
+        var link = c.link || c.affiliateUrl || c.url || '#';
+        return '<article class="home-deal-card"><div class="home-deal-logo-box">' +
+          '<img src="' + esc(logo) + '" alt="' + esc((c.store && c.store.name) || '') + ' Logo" width="140" height="48" loading="lazy" class="home-deal-logo-img" onerror="this.src=\'/assets/images/brands/default-store.svg\'"></div>' +
+          '<div class="home-deal-body"><div class="home-deal-badge-row">' +
+          (c.discount ? '<span class="home-deal-discount-tag">' + esc(c.discount) + '</span>' : '') +
+          '<span class="home-deal-verified-tag">Offer</span></div>' +
+          '<h3 class="home-deal-title"><a href="' + esc(link) + '" target="_blank" rel="noopener sponsored">' + esc(c.title || '') + '</a></h3>' +
+          (c.expiryDate ? '<div class="home-deal-expiry">Expires ' + esc(c.expiryDate) + '</div>' : '') +
+          '</div></article>';
+      }).join('');
+      if (cards) deals.innerHTML = cards;
     }
   });
 })();
