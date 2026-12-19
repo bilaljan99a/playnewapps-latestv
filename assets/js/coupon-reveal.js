@@ -106,23 +106,75 @@ function pnaParseReveal(onclick) {
     } catch (e) {}
   }
 
+  function pnaIsAr() {
+    try {
+      var l = document.documentElement.getAttribute('lang');
+      if (l) return l.toLowerCase().indexOf('ar') === 0;
+      return (localStorage.getItem('pna_lang') || 'ar') === 'ar';
+    } catch (e) {
+      return true;
+    }
+  }
+
+  function pnaStrings() {
+    if (pnaIsAr()) {
+      return {
+        title: 'كود الخصم الخاص بك',
+        note: 'انسخ هذا الكود والصقه عند إتمام الشراء.',
+        copy: 'نسخ',
+        copied: 'تم النسخ',
+        continueBtn: 'الانتقال إلى المتجر',
+        close: 'إغلاق'
+      };
+    }
+    return {
+      title: 'Your coupon code',
+      note: 'Copy and paste this code at checkout.',
+      copy: 'COPY',
+      copied: 'COPIED',
+      continueBtn: 'Continue to store',
+      close: 'Close'
+    };
+  }
+
+  function pnaApplyModalLocale(modal) {
+    if (!modal) return;
+    var s = pnaStrings();
+    var card = modal.querySelector('.pna-modal-card');
+    if (card) card.setAttribute('aria-label', s.title);
+    var closeBtn = modal.querySelector('.pna-modal-close');
+    if (closeBtn) closeBtn.setAttribute('aria-label', s.close);
+    var titleEl = modal.querySelector('.pna-modal-title');
+    if (titleEl) titleEl.textContent = s.title;
+    var noteEl = modal.querySelector('.pna-modal-note');
+    if (noteEl) noteEl.textContent = s.note;
+    var contEl = modal.querySelector('#pna-modal-continue');
+    if (contEl) contEl.textContent = s.continueBtn;
+    var copyBtn = modal.querySelector('#pna-modal-copy');
+    if (copyBtn && copyBtn.dataset.copied !== '1') copyBtn.textContent = s.copy;
+  }
+
   function pnaEnsureModal() {
     var modal = document.getElementById('pna-reveal-modal');
-    if (modal) return modal;
+    if (modal) {
+      pnaApplyModalLocale(modal);
+      return modal;
+    }
+    var s = pnaStrings();
     modal = document.createElement('div');
     modal.id = 'pna-reveal-modal';
     modal.className = 'pna-modal-hidden';
     modal.innerHTML =
       '<div class="pna-modal-overlay">' +
-        '<div class="pna-modal-card" role="dialog" aria-label="Your coupon code">' +
-          '<button type="button" class="pna-modal-close" aria-label="Close">&times;</button>' +
-          '<div class="pna-modal-title">Your coupon code</div>' +
+        '<div class="pna-modal-card" role="dialog" aria-label="' + s.title + '">' +
+          '<button type="button" class="pna-modal-close" aria-label="' + s.close + '">&times;</button>' +
+          '<div class="pna-modal-title">' + s.title + '</div>' +
           '<div id="pna-modal-deal" style="font-weight:700;margin:6px 0 10px;"></div>' +
-          '<div class="pna-modal-code" id="pna-modal-code"></div>' +
-          '<div class="pna-modal-note">Copy and paste this code at checkout.</div>' +
+          '<div class="pna-modal-code" id="pna-modal-code" dir="ltr"></div>' +
+          '<div class="pna-modal-note">' + s.note + '</div>' +
           '<div class="pna-modal-actions">' +
-            '<button type="button" id="pna-modal-copy">COPY</button>' +
-            '<a id="pna-modal-continue" target="_blank" rel="noopener noreferrer nofollow">Continue to store</a>' +
+            '<button type="button" id="pna-modal-copy">' + s.copy + '</button>' +
+            '<a id="pna-modal-continue" target="_blank" rel="noopener noreferrer nofollow">' + s.continueBtn + '</a>' +
           '</div>' +
         '</div>' +
       '</div>';
@@ -134,10 +186,14 @@ function pnaParseReveal(onclick) {
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape') pnaCloseModal();
     });
+    window.addEventListener('pna:langchange', function () {
+      pnaApplyModalLocale(modal);
+    });
     modal.querySelector('#pna-modal-copy').addEventListener('click', function () {
       var code = document.getElementById('pna-modal-code').textContent;
       pnaCopy(code);
-      this.textContent = 'COPIED';
+      this.dataset.copied = '1';
+      this.textContent = pnaStrings().copied;
       // ShoppingSpout behavior (user-chosen 2026-11-03): copying also
       // fires the affiliate link in a new tab.
       var store = document.getElementById('pna-modal-continue');
@@ -155,7 +211,9 @@ function pnaParseReveal(onclick) {
     if (deal) deal.textContent = dealTitle || '';
     document.getElementById('pna-modal-continue').href = data.url;
     var copyBtn = document.getElementById('pna-modal-copy');
-    copyBtn.textContent = 'COPY';
+    copyBtn.dataset.copied = '0';
+    copyBtn.textContent = pnaStrings().copy;
+    pnaApplyModalLocale(modal);
     modal.className = '';
   }
 
@@ -259,8 +317,10 @@ function pnaParseReveal(onclick) {
       data = { code: doneCode, url: doneUrl };
       repeat = true;
     } else {
+      var isTagged = el.getAttribute && el.getAttribute('data-pna-action') === 'show-code';
       var text = (el.textContent || '').replace(/\s+/g, ' ').trim().toLowerCase();
-      if (text.indexOf('show code') === -1) return;
+      var isCodeBtn = isTagged || text.indexOf('show code') !== -1 || text.indexOf('إظهار الكود') !== -1 || text.indexOf('عرض الكود') !== -1 || text.indexOf('احصل على الكود') !== -1;
+      if (!isCodeBtn) return;
       data = pnaExtract(el);
     }
     if (!data || !data.code || !data.url) return; // leave unknown buttons alone

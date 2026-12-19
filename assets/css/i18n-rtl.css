@@ -1,0 +1,580 @@
+/* PlayNewApps Site-Wide Arabic (RTL) / English (LTR) Styling & Language Switcher
+ * Default language: Arabic (dir="rtl", lang="ar").
+ * Switchable to English (dir="ltr", lang="en") via header toggle.
+ */
+
+/* --- Arabic Typography (loaded via Cairo Google Font) --- */
+html[lang="ar"],
+html[lang="ar"] body {
+  font-family: 'Cairo', 'IBM Plex Sans Arabic', 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+html[lang="ar"] h1,
+html[lang="ar"] h2,
+html[lang="ar"] h3,
+html[lang="ar"] h4,
+html[lang="ar"] h5,
+html[lang="ar"] h6,
+html[lang="ar"] button,
+html[lang="ar"] input,
+html[lang="ar"] select,
+html[lang="ar"] textarea,
+html[lang="ar"] .btn {
+  font-family: 'Cairo', 'IBM Plex Sans Arabic', 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Preserve Material Icons font family in Arabic mode */
+html[lang="ar"] .material-icons-round,
+html[lang="ar"] .material-icons,
+html[lang="ar"] .material-symbols-outlined {
+  font-family: 'Material Icons Round', 'Material Icons', sans-serif !important;
+}
+
+/* Keep masked code dots & monospace promo codes in crisp LTR monospace */
+html[dir="rtl"] .hidden-code-mask,
+html[dir="rtl"] .modal-code-text,
+html[dir="rtl"] #pna-modal-code,
+html[dir="rtl"] .pna-modal-code,
+html[dir="rtl"] span[class*="border-dashed"],
+html[dir="rtl"] code,
+html[dir="rtl"] pre {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+/* Isolate currency/prices, ratings, URLs, and emails so symbols never scramble */
+html[dir="rtl"] .discount-hero,
+html[dir="rtl"] .discount-pill,
+html[dir="rtl"] .home-deal-discount-tag,
+html[dir="rtl"] .store-card-rating,
+html[dir="rtl"] .rating-text,
+html[dir="rtl"] .rating-score,
+html[dir="rtl"] .product-sale-price,
+html[dir="rtl"] .product-orig-price,
+html[dir="rtl"] .pna-ltr-iso {
+  direction: ltr;
+  unicode-bidi: isolate;
+  display: inline-block;
+}
+
+/* --- Language Switcher Control (العربية | English) --- */
+.pna-lang-switcher {
+  display: inline-flex;
+  align-items: center;
+  direction: ltr !important;
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  border-radius: 9999px;
+  padding: 2px;
+  gap: 2px;
+  flex-shrink: 0;
+  white-space: nowrap;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06);
+  line-height: 1;
+}
+
+.pna-lang-btn {
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: #475569;
+  font-family: 'Cairo', 'Inter', system-ui, sans-serif !important;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 5px 10px;
+  border-radius: 9999px;
+  cursor: pointer;
+  line-height: 1.15;
+  transition: background-color 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
+  white-space: nowrap;
+}
+
+.pna-lang-btn:hover {
+  color: #0f172a;
+}
+
+.pna-lang-btn.is-active {
+  background: #4f46e5;
+  color: #ffffff;
+  box-shadow: 0 1px 3px rgba(79, 70, 229, 0.35);
+}
+
+.pna-lang-btn:focus-visible {
+  outline: 2px solid #4f46e5;
+  outline-offset: 2px;
+}
+
+.pna-lang-sep {
+  display: none;
+}
+
+/* Dark theme contrast support */
+html[data-theme="dark"] .pna-lang-switcher,
+.dark .pna-lang-switcher {
+  background: #1e293b;
+  border-color: #334155;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+html[data-theme="dark"] .pna-lang-btn,
+.dark .pna-lang-btn {
+  color: #cbd5e1;
+}
+
+html[data-theme="dark"] .pna-lang-btn:hover,
+.dark .pna-lang-btn:hover {
+  color: #ffffff;
+}
+
+html[data-theme="dark"] .pna-lang-btn.is-active,
+.dark .pna-lang-btn.is-active {
+  background: #6366f1;
+  color: #ffffff;
+}
+
+/* Compact sizing on narrow mobile screens */
+@media (max-width: 640px) {
+  .pna-lang-btn {
+    font-size: 11px;
+    padding: 4px 8px;
+  }
+  .pna-lang-switcher {
+    gap: 1px;
+    padding: 2px;
+  }
+}
+
+/* Ensure header action container stays clean with the switcher added */
+.header-actions {
+  gap: 0.65rem;
+}
+
+@media (max-width: 480px) {
+  .header-actions {
+    gap: 0.4rem;
+  }
+  header .pna-lang-btn[data-pna-lang="ar"] .pna-lang-label-full,
+  header .pna-lang-btn[data-pna-lang="en"] .pna-lang-label-full {
+    display: none;
+  }
+  header .pna-lang-btn .pna-lang-label-short {
+    display: inline;
+  }
+}
+
+.pna-lang-btn .pna-lang-label-short {
+  display: none;
+}
+
+/* ==========================================================================
+   RTL MIRRORING RULES — Shared Custom CSS (style.css)
+   ========================================================================== */
+
+html[dir="rtl"] body {
+  direction: rtl;
+  text-align: right;
+}
+
+html[dir="rtl"] .skip-link {
+  left: auto;
+  right: 0;
+}
+
+/* Section / widget title accent bars */
+html[dir="rtl"] .section-title::after,
+html[dir="rtl"] .review-section h2::after,
+html[dir="rtl"] .widget-title::after {
+  left: auto;
+  right: 0;
+}
+
+/* Header & Navigation Dropdown */
+html[dir="rtl"] .header-container {
+  direction: rtl;
+}
+
+html[dir="rtl"] .nav-list {
+  direction: rtl;
+}
+
+html[dir="rtl"] .dropdown-menu {
+  left: auto;
+  right: -10px;
+  text-align: right;
+}
+
+html[dir="rtl"] .dropdown-view-all:hover {
+  padding-left: 1rem;
+  padding-right: 1.15rem;
+}
+
+/* Mobile slide-in navigation drawer */
+@media (max-width: 768px) {
+  html[dir="rtl"] .nav {
+    left: auto;
+    right: -100%;
+    transition: right var(--transition-base, 0.25s ease);
+  }
+  html[dir="rtl"] .nav.active {
+    left: auto;
+    right: 0;
+  }
+}
+
+/* Search inputs & suggestions */
+html[dir="rtl"] .search-icon {
+  margin-right: 0;
+  margin-left: 0.5rem;
+}
+
+html[dir="rtl"] .search-clear-btn {
+  margin-right: 0;
+  margin-left: 0.35rem;
+}
+
+html[dir="rtl"] .search-suggestions {
+  left: auto;
+  right: 0;
+  text-align: right;
+}
+
+html[dir="rtl"] .popular-tag-label {
+  margin-right: 0;
+  margin-left: 0.25rem;
+}
+
+html[dir="rtl"] .stores-search-box .search-icon {
+  left: auto;
+  right: 0.85rem;
+}
+
+html[dir="rtl"] .stores-search-box .search-clear-btn {
+  right: auto;
+  left: 0.75rem;
+}
+
+html[dir="rtl"] .stores-search-box input {
+  padding-left: 2.5rem;
+  padding-right: 2.75rem;
+}
+
+/* Cards, badges & ratings */
+html[dir="rtl"] .platform-badge {
+  right: auto;
+  left: 0.75rem;
+}
+
+html[dir="rtl"] .rating-text {
+  margin-left: 0;
+  margin-right: 0.5rem;
+}
+
+html[dir="rtl"] .deal-badge {
+  right: auto;
+  left: -10px;
+  transform: rotate(-10deg);
+}
+
+html[dir="rtl"] .store-card-item {
+  text-align: right;
+}
+
+html[dir="rtl"] .store-card-arrow {
+  margin-left: 0;
+  margin-right: auto;
+  transform: scaleX(-1);
+}
+
+html[dir="rtl"] .coupon-info-box,
+html[dir="rtl"] .home-deal-body,
+html[dir="rtl"] .product-card-body {
+  text-align: right;
+}
+
+html[dir="rtl"] .coupon-action-box {
+  align-items: flex-start;
+}
+
+html[dir="rtl"] .details-inner-box {
+  text-align: right;
+}
+
+/* Tables & Quick Info */
+html[dir="rtl"] .quick-info-table th,
+html[dir="rtl"] .quick-info-table td:first-child {
+  text-align: right;
+}
+
+html[dir="rtl"] .quick-info-table td,
+html[dir="rtl"] .quick-info-table td:last-child {
+  text-align: left;
+}
+
+html[dir="rtl"] #dynamic-review-body table thead th,
+html[dir="rtl"] .review-section table thead th,
+html[dir="rtl"] table.comparison-table thead th,
+html[dir="rtl"] #dynamic-review-body table tbody td,
+html[dir="rtl"] #dynamic-review-body table tbody th,
+html[dir="rtl"] .review-section table tbody td,
+html[dir="rtl"] .review-section table tbody th,
+html[dir="rtl"] table.comparison-table tbody td,
+html[dir="rtl"] table.comparison-table tbody th,
+html[dir="rtl"] table th,
+html[dir="rtl"] table td {
+  text-align: right;
+}
+
+/* Lists & Editorial callouts */
+html[dir="rtl"] .feature-list li {
+  padding-left: 0;
+  padding-right: 1.5rem;
+}
+
+html[dir="rtl"] .feature-list li::before {
+  left: auto;
+  right: 0;
+}
+
+html[dir="rtl"] .editor-recommendation-box {
+  border-left: none;
+  border-right: 4px solid var(--primary-color, #4f46e5);
+}
+
+html[dir="rtl"] .prose-editorial ul,
+html[dir="rtl"] .prose-editorial ol,
+html[dir="rtl"] .article-content ul,
+html[dir="rtl"] .article-content ol {
+  padding-left: 0 !important;
+  padding-right: 1.5rem !important;
+}
+
+html[dir="rtl"] .rating-score {
+  text-align: left;
+}
+
+/* FAQ & Footer */
+html[dir="rtl"] .faq-question {
+  text-align: right;
+}
+
+html[dir="rtl"] .footer-links a:hover {
+  padding-left: 0;
+  padding-right: 5px;
+}
+
+/* Floating controls & modals */
+html[dir="rtl"] .back-to-top {
+  right: auto;
+  left: 28px;
+}
+
+@media (max-width: 768px) {
+  html[dir="rtl"] .back-to-top {
+    right: auto;
+    left: 20px;
+  }
+}
+
+html[dir="rtl"] .cookie-banner {
+  left: auto;
+  right: 20px;
+}
+
+html[dir="rtl"] .lightbox-close {
+  right: auto;
+  left: 24px;
+}
+
+html[dir="rtl"] #pna-reveal-modal .pna-modal-close {
+  right: auto;
+  left: 12px;
+}
+
+html[dir="rtl"] .coupon-modal-close {
+  right: auto;
+  left: 16px;
+}
+
+html[dir="rtl"] .chatbot-toggle,
+html[dir="rtl"] #chatbot-toggle,
+html[dir="rtl"] .chatbot-widget {
+  right: auto !important;
+  left: 24px !important;
+}
+
+/* Breadcrumbs separator mirror */
+html[dir="rtl"] .breadcrumbs li:not(:last-child)::after {
+  display: inline-block;
+  transform: scaleX(-1);
+}
+
+/* Directional Material Icons flip in RTL */
+html[dir="rtl"] .pna-icon-flip {
+  display: inline-block;
+  transform: scaleX(-1);
+}
+
+/* ==========================================================================
+   RTL MIRRORING RULES — Tailwind Utility Overrides (127 coupon/review pages)
+   ========================================================================== */
+
+html[dir="rtl"] .text-left {
+  text-align: right !important;
+}
+
+html[dir="rtl"] .text-right {
+  text-align: left !important;
+}
+
+@media (min-width: 640px) {
+  html[dir="rtl"] .sm\:text-left {
+    text-align: right !important;
+  }
+  html[dir="rtl"] .sm\:text-right {
+    text-align: left !important;
+  }
+  html[dir="rtl"] .sm\:items-end {
+    align-items: flex-end;
+  }
+}
+
+@media (min-width: 768px) {
+  html[dir="rtl"] .md\:text-left {
+    text-align: right !important;
+  }
+  html[dir="rtl"] .md\:text-right {
+    text-align: left !important;
+  }
+}
+
+@media (min-width: 1024px) {
+  html[dir="rtl"] .lg\:text-left {
+    text-align: right !important;
+  }
+  html[dir="rtl"] .lg\:text-right {
+    text-align: left !important;
+  }
+}
+
+/* Flip left accent borders on deal cards (e.g. border-l-4 border-l-[#0071DC]) */
+html[dir="rtl"] .border-l-4 {
+  border-left-width: 0 !important;
+  border-right-width: 4px !important;
+  border-right-style: solid !important;
+  border-right-color: var(--tw-border-l-color, currentColor);
+}
+
+html[dir="rtl"] .border-l-2 {
+  border-left-width: 0 !important;
+  border-right-width: 2px !important;
+  border-right-style: solid !important;
+}
+
+html[dir="rtl"] .border-l {
+  border-left-width: 0 !important;
+  border-right-width: 1px !important;
+}
+
+/* Common left border colors used on coupon & review cards */
+html[dir="rtl"] .border-l-\[\#0071DC\] { border-right-color: #0071DC !important; }
+html[dir="rtl"] .border-l-\[\#FFC220\] { border-right-color: #FFC220 !important; }
+html[dir="rtl"] .border-l-indigo-500 { border-right-color: #6366f1 !important; }
+html[dir="rtl"] .border-l-indigo-600 { border-right-color: #4f46e5 !important; }
+html[dir="rtl"] .border-l-blue-500 { border-right-color: #3b82f6 !important; }
+html[dir="rtl"] .border-l-blue-600 { border-right-color: #2563eb !important; }
+html[dir="rtl"] .border-l-purple-500 { border-right-color: #a855f7 !important; }
+html[dir="rtl"] .border-l-purple-600 { border-right-color: #9333ea !important; }
+html[dir="rtl"] .border-l-emerald-500 { border-right-color: #10b981 !important; }
+html[dir="rtl"] .border-l-emerald-600 { border-right-color: #059669 !important; }
+html[dir="rtl"] .border-l-amber-500 { border-right-color: #f59e0b !important; }
+html[dir="rtl"] .border-l-orange-500 { border-right-color: #f97316 !important; }
+html[dir="rtl"] .border-l-red-500 { border-right-color: #ef4444 !important; }
+html[dir="rtl"] .border-l-red-600 { border-right-color: #dc2626 !important; }
+html[dir="rtl"] .border-l-slate-300 { border-right-color: #cbd5e1 !important; }
+html[dir="rtl"] .border-l-slate-400 { border-right-color: #94a3b8 !important; }
+html[dir="rtl"] .border-l-slate-700 { border-right-color: #334155 !important; }
+html[dir="rtl"] .border-l-slate-800 { border-right-color: #1e293b !important; }
+html[dir="rtl"] .border-l-teal-500 { border-right-color: #14b8a6 !important; }
+html[dir="rtl"] .border-l-teal-600 { border-right-color: #0d9488 !important; }
+html[dir="rtl"] .border-l-cyan-500 { border-right-color: #06b6d4 !important; }
+html[dir="rtl"] .border-l-rose-500 { border-right-color: #f43f5e !important; }
+html[dir="rtl"] .border-l-rose-600 { border-right-color: #e11d48 !important; }
+html[dir="rtl"] .border-l-violet-500 { border-right-color: #8b5cf6 !important; }
+html[dir="rtl"] .border-l-pink-500 { border-right-color: #ec4899 !important; }
+html[dir="rtl"] .border-l-pink-600 { border-right-color: #db2777 !important; }
+html[dir="rtl"] .border-l-sky-500 { border-right-color: #0ea5e9 !important; }
+
+/* Flip padding-left utilities commonly used in lists and callouts */
+html[dir="rtl"] .pl-4 { padding-left: 0 !important; padding-right: 1rem !important; }
+html[dir="rtl"] .pl-5 { padding-left: 0 !important; padding-right: 1.25rem !important; }
+html[dir="rtl"] .pl-6 { padding-left: 0 !important; padding-right: 1.5rem !important; }
+html[dir="rtl"] .pl-8 { padding-left: 0 !important; padding-right: 2rem !important; }
+html[dir="rtl"] .pl-10 { padding-left: 0 !important; padding-right: 2.5rem !important; }
+html[dir="rtl"] .pl-12 { padding-left: 0 !important; padding-right: 3rem !important; }
+
+html[dir="rtl"] .pr-4 { padding-right: 0 !important; padding-left: 1rem !important; }
+html[dir="rtl"] .pr-6 { padding-right: 0 !important; padding-left: 1.5rem !important; }
+html[dir="rtl"] .pr-8 { padding-right: 0 !important; padding-left: 2rem !important; }
+
+/* Flip common auto margins & spacing helpers */
+html[dir="rtl"] .ml-auto { margin-left: 0 !important; margin-right: auto !important; }
+html[dir="rtl"] .mr-auto { margin-right: 0 !important; margin-left: auto !important; }
+html[dir="rtl"] .ml-1 { margin-left: 0 !important; margin-right: 0.25rem !important; }
+html[dir="rtl"] .ml-2 { margin-left: 0 !important; margin-right: 0.5rem !important; }
+html[dir="rtl"] .ml-3 { margin-left: 0 !important; margin-right: 0.75rem !important; }
+html[dir="rtl"] .ml-4 { margin-left: 0 !important; margin-right: 1rem !important; }
+html[dir="rtl"] .mr-1 { margin-right: 0 !important; margin-left: 0.25rem !important; }
+html[dir="rtl"] .mr-2 { margin-right: 0 !important; margin-left: 0.5rem !important; }
+html[dir="rtl"] .mr-3 { margin-right: 0 !important; margin-left: 0.75rem !important; }
+html[dir="rtl"] .mr-4 { margin-right: 0 !important; margin-left: 1rem !important; }
+
+/* Rounded corners on left/right split boxes */
+html[dir="rtl"] .rounded-l-lg { border-radius: 0 0.5rem 0.5rem 0 !important; }
+html[dir="rtl"] .rounded-r-lg { border-radius: 0.5rem 0 0 0.5rem !important; }
+html[dir="rtl"] .rounded-l-xl { border-radius: 0 0.75rem 0.75rem 0 !important; }
+html[dir="rtl"] .rounded-r-xl { border-radius: 0.75rem 0 0 0.75rem !important; }
+
+/* Make sure Tailwind directional list & prose spacing mirrors cleanly */
+html[dir="rtl"] ul.list-disc,
+html[dir="rtl"] ol.list-decimal {
+  padding-left: 0 !important;
+  padding-right: 1.5rem !important;
+}
+
+/* Smooth alignment on dark-mode previews as well */
+html[dir="rtl"] .border-slate-200 {
+  text-align: inherit;
+}
+
+/* Ensure comparison/pricing tables inside coupon & review pages align right in RTL */
+html[dir="rtl"] table.w-full th,
+html[dir="rtl"] table.w-full td {
+  text-align: right;
+}
+
+html[dir="rtl"] table.w-full th.text-center,
+html[dir="rtl"] table.w-full td.text-center {
+  text-align: center !important;
+}
+
+/* Quick facts sidebar rows: flip label (right) and value (left) */
+html[dir="rtl"] .space-y-3 > .flex.justify-between,
+html[dir="rtl"] .space-y-2\.5 > .flex.justify-between,
+html[dir="rtl"] .divide-y > .flex.justify-between {
+  text-align: right;
+}
+
+/* Keep promo badge text readable and non-overlapping in Arabic */
+html[dir="rtl"] .discount-hero {
+  line-height: 1.15;
+}
+
+/* Slider track scroll behavior under RTL */
+html[dir="rtl"] .slider-track {
+  direction: rtl;
+}
+
+/* Reverse horizontal arrow icons in Tailwind links/buttons */
+html[dir="rtl"] .group:hover .group-hover\:translate-x-1 {
+  transform: translateX(-0.25rem) !important;
+}
