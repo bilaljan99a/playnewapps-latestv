@@ -49,7 +49,7 @@
     "label": "Cyber Monday",
     "color": "#6d28d9",
     "textColor": "#ffffff",
-    "enabled": true,
+    "enabled": false,
     "builtin": false,
     "position": 6
   },
@@ -58,7 +58,7 @@
     "label": "Ramadan",
     "color": "#0f766e",
     "textColor": "#ffffff",
-    "enabled": true,
+    "enabled": false,
     "builtin": false,
     "position": 7
   },
