@@ -6330,13 +6330,15 @@
     "categories": [
       "Shopping",
       "Electronics",
-      "Fashion"
+      "Fashion",
+      "Saudi Arabia"
     ],
     "category": "shopping",
     "featured": true,
     "isFeatured": true,
     "isTop": true,
-    "priority": 1
+    "priority": 1,
+    "region": "Saudi Arabia"
   },
   {
     "id": "planet-of-hotels",
@@ -6957,5 +6959,281 @@
         "usersUsed": 3410
       }
     ]
+  },
+  {
+    "id": "noon",
+    "name": "noon",
+    "icon": "storefront",
+    "logo": "/assets/images/brands/noon.svg",
+    "website": "https://www.noon.com/saudi-en/",
+    "storeUrl": "/noon-coupons",
+    "affiliateUrl": "https://www.noon.com/saudi-en/",
+    "affiliateLink": "https://www.noon.com/saudi-en/",
+    "seoTitle": "noon Coupon Codes & Offers for Saudi Arabia (2026)",
+    "seoDescription": "One of the largest online marketplaces in Saudi Arabia for electronics, fashion, home goods and groceries.",
+    "about": "noon is a homegrown Middle East marketplace that has become one of the first places Saudi shoppers check for phones, laptops, home appliances, fashion, beauty and everyday essentials. Products marked noon Express are stored in noon's own fulfilment centres, which usually means faster, more predictable delivery than marketplace sellers shipping on their own. Always check whether an item is sold by noon itself or by a third-party seller, because delivery time, warranty handling and return conditions can differ between the two.",
+    "categories": [
+      "Shopping",
+      "Electronics",
+      "Fashion & Apparel",
+      "Saudi Arabia"
+    ],
+    "whyShop": [
+      "Compare noon Express against marketplace sellers for the same product before buying.",
+      "Check bank-card and app-only promotions on the product page; they are often better than a general code.",
+      "Watch the big sale windows: Ramadan, White Friday, Saudi National Day and back-to-school periods.",
+      "Read recent reviews with photos for electronics and appliances, and confirm warranty coverage in Saudi Arabia."
+    ],
+    "shoppingTips": [
+      "Compare noon Express against marketplace sellers for the same product before buying.",
+      "Check bank-card and app-only promotions on the product page; they are often better than a general code.",
+      "Watch the big sale windows: Ramadan, White Friday, Saudi National Day and back-to-school periods.",
+      "Read recent reviews with photos for electronics and appliances, and confirm warranty coverage in Saudi Arabia."
+    ],
+    "coupons": [],
+    "faqs": [],
+    "featured": true,
+    "isFeatured": true,
+    "region": "Saudi Arabia"
+  },
+  {
+    "id": "namshi",
+    "name": "Namshi",
+    "icon": "storefront",
+    "logo": "/assets/images/brands/namshi.svg",
+    "website": "https://www.namshi.com/saudi-en/",
+    "storeUrl": "/namshi-coupons",
+    "affiliateUrl": "https://www.namshi.com/saudi-en/",
+    "affiliateLink": "https://www.namshi.com/saudi-en/",
+    "seoTitle": "Namshi Coupon Codes & Offers for Saudi Arabia (2026)",
+    "seoDescription": "A leading fashion destination in Saudi Arabia for clothing, shoes, bags and beauty from local and global brands.",
+    "about": "Namshi is a fashion-first online store serving Saudi Arabia and the wider Gulf, known for a large catalogue of clothing, footwear, bags, watches and beauty products. It mixes international labels with regional brands and its own collections, and it is one of the stores Saudi shoppers use most during seasonal fashion sales. Product pages show size guides, model information and delivery estimates, which helps when ordering shoes and fitted clothing.",
+    "categories": [
+      "Fashion & Apparel",
+      "Saudi Arabia"
+    ],
+    "whyShop": [
+      "Use the size guide on every product page; brand sizing differs more than shoppers expect.",
+      "Filter the sale section by your size first so you only see items you can actually buy.",
+      "Check app-only prices and bank promotions before checkout.",
+      "Order early in sale events: popular shoe sizes sell out first."
+    ],
+    "shoppingTips": [
+      "Use the size guide on every product page; brand sizing differs more than shoppers expect.",
+      "Filter the sale section by your size first so you only see items you can actually buy.",
+      "Check app-only prices and bank promotions before checkout.",
+      "Order early in sale events: popular shoe sizes sell out first."
+    ],
+    "coupons": [],
+    "faqs": [],
+    "featured": true,
+    "isFeatured": true,
+    "region": "Saudi Arabia"
+  },
+  {
+    "id": "trendyol",
+    "name": "Trendyol",
+    "icon": "storefront",
+    "logo": "/assets/images/brands/trendyol.svg",
+    "website": "https://www.trendyol.com/en/sa",
+    "storeUrl": "/trendyol-coupons",
+    "affiliateUrl": "https://www.trendyol.com/en/sa",
+    "affiliateLink": "https://www.trendyol.com/en/sa",
+    "seoTitle": "Trendyol Coupon Codes & Offers for Saudi Arabia (2026)",
+    "seoDescription": "A Turkish marketplace with a strong Saudi following for affordable fashion, home goods and everyday products.",
+    "about": "Trendyol grew from Turkey into one of the most used shopping apps in Saudi Arabia, mainly on the strength of affordable fashion, home textiles, kitchen items and beauty products. Many products ship from Turkey, so delivery usually takes longer than a local Saudi store, but prices are often lower. The app is heavily promotion-driven, with coupons, coins and campaign pages that change frequently.",
+    "categories": [
+      "Fashion & Apparel",
+      "Shopping",
+      "Saudi Arabia"
+    ],
+    "whyShop": [
+      "Collect app coupons and coins before checkout; campaigns change often.",
+      "Check the estimated delivery date if you need items before Eid or an event.",
+      "Read buyer photos and size comments, especially for clothing and shoes.",
+      "Compare the final total including delivery, not just the product price."
+    ],
+    "shoppingTips": [
+      "Collect app coupons and coins before checkout; campaigns change often.",
+      "Check the estimated delivery date if you need items before Eid or an event.",
+      "Read buyer photos and size comments, especially for clothing and shoes.",
+      "Compare the final total including delivery, not just the product price."
+    ],
+    "coupons": [],
+    "faqs": [],
+    "featured": true,
+    "isFeatured": true,
+    "region": "Saudi Arabia"
+  },
+  {
+    "id": "shein",
+    "name": "SHEIN",
+    "icon": "storefront",
+    "logo": "/assets/images/brands/shein.svg",
+    "website": "https://ar.shein.com/",
+    "storeUrl": "/shein-coupons",
+    "affiliateUrl": "https://ar.shein.com/",
+    "affiliateLink": "https://ar.shein.com/",
+    "seoTitle": "SHEIN Coupon Codes & Offers for Saudi Arabia (2026)",
+    "seoDescription": "A global fast-fashion store popular in Saudi Arabia for low-priced clothing, accessories and home items.",
+    "about": "SHEIN is a global online fashion retailer known for very low prices and a huge, fast-changing catalogue of clothing, accessories, beauty tools and home items. In Saudi Arabia it is especially popular for seasonal outfits, modest fashion collections and occasion wear. Because the catalogue is so large, search filters and buyer reviews are essential tools: the same style can appear many times at different prices and quality levels.",
+    "categories": [
+      "Fashion & Apparel",
+      "Saudi Arabia"
+    ],
+    "whyShop": [
+      "Always order by centimetre measurements, not letter sizes.",
+      "Read reviews with photos and check fabric descriptions before buying.",
+      "Use points and the coupon wallet; combine them with sale events where allowed.",
+      "Order well ahead of Eid or events because shipping is international."
+    ],
+    "shoppingTips": [
+      "Always order by centimetre measurements, not letter sizes.",
+      "Read reviews with photos and check fabric descriptions before buying.",
+      "Use points and the coupon wallet; combine them with sale events where allowed.",
+      "Order well ahead of Eid or events because shipping is international."
+    ],
+    "coupons": [],
+    "faqs": [],
+    "featured": true,
+    "isFeatured": true,
+    "region": "Saudi Arabia"
+  },
+  {
+    "id": "iherb",
+    "name": "iHerb",
+    "icon": "storefront",
+    "logo": "/assets/images/brands/iherb.svg",
+    "website": "https://sa.iherb.com/",
+    "storeUrl": "/iherb-coupons",
+    "affiliateUrl": "https://sa.iherb.com/",
+    "affiliateLink": "https://sa.iherb.com/",
+    "seoTitle": "iHerb Coupon Codes & Offers for Saudi Arabia (2026)",
+    "seoDescription": "A global store for vitamins, supplements, natural beauty and healthy groceries shipped to Saudi Arabia.",
+    "about": "iHerb is a global online retailer specialising in vitamins, supplements, natural personal care, beauty products and healthy foods. Saudi shoppers use it for brands that are hard to find locally or priced much higher in local pharmacies. Product pages include ingredient lists, suggested use, expiry information where available, and a large volume of customer reviews, which helps when comparing similar supplements.",
+    "categories": [
+      "Health & Beauty",
+      "Saudi Arabia"
+    ],
+    "whyShop": [
+      "Compare the price per capsule or per serving, not just the bottle price.",
+      "Check expiry dates and storage advice for supplements and probiotics.",
+      "Use brand promotions and rewards; they rotate frequently.",
+      "Keep orders sensible in size and review import conditions at checkout."
+    ],
+    "shoppingTips": [
+      "Compare the price per capsule or per serving, not just the bottle price.",
+      "Check expiry dates and storage advice for supplements and probiotics.",
+      "Use brand promotions and rewards; they rotate frequently.",
+      "Keep orders sensible in size and review import conditions at checkout."
+    ],
+    "coupons": [],
+    "faqs": [],
+    "featured": true,
+    "isFeatured": true,
+    "region": "Saudi Arabia"
+  },
+  {
+    "id": "nice-one",
+    "name": "Nice One",
+    "icon": "storefront",
+    "logo": "/assets/images/brands/nice-one.svg",
+    "website": "https://niceonesa.com/en",
+    "storeUrl": "/nice-one-coupons",
+    "affiliateUrl": "https://niceonesa.com/en",
+    "affiliateLink": "https://niceonesa.com/en",
+    "seoTitle": "Nice One Coupon Codes & Offers for Saudi Arabia (2026)",
+    "seoDescription": "A Saudi beauty store for makeup, skincare, haircare and fragrance, with local delivery.",
+    "about": "Nice One is a Saudi online beauty retailer focused on makeup, skincare, haircare, fragrance and personal care from local and international brands. Being a local store, delivery inside Saudi Arabia is generally faster than ordering beauty products from abroad, and the catalogue is curated for products Saudi customers actually ask for, including Arabic and Gulf fragrance brands alongside global names.",
+    "categories": [
+      "Health & Beauty",
+      "Saudi Arabia"
+    ],
+    "whyShop": [
+      "Check shade swatches and reviews before ordering foundation or lipstick.",
+      "Look for routine bundles during sale events instead of single items.",
+      "Confirm expiry or production information where shown on the product page.",
+      "Keep sealed items sealed until you are sure about the shade."
+    ],
+    "shoppingTips": [
+      "Check shade swatches and reviews before ordering foundation or lipstick.",
+      "Look for routine bundles during sale events instead of single items.",
+      "Confirm expiry or production information where shown on the product page.",
+      "Keep sealed items sealed until you are sure about the shade."
+    ],
+    "coupons": [],
+    "faqs": [],
+    "featured": true,
+    "isFeatured": true,
+    "region": "Saudi Arabia"
+  },
+  {
+    "id": "ounass",
+    "name": "Ounass",
+    "icon": "storefront",
+    "logo": "/assets/images/brands/ounass.svg",
+    "website": "https://www.ounass.com/saudi/en/",
+    "storeUrl": "/ounass-coupons",
+    "affiliateUrl": "https://www.ounass.com/saudi/en/",
+    "affiliateLink": "https://www.ounass.com/saudi/en/",
+    "seoTitle": "Ounass Coupon Codes & Offers for Saudi Arabia (2026)",
+    "seoDescription": "A luxury fashion destination for Saudi Arabia with designer clothing, bags, shoes and beauty.",
+    "about": "Ounass is a luxury online destination serving Saudi Arabia and the Gulf, carrying designer fashion, bags, shoes, jewellery, watches and beauty from international houses and regional designers. It is positioned at the premium end of the market, so the value is in authenticity, presentation and service rather than the lowest price. Product pages include detailed sizing, materials and care information.",
+    "categories": [
+      "Fashion & Apparel",
+      "Saudi Arabia"
+    ],
+    "whyShop": [
+      "Use each brand's own size guide; luxury sizing differs by house.",
+      "Watch private and end-of-season sales for previous-season pieces.",
+      "Keep tags, boxes and authenticity cards until you decide to keep the item.",
+      "Check instalment terms at checkout before committing to a large order."
+    ],
+    "shoppingTips": [
+      "Use each brand's own size guide; luxury sizing differs by house.",
+      "Watch private and end-of-season sales for previous-season pieces.",
+      "Keep tags, boxes and authenticity cards until you decide to keep the item.",
+      "Check instalment terms at checkout before committing to a large order."
+    ],
+    "coupons": [],
+    "faqs": [],
+    "featured": true,
+    "isFeatured": true,
+    "region": "Saudi Arabia"
+  },
+  {
+    "id": "amazon-sa",
+    "name": "Amazon.sa",
+    "icon": "storefront",
+    "logo": "/assets/images/brands/amazon-sa.svg",
+    "website": "https://www.amazon.sa/-/en/",
+    "storeUrl": "/amazon-sa-coupons",
+    "affiliateUrl": "https://www.amazon.sa/-/en/",
+    "affiliateLink": "https://www.amazon.sa/-/en/",
+    "seoTitle": "Amazon.sa Coupon Codes & Offers for Saudi Arabia (2026)",
+    "seoDescription": "Amazon's Saudi store for electronics, home goods, fashion, grocery and everyday essentials.",
+    "about": "Amazon.sa is Amazon's dedicated store for Saudi Arabia, covering electronics, home and kitchen, fashion, beauty, grocery and much more. Products sold or fulfilled by Amazon generally come with the most predictable delivery and returns experience, while marketplace sellers vary. The product page tells you who the seller is and who ships the item, and that detail matters more than small price differences.",
+    "categories": [
+      "Shopping",
+      "Electronics",
+      "Saudi Arabia"
+    ],
+    "whyShop": [
+      "Check 'sold by' and 'shipped by' on every product page.",
+      "Compare prices during White Friday and Ramadan sale events.",
+      "Read recent reviews and check warranty coverage inside Saudi Arabia.",
+      "Review Prime benefits on the site before paying for membership."
+    ],
+    "shoppingTips": [
+      "Check 'sold by' and 'shipped by' on every product page.",
+      "Compare prices during White Friday and Ramadan sale events.",
+      "Read recent reviews and check warranty coverage inside Saudi Arabia.",
+      "Review Prime benefits on the site before paying for membership."
+    ],
+    "coupons": [],
+    "faqs": [],
+    "featured": true,
+    "isFeatured": true,
+    "region": "Saudi Arabia"
   }
 ]
