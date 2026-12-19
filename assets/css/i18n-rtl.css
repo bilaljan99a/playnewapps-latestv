@@ -648,9 +648,9 @@ html,body{overflow-x:hidden}
  header .flex.items-center.justify-between{gap:8px;padding-inline:4px}
  header img{max-height:32px}
  .pna-lang-switcher{margin-inline:2px;flex-shrink:0}
- .pna-lang-btn{padding:6px 8px;font-size:12px}
- .pna-lang-label-full{display:none}
- .pna-lang-label-short{display:inline}
+ .pna-lang-btn{padding:6px 9px;font-size:12px;white-space:nowrap;flex-shrink:0;line-height:1.2}
+ .pna-lang-label-full{display:none!important}
+ .pna-lang-label-short{display:inline!important;white-space:nowrap}
  main{padding-inline:12px!important}
  h1{font-size:20px!important;line-height:1.35}
  .deal-card,.coupon-card{padding:16px!important;margin-bottom:12px!important}

@@ -986,7 +986,7 @@
     arBtn.type = 'button';
     arBtn.className = 'pna-lang-btn';
     arBtn.setAttribute('data-pna-lang', 'ar');
-    arBtn.innerHTML = '<span class="pna-lang-label-full">العربية</span><span class="pna-lang-label-short">ع</span>';
+    arBtn.innerHTML = '<span class="pna-lang-label-full">العربية</span><span class="pna-lang-label-short">عربي</span>';
 
     var enBtn = document.createElement('button');
     enBtn.type = 'button';
