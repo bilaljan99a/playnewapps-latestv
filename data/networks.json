@@ -3,70 +3,70 @@
     "name": "Admitad",
     "slug": "admitad",
     "domain": "ad.admitad.com",
-    "notes": "",
+    "notes": "Deeplink: base/?ulp= plain URL, no encoding.",
     "position": 1
   },
   {
     "name": "Awin",
     "slug": "awin",
     "domain": "awin1.com",
-    "notes": "Awin affiliate links (awin1.com / awinmid).",
+    "notes": "awin1.com links.",
     "position": 2
   },
   {
     "name": "CJ",
     "slug": "cj",
     "domain": "anrdoezrs.net",
-    "notes": "CJ Affiliate links (anrdoezrs.net, dpbolvw.net, kqzyfj.com, tkqlhce.com, jdoqocy.com).",
+    "notes": "CJ link domains.",
     "position": 3
   },
   {
     "name": "Impact",
     "slug": "impact",
     "domain": "impact.com",
-    "notes": "Impact.com partner links (brand subdomains on impact.com / pxf.io).",
+    "notes": "pxf.io / impact.com links.",
     "position": 4
   },
   {
     "name": "Partnerize",
     "slug": "partnerize",
     "domain": "partnerize.com",
-    "notes": "Partnerize links (prf.hn / partnerize.com).",
+    "notes": "prf.hn links.",
     "position": 5
   },
   {
     "name": "Rakuten",
     "slug": "rakuten",
     "domain": "linksynergy.com",
-    "notes": "Rakuten Advertising links (linksynergy.com).",
+    "notes": "linksynergy.com links.",
     "position": 6
   },
   {
     "name": "ShareASale",
     "slug": "shareasale",
     "domain": "shareasale.com",
-    "notes": "ShareASale links (shareasale.com/r.cfm).",
+    "notes": "shareasale.com/r.cfm links.",
     "position": 7
   },
   {
     "name": "Amazon Associates",
     "slug": "amazon-associates",
     "domain": "amazon.com",
-    "notes": "Amazon affiliate links with tag= parameter.",
+    "notes": "tag= wala Amazon link.",
     "position": 8
   },
   {
-    "name": "Direct / No network",
+    "name": "Direct",
     "slug": "direct",
     "domain": "",
-    "notes": "Store ki apni website ka direct link, koi affiliate network nahi. Commission sirf tab jab store ka apna program ho.",
+    "notes": "Direct link, affiliate nahi.",
     "position": 9
   },
   {
     "name": "Other / Unassigned",
     "slug": "other",
     "domain": "",
-    "notes": "Network abhi confirm nahi. Jab asal network maloom ho jaye to store edit karke sahi network select karen.",
+    "notes": "Network confirm nahi.",
     "position": 10
   }
 ]
