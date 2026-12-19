@@ -583,3 +583,31 @@ html[dir="rtl"] .slider-track {
 html[dir="rtl"] .group:hover .group-hover\:translate-x-1 {
   transform: translateX(-0.25rem) !important;
 }
+
+/* --- Bidi isolation for prices, scores, ratings, brand names (19 Dec fix) --- */
+html[dir="rtl"] .product-card-discount,
+html[dir="rtl"] .store-card-rating,
+html[dir="rtl"] .rating,
+html[dir="rtl"] .rating-text,
+html[dir="rtl"] .product-price-row,
+html[dir="rtl"] .store-card-name,
+html[dir="rtl"] .home-deal-logo-box,
+html[dir="rtl"] [data-pna-no-translate] {
+  unicode-bidi: isolate;
+}
+html[dir="rtl"] .product-sale-price,
+html[dir="rtl"] .product-orig-price,
+html[dir="rtl"] .rating-text {
+  direction: ltr;
+  display: inline-block;
+}
+/* Brand/store names stay LTR English inside Arabic layout */
+html[dir="rtl"] .store-card-name,
+html[dir="rtl"] .brand-banner-logo-pill {
+  direction: ltr;
+  text-align: right;
+}
+/* Lenovo banner: keep baked-in headline clear of the overlay top bar */
+.brand-banner-card .brand-banner-bg {
+  object-position: center 30%;
+}

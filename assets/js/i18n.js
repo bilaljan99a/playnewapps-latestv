@@ -12,7 +12,7 @@
   'use strict';
 
   var STORAGE_KEY = 'pna_lang';
-  var CACHE_KEY = 'pna_ar_cache_v1';
+  var CACHE_KEY = 'pna_ar_cache_v2';
   var DEFAULT_LANG = 'ar';
   var MAX_LOCAL_CACHE = 2500;
   var BATCH_SIZE = 40;
@@ -375,6 +375,10 @@
     'Opening store in a new tab...': 'جارٍ فتح المتجر في علامة تبويب جديدة...',
     'Coupon copied!': 'تم نسخ الكوبون!',
     'Page Not Found': 'الصفحة غير موجودة',
+    '404 Not Found': '404 — الصفحة غير موجودة',
+    'The page you are looking for does not exist on PlayNewApps.': 'الصفحة التي تبحث عنها غير موجودة على PlayNewApps.',
+    'Go to Homepage': 'العودة إلى الصفحة الرئيسية',
+    'Status 404 Not Found': 'الحالة 404 — غير موجودة',
     'Go Home': 'العودة للرئيسية',
     'Back to Home': 'العودة للرئيسية',
     'By PlayNewApps Editorial Team': 'بواسطة فريق تحرير PlayNewApps',
@@ -429,12 +433,16 @@
     [/^UP TO\s+(\d+%?)\s+OFF$/i, 'خصم حتى $1\u200E'],
     [/^Up to\s+(\d+%?)\s+Off$/i, 'خصم حتى $1\u200E'],
     [/^(\d+%)\s+OFF$/i, 'خصم $1\u200E'],
-    [/^\$(\d+(?:\.\d+)?)\s+OFF$/i, 'خصم $$1\u200E'],
-    [/^€(\d+(?:\.\d+)?)\s+OFF$/i, 'خصم €$1\u200E'],
-    [/^£(\d+(?:\.\d+)?)\s+OFF$/i, 'خصم £$1\u200E'],
+    [/^\$([\d,]+(?:\.\d+)?)\s+OFF$/i, 'خصم $$$1\u200E'],
+    [/^€([\d,]+(?:\.\d+)?)\s+OFF$/i, 'خصم €$1\u200E'],
+    [/^£([\d,]+(?:\.\d+)?)\s+OFF$/i, 'خصم £$1\u200E'],
     [/^(\d+)\s+DAYS?\s+FREE$/i, '$1 يوم مجاني'],
     [/^(\d+)\s+MONTHS?\s+FREE$/i, '$1 أشهر مجانية'],
     [/^\+(\d+)\s+MO\s+FREE$/i, '+$1 أشهر مجانية'],
+    [/^(\d+%)\s+OFF\s*\+\s*(\d+)\s+MO\s+FREE$/i, 'خصم $1\u200E + $2 أشهر مجانية'],
+    [/^SAVE UP TO\s+(\d+%)$/i, 'وفّر حتى $1\u200E'],
+    [/^UP TO\s+(\d+%)\s+OFF\s*\+\s*(\d+)\s+MO\s+FREE$/i, 'خصم حتى $1\u200E + $2 أشهر مجانية'],
+    [/^(\d+(?:\.\d+)?)\s*\/\s*(\d+(?:\.\d+)?)$/, '$1\u200E / $2\u200E'],
     [/^Show Details\s*\($/i, 'عرض التفاصيل ('],
     [/^Hide Details\s*\($/i, 'إخفاء التفاصيل ('],
     [/^©\s*(\d{4})\s*PlayNewApps\.\s*All rights reserved\.$/i, '© $1 PlayNewApps. جميع الحقوق محفوظة.'],
@@ -481,9 +489,61 @@
     'HTTPS': 1,
     'USD': 1,
     'FAQ': 0,
+    'Procreate Pocket': 1, 'Procreate': 1, 'Retouch4me': 1, 'CapCut': 1, 'Box': 1,
+    'Temu': 1, 'SHEIN': 1, 'noon': 1, 'Namshi': 1, 'Trendyol': 1, 'iHerb': 1,
+    'ThinkPad': 1, 'Legion': 1, 'Yoga': 1, 'Filmora': 1, 'PDFelement': 1, 'Recoverit': 1,
+    'Photoshop': 1, 'Illustrator': 1, 'Premiere Pro': 1, 'Creative Cloud': 1, 'Lightroom': 1,
+    'Avast': 1, 'KineMaster': 1, 'DaVinci Resolve': 1, 'LumaFusion': 1, 'OBS Studio': 1,
+    'Genshin Impact': 1, 'Call of Duty': 1, 'Asphalt 8': 1, 'Microsoft': 1, 'Google': 1,
+    'Apple': 1, 'Samsung': 1, 'Sony': 1, 'Dyson': 1, 'AirPods': 1, 'iPad': 1, 'iPhone': 1,
+    'Echo Show': 1, 'Kindle': 1, 'PlayStation': 1, 'Xbox': 1, 'Nintendo': 1, 'Steam': 1,
+    'WhatsApp': 1, 'YouTube': 1, 'Instagram': 1, 'Facebook': 1, 'TikTok': 1, 'ChatGPT': 1,
+    'OpenAI': 1, 'WordPress': 1, 'Shopify': 1, 'PayPal': 1, 'Visa': 1, 'Mastercard': 1,
+    'PA': 1, 'eSIM': 1, 'Tabby': 1, 'Tamara': 1, 'Ounass': 1, 'Nice One': 1,
     'Q:': 1,
     'A:': 1
   };
+
+
+  // --- Brand protection inside machine-translated sentences ---
+  // Brand/store names must stay in English in Arabic mode. Before a string is
+  // sent to the translator, brand names are swapped for placeholders and
+  // restored afterwards, so MT cannot mangle them (e.g. Box, CapCut, Temu).
+  var PROTECT_BRANDS = [
+    'PlayNewApps', 'Procreate Pocket', 'Procreate', 'Retouch4me', 'CapCut', 'Temu', 'SHEIN',
+    'AliExpress', 'Alibaba', 'Amazon Prime Video', 'Amazon', 'Adobe', 'Creative Cloud',
+    'Photoshop', 'Illustrator', 'Premiere Pro', 'Lightroom', 'Canva', 'Lenovo', 'ThinkPad',
+    'Legion', 'Wondershare', 'Filmora', 'PDFelement', 'Recoverit', 'NordVPN', 'NordPass',
+    'ExpressVPN', 'Surfshark', 'ProtonVPN', 'AdGuard', '1Password', 'Grammarly', 'Fiverr',
+    'Hostinger', 'Envato', 'ElevenLabs', 'Notion', 'Midjourney', 'Perplexity', 'Cursor',
+    'Avast', 'KineMaster', 'DaVinci Resolve', 'LumaFusion', 'OBS Studio', 'Genshin Impact',
+    'Call of Duty', 'Microsoft', 'Windows 11', 'Windows', 'Google', 'Apple', 'Samsung',
+    'Sony', 'Dyson', 'AirPods', 'iPad', 'iPhone', 'Echo Show', 'Kindle', 'PlayStation',
+    'Xbox', 'Nintendo', 'Steam', 'WhatsApp', 'YouTube', 'Instagram', 'Facebook', 'TikTok',
+    'ChatGPT', 'OpenAI', 'WordPress', 'Shopify', 'PayPal', 'noon', 'Namshi', 'Trendyol',
+    'iHerb', 'Ounass', 'Tabby', 'Tamara', 'Box', 'Corsair', 'Crossout', 'Enlisted',
+    'Headway', 'Klook', 'KKday', 'MyHeritage', 'Movavi', 'Edrawsoft', 'AOMEI', 'CASETiFY',
+    'ChicMe', 'Hacoo', 'Flyfi', 'Gamivo', 'Eurowings', 'ItaliaRail', 'DiscoverCars'
+  ];
+  var PROTECT_RE = new RegExp(
+    '\\b(' + PROTECT_BRANDS.map(function (b) {
+      return b.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    }).join('|') + ')\\b', 'g'
+  );
+  function protectBrands(text) {
+    var found = [];
+    var out = text.replace(PROTECT_RE, function (m) {
+      found.push(m);
+      return '\uE000' + (found.length - 1) + '\uE001';
+    });
+    return { text: out, found: found };
+  }
+  function restoreBrands(text, found) {
+    if (!found || !found.length) return text;
+    return text.replace(/\uE000(\d+)\uE001/g, function (m, i) {
+      return found[parseInt(i, 10)] || m;
+    });
+  }
 
   var origTextMap = new WeakMap();
   var origAttrMap = new WeakMap();
@@ -535,6 +595,7 @@
     if (/^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/i.test(t)) return false;
     if (/^[•*·.\-\s\d$€£%+:,/()]+$/.test(t)) return false;
     if (SKIP_EXACT[t] === 1) return false;
+    if (/^[A-Z]{1,3}$/.test(t)) return false; // avatar initials etc.
     // Skip likely promo codes (all caps + digits, no spaces, 5-20 chars)
     if (/^[A-Z0-9_-]{5,24}$/.test(t) && /\d/.test(t)) return false;
     return true;
@@ -677,9 +738,19 @@
     return typeof str === 'string' && /[\u0600-\u06FF]/.test(str);
   }
 
+  var protectMap = {}; // original key -> found brands
   function applyTranslatedPair(key, tr) {
+    if (typeof tr === 'string' && protectMap[key]) {
+      tr = restoreBrands(tr, protectMap[key]);
+      delete protectMap[key];
+    }
     if (!hasArabic(tr)) return false;
-    var clean = tr.replace(/US\s*\$/gi, '$').replace(/USD\s*\$/gi, '$').replace(/(\d+%)(?!\u200E)/g, '$1\u200E');
+    var clean = tr.replace(/US\s*\$/gi, '$').replace(/USD\s*\$/gi, '$')
+      .replace(/(\d+%)(?!\u200E)/g, '$1\u200E')
+      .replace(/(\$[\d,]+(?:\.\d+)?)(?!\u200E)/g, '$1\u200E')
+      .replace(/(\d+\.\d+\s*\/\s*\d+(?:\.\d+)?)(?!\u200E)/g, '$1\u200E')
+      .replace(/^\.\s*/, '')
+      .replace(/\s+([.,،؛:!?؟])/g, '$1');
     arCache.set(key, clean);
     var targets = pendingNodes.get(key) || [];
     pendingNodes.delete(key);
@@ -692,7 +763,12 @@
   }
 
   function browserFallbackTranslate(items) {
-    var joined = items.join('\n');
+    var sendItems = items.map(function (key) {
+      var pr = protectBrands(key);
+      if (pr.found.length) protectMap[key] = pr.found;
+      return pr.text;
+    });
+    var joined = sendItems.join('\n');
     var url =
       'https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ar&dt=t&q=' +
       encodeURIComponent(joined);
@@ -705,7 +781,7 @@
         if (!Array.isArray(data) || !Array.isArray(data[0])) return false;
         var out = data[0].map(function (p) { return p && p[0] ? p[0] : ''; }).join('');
         var parts = out.split(/\r?\n/);
-        if (parts.length !== items.length) return false;
+        if (parts.length !== sendItems.length) return false;
         var anyUpdated = false;
         for (var i = 0; i < items.length; i++) {
           if (applyTranslatedPair(items[i], parts[i])) anyUpdated = true;
@@ -719,10 +795,15 @@
 
   function runBatch(batch) {
     activeWorkers++;
+    var sendTexts = batch.map(function (key) {
+      var pr = protectBrands(key);
+      if (pr.found.length) protectMap[key] = pr.found;
+      return pr.text;
+    });
     fetch('/api/translate', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ texts: batch, target: 'ar' })
+      body: JSON.stringify({ texts: sendTexts, target: 'ar' })
     })
       .then(function (res) {
         if (!res.ok) throw new Error('HTTP ' + res.status);
@@ -1041,4 +1122,12 @@
   } else {
     init();
   }
+  window.addEventListener('pageshow', function (e) {
+    if (e.persisted) {
+      currentLang = getInitialLang();
+      applyDocDir(currentLang);
+      syncSwitcherButtons(currentLang);
+      if (document.body) translateTree(document.body, currentLang);
+    }
+  });
 })();
