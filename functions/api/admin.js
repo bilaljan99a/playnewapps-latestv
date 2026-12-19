@@ -1,7 +1,7 @@
 // Cloudflare Pages Function for /api/admin
 // PlayNewApps custom admin backend (Rabatigo/PromoGraal style panel).
 // Secrets live ONLY in Cloudflare Pages environment variables, never in code:
-//   ADMIN_USERNAME         - optional main admin username (default: bilal)
+//   ADMIN_USERNAME         - optional main admin username (default: bilaljan99a@gmail.com)
 //   ADMIN_PASSWORD_SHA256  - hex SHA-256 of the main admin password
 //   ADMIN_SESSION_SECRET   - any long random string (signs sessions)
 //   GITHUB_TOKEN           - fine-grained token, Contents read/write, this repo only
@@ -52,7 +52,7 @@ function missing(env) {
   return ['ADMIN_PASSWORD_SHA256', 'ADMIN_SESSION_SECRET', 'GITHUB_TOKEN'].filter(k => !env[k]);
 }
 function mainUsername(env) {
-  return String(env.ADMIN_USERNAME || 'bilal').trim().toLowerCase();
+  return String(env.ADMIN_USERNAME || 'bilaljan99a@gmail.com').trim().toLowerCase();
 }
 async function makeToken(env, username, role) {
   const payload = b64urlEncode(JSON.stringify({
@@ -240,7 +240,7 @@ export async function onRequestPost(context) {
       const username = String(body.username || '').trim().toLowerCase();
       const password = String(body.password || '');
       const role = body.role === 'admin' ? 'admin' : 'user';
-      if (!/^[a-z0-9._-]{3,32}$/.test(username)) return json({ ok: false, error: 'Username must be 3-32 characters: letters, numbers, dot, dash, underscore' }, 400);
+      if (!/^[a-z0-9._@-]{3,64}$/.test(username)) return json({ ok: false, error: 'Username must be 3-64 characters: letters, numbers, dot, dash, underscore, or an email address' }, 400);
       if (username === mainUsername(env)) return json({ ok: false, error: 'That is the main admin username' }, 400);
       if (password.length < 6) return json({ ok: false, error: 'Password must be at least 6 characters' }, 400);
       const { users, sha } = await loadUsers(env);
