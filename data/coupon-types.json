@@ -31,7 +31,7 @@
     "label": "CODE",
     "color": "#7c3aed",
     "textColor": "#ffffff",
-    "enabled": false,
+    "enabled": true,
     "builtin": false,
     "position": 4
   },
