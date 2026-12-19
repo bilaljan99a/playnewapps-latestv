@@ -19,7 +19,8 @@ const DATA_FILES = new Set([
   'data/blogs.json', 'data/products.json', 'data/homepage.json', 'data/coupon-types.json',
   'data/settings.json', 'data/networks.json'
 ]);
-const UPLOAD_RE = /^assets\/images\/(brands|blog|products|categories|banners|site)\/[a-z0-9][a-z0-9._-]*\.(png|jpg|jpeg|webp|svg|gif|ico)$/;
+const UPLOAD_RE = /^(assets\/images\/(brands|blog|products|categories|banners|site)|assets\/stores\/[a-z0-9][a-z0-9-]*)\/[a-z0-9][a-z0-9._-]*\.(png|jpg|jpeg|webp|svg|gif|ico)$/;
+const STORE_SLUG_RE = /^[a-z0-9][a-z0-9-]{0,79}$/;
 const PAGE_RE = /^(blog\/)?[a-z0-9][a-z0-9-]*\.html$/;
 const USERS_PATH = 'data/users.json';
 const SESSION_DAYS = 7;
@@ -99,6 +100,17 @@ async function ghGetFile(env, path) {
   const data = await r.json();
   return { sha: data.sha, text: decodeURIComponent(escape(atob(data.content.replace(/\n/g, '')))) };
 }
+async function ghGetSha(env, path) {
+  // SHA only, never decode the body: decoding a binary image as UTF-8 text
+  // throws, which used to make an existing logo look missing, so the upload
+  // PUT went out without a sha and GitHub rejected it (admin showed 502).
+  const branch = env.GITHUB_BRANCH || 'main';
+  const r = await gh(env, `${path}?ref=${branch}`);
+  if (r.status === 404) return null;
+  if (!r.ok) throw new Error('GitHub check failed: ' + r.status);
+  const data = await r.json();
+  return data.sha || null;
+}
 async function ghPutFile(env, path, text, sha, message) {
   const r = await gh(env, path, {
     method: 'PUT',
@@ -115,18 +127,40 @@ async function ghPutFile(env, path, text, sha, message) {
 }
 
 async function ghPutBinary(env, path, base64, sha, message) {
-  const r = await gh(env, path, {
-    method: 'PUT',
-    body: JSON.stringify({
-      message: message || ('Admin upload ' + path),
-      content: base64,
-      ...(sha ? { sha } : {}),
-      branch: env.GITHUB_BRANCH || 'main'
-    })
-  });
-  if (!r.ok) throw new Error('GitHub upload failed: ' + r.status + ' ' + (await r.text()).slice(0, 200));
-  const data = await r.json();
-  return { sha: data.content.sha, commit: data.commit.sha };
+  let lastErr = null;
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      const r = await gh(env, path, {
+        method: 'PUT',
+        body: JSON.stringify({
+          message: message || ('Admin upload ' + path),
+          content: base64,
+          ...(sha ? { sha } : {}),
+          branch: env.GITHUB_BRANCH || 'main'
+        })
+      });
+      if (r.ok) {
+        const data = await r.json();
+        return { sha: data.content.sha, commit: data.commit.sha };
+      }
+      const detail = (await r.text()).slice(0, 200);
+      // 409/422 usually means the file exists and the sha was stale/missing:
+      // re-read the current sha and retry once instead of failing the upload.
+      if ((r.status === 409 || r.status === 422) && attempt === 0) {
+        sha = await ghGetSha(env, path).catch(() => sha);
+        continue;
+      }
+      lastErr = new Error('Upload failed (GitHub ' + r.status + '). Purana logo mehfooz hai, dobara try karen. ' + detail);
+      if (r.status < 500) break;
+    } catch (e) {
+      lastErr = e;
+      // A network/5xx failure may still have committed; check before retrying.
+      const nowSha = await ghGetSha(env, path).catch(() => null);
+      if (nowSha && nowSha !== sha) return { sha: nowSha, commit: '' };
+      sha = nowSha || sha;
+    }
+  }
+  throw lastErr || new Error('Upload failed. Purana logo mehfooz hai, dobara try karen.');
 }
 function parsePage(html) {
   const title = (html.match(/<title>([\s\S]*?)<\/title>/i) || [])[1] || '';
@@ -248,14 +282,26 @@ export async function onRequestPost(context) {
 
     if (body.action === 'upload') {
       const path = String(body.path || '').toLowerCase();
-      if (!UPLOAD_RE.test(path)) return json({ ok: false, error: 'Upload path not allowed. Use assets/images/brands|blog|products|categories|banners|site/name.png' }, 400);
+      if (!UPLOAD_RE.test(path)) return json({ ok: false, error: 'Upload path not allowed. Use assets/stores/<store>/name.png or assets/images/blog|products|categories|banners|site/name.png' }, 400);
       const b64 = String(body.contentBase64 || '');
       if (!b64 || b64.length > 2800000) return json({ ok: false, error: 'Image missing or too large (max about 2 MB)' }, 400);
       if (!/^[A-Za-z0-9+/=\s]+$/.test(b64)) return json({ ok: false, error: 'Image data is not valid base64' }, 400);
-      const existing = await ghGetFile(env, path).catch(() => null);
-      const res = await ghPutBinary(env, path, b64.replace(/\s/g, ''), existing ? existing.sha : null,
+      const existingSha = await ghGetSha(env, path).catch(() => null);
+      const res = await ghPutBinary(env, path, b64.replace(/\s/g, ''), existingSha,
         'Admin: upload ' + path + ' (by ' + me.username + ')');
       return json({ ok: true, path: '/' + path, ...res });
+    }
+
+    if (body.action === 'ensure_store_folder') {
+      const slug = String(body.slug || '').trim().toLowerCase();
+      if (!STORE_SLUG_RE.test(slug)) return json({ ok: false, error: 'Store slug sahi nahi hai.' }, 400);
+      const keepPath = 'assets/stores/' + slug + '/.gitkeep';
+      const existingSha = await ghGetSha(env, keepPath).catch(() => null);
+      if (existingSha) return json({ ok: true, path: '/assets/stores/' + slug + '/', created: false });
+      const res = await ghPutFile(env, keepPath,
+        'Store images for ' + slug + ' live in this folder (logo, offer and page images).\n',
+        null, 'Admin: create assets folder for store ' + slug + ' (by ' + me.username + ')');
+      return json({ ok: true, path: '/assets/stores/' + slug + '/', created: true, ...res });
     }
 
     if (body.action === 'page_get') {
