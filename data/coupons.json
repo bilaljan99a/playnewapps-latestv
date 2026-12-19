@@ -148,7 +148,7 @@
     "store": "the-luxury-closet",
     "storeId": "the-luxury-closet",
     "title": "Enjoy 10% OFF Up to $250 on Your 1st Purchase",
-    "description": "Save 10% on your very first order at The Luxury Closet with verified discount. Maximum discount savings of $250 on authenticated designer bags, watches, fine jewelry, and luxury apparel.",
+    "description": "Save 10% on your very first order at The Luxury Closet with discount. Maximum discount savings of $250 on authenticated designer bags, watches, fine jewelry, and luxury apparel.",
     "code": "NEW10",
     "discount": "10% OFF",
     "type": "CODE",
@@ -168,7 +168,7 @@
     "store": "the-luxury-closet",
     "storeId": "the-luxury-closet",
     "title": "10% OFF Orders Delivered to Australia (Max $60 Discount)",
-    "description": "Exclusive discount for Australian shoppers: Get 10% off your order with verified discount at checkout. Capped at a maximum discount of $60 on authentic pre-owned designer luxury.",
+    "description": "Exclusive discount for Australian shoppers: Get 10% off your order with discount at checkout. Capped at a maximum discount of $60 on authentic pre-owned designer luxury.",
     "code": "AU10",
     "discount": "10% OFF",
     "type": "CODE",
@@ -188,7 +188,7 @@
     "store": "the-luxury-closet",
     "storeId": "the-luxury-closet",
     "title": "Up to 80% OFF Pre-Owned Designer Handbags (Chanel, LV, Hermès)",
-    "description": "Shop iconic authentic luxury handbags with discounts reaching up to 80% off original retail. Discover verified Hermès Birkin & Kelly, Chanel Classic Flap, Louis Vuitton Neverfull, and Dior Saddle bags.",
+    "description": "Shop iconic authentic luxury handbags with discounts reaching up to 80% off original retail. Discover Hermès Birkin & Kelly, Chanel Classic Flap, Louis Vuitton Neverfull, and Dior Saddle bags.",
     "code": "HANDBAGS80",
     "discount": "80% OFF",
     "type": "SALE",
@@ -748,7 +748,7 @@
     "store": "casetify",
     "storeId": "casetify",
     "title": "Buy 1 or More — Get 10% Off Sitewide",
-    "description": "Save 10% off any smartphone case, iPad folio, MacBook sleeve, or tech accessory with this verified CASETiFY promo code.",
+    "description": "Save 10% off any smartphone case, iPad folio, MacBook sleeve, or tech accessory with this CASETiFY promo code.",
     "code": "IMPACT2026",
     "discount": "10% OFF",
     "type": "CODE",
@@ -1832,7 +1832,7 @@
     "url": "https://www.expressvpn.com/",
     "expiryDate": "2026-12-31",
     "status": "active",
-    "terms": "Exclusive verified promo discount for new and renewing subscribers. 30-day money-back guarantee included.",
+    "terms": "Exclusive promo discount for new and renewing subscribers. 30-day money-back guarantee included.",
     "store": {
       "id": "expressvpn",
       "name": "ExpressVPN",
@@ -2024,7 +2024,7 @@
     "url": "https://ntzgd.com/g/px9exodsjkb68b264a7608612d8f27/",
     "expiryDate": "2026-12-31",
     "status": "active",
-    "terms": "Exclusive verified promo discount for new and renewing Proton VPN Plus subscribers. 30-day money-back guarantee included.",
+    "terms": "Exclusive promo discount for new and renewing Proton VPN Plus subscribers. 30-day money-back guarantee included.",
     "store": {
       "id": "protonvpn",
       "name": "Proton VPN",
@@ -2687,7 +2687,7 @@
     "expiryDate": "2026-12-31",
     "isVerified": true,
     "isExclusive": true,
-    "terms": "Requires a minimum order subtotal of $98. Enter verified coupon code at checkout.",
+    "terms": "Requires a minimum order subtotal of $98. Enter coupon code at checkout.",
     "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
     "category": "Sitewide"
   },
@@ -3130,7 +3130,7 @@
     "id": "tiqets-promo-code-10-off-sitewide",
     "storeId": "tiqets",
     "title": "10% Off All Museum Tickets & Top Attractions with Promo Code",
-    "description": "Save 10% on skip-the-line museum passes, landmark admissions, and guided tours worldwide on Tiqets with verified promo code.",
+    "description": "Save 10% on skip-the-line museum passes, landmark admissions, and guided tours worldwide on Tiqets with promo code.",
     "code": "TIQETS10",
     "discount": "10% OFF",
     "type": "code",
@@ -3143,7 +3143,7 @@
     "url": "https://ad.admitad.com/g/rq0x895xiob68b264a760a1126e84f/",
     "expiryDate": "2026-12-31",
     "status": "active",
-    "terms": "Valid on selected museums, historical monuments, and top attractions globally on Tiqets. Enter verified promo code during checkout step.",
+    "terms": "Valid on selected museums, historical monuments, and top attractions globally on Tiqets. Enter promo code during checkout step.",
     "store": {
       "id": "tiqets",
       "name": "Tiqets",
@@ -3263,7 +3263,7 @@
     "url": "https://yknhc.com/g/lv8vbf9a4eb68b264a76f5f67e30af/",
     "expiryDate": "2026-12-31",
     "status": "active",
-    "terms": "Valid on international airline reservations booked via ASAP Tickets. Apply verified promo code on checkout screen or mention to your dedicated travel agent.",
+    "terms": "Valid on international airline reservations booked via ASAP Tickets. Apply promo code on checkout screen or mention to your dedicated travel agent.",
     "store": {
       "id": "asaptickets",
       "name": "ASAP Tickets",
@@ -3383,7 +3383,7 @@
     "url": "https://bywiola.com/g/7y6um3kqrzb68b264a76d6ace40d19/?ulp=https%3A%2F%2Fkissandfly.com",
     "expiryDate": "2026-12-31",
     "status": "active",
-    "terms": "Valid on all airline reservations booked via KissAndFly. Apply verified promo code on the payment screen.",
+    "terms": "Valid on all airline reservations booked via KissAndFly. Apply promo code on the payment screen.",
     "store": {
       "id": "kissandfly",
       "name": "KissAndFly",
@@ -4594,7 +4594,7 @@
     "id": "cheapvuelos-tampa-50",
     "storeId": "cheapvuelos",
     "title": "Cheap Flights to Tampa (TPA) — $50 OFF",
-    "description": "Unlock up to $50 off (Flat $15 per passenger) on flights to Tampa and Florida Gulf Coast beaches. Enter verified promo code during checkout.",
+    "description": "Unlock up to $50 off (Flat $15 per passenger) on flights to Tampa and Florida Gulf Coast beaches. Enter promo code during checkout.",
     "code": "TAMPA50",
     "discount": "$50 OFF",
     "type": "code",
@@ -4642,7 +4642,7 @@
     "id": "cheapvuelos-san-diego-50",
     "storeId": "cheapvuelos",
     "title": "Cheap Flights to San Diego (SAN) — $50 OFF",
-    "description": "Enjoy sunny California with up to $50 off (Flat $15 per passenger) on San Diego flights from any departure city using verified coupon code.",
+    "description": "Enjoy sunny California with up to $50 off (Flat $15 per passenger) on San Diego flights from any departure city using coupon code.",
     "code": "SANDIEGO50",
     "discount": "$50 OFF",
     "type": "code",
@@ -4666,7 +4666,7 @@
     "id": "cheapvuelos-chicago-50",
     "storeId": "cheapvuelos",
     "title": "Cheap Flights to Chicago (ORD, MDW) — $50 OFF",
-    "description": "Save up to $50 off (Flat $15 per passenger) on one-way and roundtrip flights to Chicago O'Hare and Midway airports with verified coupon.",
+    "description": "Save up to $50 off (Flat $15 per passenger) on one-way and roundtrip flights to Chicago O'Hare and Midway airports with coupon.",
     "code": "CHICAGO50",
     "discount": "$50 OFF",
     "type": "code",
@@ -4690,7 +4690,7 @@
     "id": "cheapvuelos-los-angeles-50",
     "storeId": "cheapvuelos",
     "title": "Cheap Flights to Los Angeles (LAX, BUR) — $50 OFF",
-    "description": "Fly to Los Angeles with instant savings of up to $50 off (Flat $15 per passenger) across major airlines. Use verified promo code at checkout.",
+    "description": "Fly to Los Angeles with instant savings of up to $50 off (Flat $15 per passenger) across major airlines. Use promo code at checkout.",
     "code": "LOSANGELES50",
     "discount": "$50 OFF",
     "type": "code",
@@ -4714,7 +4714,7 @@
     "id": "cheapvuelos-new-york-50",
     "storeId": "cheapvuelos",
     "title": "Cheap Flights to New York City (JFK, LGA, EWR) — $50 OFF",
-    "description": "Book cheap flights to New York and save up to $50 off (Flat $15 per passenger) with verified promo code. Valid on direct and connecting flights.",
+    "description": "Book cheap flights to New York and save up to $50 off (Flat $15 per passenger) with promo code. Valid on direct and connecting flights.",
     "code": "NEWYORK50",
     "discount": "$50 OFF",
     "type": "code",
@@ -4762,7 +4762,7 @@
     "id": "cheapvuelos-worldwide-50",
     "storeId": "cheapvuelos",
     "title": "Cheap Flights Worldwide Lowest Price Guarantee — Save Up to $50 OFF",
-    "description": "Unlock up to $50 off (Flat $15 per passenger for up to 3 travelers) on worldwide airline tickets with the Cheapvuelos lowest price guarantee. Redeem verified code.",
+    "description": "Unlock up to $50 off (Flat $15 per passenger for up to 3 travelers) on worldwide airline tickets with the Cheapvuelos lowest price guarantee. Redeem code.",
     "code": "CHEAPFLIGHTS50",
     "discount": "$50 OFF",
     "type": "code",
@@ -4786,7 +4786,7 @@
     "id": "cheapvuelos-summer-50",
     "storeId": "cheapvuelos",
     "title": "Cheap Summer Flights on 500+ Airlines — Instant $50 OFF",
-    "description": "Save instant $50 off (Flat $15 per passenger for up to 3 passengers) on all summer vacation flights across 500+ global airlines. Apply verified promo code at checkout.",
+    "description": "Save instant $50 off (Flat $15 per passenger for up to 3 passengers) on all summer vacation flights across 500+ global airlines. Apply promo code at checkout.",
     "code": "SUMMER50",
     "discount": "$50 OFF",
     "type": "code",
@@ -4810,7 +4810,7 @@
     "id": "redmagic-4k-monitor-free-pad",
     "storeId": "redmagic",
     "title": "REDMAGIC 4K Gaming Monitor with Free Gaming Mouse Pad",
-    "description": "Unlock a complimentary precision esports mouse pad with purchase of the ultra-fast Mini-LED / QD-OLED REDMAGIC 4K Gaming Monitor. Redeem with verified coupon code.",
+    "description": "Unlock a complimentary precision esports mouse pad with purchase of the ultra-fast Mini-LED / QD-OLED REDMAGIC 4K Gaming Monitor. Redeem with coupon code.",
     "code": "RMFMP",
     "discount": "FREE MOUSE PAD",
     "type": "code",
@@ -4835,7 +4835,7 @@
     "id": "redmagic-7-series-10off",
     "storeId": "redmagic",
     "title": "$10 OFF REDMAGIC 7 Series Gaming Smartphones",
-    "description": "Take an instant $10 discount on REDMAGIC 7 series flagship esports phones featuring Snapdragon 8 Gen 1 and 165Hz AMOLED displays with verified promo code.",
+    "description": "Take an instant $10 discount on REDMAGIC 7 series flagship esports phones featuring Snapdragon 8 Gen 1 and 165Hz AMOLED displays with promo code.",
     "code": "AFFRM710",
     "discount": "$10 OFF",
     "type": "code",
@@ -5364,7 +5364,7 @@
     "id": "keycense-autodesk-bts20",
     "storeId": "keycense",
     "title": "20% Off AutoDesk",
-    "description": "Save 20% on eligible AutoDesk products with with verified promo code.",
+    "description": "Save 20% on eligible AutoDesk products with with promo code.",
     "code": "BTS20",
     "discount": "20% Off",
     "type": "coupon",
@@ -5384,7 +5384,7 @@
     "id": "keycense-office2021-bts15",
     "storeId": "keycense",
     "title": "15% Off Office 2021 Professional Plus",
-    "description": "Get 15% off Office 2021 Professional Plus with with verified promo code.",
+    "description": "Get 15% off Office 2021 Professional Plus with with promo code.",
     "code": "BTS15",
     "discount": "15% Off",
     "type": "coupon",
@@ -5404,7 +5404,7 @@
     "id": "keycense-anyviewer-bts10",
     "storeId": "keycense",
     "title": "10% Off AnyViewer Pro",
-    "description": "Save 10% on AnyViewer Pro with with verified promo code.",
+    "description": "Save 10% on AnyViewer Pro with with promo code.",
     "code": "BTS10",
     "discount": "10% Off",
     "type": "coupon",
@@ -5844,7 +5844,7 @@
     "id": "lenovo-legion20-discount",
     "storeId": "lenovo",
     "title": "CLP $20,000 Off Legion Gaming Computers & Laptops",
-    "description": "Save CLP $20,000 on high-performance Lenovo Legion gaming laptops and desktop rigs with verified coupon.",
+    "description": "Save CLP $20,000 on high-performance Lenovo Legion gaming laptops and desktop rigs with coupon.",
     "code": "LEGION20",
     "discount": "CLP $20,000 OFF",
     "type": "code",
@@ -5964,7 +5964,7 @@
     "id": "lenovo-lnvcarrito-40k",
     "storeId": "lenovo",
     "title": "Up to CLP $40,000 Off Lenovo Cart Orders",
-    "description": "Apply verified coupon code in cart to save up to CLP $40,000 on qualifying tech purchases.",
+    "description": "Apply coupon code in cart to save up to CLP $40,000 on qualifying tech purchases.",
     "code": "LNVCARRITO",
     "discount": "UP TO CLP $40K OFF",
     "type": "code",
@@ -5984,7 +5984,7 @@
     "id": "lenovo-lnvcarrito-5",
     "storeId": "lenovo",
     "title": "Extra 5% Off Lenovo Computing Hardware & Electronics",
-    "description": "Redeem verified coupon code at checkout for an extra 5% reduction on eligible Lenovo computers and displays.",
+    "description": "Redeem coupon code at checkout for an extra 5% reduction on eligible Lenovo computers and displays.",
     "code": "LNVCARRITO",
     "discount": "EXTRA 5% OFF",
     "type": "code",
@@ -7204,7 +7204,7 @@
     "id": "lennuabi-claim-check",
     "storeId": "lennuabi",
     "title": "Flight Compensation Claim Eligibility Check",
-    "description": "No verified Lennuabi coupon code is currently available. Check your EU EC 261/2004 flight delay or cancellation compensation eligibility online.",
+    "description": "No Lennuabi coupon code is currently available. Check your EU EC 261/2004 flight delay or cancellation compensation eligibility online.",
     "type": "deal",
     "discount": "FREE CHECK",
     "verified": true,
@@ -7422,7 +7422,7 @@
     },
     "discount": "$20 OFF",
     "badges": [
-      "Verified Code",
+      "Code",
       "$20 OFF",
       "Exclusive"
     ],
@@ -7443,7 +7443,7 @@
     },
     "discount": "UP TO 80% OFF",
     "badges": [
-      "Verified Deal",
+      "Deal",
       "Spotlight",
       "Up to 80% Off"
     ],
@@ -7464,7 +7464,7 @@
     },
     "discount": "UP TO 50% OFF",
     "badges": [
-      "Verified",
+      "Offer",
       "Trade Assurance",
       "No Code Required"
     ],
@@ -7485,7 +7485,7 @@
     },
     "discount": "LOW MOQ SAMPLES",
     "badges": [
-      "Verified",
+      "Offer",
       "Sample Deal",
       "Exclusive"
     ],
@@ -7498,7 +7498,7 @@
   {
     "id": "wondershare-filmora-student-20off",
     "title": "20% Off Wondershare Filmora 15 Student & Teacher Yearly Plan",
-    "description": "Verified student and educator discount: Save 20% on Filmora 15 Annual Student plan ($31.99/year with with verified promo code).",
+    "description": "Verified student and educator discount: Save 20% on Filmora 15 Annual Student plan ($31.99/year with with promo code).",
     "store": {
       "id": "wondershare",
       "name": "Wondershare",
@@ -7506,7 +7506,7 @@
     },
     "discount": "20% OFF",
     "badges": [
-      "Verified",
+      "Offer",
       "Student Deal",
       "Promo Code"
     ],
@@ -7528,7 +7528,7 @@
     "discount": "CRYPTO TRAVEL",
     "code": null,
     "badges": [
-      "Verified",
+      "Offer",
       "No Code Required",
       "Exclusive"
     ],
@@ -7549,7 +7549,7 @@
     "discount": "UAE SPECIAL",
     "code": null,
     "badges": [
-      "Verified",
+      "Offer",
       "No Code Required"
     ],
     "expiry": "Dec 31, 2026",
@@ -7569,7 +7569,7 @@
     "discount": "BITCOIN PAY",
     "code": null,
     "badges": [
-      "Verified",
+      "Offer",
       "Top Deal",
       "No Code Required"
     ],
@@ -7590,7 +7590,7 @@
     "discount": "ETHEREUM PAY",
     "code": null,
     "badges": [
-      "Verified",
+      "Offer",
       "No Code Required"
     ],
     "expiry": "Dec 31, 2026",
@@ -7610,7 +7610,7 @@
     "discount": "NO KYC",
     "code": null,
     "badges": [
-      "Verified",
+      "Offer",
       "No Code Required"
     ],
     "expiry": "Dec 31, 2026",
@@ -7630,7 +7630,7 @@
     "discount": "STABLECOIN",
     "code": null,
     "badges": [
-      "Verified",
+      "Offer",
       "No Code Required"
     ],
     "expiry": "Dec 31, 2026",
@@ -7650,7 +7650,7 @@
     "discount": "EVENT PASS",
     "code": null,
     "badges": [
-      "Verified",
+      "Offer",
       "No Code Required"
     ],
     "expiry": "Dec 31, 2026",
@@ -7670,7 +7670,7 @@
     "discount": "LUXURY STAYS",
     "code": null,
     "badges": [
-      "Verified",
+      "Offer",
       "No Code Required"
     ],
     "expiry": "Dec 31, 2026",
@@ -7690,7 +7690,7 @@
     "discount": "BEST VALUE",
     "code": null,
     "badges": [
-      "Verified",
+      "Offer",
       "No Code Required"
     ],
     "expiry": "Dec 31, 2026",
@@ -7710,7 +7710,7 @@
     "discount": "INSTANT VOUCHER",
     "code": null,
     "badges": [
-      "Verified",
+      "Offer",
       "No Code Required"
     ],
     "expiry": "Dec 31, 2026",
@@ -7730,7 +7730,7 @@
     "discount": "FREE BONUS",
     "code": null,
     "badges": [
-      "Verified",
+      "Offer",
       "No Code Required",
       "Exclusive"
     ],
@@ -7751,7 +7751,7 @@
     "discount": "FREE PLAY",
     "code": null,
     "badges": [
-      "Verified",
+      "Offer",
       "No Code Required"
     ],
     "expiry": "Dec 31, 2026",
@@ -7771,7 +7771,7 @@
     "discount": "2X BOOST",
     "code": null,
     "badges": [
-      "Verified",
+      "Offer",
       "Top Deal",
       "No Code Required"
     ],
@@ -7792,7 +7792,7 @@
     "discount": "BEST VALUE",
     "code": null,
     "badges": [
-      "Verified",
+      "Offer",
       "No Code Required"
     ],
     "expiry": "Dec 31, 2026",
@@ -7812,7 +7812,7 @@
     "discount": "SPECIAL OFFER",
     "code": null,
     "badges": [
-      "Verified",
+      "Offer",
       "No Code Required"
     ],
     "expiry": "Dec 31, 2026",
@@ -7832,7 +7832,7 @@
     "discount": "STARTER PACK",
     "code": null,
     "badges": [
-      "Verified",
+      "Offer",
       "No Code Required"
     ],
     "expiry": "Dec 31, 2026",
@@ -7852,7 +7852,7 @@
     "discount": "PREMIUM ACCESS",
     "code": null,
     "badges": [
-      "Verified",
+      "Offer",
       "No Code Required"
     ],
     "expiry": "Dec 31, 2026",
@@ -7872,7 +7872,7 @@
     "discount": "EVENT REWARDS",
     "code": null,
     "badges": [
-      "Verified",
+      "Offer",
       "No Code Required"
     ],
     "expiry": "Dec 31, 2026",
@@ -7892,7 +7892,7 @@
     "discount": "BATTLE PASS",
     "code": null,
     "badges": [
-      "Verified",
+      "Offer",
       "No Code Required"
     ],
     "expiry": "Dec 31, 2026",
@@ -7912,7 +7912,7 @@
     "discount": "OFFICIAL STORE",
     "code": null,
     "badges": [
-      "Verified",
+      "Offer",
       "No Code Required"
     ],
     "expiry": "Dec 31, 2026",
@@ -7923,7 +7923,7 @@
   {
     "id": "aliexpress-afa2",
     "title": "$2 Off Orders Over $15 (Summer Clearance)",
-    "description": "Save $2 on orders over $15 during the AliExpress Summer Clearance sale. with verified promo code.",
+    "description": "Save $2 on orders over $15 during the AliExpress Summer Clearance sale. with promo code.",
     "store": {
       "id": "aliexpress",
       "name": "AliExpress",
@@ -7932,7 +7932,7 @@
     "discount": "$2 OFF",
     "code": "AFA2",
     "badges": [
-      "Verified",
+      "Offer",
       "Promo Code"
     ],
     "expiry": "Aug 7, 2026",
@@ -7943,7 +7943,7 @@
   {
     "id": "aliexpress-afa9",
     "title": "$9 Off Orders Over $65 (Summer Clearance)",
-    "description": "Enjoy $9 off orders of $65 or more across eligible categories during the AliExpress Summer Clearance event. with verified promo code.",
+    "description": "Enjoy $9 off orders of $65 or more across eligible categories during the AliExpress Summer Clearance event. with promo code.",
     "store": {
       "id": "aliexpress",
       "name": "AliExpress",
@@ -7952,7 +7952,7 @@
     "discount": "$9 OFF",
     "code": "AFA9",
     "badges": [
-      "Verified",
+      "Offer",
       "Promo Code"
     ],
     "expiry": "Aug 7, 2026",
@@ -7963,7 +7963,7 @@
   {
     "id": "aliexpress-afa55",
     "title": "$55 Off Orders Over $449 (Summer Clearance)",
-    "description": "Get $55 off high-value orders over $449 during the AliExpress Summer Clearance event. with verified promo code.",
+    "description": "Get $55 off high-value orders over $449 during the AliExpress Summer Clearance event. with promo code.",
     "store": {
       "id": "aliexpress",
       "name": "AliExpress",
@@ -7972,7 +7972,7 @@
     "discount": "$55 OFF",
     "code": "AFA55",
     "badges": [
-      "Verified",
+      "Offer",
       "Promo Code"
     ],
     "expiry": "Aug 7, 2026",
@@ -7992,7 +7992,7 @@
     "discount": "80% OFF",
     "code": null,
     "badges": [
-      "Verified",
+      "Offer",
       "Sitewide Sale"
     ],
     "expiry": "Aug 7, 2026",
@@ -8012,10 +8012,10 @@
     "discount": "60% OFF",
     "code": null,
     "badges": [
-      "Verified",
+      "Offer",
       "Choice Day"
     ],
-    "expiry": "Verified Daily",
+    "expiry": "Updated Daily",
     "affiliateLink": "https://rzekl.com/g/1e8d114494b68b264a7616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fssr%2F300000556%2FzQFHEaEPNJ%3F",
     "isTop": true,
     "status": "active"
@@ -8032,10 +8032,10 @@
     "discount": "FREE SHIPPING",
     "code": null,
     "badges": [
-      "Verified",
+      "Offer",
       "Bundle Deal"
     ],
-    "expiry": "Verified Daily",
+    "expiry": "Updated Daily",
     "affiliateLink": "https://rzekl.com/g/1e8d114494b68b264a7616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fssr%2F300000512%2FBundleDeals2%3F",
     "isTop": true,
     "status": "active"
@@ -8052,10 +8052,10 @@
     "discount": "85% OFF",
     "code": null,
     "badges": [
-      "Verified",
+      "Offer",
       "Flash Deal"
     ],
-    "expiry": "Verified Daily",
+    "expiry": "Updated Daily",
     "affiliateLink": "https://rzekl.com/g/1e8d114494b68b264a7616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2F",
     "isTop": true,
     "status": "active"
@@ -8071,9 +8071,9 @@
     },
     "discount": "70% OFF",
     "badges": [
-      "Verified"
+      "Offer"
     ],
-    "expiry": "Verified Daily",
+    "expiry": "Updated Daily",
     "affiliateLink": "https://yynbx.com/g/nv5qc75bd9b68b264a760e10b6b7ca/?ulp=https%3A%2F%2Fwww.wps.com%2Fbuy%2F%3Fsource%3Dpromotion",
     "isTop": true,
     "status": "active"
@@ -8089,7 +8089,7 @@
     },
     "discount": "FREE",
     "badges": [
-      "Verified"
+      "Offer"
     ],
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://yynbx.com/g/nv5qc75bd9b68b264a760e10b6b7ca/",
@@ -8099,7 +8099,7 @@
   {
     "id": "hacoo-newuser14",
     "title": "14% Off Your First Order",
-    "description": "Save 14% on your first order at Hacoo with with verified promo code. Valid for new users on fashion, footwear, accessories, and home goods.",
+    "description": "Save 14% on your first order at Hacoo with with promo code. Valid for new users on fashion, footwear, accessories, and home goods.",
     "store": {
       "id": "hacoo",
       "name": "Hacoo",
@@ -8108,7 +8108,7 @@
     "discount": "14% OFF",
     "code": "NEWUSER14",
     "badges": [
-      "Verified",
+      "Offer",
       "Promo Code",
       "First Order"
     ],
@@ -8120,7 +8120,7 @@
   {
     "id": "hacoo-top20",
     "title": "20% Off Selected Products",
-    "description": "Get 20% off selected products across Hacoo fashion, shoes, and lifestyle items using with verified promo code.",
+    "description": "Get 20% off selected products across Hacoo fashion, shoes, and lifestyle items using with promo code.",
     "store": {
       "id": "hacoo",
       "name": "Hacoo",
@@ -8129,7 +8129,7 @@
     "discount": "20% OFF",
     "code": "TOP20",
     "badges": [
-      "Verified",
+      "Offer",
       "Promo Code"
     ],
     "expiry": "Dec 31, 2026",
@@ -8140,7 +8140,7 @@
   {
     "id": "hacoo-ol39",
     "title": "$2 Off Orders Over $3",
-    "description": "Enjoy $2 off any Hacoo order of $3 or more. Enter with verified promo codeduring checkout for instant savings.",
+    "description": "Enjoy $2 off any Hacoo order of $3 or more. Enter with promo codeduring checkout for instant savings.",
     "store": {
       "id": "hacoo",
       "name": "Hacoo",
@@ -8149,7 +8149,7 @@
     "discount": "$2 OFF",
     "code": "OL39",
     "badges": [
-      "Verified",
+      "Offer",
       "Promo Code"
     ],
     "expiry": "Dec 31, 2026",
@@ -8160,7 +8160,7 @@
   {
     "id": "hacoo-sauk11",
     "title": "5% Off Your Order",
-    "description": "Take 5% off your Hacoo shopping order sitewide with with verified promo code. Applicable across all product categories.",
+    "description": "Take 5% off your Hacoo shopping order sitewide with with promo code. Applicable across all product categories.",
     "store": {
       "id": "hacoo",
       "name": "Hacoo",
@@ -8169,7 +8169,7 @@
     "discount": "5% OFF",
     "code": "SAUK11",
     "badges": [
-      "Verified",
+      "Offer",
       "Promo Code"
     ],
     "expiry": "Dec 31, 2026",
@@ -8189,7 +8189,7 @@
     "discount": "80% OFF",
     "code": null,
     "badges": [
-      "Verified",
+      "Offer",
       "Flash Sale"
     ],
     "expiry": "Dec 31, 2026",
@@ -8209,7 +8209,7 @@
     "discount": "HUGE DISCOUNTS",
     "code": null,
     "badges": [
-      "Verified",
+      "Offer",
       "Category Deal"
     ],
     "expiry": "Dec 31, 2026",
@@ -8229,7 +8229,7 @@
     "discount": "BEST SELLERS",
     "code": null,
     "badges": [
-      "Verified",
+      "Offer",
       "Popular"
     ],
     "expiry": "Dec 31, 2026",
@@ -8249,7 +8249,7 @@
     "discount": "NEW ARRIVALS",
     "code": null,
     "badges": [
-      "Verified",
+      "Offer",
       "New"
     ],
     "expiry": "Dec 31, 2026",
@@ -8269,7 +8269,7 @@
     "discount": "FLASH DEALS",
     "code": null,
     "badges": [
-      "Verified",
+      "Offer",
       "Limited Time"
     ],
     "expiry": "Dec 31, 2026",
@@ -8289,7 +8289,7 @@
     "discount": "CLEARANCE",
     "code": null,
     "badges": [
-      "Verified",
+      "Offer",
       "Clearance"
     ],
     "expiry": "Dec 31, 2026",
@@ -8309,7 +8309,7 @@
     "discount": "$5 SHIPPING",
     "code": null,
     "badges": [
-      "Verified",
+      "Offer",
       "Shipping Deal"
     ],
     "expiry": "Dec 31, 2026",
@@ -8328,7 +8328,7 @@
     },
     "discount": "60% OFF",
     "badges": [
-      "Verified",
+      "Offer",
       "Student Offer"
     ],
     "code": null,
@@ -8348,7 +8348,7 @@
     },
     "discount": "FREE TRIAL",
     "badges": [
-      "Verified",
+      "Offer",
       "Free Trial"
     ],
     "code": null,
@@ -8368,7 +8368,7 @@
     },
     "discount": "FROM $9.99",
     "badges": [
-      "Verified",
+      "Offer",
       "Evergreen Deal"
     ],
     "code": null,
@@ -8388,7 +8388,7 @@
     },
     "discount": "100% FREE",
     "badges": [
-      "Verified",
+      "Offer",
       "Free Plan"
     ],
     "code": null,
@@ -8408,7 +8408,7 @@
     },
     "discount": "UP TO 25%",
     "badges": [
-      "Verified",
+      "Offer",
       "Business Deal"
     ],
     "code": null,
@@ -8428,7 +8428,7 @@
     },
     "discount": "30 DAYS FREE",
     "badges": [
-      "Verified",
+      "Offer",
       "Free Trial"
     ],
     "code": null,
@@ -8448,7 +8448,7 @@
     },
     "discount": "16% OFF",
     "badges": [
-      "Verified",
+      "Offer",
       "Annual Deal"
     ],
     "code": null,
@@ -8468,7 +8468,7 @@
     },
     "discount": "100% FREE",
     "badges": [
-      "Verified",
+      "Offer",
       "Education"
     ],
     "code": null,
@@ -8488,7 +8488,7 @@
     },
     "discount": "100% FREE",
     "badges": [
-      "Verified",
+      "Offer",
       "Nonprofit"
     ],
     "code": null,
@@ -8508,7 +8508,7 @@
     },
     "discount": "FROM $10/MO",
     "badges": [
-      "Verified",
+      "Offer",
       "Teams Deal"
     ],
     "code": null,
@@ -8528,7 +8528,7 @@
     },
     "discount": "50% OFF",
     "badges": [
-      "Verified",
+      "Offer",
       "Best Value"
     ],
     "code": null,
@@ -8548,7 +8548,7 @@
     },
     "discount": "30% OFF",
     "badges": [
-      "Verified",
+      "Offer",
       "Student Offer"
     ],
     "code": null,
@@ -8568,7 +8568,7 @@
     },
     "discount": "100% FREE",
     "badges": [
-      "Verified",
+      "Offer",
       "Free Download"
     ],
     "code": null,
@@ -8588,7 +8588,7 @@
     },
     "discount": "FROM $10.75",
     "badges": [
-      "Verified",
+      "Offer",
       "Teams Deal"
     ],
     "code": null,
@@ -8608,7 +8608,7 @@
     },
     "discount": "UP TO 50%",
     "badges": [
-      "Verified",
+      "Offer",
       "ThemeForest"
     ],
     "code": null,
@@ -8628,7 +8628,7 @@
     },
     "discount": "60% OFF",
     "badges": [
-      "Verified",
+      "Offer",
       "Best Deal"
     ],
     "code": null,
@@ -8648,7 +8648,7 @@
     },
     "discount": "100% FREE",
     "badges": [
-      "Verified",
+      "Offer",
       "Free Tool"
     ],
     "code": null,
@@ -8668,7 +8668,7 @@
     },
     "discount": "33% OFF",
     "badges": [
-      "Verified",
+      "Offer",
       "Quarterly Plan"
     ],
     "code": null,
@@ -8688,7 +8688,7 @@
     },
     "discount": "FROM $15/MO",
     "badges": [
-      "Verified",
+      "Offer",
       "Business Deal"
     ],
     "code": null,
@@ -8708,7 +8708,7 @@
     },
     "discount": "FREE AI",
     "badges": [
-      "Verified",
+      "Offer",
       "Free Feature"
     ],
     "code": null,
@@ -8719,8 +8719,8 @@
   },
   {
     "id": "hostinger-code-save10",
-    "title": "Up to 75% Off Web Hosting + Extra 10% Off with with verified promo code",
-    "description": "Get up to 75% off NVMe web hosting plus an additional 10% discount when using with verified promo code.",
+    "title": "Up to 75% Off Web Hosting + Extra 10% Off with with promo code",
+    "description": "Get up to 75% off NVMe web hosting plus an additional 10% discount when using with promo code.",
     "store": {
       "id": "hostinger",
       "name": "Hostinger",
@@ -8728,7 +8728,7 @@
     },
     "discount": "75% OFF + 10%",
     "badges": [
-      "Verified",
+      "Offer",
       "Promo Code"
     ],
     "code": "SAVE10",
@@ -8748,7 +8748,7 @@
     },
     "discount": "FREE DOMAIN",
     "badges": [
-      "Verified",
+      "Offer",
       "Free Gift"
     ],
     "code": null,
@@ -8768,7 +8768,7 @@
     },
     "discount": "70% OFF",
     "badges": [
-      "Verified",
+      "Offer",
       "WordPress Deal"
     ],
     "code": null,
@@ -8788,7 +8788,7 @@
     },
     "discount": "65% OFF",
     "badges": [
-      "Verified",
+      "Offer",
       "Cloud Deal"
     ],
     "code": null,
@@ -8808,7 +8808,7 @@
     },
     "discount": "60% OFF",
     "badges": [
-      "Verified",
+      "Offer",
       "VPS Deal"
     ],
     "code": null,
@@ -8820,7 +8820,7 @@
   {
     "id": "notta-ai-30off-assistant",
     "title": "30% Off Notta AI Meeting Assistant",
-    "description": "Claim an instant 30% discount on Notta AI Meeting Assistant subscriptions using verified with verified promo code.",
+    "description": "Claim an instant 30% discount on Notta AI Meeting Assistant subscriptions using verified with promo code.",
     "store": {
       "id": "notta-ai",
       "name": "Notta AI",
@@ -8828,7 +8828,7 @@
     },
     "discount": "30% OFF",
     "badges": [
-      "Verified",
+      "Offer",
       "Promo Code",
       "Top Offer"
     ],
@@ -8849,7 +8849,7 @@
     },
     "discount": "40% OFF",
     "badges": [
-      "Verified",
+      "Offer",
       "Annual Deal",
       "Best Value"
     ],
@@ -8870,7 +8870,7 @@
     },
     "discount": "AUTO MINUTES",
     "badges": [
-      "Verified",
+      "Offer",
       "Popular Feature"
     ],
     "code": null,
@@ -8890,7 +8890,7 @@
     },
     "discount": "5 MIN SPEED",
     "badges": [
-      "Verified",
+      "Offer",
       "High Speed"
     ],
     "code": null,
@@ -8910,7 +8910,7 @@
     },
     "discount": "AUTO JOIN",
     "badges": [
-      "Verified",
+      "Offer",
       "Bot Integration"
     ],
     "code": null,
@@ -8930,7 +8930,7 @@
     },
     "discount": "200 FREE MINS",
     "badges": [
-      "Verified",
+      "Offer",
       "Free Plan"
     ],
     "code": null,
@@ -8950,7 +8950,7 @@
     },
     "discount": "58+ LANGUAGES",
     "badges": [
-      "Verified",
+      "Offer",
       "Multilingual"
     ],
     "code": null,
@@ -8970,7 +8970,7 @@
     },
     "discount": "FROM $13.49",
     "badges": [
-      "Verified",
+      "Offer",
       "Pro Plan"
     ],
     "code": null,
@@ -8990,7 +8990,7 @@
     },
     "discount": "FROM $27.99",
     "badges": [
-      "Verified",
+      "Offer",
       "Business Plan"
     ],
     "code": null,
@@ -9010,7 +9010,7 @@
     },
     "discount": "75% OFF",
     "badges": [
-      "Verified",
+      "Offer",
       "Featured Deal",
       "Best Value"
     ],
@@ -9031,7 +9031,7 @@
     },
     "discount": "72% OFF",
     "badges": [
-      "Verified",
+      "Offer",
       "Complete Bundle",
       "Top Deal"
     ],
@@ -9052,7 +9052,7 @@
     },
     "discount": "70% OFF",
     "badges": [
-      "Verified",
+      "Offer",
       "Password Manager"
     ],
     "code": null,
@@ -9072,7 +9072,7 @@
     },
     "discount": "CLOUD STORAGE",
     "badges": [
-      "Verified",
+      "Offer",
       "Encrypted Storage"
     ],
     "code": null,
@@ -9092,7 +9092,7 @@
     },
     "discount": "FOR TEAMS",
     "badges": [
-      "Verified",
+      "Offer",
       "Enterprise Protection"
     ],
     "code": null,
@@ -9112,7 +9112,7 @@
     },
     "discount": "EXTRA 15% OFF",
     "badges": [
-      "Verified",
+      "Offer",
       "Student Deal"
     ],
     "code": "STUDENT15",
@@ -9132,7 +9132,7 @@
     },
     "discount": "MAX SAVINGS",
     "badges": [
-      "Verified",
+      "Offer",
       "Best Value"
     ],
     "code": null,
@@ -9152,7 +9152,7 @@
     },
     "discount": "RISK FREE",
     "badges": [
-      "Verified",
+      "Offer",
       "Money-Back Guarantee"
     ],
     "code": null,
@@ -9172,7 +9172,7 @@
     },
     "discount": "INCLUDED FREE",
     "badges": [
-      "Verified",
+      "Offer",
       "Anti-Malware Security"
     ],
     "code": null,
@@ -9192,7 +9192,7 @@
     },
     "discount": "10 DEVICES",
     "badges": [
-      "Verified",
+      "Offer",
       "Multi-Device Coverage"
     ],
     "code": null,
@@ -9204,7 +9204,7 @@
   {
     "id": "wondershare-filmora-20off",
     "title": "Save 20% Off Wondershare Filmora 15 Video Editor & Student Plans",
-    "description": "Claim an instant 20% discount on Wondershare Filmora 15 Annual, Cross-Platform, and Student plans using verified with verified promo code.",
+    "description": "Claim an instant 20% discount on Wondershare Filmora 15 Annual, Cross-Platform, and Student plans using verified with promo code.",
     "store": {
       "id": "wondershare",
       "name": "Wondershare",
@@ -9212,7 +9212,7 @@
     },
     "discount": "20% OFF",
     "badges": [
-      "Verified",
+      "Offer",
       "Promo Code",
       "Top Offer"
     ],
@@ -9225,7 +9225,7 @@
   {
     "id": "wondershare-pdfelement-15off",
     "title": "15% Off Wondershare PDFelement Pro & Lifetime",
-    "description": "Get 15% off PDFelement PDF editor, OCR tools, and AI reading assistant with with verified promo code.",
+    "description": "Get 15% off PDFelement PDF editor, OCR tools, and AI reading assistant with with promo code.",
     "store": {
       "id": "wondershare",
       "name": "Wondershare",
@@ -9233,7 +9233,7 @@
     },
     "discount": "15% OFF",
     "badges": [
-      "Verified",
+      "Offer",
       "Promo Code",
       "Popular"
     ],
@@ -9254,7 +9254,7 @@
     },
     "discount": "UP TO 60% OFF",
     "badges": [
-      "Verified",
+      "Offer",
       "Bundle Deal",
       "Best Value"
     ],
@@ -9268,7 +9268,7 @@
   {
     "id": "wondershare-recoverit-deal",
     "title": "Save 15% on Wondershare Recoverit Data Recovery",
-    "description": "Recover lost photos, documents, and 4K videos from hard drives and SD cards with 15% off using with verified promo code.",
+    "description": "Recover lost photos, documents, and 4K videos from hard drives and SD cards with 15% off using with promo code.",
     "store": {
       "id": "wondershare",
       "name": "Wondershare",
@@ -9276,7 +9276,7 @@
     },
     "discount": "15% OFF",
     "badges": [
-      "Verified",
+      "Offer",
       "Promo Code"
     ],
     "code": "RECOVER15",
@@ -9296,7 +9296,7 @@
     },
     "discount": "30% OFF",
     "badges": [
-      "Verified",
+      "Offer",
       "Mobile Toolkit"
     ],
     "code": null,
@@ -9316,7 +9316,7 @@
     },
     "discount": "40% OFF",
     "badges": [
-      "Verified",
+      "Offer",
       "Annual Savings"
     ],
     "code": null,
@@ -9337,7 +9337,7 @@
     },
     "discount": "UP TO 45% OFF",
     "badges": [
-      "Verified",
+      "Offer",
       "Student Deal"
     ],
     "code": null,
@@ -9357,7 +9357,7 @@
     },
     "discount": "FREE TRIAL",
     "badges": [
-      "Verified",
+      "Offer",
       "Free Download"
     ],
     "code": null,
@@ -9377,7 +9377,7 @@
     },
     "discount": "RISK FREE",
     "badges": [
-      "Verified",
+      "Offer",
       "Money-Back Policy"
     ],
     "code": null,
@@ -9399,7 +9399,7 @@
     "badges": [
       "Referral Offer",
       "10% OFF",
-      "Verified"
+      "Offer"
     ],
     "code": null,
     "expiry": "Ongoing Offer",
@@ -9419,7 +9419,7 @@
     "discount": "FEATURED DEAL",
     "badges": [
       "Featured Deal",
-      "Verified",
+      "Offer",
       "Digital Services"
     ],
     "code": null,
@@ -9461,7 +9461,7 @@
     "discount": "$100 REWARD",
     "badges": [
       "Referral Reward",
-      "Verified",
+      "Offer",
       "Unlimited"
     ],
     "code": null,
@@ -9481,7 +9481,7 @@
     },
     "discount": "$12 OFF",
     "badges": [
-      "Verified Coupon",
+      "Coupon",
       "Airport Deal",
       "Save $12"
     ],
@@ -9502,7 +9502,7 @@
     },
     "discount": "8% OFF",
     "badges": [
-      "Verified Coupon",
+      "Coupon",
       "8% Savings",
       "Min $50"
     ],
@@ -9523,7 +9523,7 @@
     },
     "discount": "10% OFF",
     "badges": [
-      "Verified Coupon",
+      "Coupon",
       "Monthly Pass",
       "10% OFF"
     ],
@@ -9545,7 +9545,7 @@
     "discount": "30% OFF",
     "badges": [
       "Best Deal",
-      "Verified Coupon",
+      "Coupon",
       "Save 30%"
     ],
     "code": "MONTHLYWAY30",
@@ -9566,7 +9566,7 @@
     "discount": "25% OFF",
     "badges": [
       "Best Value",
-      "Verified Offer",
+      "Offer",
       "25% OFF"
     ],
     "code": "DEAL ACTIVATED",
@@ -9587,7 +9587,7 @@
     "discount": "10% OFF",
     "badges": [
       "Popular",
-      "Verified Deal",
+      "Deal",
       "10% OFF"
     ],
     "code": "DEAL ACTIVATED",
@@ -9608,7 +9608,7 @@
     "discount": "$70 / MO",
     "badges": [
       "Starter Tier",
-      "Verified Deal"
+      "Deal"
     ],
     "code": "DEAL ACTIVATED",
     "expiry": "Ongoing Offer",
@@ -9627,11 +9627,11 @@
     },
     "discount": "10% OFF",
     "badges": [
-      "Verified Code",
+      "Code",
       "Most Popular"
     ],
     "code": "JETPACGO",
-    "expiry": "Verified Working 2026",
+    "expiry": "Working 2026",
     "affiliateLink": "https://wbbsv.com/g/aoxs44cafqb68b264a7635ff050c24/",
     "isTop": true,
     "status": "active"
@@ -9651,7 +9651,7 @@
       "Exclusive"
     ],
     "code": "JPVOYAGE",
-    "expiry": "Verified Working 2026",
+    "expiry": "Working 2026",
     "affiliateLink": "https://wbbsv.com/g/aoxs44cafqb68b264a7635ff050c24/",
     "isTop": true,
     "status": "active"
@@ -9668,10 +9668,10 @@
     "discount": "10% OFF",
     "badges": [
       "Global Deal",
-      "Verified Code"
+      "Code"
     ],
     "code": "JPFLY",
-    "expiry": "Verified Working 2026",
+    "expiry": "Working 2026",
     "affiliateLink": "https://wbbsv.com/g/aoxs44cafqb68b264a7635ff050c24/",
     "isTop": false,
     "status": "active"
@@ -9688,10 +9688,10 @@
     "discount": "10% OFF",
     "badges": [
       "Travel Pack",
-      "Verified Code"
+      "Code"
     ],
     "code": "JETFLY",
-    "expiry": "Verified Working 2026",
+    "expiry": "Working 2026",
     "affiliateLink": "https://wbbsv.com/g/aoxs44cafqb68b264a7635ff050c24/",
     "isTop": false,
     "status": "active"
@@ -9708,10 +9708,10 @@
     "discount": "10% OFF",
     "badges": [
       "Top-Up Discount",
-      "Verified Code"
+      "Code"
     ],
     "code": "JPTRIP",
-    "expiry": "Verified Working 2026",
+    "expiry": "Working 2026",
     "affiliateLink": "https://wbbsv.com/g/aoxs44cafqb68b264a7635ff050c24/",
     "isTop": false,
     "status": "active"
@@ -10738,7 +10738,7 @@
     "storeId": "vevor",
     "store": "Vevor",
     "title": "18% OFF Selected Hot-Sale Machinery & Tools",
-    "description": "Save an extra 18% on Vevor's top-rated workshop machinery, diesel heaters, ice machines, and commercial tools with verified promo code.",
+    "description": "Save an extra 18% on Vevor's top-rated workshop machinery, diesel heaters, ice machines, and commercial tools with promo code.",
     "discount": "18% OFF",
     "code": "VVUSTOP",
     "type": "code",
@@ -10752,7 +10752,7 @@
     "storeId": "vevor",
     "store": "Vevor",
     "title": "13% OFF Sitewide on All Vevor Equipment",
-    "description": "Apply your verified coupon code at checkout to instantly deduct 13% off all qualifying tools, garage equipment, restaurant gear, and machinery.",
+    "description": "Apply your coupon code at checkout to instantly deduct 13% off all qualifying tools, garage equipment, restaurant gear, and machinery.",
     "discount": "13% OFF",
     "code": "VVUSJ",
     "type": "code",
@@ -10793,7 +10793,7 @@
     "storeId": "vevor",
     "store": "Vevor",
     "title": "$3 OFF Entire Order on Vevor",
-    "description": "Get an instant $3 off your order at checkout using our official verified promo code.",
+    "description": "Get an instant $3 off your order at checkout using our official promo code.",
     "discount": "$3 OFF",
     "code": "ADUS2",
     "type": "code",
@@ -10910,7 +10910,7 @@
     "storeId": "xp-pen",
     "store": "XP-PEN",
     "title": "5% OFF All XP-PEN Drawing Tablets & Pen Displays",
-    "description": "Apply verified promo code at checkout to take an extra 5% off any qualifying order, including Artist Pro Gen 2 series, Deco Pro tablets, and Magic Drawing Pad bundles.",
+    "description": "Apply promo code at checkout to take an extra 5% off any qualifying order, including Artist Pro Gen 2 series, Deco Pro tablets, and Magic Drawing Pad bundles.",
     "discount": "5% OFF",
     "code": "ADMALL5",
     "type": "code",
@@ -12456,7 +12456,7 @@
     "url": "https://dorinebeaumont.com/g/7npkd4cs1ib68b264a76869a299fda/?ulp=https://www.sunsky-online.com/product/default!link.do?itemNo=EDA007027104A",
     "expiryDate": "2026-12-31",
     "status": "active",
-    "terms": "Verified official offer. Apply code at checkout on sunsky-online.com."
+    "terms": "Official offer. Apply code at checkout on sunsky-online.com."
   },
   {
     "id": "sunsky-pixel-ring-15",
@@ -12480,7 +12480,7 @@
     "url": "https://dorinebeaumont.com/g/7npkd4cs1ib68b264a76869a299fda/?ulp=https://www.sunsky-online.com/product/default!link.do?itemNo=EDA007027201D",
     "expiryDate": "2026-12-31",
     "status": "active",
-    "terms": "Verified official offer. Apply code at checkout on sunsky-online.com."
+    "terms": "Official offer. Apply code at checkout on sunsky-online.com."
   },
   {
     "id": "sunsky-iphone-calf-15",
@@ -12504,7 +12504,7 @@
     "url": "https://dorinebeaumont.com/g/7npkd4cs1ib68b264a76869a299fda/?ulp=https://www.sunsky-online.com/product/default!link.do?itemNo=EDA007027301A",
     "expiryDate": "2026-12-31",
     "status": "active",
-    "terms": "Verified official offer. Apply code at checkout on sunsky-online.com."
+    "terms": "Official offer. Apply code at checkout on sunsky-online.com."
   },
   {
     "id": "sunsky-pixel-magsafe-15",
@@ -12528,7 +12528,7 @@
     "url": "https://dorinebeaumont.com/g/7npkd4cs1ib68b264a76869a299fda/?ulp=https://www.sunsky-online.com/product/default!link.do?itemNo=EDA007027401C",
     "expiryDate": "2026-12-31",
     "status": "active",
-    "terms": "Verified official offer. Apply code at checkout on sunsky-online.com."
+    "terms": "Official offer. Apply code at checkout on sunsky-online.com."
   },
   {
     "id": "sunsky-lathe-tool-15",
@@ -12552,7 +12552,7 @@
     "url": "https://dorinebeaumont.com/g/7npkd4cs1ib68b264a76869a299fda/?ulp=https://www.sunsky-online.com/product/default!link.do?itemNo=TBD0605166901A",
     "expiryDate": "2026-12-31",
     "status": "active",
-    "terms": "Verified official offer. Apply code at checkout on sunsky-online.com."
+    "terms": "Official offer. Apply code at checkout on sunsky-online.com."
   },
   {
     "id": "sunsky-new-arrivals-25",
@@ -12576,7 +12576,7 @@
     "url": "https://dorinebeaumont.com/g/7npkd4cs1ib68b264a76869a299fda/?ulp=https://www.sunsky-online.com/marketing/newArrivals",
     "expiryDate": "2026-12-31",
     "status": "active",
-    "terms": "Verified official offer. Apply code at checkout on sunsky-online.com."
+    "terms": "Official offer. Apply code at checkout on sunsky-online.com."
   },
   {
     "id": "sunsky-bulk-wholesale-35",
@@ -12600,7 +12600,7 @@
     "url": "https://dorinebeaumont.com/g/7npkd4cs1ib68b264a76869a299fda/?ulp=https://www.sunsky-online.com",
     "expiryDate": "2026-12-31",
     "status": "active",
-    "terms": "Verified official offer. Apply code at checkout on sunsky-online.com."
+    "terms": "Official offer. Apply code at checkout on sunsky-online.com."
   },
   {
     "id": "sunsky-dropship-program",
@@ -12624,7 +12624,7 @@
     "url": "https://dorinebeaumont.com/g/7npkd4cs1ib68b264a76869a299fda/?ulp=https://www.sunsky-online.com",
     "expiryDate": "2026-12-31",
     "status": "active",
-    "terms": "Verified official offer. Apply code at checkout on sunsky-online.com."
+    "terms": "Official offer. Apply code at checkout on sunsky-online.com."
   },
   {
     "id": "sunsky-flash-clearance-70",
@@ -12648,7 +12648,7 @@
     "url": "https://dorinebeaumont.com/g/7npkd4cs1ib68b264a76869a299fda/?ulp=https://www.sunsky-online.com",
     "expiryDate": "2026-12-31",
     "status": "active",
-    "terms": "Verified official offer. Apply code at checkout on sunsky-online.com."
+    "terms": "Official offer. Apply code at checkout on sunsky-online.com."
   },
   {
     "id": "sunsky-welcome-first-order",
@@ -12672,6 +12672,6 @@
     "url": "https://dorinebeaumont.com/g/7npkd4cs1ib68b264a76869a299fda/?ulp=https://www.sunsky-online.com",
     "expiryDate": "2026-12-31",
     "status": "active",
-    "terms": "Verified official offer. Apply code at checkout on sunsky-online.com."
+    "terms": "Official offer. Apply code at checkout on sunsky-online.com."
   }
 ]
