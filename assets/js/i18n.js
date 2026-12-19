@@ -1035,9 +1035,14 @@
         var actionDiv = kids[kids.length - 1];
         if (actionDiv && actionDiv.tagName === 'DIV') {
           actionDiv.insertBefore(switcher, actionDiv.firstChild);
-          syncSwitcherButtons(currentLang);
-          return;
+        } else {
+          // Last item is a link/button (e.g. All Stores): sit the switcher
+          // in the same header row, immediately before it, so it is aligned
+          // with the nav in both RTL and LTR instead of floating below.
+          row.insertBefore(switcher, actionDiv);
         }
+        syncSwitcherButtons(currentLang);
+        return;
       }
       twHeader.appendChild(switcher);
       syncSwitcherButtons(currentLang);
