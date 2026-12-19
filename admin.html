@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow"><title>PlayNewApps Admin</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f1f5f9;color:#0f172a}
+.layout{display:flex;min-height:100vh}.side{width:230px;background:#0f172a;color:#cbd5e1;padding:20px 14px;flex-shrink:0}
+.side h1{color:#fff;font-size:19px;margin:0 0 4px}.side p{font-size:12px;margin:0 0 20px;color:#94a3b8}
+.nav button{display:block;width:100%;text-align:left;background:none;border:0;color:#cbd5e1;padding:11px 12px;border-radius:9px;font-size:14px;font-weight:600;cursor:pointer;margin-bottom:4px}
+.nav button.active,.nav button:hover{background:#1e293b;color:#fff}
+.main{flex:1;padding:24px;min-width:0}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-bottom:20px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:18px}.card b{font-size:28px;display:block}.card span{color:#64748b;font-size:13px;font-weight:600}
+.panel{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:18px;margin-bottom:18px}
+table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:8px;border-bottom:1px solid #e2e8f0;text-align:left;vertical-align:top}
+input,select,textarea{width:100%;padding:9px;border:1px solid #cbd5e1;border-radius:8px;margin:4px 0 10px;font:inherit;font-size:14px}
+label{font-size:12px;font-weight:700;color:#475569}.btn{background:#4f46e5;color:#fff;border:0;padding:10px 16px;border-radius:9px;font-weight:700;cursor:pointer}
+.btn.alt{background:#e2e8f0;color:#0f172a}.btn.danger{background:#dc2626}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}@media(max-width:760px){.side{width:64px}.side h1,.side p,.nav button span{display:none}.grid2{grid-template-columns:1fr}}
+.msg{padding:12px;border-radius:9px;margin-bottom:14px;font-size:14px}.ok{background:#dcfce7}.err{background:#fee2e2}.warn{background:#fef9c3}
+code{background:#e2e8f0;padding:1px 5px;border-radius:4px}ol li{margin-bottom:8px;font-size:14px;line-height:1.5}
+</style></head><body>
+<div id="login" class="main" style="max-width:520px;margin:6vh auto">
+ <div class="panel"><h1 style="margin-top:0">PlayNewApps Admin</h1><div id="login-msg"></div>
+ <div id="setup" style="display:none"><p><b>One-time setup needed.</b> The panel is built; it needs three secrets in Cloudflare Pages before it can sign in or save. Nothing is stored in the website code.</p>
+ <ol><li>GitHub &rarr; Settings &rarr; Developer settings &rarr; Fine-grained tokens: create a token for repository <code>bilaljan99a/playnewapps-latestv</code> only, permission <b>Contents: Read and write</b>.</li>
+ <li>Choose an admin password and make its SHA-256 hash (any offline SHA-256 tool). Never paste the password or token in chat.</li>
+ <li>Cloudflare dashboard &rarr; Pages &rarr; playnewapps project &rarr; Settings &rarr; Environment variables (Production): add <code>ADMIN_PASSWORD_SHA256</code> (the hash), <code>ADMIN_SESSION_SECRET</code> (any long random text), <code>GITHUB_TOKEN</code> (the token).</li>
+ <li>Redeploy the site (or push any commit), then reload this page and sign in.</li></ol></div>
+ <form id="login-form"><label>Admin password</label><input type="password" id="pw" autocomplete="current-password" required>
+ <button class="btn" type="submit">Sign in</button></form></div></div>
+<div id="app" class="layout" style="display:none">
+ <aside class="side"><h1>PlayNewApps</h1><p>Admin panel</p><nav class="nav" id="nav">
+ <button data-v="dash" class="active">&#9638; <span>Dashboard</span></button>
+ <button data-v="stores">&#127978; <span>Stores</span></button>
+ <button data-v="coupons">&#127991; <span>Coupons / Offers</span></button>
+ <button data-v="cats">&#128193; <span>Categories</span></button>
+ <button data-v="featured">&#11088; <span>Featured</span></button>
+ <button id="logout">&#9099; <span>Sign out</span></button></nav></aside>
+ <main class="main"><div id="msg"></div><div id="view">Loading data from GitHub...</div></main>
+</div>
+<script>
+let token=sessionStorage.getItem('pna_admin_token')||'';
+let DB={stores:[],coupons:[],categories:[]},SHA={},view='dash';
+const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function msg(t,k='ok'){$('#msg').innerHTML=t?`<div class="msg ${k}">${esc(t)}</div>`:''}
+async function api(body){const r=await fetch('/api/admin',{method:'POST',headers:{'Content-Type':'application/json','Authorization':'Bearer '+token},body:JSON.stringify(body)});const d=await r.json().catch(()=>({}));if(!r.ok)throw new Error(d.error||('Request failed '+r.status));return d}
+async function checkSetup(){try{const d=await(await fetch('/api/admin')).json();if(d.setup_needed){$('#setup').style.display='block';$('#login-form').style.display='none'}}catch(e){}}
+$('#login-form').onsubmit=async e=>{e.preventDefault();try{const d=await api({action:'login',password:$('#pw').value});token=d.token;sessionStorage.setItem('pna_admin_token',token);start()}catch(err){$('#login-msg').innerHTML=`<div class="msg err">${esc(err.message)}</div>`}};
+$('#logout').onclick=()=>{sessionStorage.removeItem('pna_admin_token');location.reload()};
+$('#nav').onclick=e=>{const b=e.target.closest('button[data-v]');if(!b)return;view=b.dataset.v;document.querySelectorAll('#nav button').forEach(x=>x.classList.toggle('active',x===b));render()};
+async function load(){for(const k of['stores','coupons','categories']){const d=await api({action:'get',path:'data/'+k+'.json'});SHA[k]=d.sha;DB[k]=JSON.parse(d.content)}}
+async function save(k,label){msg('Saving '+label+' to GitHub...','warn');const d=await api({action:'put',path:'data/'+k+'.json',sha:SHA[k],content:JSON.stringify(DB[k],null,2),message:'Admin: update '+k});SHA[k]=d.sha;msg(label+' saved. Commit '+d.commit.slice(0,7)+'. The live site updates after Cloudflare deploys.')}
+function start(){$('#login').style.display='none';$('#app').style.display='flex';load().then(render).catch(e=>{msg(e.message,'err');$('#view').textContent='Could not load data.'})}
+function render(){
+ const v=$('#view');
+ if(view==='dash'){const sa=DB.stores.filter(s=>s.region==='Saudi Arabia').length;
+  v.innerHTML=`<h2>Dashboard</h2><div class="cards">
+  <div class="card"><b>${DB.stores.length}</b><span>Stores</span></div>
+  <div class="card"><b>${sa}</b><span>Saudi Arabia stores</span></div>
+  <div class="card"><b>${DB.coupons.length}</b><span>Coupons / Offers</span></div>
+  <div class="card"><b>${DB.categories.length}</b><span>Categories</span></div>
+  <div class="card"><b>${DB.stores.filter(s=>s.featured||s.isFeatured).length}</b><span>Featured stores</span></div></div>
+  <div class="panel"><p>Changes save to GitHub (<code>data/stores.json</code>, <code>data/coupons.json</code>, <code>data/categories.json</code>) and go live after the normal Cloudflare deploy. Every save is a git commit, so anything can be rolled back.</p>
+  <p><b>Truth rule:</b> only add coupon codes and discounts you have actually checked. No invented codes, success percentages, ratings or expiry dates.</p></div>`;return}
+ if(view==='stores'){v.innerHTML=`<h2>Stores</h2><div class="panel"><h3>Add store</h3><form id="add-store"><div class="grid2">
+  <div><label>Store name</label><input name="name" required placeholder="e.g. noon"></div>
+  <div><label>Store id (url slug)</label><input name="id" required pattern="[a-z0-9-]+" placeholder="e.g. noon"></div>
+  <div><label>Store website</label><input name="website" type="url" required placeholder="https://..."></div>
+  <div><label>Categories (comma separated)</label><input name="categories" placeholder="Shopping, Saudi Arabia"></div></div>
+  <label><input type="checkbox" name="featured" style="width:auto"> Featured</label><br><button class="btn">Add store &amp; save</button></form></div>
+  <div class="panel"><input id="q" placeholder="Search stores..."><div style="overflow:auto;max-height:60vh"><table><tr><th>Name</th><th>Page</th><th>Categories</th><th>Featured</th><th></th></tr>
+  ${DB.stores.map((s,i)=>`<tr data-name="${esc((s.name||'').toLowerCase())}"><td><b>${esc(s.name)}</b><br><small>${esc(s.id)}</small></td><td><a href="${esc(s.storeUrl||('/'+s.id+'-coupons'))}" target="_blank">${esc(s.storeUrl||('/'+s.id+'-coupons'))}</a></td><td>${esc(Array.isArray(s.categories)?s.categories.join(', '):s.categories||'')}</td>
+  <td><input type="checkbox" data-feat="${i}" ${(s.featured||s.isFeatured)?'checked':''} style="width:auto"></td>
+  <td><button class="btn alt" data-del="${i}">Delete</button></td></tr>`).join('')}</table></div>
+  <p class="row"><button class="btn" id="save-stores">Save featured changes</button></p></div>`;
+  $('#q').oninput=e=>document.querySelectorAll('tr[data-name]').forEach(r=>r.style.display=r.dataset.name.includes(e.target.value.toLowerCase())?'':'none');
+  $('#add-store').onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target);const id=f.get('id').trim();
+   if(DB.stores.some(s=>s.id===id))return msg('Store id already exists','err');
+   DB.stores.push({id,name:f.get('name').trim(),icon:'storefront',logo:'/assets/images/brands/'+id+'.svg',website:f.get('website').trim(),storeUrl:'/'+id+'-coupons',affiliateUrl:f.get('website').trim(),affiliateLink:f.get('website').trim(),categories:f.get('categories').split(',').map(x=>x.trim()).filter(Boolean),coupons:[],faqs:[],featured:!!f.get('featured'),isFeatured:!!f.get('featured')});
+   try{await save('stores','Store');render()}catch(err){msg(err.message,'err')}};
+  v.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{if(!confirm('Delete this store from the directory? Its page file stays.'))return;DB.stores.splice(+b.dataset.del,1);try{await save('stores','Store deleted');render()}catch(err){msg(err.message,'err')}});
+  $('#save-stores').onclick=async()=>{v.querySelectorAll('[data-feat]').forEach(c=>{DB.stores[+c.dataset.feat].featured=c.checked;DB.stores[+c.dataset.feat].isFeatured=c.checked});try{await save('stores','Featured stores')}catch(err){msg(err.message,'err')}};return}
+ if(view==='coupons'){v.innerHTML=`<h2>Coupons / Offers</h2><div class="panel"><h3>Add offer</h3><form id="add-coupon"><div class="grid2">
+  <div><label>Store</label><select name="storeId">${DB.stores.map(s=>`<option value="${esc(s.id)}">${esc(s.name)}</option>`).join('')}</select></div>
+  <div><label>Type</label><select name="type"><option>CODE</option><option>SALE</option></select></div>
+  <div><label>Title</label><input name="title" required></div>
+  <div><label>Code (only if real and checked)</label><input name="code"></div>
+  <div><label>Discount label (only if real)</label><input name="discount" placeholder="e.g. 20% OFF"></div>
+  <div><label>Link</label><input name="link" type="url" required placeholder="https://..."></div></div>
+  <label>Description</label><textarea name="description" rows="2"></textarea>
+  <label><input type="checkbox" name="featured" style="width:auto"> Featured</label><br><button class="btn">Add offer &amp; save</button></form></div>
+  <div class="panel"><input id="q" placeholder="Search offers..."><div style="overflow:auto;max-height:55vh"><table><tr><th>Store</th><th>Title</th><th>Code</th><th>Type</th><th></th></tr>
+  ${DB.coupons.slice(0,300).map((c,i)=>`<tr data-name="${esc(((c.storeId||'')+' '+(c.title||'')).toLowerCase())}"><td>${esc(c.storeId||c.store?.name||'')}</td><td>${esc(c.title||'')}</td><td>${esc(c.code||'—')}</td><td>${esc(c.type||'')}</td><td><button class="btn alt" data-del="${i}">Delete</button></td></tr>`).join('')}</table></div>
+  <p><small>Showing first 300 of ${DB.coupons.length} offers.</small></p></div>`;
+  $('#q').oninput=e=>document.querySelectorAll('tr[data-name]').forEach(r=>r.style.display=r.dataset.name.includes(e.target.value.toLowerCase())?'':'none');
+  $('#add-coupon').onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target);const sid=f.get('storeId');const st=DB.stores.find(s=>s.id===sid)||{};
+   DB.coupons.unshift({id:sid+'-'+Date.now(),storeId:sid,store:{id:sid,name:st.name||sid,logo:st.logo||'/assets/images/brands/default-store.svg'},title:f.get('title').trim(),description:f.get('description').trim(),code:f.get('code').trim(),discount:f.get('discount').trim(),type:f.get('type'),category:(Array.isArray(st.categories)?st.categories[0]:'')||'Shopping',featured:!!f.get('featured'),link:f.get('link').trim(),affiliateUrl:f.get('link').trim(),url:f.get('link').trim()});
+   try{await save('coupons','Offer');render()}catch(err){msg(err.message,'err')}};
+  v.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{if(!confirm('Delete this offer?'))return;DB.coupons.splice(+b.dataset.del,1);try{await save('coupons','Offer deleted');render()}catch(err){msg(err.message,'err')}});return}
+ if(view==='cats'){v.innerHTML=`<h2>Categories</h2><div class="panel"><form id="add-cat" class="row"><input name="name" required placeholder="Category name" style="max-width:280px"><input name="icon" placeholder="Material icon name" style="max-width:200px"><button class="btn">Add &amp; save</button></form>
+  <table><tr><th>Name</th><th>Id</th><th>Icon</th><th></th></tr>${DB.categories.map((c,i)=>`<tr><td>${esc(c.name)}</td><td>${esc(c.id)}</td><td>${esc(c.icon||'')}</td><td><button class="btn alt" data-del="${i}">Delete</button></td></tr>`).join('')}</table></div>`;
+  $('#add-cat').onsubmit=async e=>{e.preventDefault();const f=new FormData(e.target);const name=f.get('name').trim();
+   DB.categories.push({id:name.toLowerCase().replace(/[^a-z0-9]+/g,'-'),name,icon:f.get('icon').trim()||'category',count:0});
+   try{await save('categories','Category');render()}catch(err){msg(err.message,'err')}};
+  v.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{if(!confirm('Delete this category?'))return;DB.categories.splice(+b.dataset.del,1);try{await save('categories','Category deleted');render()}catch(err){msg(err.message,'err')}});return}
+ if(view==='featured'){const f=DB.stores.filter(s=>s.featured||s.isFeatured);
+  v.innerHTML=`<h2>Featured stores</h2><div class="panel"><p>Tick stores in the Stores tab, then save. Currently featured: <b>${f.length}</b></p>
+  <table><tr><th>Store</th><th>Page</th></tr>${f.map(s=>`<tr><td>${esc(s.name)}</td><td><a href="${esc(s.storeUrl||('/'+s.id+'-coupons'))}" target="_blank">${esc(s.storeUrl||('/'+s.id+'-coupons'))}</a></td></tr>`).join('')}</table>
+  <p><small>Note: the homepage Saudi Arabia section and Featured Partner Stores grid are static HTML; featured flags here control directory/search data. Ask for a homepage change when you want the grid itself changed.</small></p></div>`;return}
+}
+checkSetup();if(token)start();
+</script></body></html>
