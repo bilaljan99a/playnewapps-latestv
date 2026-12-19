@@ -1,415 +1,72 @@
 [
   {
-    "domain": "naiawork.com",
     "name": "Admitad",
-    "notes": "Also: ntzgd.com Also: rkdro.com",
-    "links": 66,
-    "slug": "admitad"
-  },
-  {
-    "domain": "bednari.com",
-    "name": "bednari.com",
-    "notes": "",
-    "links": 56,
-    "slug": "bednari-com"
-  },
-  {
-    "domain": "plrvq.com",
-    "name": "plrvq.com",
-    "notes": "",
-    "links": 53,
-    "slug": "plrvq-com"
-  },
-  {
-    "domain": "rzekl.com",
-    "name": "rzekl.com",
-    "notes": "",
-    "links": 47,
-    "slug": "rzekl-com"
-  },
-  {
-    "domain": "ujhjj.com",
-    "name": "ujhjj.com",
-    "notes": "",
-    "links": 46,
-    "slug": "ujhjj-com"
-  },
-  {
-    "domain": "bywiola.com",
-    "name": "bywiola.com",
-    "notes": "",
-    "links": 23,
-    "slug": "bywiola-com"
-  },
-  {
-    "domain": "yknhc.com",
-    "name": "yknhc.com",
-    "notes": "",
-    "links": 19,
-    "slug": "yknhc-com"
-  },
-  {
-    "domain": "rcpsj.com",
-    "name": "rcpsj.com",
-    "notes": "",
-    "links": 18,
-    "slug": "rcpsj-com"
-  },
-  {
-    "domain": "thevospad.com",
-    "name": "thevospad.com",
-    "notes": "",
-    "links": 17,
-    "slug": "thevospad-com"
-  },
-  {
+    "slug": "admitad",
     "domain": "ad.admitad.com",
-    "name": "ad.admitad.com",
-    "notes": "",
-    "links": 16,
-    "slug": "ad-admitad-com"
+    "notes": "Deeplink: base + ?ulp= + plain target URL, no encoding. Admitad deeplink domains in links: ad.admitad.com, axavl.com, bednari.com, bjpql.com, bywiola.com, cafxq.com, codeaven.com, dhwnh.com, dkfrh.com, dorinebeaumont.com, flcoz.com, grfpr.com, hvjjg.com, kdbov.com, kjuzv.com, kpwfp.com, naiawork.com, ntzgd.com, ogsib.com, plrvq.com, qwpeg.com, rcpsj.com, rkdro.com, rthsu.com, rzekl.com, thevospad.com, tjzuh.com, tsygg.com, twnfz.com, tywhh.com, uhtkc.com, ujhjj.com, wbbsv.com, wpmsx.com, xcdus.com, xqjeo.com, yjfca.com, yknhc.com, ypetp.com, yyczo.com, yynbx.com, zejcl.com, ziejy.com",
+    "position": 1
   },
   {
-    "domain": "yyczo.com",
-    "name": "yyczo.com",
-    "notes": "",
-    "links": 16,
-    "slug": "yyczo-com"
+    "name": "Awin",
+    "slug": "awin",
+    "domain": "awin1.com",
+    "notes": "Awin affiliate links (awin1.com / awinmid).",
+    "position": 2
   },
   {
-    "domain": "codeaven.com",
-    "name": "codeaven.com",
-    "notes": "",
-    "links": 16,
-    "slug": "codeaven-com"
+    "name": "CJ",
+    "slug": "cj",
+    "domain": "anrdoezrs.net",
+    "notes": "CJ Affiliate links (anrdoezrs.net, dpbolvw.net, kqzyfj.com, tkqlhce.com, jdoqocy.com).",
+    "position": 3
   },
   {
-    "domain": "yjfca.com",
-    "name": "yjfca.com",
-    "notes": "",
-    "links": 15,
-    "slug": "yjfca-com"
+    "name": "Impact",
+    "slug": "impact",
+    "domain": "impact.com",
+    "notes": "Impact.com partner links (brand subdomains on impact.com / pxf.io).",
+    "position": 4
   },
   {
-    "domain": "dorinebeaumont.com",
-    "name": "dorinebeaumont.com",
-    "notes": "",
-    "links": 13,
-    "slug": "dorinebeaumont-com"
+    "name": "Partnerize",
+    "slug": "partnerize",
+    "domain": "partnerize.com",
+    "notes": "Partnerize links (prf.hn / partnerize.com).",
+    "position": 5
   },
   {
-    "domain": "grfpr.com",
-    "name": "grfpr.com",
-    "notes": "",
-    "links": 12,
-    "slug": "grfpr-com"
+    "name": "Rakuten",
+    "slug": "rakuten",
+    "domain": "linksynergy.com",
+    "notes": "Rakuten Advertising links (linksynergy.com).",
+    "position": 6
   },
   {
-    "domain": "cafxq.com",
-    "name": "cafxq.com",
-    "notes": "",
-    "links": 11,
-    "slug": "cafxq-com"
+    "name": "ShareASale",
+    "slug": "shareasale",
+    "domain": "shareasale.com",
+    "notes": "ShareASale links (shareasale.com/r.cfm).",
+    "position": 7
   },
   {
-    "domain": "ziejy.com",
-    "name": "ziejy.com",
-    "notes": "",
-    "links": 10,
-    "slug": "ziejy-com"
+    "name": "Amazon Associates",
+    "slug": "amazon-associates",
+    "domain": "amazon.com",
+    "notes": "Amazon affiliate links with tag= parameter.",
+    "position": 8
   },
   {
-    "domain": "tywhh.com",
-    "name": "tywhh.com",
-    "notes": "",
-    "links": 9,
-    "slug": "tywhh-com"
+    "name": "Direct / No network",
+    "slug": "direct",
+    "domain": "",
+    "notes": "Store ki apni website ka direct link, koi affiliate network nahi. Commission sirf tab jab store ka apna program ho.",
+    "position": 9
   },
   {
-    "domain": "1password.com",
-    "name": "1password.com",
-    "notes": "",
-    "links": 9,
-    "slug": "1password-com"
-  },
-  {
-    "domain": "expressvpn.com",
-    "name": "expressvpn.com",
-    "notes": "",
-    "links": 9,
-    "slug": "expressvpn-com"
-  },
-  {
-    "domain": "ogsib.com",
-    "name": "ogsib.com",
-    "notes": "",
-    "links": 9,
-    "slug": "ogsib-com"
-  },
-  {
-    "domain": "zejcl.com",
-    "name": "zejcl.com",
-    "notes": "",
-    "links": 9,
-    "slug": "zejcl-com"
-  },
-  {
-    "domain": "axavl.com",
-    "name": "axavl.com",
-    "notes": "",
-    "links": 9,
-    "slug": "axavl-com"
-  },
-  {
-    "domain": "surfshark.com",
-    "name": "surfshark.com",
-    "notes": "",
-    "links": 9,
-    "slug": "surfshark-com"
-  },
-  {
-    "domain": "kdbov.com",
-    "name": "kdbov.com",
-    "notes": "",
-    "links": 9,
-    "slug": "kdbov-com"
-  },
-  {
-    "domain": "kpwfp.com",
-    "name": "kpwfp.com",
-    "notes": "",
-    "links": 8,
-    "slug": "kpwfp-com"
-  },
-  {
-    "domain": "elevenlabs.io",
-    "name": "elevenlabs.io",
-    "notes": "",
-    "links": 7,
-    "slug": "elevenlabs-io"
-  },
-  {
-    "domain": "tsygg.com",
-    "name": "tsygg.com",
-    "notes": "",
-    "links": 7,
-    "slug": "tsygg-com"
-  },
-  {
-    "domain": "kjuzv.com",
-    "name": "kjuzv.com",
-    "notes": "",
-    "links": 7,
-    "slug": "kjuzv-com"
-  },
-  {
-    "domain": "tjzuh.com",
-    "name": "tjzuh.com",
-    "notes": "",
-    "links": 7,
-    "slug": "tjzuh-com"
-  },
-  {
-    "domain": "hvjjg.com",
-    "name": "hvjjg.com",
-    "notes": "",
-    "links": 6,
-    "slug": "hvjjg-com"
-  },
-  {
-    "domain": "xqjeo.com",
-    "name": "xqjeo.com",
-    "notes": "",
-    "links": 6,
-    "slug": "xqjeo-com"
-  },
-  {
-    "domain": "flcoz.com",
-    "name": "flcoz.com",
-    "notes": "",
-    "links": 5,
-    "slug": "flcoz-com"
-  },
-  {
-    "domain": "bjpql.com",
-    "name": "bjpql.com",
-    "notes": "",
-    "links": 5,
-    "slug": "bjpql-com"
-  },
-  {
-    "domain": "rthsu.com",
-    "name": "rthsu.com",
-    "notes": "",
-    "links": 5,
-    "slug": "rthsu-com"
-  },
-  {
-    "domain": "ypetp.com",
-    "name": "ypetp.com",
-    "notes": "",
-    "links": 2,
-    "slug": "ypetp-com"
-  },
-  {
-    "domain": "wpmsx.com",
-    "name": "wpmsx.com",
-    "notes": "",
-    "links": 1,
-    "slug": "wpmsx-com"
-  },
-  {
-    "domain": "dhwnh.com",
-    "name": "dhwnh.com",
-    "notes": "",
-    "links": 1,
-    "slug": "dhwnh-com"
-  },
-  {
-    "domain": "yynbx.com",
-    "name": "yynbx.com",
-    "notes": "",
-    "links": 1,
-    "slug": "yynbx-com"
-  },
-  {
-    "domain": "qwpeg.com",
-    "name": "qwpeg.com",
-    "notes": "",
-    "links": 1,
-    "slug": "qwpeg-com"
-  },
-  {
-    "domain": "grammarly.com",
-    "name": "grammarly.com",
-    "notes": "",
-    "links": 1,
-    "slug": "grammarly-com"
-  },
-  {
-    "domain": "hostinger.com",
-    "name": "hostinger.com",
-    "notes": "",
-    "links": 1,
-    "slug": "hostinger-com"
-  },
-  {
-    "domain": "adobe.com",
-    "name": "adobe.com",
-    "notes": "",
-    "links": 1,
-    "slug": "adobe-com"
-  },
-  {
-    "domain": "canva.com",
-    "name": "canva.com",
-    "notes": "",
-    "links": 1,
-    "slug": "canva-com"
-  },
-  {
-    "domain": "elements.envato.com",
-    "name": "elements.envato.com",
-    "notes": "",
-    "links": 1,
-    "slug": "elements-envato-com"
-  },
-  {
-    "domain": "xcdus.com",
-    "name": "xcdus.com",
-    "notes": "",
-    "links": 1,
-    "slug": "xcdus-com"
-  },
-  {
-    "domain": "twnfz.com",
-    "name": "twnfz.com",
-    "notes": "",
-    "links": 1,
-    "slug": "twnfz-com"
-  },
-  {
-    "domain": "wbbsv.com",
-    "name": "wbbsv.com",
-    "notes": "",
-    "links": 1,
-    "slug": "wbbsv-com"
-  },
-  {
-    "domain": "playnewapps.store",
-    "name": "playnewapps.store",
-    "notes": "",
-    "links": 1,
-    "slug": "playnewapps-store"
-  },
-  {
-    "domain": "uhtkc.com",
-    "name": "uhtkc.com",
-    "notes": "",
-    "links": 1,
-    "slug": "uhtkc-com"
-  },
-  {
-    "domain": "dkfrh.com",
-    "name": "dkfrh.com",
-    "notes": "",
-    "links": 1,
-    "slug": "dkfrh-com"
-  },
-  {
-    "domain": "noon.com",
-    "name": "noon.com",
-    "notes": "",
-    "links": 1,
-    "slug": "noon-com"
-  },
-  {
-    "domain": "namshi.com",
-    "name": "namshi.com",
-    "notes": "",
-    "links": 1,
-    "slug": "namshi-com"
-  },
-  {
-    "domain": "trendyol.com",
-    "name": "trendyol.com",
-    "notes": "",
-    "links": 1,
-    "slug": "trendyol-com"
-  },
-  {
-    "domain": "ar.shein.com",
-    "name": "ar.shein.com",
-    "notes": "",
-    "links": 1,
-    "slug": "ar-shein-com"
-  },
-  {
-    "domain": "sa.iherb.com",
-    "name": "sa.iherb.com",
-    "notes": "",
-    "links": 1,
-    "slug": "sa-iherb-com"
-  },
-  {
-    "domain": "niceonesa.com",
-    "name": "niceonesa.com",
-    "notes": "",
-    "links": 1,
-    "slug": "niceonesa-com"
-  },
-  {
-    "domain": "ounass.com",
-    "name": "ounass.com",
-    "notes": "",
-    "links": 1,
-    "slug": "ounass-com"
-  },
-  {
-    "domain": "amazon.sa",
-    "name": "amazon.sa",
-    "notes": "",
-    "links": 1,
-    "slug": "amazon-sa"
+    "name": "Other / Unassigned",
+    "slug": "other",
+    "domain": "",
+    "notes": "Network abhi confirm nahi. Jab asal network maloom ho jaye to store edit karke sahi network select karen.",
+    "position": 10
   }
 ]

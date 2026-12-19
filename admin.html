@@ -85,6 +85,11 @@ small{color:#646970}.count{float:right;font-weight:400;color:#646970;font-size:1
 .avatar{width:38px;height:38px;border-radius:50%;background:#122f52;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-weight:800}
 .swatches{display:flex;gap:7px;flex-wrap:wrap;margin:6px 0 12px}.swatch{width:30px;height:30px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #c3c4c7;cursor:pointer}
 .bulkbar{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.bulkbar select{width:auto;margin:0}
+.help{display:block;color:#646970;font-size:12px;line-height:1.45;margin:-7px 0 12px;font-weight:400}
+.help.inline{margin:4px 0 12px}
+.chips{display:flex;gap:7px;flex-wrap:wrap;margin:6px 0 10px}.chip{display:inline-flex;gap:7px;align-items:center;background:#fff7ed;border:1px solid #fdba74;color:#9a3412;border-radius:999px;padding:4px 6px 4px 11px;font-weight:700;font-size:12px}.chip button{border:0;background:#f97316;color:#fff;border-radius:50%;width:19px;height:19px;cursor:pointer;line-height:1}
+.cat-suggest{border:1px solid #dcdcde;border-radius:6px;background:#fff;margin:-7px 0 12px;overflow:hidden}.cat-suggest button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid #f0f0f1;background:#fff;padding:9px 11px;cursor:pointer;font:inherit}.cat-suggest button:hover{background:#fff7ed}.cat-suggest .none{padding:9px 11px;color:#646970}
+.step-head{display:flex;gap:10px;align-items:center}.step-num{background:#f97316;color:#fff;border-radius:50%;width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;font-weight:800;flex-shrink:0}
 .attention{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}.attention button{text-align:left;background:#fff7ed;border:1px solid #fed7aa;border-radius:6px;padding:12px;cursor:pointer;font:inherit}.attention button:hover{border-color:#f97316}
 @media(max-width:820px){.side{width:58px}.side .brand h1,.side .brand p,.side .who,.nav button span.lbl,.nav .badge{display:none}.nav button{justify-content:center;padding:11px 0}.main{padding:16px 12px}.grid2{grid-template-columns:1fr}}
 </style></head><body>
@@ -155,11 +160,19 @@ function perPage(){const n=Number(DB.settings&&DB.settings.panelPerPage);return 
 function hostOf(url){try{return new URL(url).hostname.replace(/^www\./,'')}catch{return ''}}
 function networkRecordForStore(store){
   const nets=DB.networks||[];
-  if(store.network)return nets.find(n=>n.slug===store.network||n.name===store.network||n.domain===store.network)||{slug:store.network,name:store.network};
-  const host=hostOf(store.affiliateLink||store.affiliateUrl||'');
-  return nets.find(n=>n.domain===host)||null;
+  // Only real networks from the Networks list. A raw link domain stored by
+  // an old import is never shown as a network name.
+  if(store.network){
+    const found=nets.find(n=>n.slug===store.network||n.name===store.network);
+    if(found)return found;
+    return nets.find(n=>n.slug==='other')||{slug:'other',name:'Other / Unassigned'};
+  }
+  const link=store.affiliateLink||store.affiliateUrl||'';
+  if(/\/g\/[a-z0-9]+68b264a76/.test(link))return nets.find(n=>n.slug==='admitad')||null;
+  const host=hostOf(link);
+  return nets.find(n=>n.domain&&n.domain===host)||null;
 }
-function networkLabel(store){const n=networkRecordForStore(store);return n?(n.name||n.slug||n.domain):'—'}
+function networkLabel(store){const n=networkRecordForStore(store);return n?n.name:'Other / Unassigned'}
 function typeKey(t){return slugify(String(t||'sale'))||'sale'}
 function typeRecord(t){
   const key=typeKey(t);
@@ -172,6 +185,70 @@ function enabledTypes(current){
   return list.length?list:[typeRecord('sale')];
 }
 let pendingSlideAdd=false;
+function categoryPickerHTML(id,selected){
+  return `<label>Categories — store kis qisam ka hai?</label>
+  <small class="help">Neeche search box mein 2–3 letters type karen, matching categories show hongi. Click karne se category chip ban kar add ho jayegi. Chip par × dabane se remove ho jayegi. Example: “fas” type karen to Fashion aayega. Sirf website par maujood categories show hoti hain.</small>
+  <div class="chips" id="${id}-chips"></div>
+  <input type="text" id="${id}-search" placeholder="Category search karen — example: fas, vpn, soft" autocomplete="off">
+  <div class="cat-suggest" id="${id}-suggest" style="display:none"></div>
+  <div class="row" style="margin-bottom:12px"><input type="text" id="${id}-new" placeholder="Nayi category ka naam (sirf agar search mein na mile)" style="flex:1;margin:0;min-width:220px">
+  <button type="button" class="btn alt small" id="${id}-addnew">+ Nayi category add karen</button></div>
+  <small class="help inline">Nayi category sirf tab add karen jab asal mein nayi qisam ho. Save dabane par ye Categories list mein bhi ban jayegi.</small>`;
+}
+function wireCategoryPicker(id,selected){
+  let chosen=[...(selected||[])];
+  const newNames=new Set();
+  const chips=document.getElementById(id+'-chips'),search=document.getElementById(id+'-search'),
+        suggest=document.getElementById(id+'-suggest'),newInput=document.getElementById(id+'-new');
+  const drawChips=()=>{
+    chips.innerHTML=chosen.length?chosen.map((c,i)=>`<span class="chip">${esc(c)}<button type="button" data-remove="${i}" title="Remove">×</button></span>`).join('')
+      :'<small>Abhi koi category select nahi. Neeche search karke add karen.</small>';
+    chips.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{chosen.splice(+b.dataset.remove,1);drawChips();drawSuggest()});
+  };
+  const drawSuggest=()=>{
+    const q=search.value.trim().toLowerCase();
+    if(q.length<1){suggest.style.display='none';suggest.innerHTML='';return}
+    const matches=allCategoryNames().filter(c=>!chosen.includes(c)&&c.toLowerCase().includes(q)).slice(0,20);
+    suggest.style.display='block';
+    suggest.innerHTML=matches.length?matches.map(c=>`<button type="button" data-add="${esc(c)}">+ ${esc(c)}</button>`).join('')
+      :'<div class="none">Koi category nahi mili. Naam check karen, ya neeche se nayi category add karen.</div>';
+    suggest.querySelectorAll('[data-add]').forEach(b=>b.onclick=()=>{chosen.push(b.dataset.add);search.value='';drawChips();drawSuggest();search.focus()});
+  };
+  search.addEventListener('input',drawSuggest);
+  search.addEventListener('focus',drawSuggest);
+  document.getElementById(id+'-addnew').onclick=()=>{
+    const name=newInput.value.trim();if(!name){msg('Pehle nayi category ka naam likhen.','warn');return}
+    const existing=allCategoryNames().find(c=>c.toLowerCase()===name.toLowerCase());
+    const finalName=existing||name;
+    if(!chosen.includes(finalName))chosen.push(finalName);
+    if(!existing)newNames.add(finalName);
+    newInput.value='';drawChips();msg('Category add ho gayi: '+finalName+'. Store Save karne par final save hogi.');
+  };
+  drawChips();
+  return {get:()=>[...chosen],getNew:()=>[...newNames]};
+}
+async function saveNewCategories(names){
+  const fresh=(names||[]).filter(n=>!DB.categories.some(c=>c.name.toLowerCase()===n.toLowerCase()));
+  if(!fresh.length)return;
+  fresh.forEach(n=>DB.categories.push({id:slugify(n),slug:slugify(n),name:n,description:'',icon:'category',count:0}));
+  await save('categories','New categories added');
+}
+function regionSelectHTML(current){
+  return `<label>Region — ye Saudi store hai ya Global/English?</label>
+  <small class="help">Dropdown se select karen, type nahi karna. <b>Saudi Arabia</b> select karne se store Dashboard ke Saudi count, Stores ke Saudi filter aur homepage Saudi section mein aayega. <b>Global / English</b> matlab aam English store.</small>
+  <select id="f-region">
+   <option value="Saudi Arabia" ${current==='Saudi Arabia'?'selected':''}>🇸🇦 Saudi Arabia</option>
+   <option value="" ${current!=='Saudi Arabia'?'selected':''}>🌍 Global / English</option>
+  </select>`;
+}
+function networkSelectHTML(store){
+  const cur=networkRecordForStore(store||{});
+  return `<label>Affiliate network — commission kahan se milega?</label>
+  <small class="help">Dropdown se select karen. Example: Admitad, ArabClicks. Maloom na ho to “No network” rehne den; baad mein Networks section se add kar sakte hain.</small>
+  <select id="f-network"><option value="">— No network —</option>
+  ${(DB.networks||[]).map(n=>{const val=n.slug||slugify(n.name||n.domain);return `<option value="${esc(val)}" ${cur&&(cur.slug||slugify(cur.name||cur.domain))===val?'selected':''}>${esc(n.name||val)}</option>`}).join('')}
+  </select>`;
+}
 
 /* ---------- image upload ---------- */
 async function uploadImage(file,folder,baseName){
@@ -186,13 +263,13 @@ async function uploadImage(file,folder,baseName){
   const d=await api({action:'upload',path,contentBase64:btoa(bin)});
   return d.path;
 }
-function imageFieldHTML(id,label,value,wide){
-  return `<label>${esc(label)}</label><div class="imgfield">
+function imageFieldHTML(id,label,value,wide,help){
+  return `<label>${esc(label)}</label><small class="help inline">${esc(help||'Ye image website par is item ke saath dikhegi. Computer/phone se upload karen, ya image ka link/path paste karen. Example: /assets/images/brands/noon.svg')}</small><div class="imgfield">
    <img class="prev ${wide?'wide':''}" id="${id}-prev" src="${esc(value||'/assets/images/brands/default-store.svg')}" alt="" onerror="this.src='/assets/images/brands/default-store.svg'">
    <div class="ctl">
     <div class="row"><input type="file" id="${id}-file" accept="image/png,image/jpeg,image/webp,image/svg+xml,image/gif,image/x-icon">
     <button class="btn alt small" type="button" id="${id}-upload">Upload image</button></div>
-    <small>Upload commits the image to the site (GitHub assets) and fills the path below. Or paste an image URL/path.</small>
+    <small>Upload dabane se image website mein save ho jayegi aur neeche us ka path aa jayega. Phir form ka Save dabana hai.</small>
     <input type="text" id="${id}" value="${esc(value||'')}" placeholder="/assets/images/brands/name.svg or https://...">
    </div></div>`;
 }
@@ -293,8 +370,8 @@ function faqBuilderHTML(id,faqs){
 }
 function faqItemHTML(id,f,i){
   return `<div class="faqitem" data-faq>
-   <label>Question</label><input type="text" data-q value="${esc(f.question||'')}">
-   <label>Answer</label><textarea data-a rows="3">${esc(f.answer||'')}</textarea>
+   <label>Sawaal (Question)</label><small class="help inline">Customer jo sawaal pooch sakta hai. Example: Kya cash on delivery available hai?</small><input type="text" data-q value="${esc(f.question||'')}" placeholder="Example: How do I use a coupon code?">
+   <label>Jawaab (Answer)</label><small class="help inline">Sawaal ka simple, sachcha jawaab. Ye page ke neeche FAQ section mein dikhega.</small><textarea data-a rows="3" placeholder="Example: Checkout par code wale box mein code likh kar Apply dabayen.">${esc(f.answer||'')}</textarea>
    <div class="row"><button class="btn alt small" type="button" data-up>↑ Up</button>
    <button class="btn alt small" type="button" data-down>↓ Down</button>
    <button class="btn danger small" type="button" data-del>Delete FAQ</button></div></div>`;
@@ -336,9 +413,12 @@ function openModal(title,html,onSubmit,submitLabel,wide){
   m.className='modal'+(wide?' wide':'');
   m.innerHTML=`<h3>${esc(title)}</h3><form id="modal-form">${html}
   <div class="row" style="margin-top:10px"><button class="btn" type="submit">${esc(submitLabel||'Save')}</button>
+  <button class="btn alt" type="button" id="modal-back">← Back to list</button>
   <button class="btn alt" type="button" id="modal-cancel">Cancel</button></div></form>`;
   $('#modal-bg').style.display='flex';
-  $('#modal-cancel').onclick=closeModal;
+  const backToList=()=>{closeModal();if(typeof go==='function')go(view)};
+  $('#modal-cancel').onclick=backToList;
+  $('#modal-back').onclick=backToList;
   $('#modal-form').onsubmit=async e=>{
     e.preventDefault();
     try{await onSubmit(new FormData(e.target));closeModal()}catch(err){msg(err.message,'err')}
@@ -346,16 +426,225 @@ function openModal(title,html,onSubmit,submitLabel,wide){
 }
 function closeModal(){$('#modal-bg').style.display='none';$('#modal').innerHTML=''}
 $('#modal-bg').addEventListener('click',e=>{if(e.target.id==='modal-bg')closeModal()});
+const PLAIN_LABELS={
+ 'About / intro text (directory data)':'Store ke baare mein short text',
+ 'Store id (URL slug)':'URL wala naam (slug)',
+ 'Slug':'URL wala naam (slug)','Slug (auto from name if empty)':'URL wala naam (slug) — khaali chhoda to naam se khud ban jayega',
+ 'Slug (page file, without .html)':'URL wala naam (slug)',
+ 'Meta title':'SEO title — Google search mein dikhne wala title',
+ 'SEO title':'SEO title — Google search mein dikhne wala title',
+ 'Meta description':'SEO description — Google search mein title ke neeche dikhne wala text',
+ 'SEO meta description':'SEO description — Google search mein title ke neeche dikhne wala text',
+ 'Excerpt (also meta description)':'Short summary — blog list aur Google search mein dikhega',
+ 'Short description':'Ek line ki short description',
+ 'Page on this site':'Is website par store page ka URL',
+ 'Affiliate link / deeplink base':'Affiliate link (commission wala link)',
+ 'Affiliate link / deeplink':'Affiliate link (commission wala link)',
+ 'Default affiliate link / deeplink':'Sab coupons ke liye common affiliate link',
+ 'Position (order, lower first)':'Order number (chhota number pehle dikhega)',
+ 'Position (order)':'Order number (chhota number pehle dikhega)',
+ 'Position':'Order number (chhota number pehle dikhega)',
+ 'Key':'System naam (key)','Link domain':'Link ki website (domain)',
+ 'Notes / link format':'Apne notes / link banane ka tareeqa',
+ 'From path':'Purana URL (jahan se bhejna hai)','To path or URL':'Naya URL (jahan bhejna hai)','Type':'Redirect ki qisam',
+ 'Admin list items per page':'Admin list mein ek page par kitni cheezen dikhen',
+ 'Affiliate disclosure text':'Affiliate disclosure — commission ki wazahat wala text',
+ 'Material icon name':'Icon ka naam','Date label':'Date jo post par dikhegi',
+ 'Tags (comma separated)':'Tags (comma se alag karen)',
+ 'Code (only if real and checked)':'Coupon code (sirf asli aur check kiya hua)',
+ 'Discount label (only if real)':'Discount jo card par dikhega (sirf asli)',
+ 'Expiry date (only if real)':'Aakhri date (sirf asli date ho to)',
+ 'Default expiry date (only if real)':'Sab coupons ki common aakhri date (sirf asli ho to)',
+ 'Original price (only if real)':'Purani qeemat (sirf asli ho to)',
+ 'Sale price (as shown, e.g. $49.99)':'Qeemat jo website par dikhegi',
+ 'Discount value':'Discount ki value (sirf number)','Discount type':'Discount ki qisam',
+ 'Badge colour (hex)':'Badge ka rang','Badge text colour':'Badge ke text ka rang',
+ 'Store / merchant':'Store ka naam','CTA button text':'Button par likha text','Button text':'Button par likha text',
+ 'Sub text':'Headline ke neeche wala chhota text','Tag':'Chhota label (tag)',
+ 'Title / headline':'Bari headline','Headline':'Bari headline'
+};
+const FIELD_HELP={
+ name:'Naam jo website/admin mein dikhega. Example: noon, Admitad ya Fashion.',
+ id:'Ye URL mein aayega, sirf chhote English letters, number aur dash (-). Example: noon hai to page /noon-coupons banega. Baad mein change na karen.',
+ slug:'Ye URL mein aayega, sirf chhote English letters, number aur dash (-). Example: noon-ramadan-sale-guide. Khaali chhoda to naam/title se khud ban sakta hai jahan option diya hai.',
+ website:'Store ki apni asal website. Example: https://www.noon.com',
+ storeUrl:'PlayNewApps par is store ke page ka address. Example: /noon-coupons. Khaali chhoda to URL wale naam se ban jayega.',
+ affiliateLink:'Admitad/network se mila commission wala link. Customer is par click karke store jayega. Example: https://ntzgd.com/g/xxxx/?ulp=https://www.noon.com/saudi-en/',
+ affiliateUrl:'Commission wala link. Customer click karke store/product page par jayega aur sale par commission milega.',
+ link:'Click karne par customer kahan jayega. Apni site ka page ho to /noon-coupons, bahar ka affiliate link ho to poora https:// wala link.',
+ shortDescription:'Ek line mein store kya bechta hai. Ye store card/search mein madad karta hai. Example: Saudi Arabia ke liye fashion, electronics aur grocery offers.',
+ about:'Store ke baare mein 2–4 line ka intro. Ye stores directory aur store page ke upar wale hisse mein istemal hota hai. Ye SEO title ya SEO description NAHI hai. Example: noon Saudi Arabia ka bara online store hai jahan fashion, electronics aur daily-use cheezen milti hain.',
+ description:'Is cheez ki tafseel jo website par dikhegi. Simple aur sachchi baat likhen. Example: Ye guide batati hai ke Ramadan sale mein best offers kaise dhoonden.',
+ category:'Category ka naam type karen; milti-julti categories khud show hongi, un mein se select karen. Example: Fashion, VPN Services, Software.',
+ parent:'Agar ye category kisi bari category ke neeche aati hai to wo select karen, warna khaali rakhen. Type karke search kar sakte hain. Example: Women Fashion ka parent Fashion.',
+ icon:'Chhota icon jo category ke saath dikhega. Example: shopping_bag, computer, sports_esports. Samajh na aaye to category khaali/default rehne den.',
+ position:'List mein order decide karta hai: 1 sab se pehle, phir 2, 3. Khaali chhoda to aakhir mein/naam ke order mein aayega.',
+ status:'Active/Published matlab website par dikhega. Inactive/Draft matlab abhi chhupa rahega, delete nahi hoga.',
+ featured:'Tick karne se ye cheez khaas/featured jagah par dikh sakti hai, jaise homepage ya featured list. Har cheez ko featured na karen.',
+ showOnHomepage:'Tick karne se ye category homepage ki Popular Categories mein aa sakti hai.',
+ enabled:'Tick hai to ye coupon type naye offer banate waqt dropdown mein dikhega. Untick karne se purane coupons ka badge nahi hatega.',
+ active:'Tick hai to ye slide/banner homepage par dikhega. Untick karne se chhup jayega, delete nahi hoga.',
+ title:'Bara title jo page/card par dikhega. SEO title wale field mein ye Google search ke neele title mein dikhta hai; 60 characters ke andar rakhen. Example: noon Coupon Codes & Offers in Saudi Arabia (2026).',
+ meta:'Google search result mein title ke neeche 1–2 line ka text. 160 characters ke andar rakhen. Example: Check current noon Saudi Arabia offers, payment options, delivery and returns before you order.',
+ seoTitle:'Google search result ka neela title. 60 characters ke andar rakhen. Example: Fashion Coupons & Offers | PlayNewApps.',
+ seoDescription:'Google search result mein title ke neeche wala text. 160 characters ke andar rakhen. Example: Browse fashion stores, current offers and shopping guides.',
+ focusKeyword:'Wo main lafz/jumla jis par log Google mein search karte hain. Ye khud website par nahi dikhta, sirf apni planning ke liye hai. Example: noon coupon code Saudi Arabia.',
+ code:'Sirf wahi code likhen jo asal mein check kiya ho. Code nahi hai to khaali chhoden, khud se code na banayen. Example: SAVE20.',
+ discount:'Card par bara discount text. Sirf asli discount likhen. Example: 20% OFF ya Up to 50% OFF.',
+ discountType:'Discount percent hai, paisay hain, free/gift hai ya kuch aur — select karen.',
+ discountValue:'Sirf number likhen, % ya $ na likhen. Example: 20% OFF hai to sirf 20.',
+ expiryDate:'Offer ki aakhri date. Sirf tab likhen jab asal date maloom ho; andaza na lagayen. Date guzarne par offer expired dikhega.',
+ terms:'Offer ki shartein, agar maloom hon. Example: Sirf app orders par, minimum order SAR 100. Maloom na ho to khaali rakhen.',
+ storeId:'Ye offer kis store ka hai, dropdown se select karen.',
+ type:'Offer ki qisam select karen; is se card par rang wala badge banta hai. Example: COUPON, SALE, APP DEAL.',
+ label:'Badge par dikhne wala chhota text. Example: APP DEAL ya FREE DELIVERY.',
+ key:'System ke andar ka chhota naam, sirf chhote letters aur dash. Example: app-deal. Ye customer ko nahi dikhta.',
+ color:'Badge ka peeche wala rang. Upar diye rangon se select karen ya apna rang chunen.',
+ textColor:'Badge ke text ka rang. Background se alag rakhen taake parha ja sake. Example: gehre rang par safed text.',
+ tags:'Post se mutalliq lafz, comma se alag. Example: noon, ramadan sale, saudi arabia.',
+ date:'Post par dikhne wali date. Example: December 2026.',
+ author:'Post likhne wale ka naam jo article par dikhega. Example: PlayNewApps Editorial Team.',
+ store:'Product kis store/merchant ka hai. Type karen, maujooda store names show honge. Example: noon.',
+ salePrice:'Website par dikhne wali qeemat, currency ke saath. Sirf asli qeemat. Example: $49.99 ya SAR 129.',
+ originalPrice:'Discount se pehle wali qeemat, sirf tab jab asal mein ye qeemat thi. Example: $79.99.',
+ headline:'Banner/slide ki sab se bari line. Sirf asli offer likhen. Example: Ramadan Sale — Check Current Offers.',
+ sub:'Headline ke neeche ek chhoti line. Example: Fashion, electronics aur grocery par naye offers dekhen.',
+ tag:'Banner par chhota label. Example: Ramadan Sale, New Store, Saudi Arabia.',
+ cta:'Button par likha text. Example: Shop Deals, View Offers, Check Price.',
+ domain:'Affiliate link ki sirf website, poora link nahi. Example: ntzgd.com. Is se panel pehchanta hai ke link kis network ka hai.',
+ notes:'Apne liye note: link kaise banta hai, commission, ya koi khaas baat. Customer ko nahi dikhta. Example: Deeplink = base + ?ulp= + plain target URL, encoding nahi.',
+ from:'Purana page address jo ab kaam nahi karta. Example: /old-noon-page. Is mein ? wala hissa na likhen.',
+ to:'Customer ko kahan bhejna hai. Example: /noon-coupons ya poora https:// wala address.',
+ code2:'301 matlab hamesha ke liye naya address (Google ke liye best). 302 matlab kuch arsay ke liye.',
+ siteTitle:'Website ka naam jo homepage aur main pages ke title/header mein istemal hota hai. Example: PlayNewApps.',
+ tagline:'Website ke naam ke saath chhoti line. Example: Coupons, software deals and shopping guides.',
+ contactEmail:'Contact page par dikhne wala email jahan log message kar sakte hain.',
+ facebook:'Facebook page ka poora link. Example: https://www.facebook.com/yourpage. Nahi hai to khaali rakhen.',
+ twitter:'X/Twitter profile ka poora link. Nahi hai to khaali rakhen.',
+ instagram:'Instagram profile ka poora link. Example: https://www.instagram.com/yourpage.',
+ youtube:'YouTube channel ka poora link. Nahi hai to khaali rakhen.',
+ disclosure:'Footer/contact par dikhne wala text jo batata hai ke kuch links se commission mil sakta hai. Sachchi aur simple wording rakhen.',
+ panelPerPage:'Admin ki lists mein ek page par kitni rows dikhen. Zyada number = lambi list, kam scroll ke liye 25, tez kaam ke liye 50.',
+ firstName:'User ka pehla naam, panel mein dikhane ke liye. Example: Ali.',
+ lastName:'User ka aakhri naam. Example: Khan.',
+ username:'Login ke liye naam. User isi se sign in karega. Example: ali ya ali@gmail.com.',
+ email:'User ka email, sirf record ke liye. Panel abhi email nahi bhejta.',
+ password:'Kam az kam 6 characters. Ye user ko khud batana hoga; panel email nahi bhejta.',
+ role:'Admin sab kuch kar sakta hai, users/redirects bhi. User sirf content manage kar sakta hai: stores, offers, blog, products, homepage.',
+ newcat:'Sirf tab likhen jab category search mein na mile. Save par nayi category ban jayegi.'
+};
+function fieldHelp(name,label,opts){
+  if(opts.help)return opts.help;
+  if(name==='code'&&label==='Type')return FIELD_HELP.code2;
+  return FIELD_HELP[name]||('Ye field website par “'+label+'” ke tor par istemal hoga. Samajh na aaye to khaali/default rehne den.');
+}
 function field(name,label,value,opts={}){
+  label=PLAIN_LABELS[label]||label;
+  const help=`<small class="help">${esc(fieldHelp(name,label,opts))}</small>`;
   const count=opts.limit?`<span class="count" id="f-${name}-count"></span>`:'';
-  if(opts.type==='textarea')return `<label>${esc(label)}${count}</label><textarea name="${name}" id="f-${name}" rows="${opts.rows||3}" ${opts.required?'required':''} placeholder="${esc(opts.placeholder||'')}">${esc(value??'')}</textarea>`;
-  if(opts.type==='select')return `<label>${esc(label)}</label><select name="${name}" id="f-${name}">${opts.options.map(o=>`<option value="${esc(o.value)}" ${String(o.value)===String(value)?'selected':''}>${esc(o.label)}</option>`).join('')}</select>`;
-  if(opts.type==='checkbox')return `<p><label><input type="checkbox" name="${name}" id="f-${name}" ${value?'checked':''}> ${esc(label)}</label></p>`;
-  return `<label>${esc(label)}${count}</label><input type="${opts.type||'text'}" name="${name}" id="f-${name}" value="${esc(value??'')}" ${opts.required?'required':''} ${opts.pattern?`pattern="${opts.pattern}"`:''} placeholder="${esc(opts.placeholder||'')}">`;
+  const list=opts.list?` list="dl-${name}"`:'';
+  const datalist=opts.list?`<datalist id="dl-${name}">${opts.list.map(x=>`<option value="${esc(x)}"></option>`).join('')}</datalist>`:'';
+  if(opts.type==='textarea')return `<label>${esc(label)}${count}</label>${help}<textarea name="${name}" id="f-${name}" rows="${opts.rows||3}" ${opts.required?'required':''} placeholder="${esc(opts.placeholder||'')}">${esc(value??'')}</textarea>`;
+  if(opts.type==='select')return `<label>${esc(label)}</label>${help}<select name="${name}" id="f-${name}">${opts.options.map(o=>`<option value="${esc(o.value)}" ${String(o.value)===String(value)?'selected':''}>${esc(o.label)}</option>`).join('')}</select>`;
+  if(opts.type==='checkbox')return `<p><label><input type="checkbox" name="${name}" id="f-${name}" ${value?'checked':''}> ${esc(label)}</label><small class="help inline">${esc(fieldHelp(name,label,opts))}</small></p>`;
+  return `<label>${esc(label)}${count}</label>${help}<input type="${opts.type||'text'}" name="${name}" id="f-${name}" value="${esc(value??'')}" ${opts.required?'required':''} ${opts.pattern?`pattern="${opts.pattern}"`:''} placeholder="${esc(opts.placeholder||'')}"${list}>${datalist}`;
 }
 function wireCounts(pairs){pairs.forEach(([name,limit])=>charCount('f-'+name,limit))}
 </script>
 <script>
+
+/* ---------- URL routing: /admin?page=stores&edit=edrawsoft&tab=content ---------- */
+const PAGE_SLUGS={dash:'dashboard',stores:'stores',offers:'offers',cats:'categories',types:'coupon-types',
+ blog:'blog',products:'products',slider:'slider',homepage:'homepage',networks:'networks',
+ redirects:'redirects','activity':'activity-log',backup:'backup',settings:'settings',users:'users'};
+const SLUG_VIEWS=Object.fromEntries(Object.entries(PAGE_SLUGS).map(([v,slug])=>[slug,v]));
+let applyingRoute=false;
+function listParams(v){
+  const p={};
+  const put=(k,val)=>{if(val!==''&&val!=null&&val!==0)p[k]=val};
+  if(v==='stores'){put('q',storeQ);put('region',storeRegion);put('cat',storeCat);put('filter',storeFilter);put('network',storeNetwork);put('status',storeStatus);put('p',storePage||'')}
+  if(v==='offers'){put('q',offerQ);put('store',offerStore);put('type',offerType);put('filter',offerFilter);put('p',offerPage||'')}
+  if(v==='cats')put('q',catQ);
+  if(v==='blog'){put('q',blogQ);put('status',blogStatus)}
+  if(v==='products'){put('q',prodQ);put('cat',prodCat);put('store',prodStore);put('status',prodStatus);put('featured',prodFeatured);put('p',prodPage||'')}
+  if(v==='networks')put('q',networkQ);
+  if(v==='activity'){put('q',activityQ);put('user',activityUser)}
+  return p;
+}
+function routeUrl(v,params){
+  const q=new URLSearchParams();q.set('page',PAGE_SLUGS[v]||v);
+  Object.entries(params||{}).forEach(([k,val])=>{if(val!==''&&val!=null)q.set(k,val)});
+  return location.pathname+'?'+q.toString();
+}
+function pushRoute(v,params,replace){
+  if(applyingRoute)return;
+  const url=routeUrl(v,params);
+  if(location.pathname+location.search===url)return;
+  history[replace?'replaceState':'pushState']({view:v,params:params||{}},'',url);
+}
+function syncListRoute(){
+  if(applyingRoute)return;
+  const cur=new URLSearchParams(location.search);
+  if(cur.has('edit')||cur.has('add'))return; // edit screen URL stays
+  pushRoute(view,listParams(view),true);
+}
+function go(v,params){
+  view=v;msg('');renderNav();
+  pushRoute(v,params||listParams(v));
+  render();
+}
+function openRoute(v,params){pushRoute(v,{...listParams(v),...(params||{})})}
+function applyFiltersFromRoute(v,q){
+  if(v==='stores'){storeQ=q.get('q')||'';storeRegion=q.get('region')||'';storeCat=q.get('cat')||'';storeFilter=q.get('filter')||'';storeNetwork=q.get('network')||'';storeStatus=q.get('status')||'';storePage=Number(q.get('p')||0)}
+  if(v==='offers'){offerQ=q.get('q')||'';offerStore=q.get('store')||'';offerType=q.get('type')||'';offerFilter=q.get('filter')||'';offerPage=Number(q.get('p')||0)}
+  if(v==='cats')catQ=q.get('q')||'';
+  if(v==='blog'){blogQ=q.get('q')||'';blogStatus=q.get('status')||''}
+  if(v==='products'){prodQ=q.get('q')||'';prodCat=q.get('cat')||'';prodStore=q.get('store')||'';prodStatus=q.get('status')||'';prodFeatured=q.get('featured')||'';prodPage=Number(q.get('p')||0)}
+  if(v==='networks')networkQ=q.get('q')||'';
+  if(v==='activity'){activityQ=q.get('q')||'';activityUser=q.get('user')||''}
+}
+async function applyRoute(){
+  const q=new URLSearchParams(location.search);
+  const slug=q.get('page')||'dashboard';
+  const v=SLUG_VIEWS[slug]||'dash';
+  view=v;applyFiltersFromRoute(v,q);
+  applyingRoute=true;
+  try{
+    renderNav();render();
+    const edit=q.get('edit'),add=q.get('add'),tab=q.get('tab');
+    if(v==='stores'&&add)storeEditor(null);
+    else if(v==='stores'&&edit){const i=DB.stores.findIndex(x=>x.id===edit);if(i>-1)storeEditor(i,tab||'general')}
+    else if(v==='offers'&&add)offerForm(null,q.get('store')||undefined);
+    else if(v==='offers'&&edit){const i=DB.coupons.findIndex(x=>x.id===edit);if(i>-1)offerForm(i)}
+    else if(v==='cats'&&add)catForm(null);
+    else if(v==='cats'&&edit)catForm(edit);
+    else if(v==='types'&&add)typeForm(null);
+    else if(v==='types'&&edit)typeForm(edit);
+    else if(v==='blog'&&add)blogEditor(null);
+    else if(v==='blog'&&edit){
+      const i=DB.blogs.findIndex(x=>(x.slug||x.url||'').replace(/\.html$/,'')===edit||x.id===edit);
+      if(i>-1){blogEditor(i);
+        if(tab==='content'){const b=DB.blogs[i];const file=(b.slug||b.url||'').replace(/^\//,'');
+          pageEditor(file.endsWith('.html')?file:file+'.html','Article: '+(b.title||''),()=>blogEditor(i),
+            {folder:'blog',faqs:b.faqs||[],onSave:async faqs=>{b.faqs=faqs;await save('blogs','Blog FAQs saved')}});}
+      }
+    }
+    else if(v==='products'&&add)prodForm(null);
+    else if(v==='products'&&edit){const i=DB.products.findIndex(x=>x.id===edit);if(i>-1)prodForm(i)}
+    else if(v==='slider'&&add)slideForm(null);
+    else if(v==='slider'&&edit!=null&&edit!=='')slideForm(Number(edit));
+    else if(v==='networks'&&add)networkForm(null);
+    else if(v==='networks'&&edit)networkForm(edit);
+    else if(v==='users'&&(add||edit)){
+      // users list loads async; wait for the Add/Edit buttons
+      for(let n=0;n<20;n++){await new Promise(r=>setTimeout(r,150));
+        const btn=add?$('#add-user'):document.querySelector('[data-edit-user="'+CSS.escape(edit)+'"]');
+        if(btn){btn.click();break}}
+    }
+  }finally{applyingRoute=false}
+}
+window.addEventListener('popstate',()=>{if(ME)applyRoute()});
+
 /* ---------- navigation ---------- */
 const NAV=[
  ['dash','▦','Dashboard'],['stores','🏪','Stores'],['offers','🎟️','Offers & Coupons'],
@@ -369,11 +658,11 @@ function renderNav(){
   $('#nav').innerHTML=NAV.filter(([v])=>ME&&ME.role==='admin'||!['users','redirects'].includes(v))
     .map(([v,ico,label])=>`<button data-v="${v}" class="${view===v?'active':''}"><span class="ico">${ico}</span><span class="lbl">${label}</span>${counts[v]!=null?`<span class="badge">${counts[v]}</span>`:''}</button>`).join('')
     +`<button id="logout"><span class="ico">⏻</span><span class="lbl">Sign out</span></button>`;
-  $('#nav').querySelectorAll('button[data-v]').forEach(b=>b.onclick=()=>{view=b.dataset.v;msg('');renderNav();render()});
+  $('#nav').querySelectorAll('button[data-v]').forEach(b=>b.onclick=()=>go(b.dataset.v));
   $('#logout').onclick=()=>{sessionStorage.removeItem('pna_admin_token');location.reload()};
   $('#who').innerHTML=ME?`Signed in as <b>${esc(ME.username)}</b><br>Role: ${esc(ME.role)}${ME.mainAdmin?' (main admin)':''}`:'';
 }
-function go(v){view=v;msg('');renderNav();render()}
+/* go() is defined in the routing section above */
 
 /* ---------- Dashboard ---------- */
 async function viewDash(v){
@@ -465,7 +754,7 @@ function allCategoryNames(){
   DB.stores.forEach(s=>(s.categories||[]).forEach(c=>set.add(c)));
   return [...set].sort();
 }
-function viewStores(v){
+function viewStores(v){syncListRoute();
   const per=perPage();
   const rows=DB.stores.map((s,i)=>({s,i})).filter(({s})=>{
     if(storeRegion==='__global'&&s.region)return false;
@@ -558,14 +847,127 @@ function viewStores(v){
   });
 }
 
-/* ---------- Store editor (tabs) ---------- */
+/* ---------- Add store: ONE flow (General + Logo + Content + SEO + FAQ, one Save) ---------- */
+function newStoreEditor(v){openRoute('stores',{add:1});
+  v.innerHTML=`<div class="row"><button class="btn alt small" id="back">← Stores</button>
+   <h2 style="margin:0">Add store — sab kuch ek hi form mein</h2></div>
+  <p class="sub" style="margin-top:8px">Neeche 6 hisse hain: store ki basic maloomat, logo, page content, SEO aur FAQs. Sab bhar kar aakhir mein <b>ek hi Save</b> dabayen — store aur us ka page content/SEO/FAQs ke saath ek saath ban jayega. Pehle save karke dobara edit karne ki zaroorat nahi.</p>
+
+  <div class="panel"><h3 class="step-head"><span class="step-num">1</span> Store ki basic maloomat</h3>
+   <div class="grid2">
+    <div>${field('name','Store name','',{required:true,placeholder:'e.g. noon'})}</div>
+    <div>${field('id','URL wala naam (slug)','',{required:true,pattern:'[a-z0-9-]+',placeholder:'e.g. noon'})}</div>
+    <div>${regionSelectHTML('Saudi Arabia')}</div>
+    <div>${field('website','Store website','',{type:'url',placeholder:'https://www.noon.com'})}</div>
+    <div>${field('storeUrl','Is website par store page ka URL','',{placeholder:'/noon-coupons — khaali chhoda to khud ban jayega'})}</div>
+    <div>${field('affiliateLink','Affiliate link (commission wala link)','',{type:'url',placeholder:'https://.../?ulp=https://store...'})}</div>
+    <div>${networkSelectHTML({})}</div>
+    <div>${field('shortDescription','Ek line ki short description','',{placeholder:'Example: Saudi Arabia ke liye fashion aur electronics offers'})}</div>
+    <div>${field('position','Order number (chhota number pehle dikhega)','',{type:'number',placeholder:'Example: 1'})}</div>
+    <div>${field('status','Status','active',{type:'select',options:[{value:'active',label:'Active — website par dikhega'},{value:'inactive',label:'Inactive — abhi chhupa rahega'}]})}</div>
+   </div>
+   ${categoryPickerHTML('new-store-cats',[])}
+   ${field('about','Store ke baare mein short text','',{type:'textarea',rows:4,placeholder:'Example: noon Saudi Arabia ka bara online store hai jahan fashion, electronics aur daily-use cheezen milti hain.'})}
+   ${field('featured','Featured store',false,{type:'checkbox'})}
+  </div>
+
+  <div class="panel"><h3 class="step-head"><span class="step-num">2</span> Store ka logo</h3>
+   <p class="sub">Logo upload karen ya image ka link paste karen. Logo store card aur offers par dikhega. Abhi logo na ho to khaali chhod den, default image lag jayegi.</p>
+   ${imageFieldHTML('new-logo','Store logo','',false,'Saaf logo upload karen — transparent ya white background best hai. Example: noon ka peela logo.')}
+  </div>
+
+  <div class="panel"><h3 class="step-head"><span class="step-num">3</span> Page content — store page par kya likha hoga</h3>
+   <p class="sub">Ye asal text hai jo customer store page par parhega: payment, delivery, returns, code kaise lagayen, sale calendar waghera. Toolbar se heading, bold, list, link aur image laga sakte hain. Khaali chhoda to basic starter content ban jayega, baad mein edit kar sakte hain.</p>
+   ${editorHTML('new-store-content','<h1>Store Coupon Codes &amp; Discount Offers</h1><p>Shopping guide, current offers and money-saving tips.</p>')}
+  </div>
+
+  <div class="panel"><h3 class="step-head"><span class="step-num">4</span> SEO — Google search mein kaisa dikhega</h3>
+   ${field('seoTitle','SEO title — Google search mein dikhne wala title','',{limit:60,placeholder:'Example: noon Coupon Codes & Offers in Saudi Arabia (2026)'})}
+   ${field('seoDescription','SEO description — Google search mein title ke neeche dikhne wala text','',{type:'textarea',rows:3,limit:160,placeholder:'Example: Check current noon Saudi Arabia offers, payment options, delivery and returns before you order.'})}
+   ${field('focusKeyword','Focus keyword','',{placeholder:'Example: noon coupon code Saudi Arabia'})}
+  </div>
+
+  <div class="panel"><h3 class="step-head"><span class="step-num">5</span> FAQs — aam sawaal jawaab</h3>
+   <p class="sub">Customer ke aam sawaal aur un ke jawaab. Ye store page ke neeche FAQ section mein dikhenge. Abhi na hon to khaali chhod den.</p>
+   ${faqBuilderHTML('new-store-faqs',[])}
+  </div>
+
+  <div class="panel"><h3 class="step-head"><span class="step-num">6</span> Save karen</h3>
+   <p class="sub">Ek Save se store, us ka page, content, SEO aur FAQs sab ban jayenge. Phir Offers section se is store ke coupons add karen.</p>
+   <div class="row"><button class="btn" id="save-new-store" style="padding:11px 22px;font-size:15px">Save store + page (sab ek saath)</button>
+   <button class="btn alt" id="cancel-new-store">Cancel</button></div>
+  </div>`;
+  $('#back').onclick=()=>go('stores');
+  $('#cancel-new-store').onclick=()=>go('stores');
+  const catPicker=wireCategoryPicker('new-store-cats',[]);
+  wireImageField('new-logo','brands',()=>$('#f-id').value.trim()||slugify($('#f-name').value));
+  const getContent=wireEditor('new-store-content','brands',()=>($('#f-id').value.trim()||'store')+'-content');
+  const getFaqs=wireFaqBuilder('new-store-faqs');
+  wireCounts([['seoTitle',60],['seoDescription',160]]);
+  // Auto-fill slug + SEO title from store name while typing (only if user has not typed their own)
+  $('#f-name').addEventListener('input',e=>{
+    const slug=slugify(e.target.value);
+    if(!$('#f-id').dataset.touched)$('#f-id').value=slug;
+    if(!$('#f-seoTitle').dataset.touched&&e.target.value.trim())
+      $('#f-seoTitle').value=e.target.value.trim()+' Coupon Codes & Discount Offers (2026)';
+    $('#f-seoTitle').dispatchEvent(new Event('input'));
+  });
+  $('#f-id').addEventListener('input',e=>e.target.dataset.touched='1');
+  $('#f-seoTitle').addEventListener('input',e=>{if(e.isTrusted)e.target.dataset.touched='1'});
+  $('#save-new-store').onclick=async()=>{
+    try{
+      const name=$('#f-name').value.trim(),id=$('#f-id').value.trim().toLowerCase();
+      if(!name)throw new Error('Store ka naam likhen (Step 1).');
+      if(!/^[a-z0-9-]+$/.test(id))throw new Error('URL wala naam sirf chhote English letters, number aur dash mein likhen. Example: noon');
+      if(DB.stores.some(x=>x.id===id))throw new Error('Ye URL wala naam pehle se maujood hai: '+id+'. Koi aur naam rakhen.');
+      const storeUrl=$('#f-storeUrl').value.trim()||('/'+id+'-coupons');
+      const file=pageFileFor(storeUrl,id);
+      const faqs=getFaqs();
+      let mainHtml=getContent().trim();
+      if(!mainHtml||mainHtml==='<p><br></p>')
+        mainHtml='<h1>'+esc(name)+' Coupon Codes &amp; Discount Offers</h1><p>'+esc($('#f-about').value.trim()||('Shopping guide, current offers and money-saving tips for '+name+'.'))+'</p>';
+      if(faqs.length)mainHtml=spliceFaq(mainHtml,faqs,name);
+      const seoTitle=$('#f-seoTitle').value.trim()||(name+' Coupon Codes & Discount Offers (2026)');
+      const seoDescription=$('#f-seoDescription').value.trim();
+      // Create the live page first so a duplicate page cannot leave a half-made store.
+      await api({action:'page_create',path:file,title:seoTitle,metaDescription:seoDescription,mainHtml});
+      const region=$('#f-region').value;
+      const rec={id,name,icon:'storefront',coupons:[],faqs,
+        logo:$('#new-logo').value.trim()||('/assets/images/brands/'+id+'.svg'),
+        website:$('#f-website').value.trim(),storeUrl,
+        affiliateLink:$('#f-affiliateLink').value.trim(),affiliateUrl:$('#f-affiliateLink').value.trim(),
+        categories:catPicker.get(),about:$('#f-about').value.trim(),
+        shortDescription:$('#f-shortDescription').value.trim(),network:$('#f-network').value,
+        status:$('#f-status').value,seoTitle,seoDescription,
+        focusKeyword:$('#f-focusKeyword').value.trim()};
+      if(region)rec.region=region;
+      const pos=$('#f-position').value;if(pos!=='')rec.position=Number(pos);
+      setFeatured(rec,$('#f-featured').checked);
+      DB.stores.push(rec);
+      DB.homepage=DB.homepage||{};DB.homepage.saudiStoreIds=DB.homepage.saudiStoreIds||[];
+      const saudiBefore=JSON.stringify(DB.homepage.saudiStoreIds);
+      if(region==='Saudi Arabia'&&!DB.homepage.saudiStoreIds.includes(id))DB.homepage.saudiStoreIds.push(id);
+      await saveNewCategories(catPicker.getNew());
+      await save('stores','Store added with page, content, SEO and FAQs');
+      if(JSON.stringify(DB.homepage.saudiStoreIds)!==saudiBefore)
+        await save('homepage','Store added to homepage Saudi section');
+      renderNav();
+      msg('Store ban gaya: '+name+' — page '+storeUrl+' content, SEO aur FAQs ke saath live deploy ho raha hai. Ab is store ke coupons add karen.');
+      storeEditor(DB.stores.length-1);
+    }catch(e){msg(e.message,'err')}
+  };
+}
+
+/* ---------- Store editor (tabs, edit existing) ---------- */
 let storeTab='general';
-async function storeEditor(idx){
+async function storeEditor(idx,tab){
   const v=$('#view');
   const isNew=idx==null;
+  if(isNew){newStoreEditor(v);return}
   const s=isNew?{categories:[],faqs:[]}:DB.stores[idx];
-  storeTab='general';
-  v.innerHTML=`<div class="row"><button class="btn alt small" id="back">← Stores</button>
+  storeTab=tab||'general';
+  openRoute('stores',{edit:s.id,tab:storeTab});
+  v.innerHTML=`<div class="row"><button class="btn alt small" id="back">← Back to Stores list</button>
    <h2 style="margin:0">${isNew?'Add store':'Edit store: '+esc(s.name)}</h2>
    ${isNew?'':`<a href="${esc(s.storeUrl||('/'+s.id+'-coupons'))}" target="_blank">View live page ↗</a>`}</div>
   <p class="sub" style="margin-top:8px">General, logo, page content (with images), SEO, FAQs and this store's offers. Content and SEO save to the actual live page file.</p>
@@ -573,7 +975,7 @@ async function storeEditor(idx){
     .map(([t,l])=>`<button data-tab="${t}" class="${storeTab===t?'active':''}">${l}</button>`).join('')}</div>
   <div id="stab-body">Loading...</div>`;
   $('#back').onclick=()=>go('stores');
-  v.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{storeTab=b.dataset.tab;
+  v.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{storeTab=b.dataset.tab;openRoute('stores',{edit:s.id,tab:storeTab});
     v.querySelectorAll('[data-tab]').forEach(x=>x.classList.toggle('active',x===b));drawTab()});
   let pageCache=null;
   async function loadPage(){
@@ -591,37 +993,26 @@ async function storeEditor(idx){
       <div class="grid2">
        <div>${field('name','Store name',s.name,{required:true,placeholder:'e.g. noon'})}</div>
        <div>${field('id','Store id (URL slug)',s.id,{required:true,pattern:'[a-z0-9-]+',placeholder:'e.g. noon'})}</div>
-       <div><label>Region — Saudi store or Global / English?</label>
-        <select id="f-region">
-         <option value="Saudi Arabia" ${s.region==='Saudi Arabia'?'selected':''}>🇸🇦 Saudi Arabia</option>
-         <option value="" ${!s.region?'selected':''}>🌍 Global / English</option>
-         ${[...new Set(DB.stores.map(x=>x.region).filter(r=>r&&r!=='Saudi Arabia'))].map(r=>`<option value="${esc(r)}" ${s.region===r?'selected':''}>${esc(r)}</option>`).join('')}
-        </select>
-        <small style="display:block;margin:-6px 0 11px">Saudi store hai to <b>Saudi Arabia</b> select karen — phir ye Dashboard ke Saudi count, Stores ke Saudi filter aur homepage Saudi section mein aayega. English/global store ke liye <b>Global / English</b> rakhen.</small></div>
+       <div>${regionSelectHTML(s.region)}</div>
        <div>${field('website','Store website',s.website,{type:'url',placeholder:'https://...'})}</div>
        <div>${field('storeUrl','Page on this site',s.storeUrl||(s.id?'/'+s.id+'-coupons':''),{placeholder:'/noon-coupons'})}</div>
        <div>${field('affiliateLink','Affiliate link / deeplink base',s.affiliateLink||s.affiliateUrl,{type:'url',placeholder:'https://.../?ulp='})}</div>
-       <div><label>Network</label><select id="f-network"><option value="">— No network —</option>
-        ${(DB.networks||[]).map(n=>{const val=n.slug||slugify(n.name||n.domain);const cur=networkRecordForStore(s);return `<option value="${esc(val)}" ${cur&&(cur.slug||slugify(cur.name||cur.domain))===val?'selected':''}>${esc(n.name||val)}</option>`}).join('')}
-       </select></div>
+       <div>${networkSelectHTML(s)}</div>
        <div>${field('shortDescription','Short description',s.shortDescription||'',{placeholder:'One-line store summary'})}</div>
        <div>${field('position','Position (order, lower first)',s.position??'',{type:'number'})}</div>
        <div>${field('status','Status',s.status||'active',{type:'select',options:[{value:'active',label:'Active'},{value:'inactive',label:'Inactive'}]})}</div>
       </div>
-      <label>Categories</label><div class="checkgrid">
-       ${cats.map(c=>`<label><input type="checkbox" data-cat value="${esc(c)}" ${(s.categories||[]).includes(c)?'checked':''}> ${esc(c)}</label>`).join('')}
-      </div>
-      ${field('newcat','Add new category (optional)', '',{placeholder:'Type a new category name'})}
-      ${field('about','About / intro text (directory data)',s.about||'',{type:'textarea',rows:4})}
+      ${categoryPickerHTML('store-cats',s.categories||[])}
+      ${field('about','Store ke baare mein short text',s.about||'',{type:'textarea',rows:4,placeholder:'Example: noon Saudi Arabia ka bara online store hai jahan fashion, electronics aur daily-use cheezen milti hain.'})}
       ${field('featured','Featured store',isFeatured(s),{type:'checkbox'})}
       <div class="row"><button class="btn" id="save-general">${isNew?'Add store & save':'Save general'}</button></div></div>`;
+      const catPicker=wireCategoryPicker('store-cats',s.categories||[]);
       $('#save-general').onclick=async()=>{
         try{
           const name=$('#f-name').value.trim(),id=$('#f-id').value.trim().toLowerCase();
           if(!name||!/^[a-z0-9-]+$/.test(id))throw new Error('Name and a valid slug (a-z, 0-9, -) are required.');
           if(DB.stores.some((x,i)=>x.id===id&&i!==idx))throw new Error('Store id already exists.');
-          const chosen=[...body.querySelectorAll('[data-cat]:checked')].map(c=>c.value);
-          const nc=$('#f-newcat').value.trim();if(nc&&!chosen.includes(nc))chosen.push(nc);
+          const chosen=catPicker.get();
           const rec=isNew?{icon:'storefront',coupons:[],faqs:[],logo:'/assets/images/brands/'+id+'.svg'}:s;
           const oldId=s.id;
           Object.assign(rec,{id,name,website:$('#f-website').value.trim(),
@@ -638,6 +1029,7 @@ async function storeEditor(idx){
           DB.homepage.saudiStoreIds=DB.homepage.saudiStoreIds.filter(x=>x!==oldId&&x!==id);
           if(region==='Saudi Arabia')DB.homepage.saudiStoreIds.push(id);
           const saudiChanged=JSON.stringify(DB.homepage.saudiStoreIds)!==saudiBefore;
+          await saveNewCategories(catPicker.getNew());
           await save('stores',isNew?'Store added':'Store general saved');
           if(saudiChanged)await save('homepage',region==='Saudi Arabia'?'Store added to homepage Saudi section':'Store removed from homepage Saudi section');
           renderNav();storeEditor(idx);
@@ -651,20 +1043,20 @@ async function storeEditor(idx){
       <div class="row"><button class="btn" id="save-logo">Save logo</button></div></div>`;
       wireImageField('logo','brands',()=>s.id||slugify(s.name));
       $('#save-logo').onclick=async()=>{
-        if(isNew){msg('Save the store in General first, then set the logo.','warn');return}
+        if(isNew){msg('Store pehle se save hai, logo yahan se change karen.','warn');return}
         s.logo=$('#logo').value.trim();
         DB.coupons.forEach(c=>{if((c.storeId||(c.store&&c.store.id))===s.id&&c.store)c.store.logo=s.logo});
         try{await save('stores','Logo saved');await save('coupons','Offer logos updated');storeEditor(idx)}catch(e){msg(e.message,'err')}
       };
     }
     else if(storeTab==='content'||storeTab==='seo'){
-      if(isNew){body.innerHTML='<div class="panel"><p>Save the store in General first. Then create/edit its page content here.</p></div>';return}
+      if(isNew){body.innerHTML='<div class="panel"><p>Page content yahan edit karen.</p></div>';return}
       body.innerHTML='<div class="panel">Loading live page content...</div>';
       loadPage().then(p=>{
         if(storeTab==='seo'){
           body.innerHTML=`<div class="panel"><h3>SEO — ${esc(p.file)}</h3>
-          ${field('title','Meta title',p.title,{limit:60,required:true})}
-          ${field('meta','Meta description',p.metaDescription,{type:'textarea',rows:3,limit:160})}
+          ${field('title','SEO title — Google search mein dikhne wala title',p.title,{limit:60,required:true})}
+          ${field('meta','SEO description — Google search mein title ke neeche dikhne wala text',p.metaDescription,{type:'textarea',rows:3,limit:160})}
           ${field('focusKeyword','Focus keyword',s.focusKeyword||'',{placeholder:'e.g. noon coupon code'})}
           <p><small>Page heading (H1) on the live page: <b>${esc(p.h1||'(none)')}</b> — change it in Page Content.</small></p>
           <div class="row"><button class="btn" id="save-seo">Save SEO to live page</button></div></div>`;
@@ -712,7 +1104,7 @@ async function storeEditor(idx){
       <div class="row" style="margin-top:12px"><button class="btn" id="save-faqs">Save FAQs & publish to page</button></div></div>`;
       const getFaqs=wireFaqBuilder('store-faqs');
       $('#save-faqs').onclick=async()=>{
-        if(isNew){msg('Save the store in General first.','warn');return}
+        if(isNew){msg('FAQs yahan save karen.','warn');return}
         try{
           s.faqs=getFaqs();
           await save('stores','FAQs saved');
@@ -749,7 +1141,7 @@ async function storeEditor(idx){
 
 /* ---------- Offers & Coupons ---------- */
 let offerQ='',offerStore='',offerPage=0,offerFilter='',offerType='';
-function viewOffers(v){
+function viewOffers(v){syncListRoute();
   const per=perPage();
   const rows=DB.coupons.map((c,i)=>({c,i})).filter(({c})=>{
     const sid=c.storeId||(c.store&&c.store.id)||'';
@@ -835,6 +1227,7 @@ function viewOffers(v){
   });
 }
 function offerForm(idx,presetStore,after){
+  if(idx==null)openRoute('offers',{add:1,...(presetStore?{store:presetStore}:{})});else openRoute('offers',{edit:DB.coupons[idx].id||idx});
   const c=idx==null?{}:DB.coupons[idx];
   const sid=c.storeId||(c.store&&c.store.id)||presetStore||(DB.stores[0]&&DB.stores[0].id)||'';
   const types=enabledTypes(c.type);
@@ -851,7 +1244,7 @@ function offerForm(idx,presetStore,after){
     <div>${field('discountType','Discount type',c.discountType||'percent',{type:'select',options:[{value:'percent',label:'Percent %'},{value:'amount',label:'Amount $'},{value:'free',label:'Free / gift'},{value:'other',label:'Other'}]})}</div>
     <div>${field('discountValue','Discount value',c.discountValue??'',{placeholder:'e.g. 20'})}</div>
     <div>${field('expiryDate','Expiry date (only if real)',(c.expiryDate||'').slice(0,10),{type:'date'})}</div>
-    <div>${field('category','Category',c.category||'')}</div>
+    <div>${field('category','Category',c.category||'',{list:allCategoryNames(),placeholder:'Type karen, example: Fashion'})}</div>
     <div>${field('position','Position (order)',c.position??'',{type:'number'})}</div>
     <div>${field('status','Status',c.status==='inactive'?'inactive':'active',{type:'select',options:[{value:'active',label:'Active'},{value:'inactive',label:'Inactive'}]})}</div>
    </div>
@@ -879,7 +1272,7 @@ function offerForm(idx,presetStore,after){
   },idx==null?'Add offer & save':'Save offer',true);
   wireImageField('offer-img','banners',()=>slugify($('#f-title').value||'offer'));
 }
-function multipleCouponsForm(presetStore){
+function multipleCouponsForm(presetStore){openRoute('offers',{add:'multiple',...(presetStore?{store:presetStore}:{})});
   const sid=presetStore||(DB.stores[0]&&DB.stores[0].id)||'';
   openModal('Add multiple coupons',`
    <div class="grid2">
@@ -889,8 +1282,8 @@ function multipleCouponsForm(presetStore){
     <div>${field('expiryDate','Default expiry date (only if real)','',{type:'date'})}</div>
    </div>
    ${field('link','Default affiliate link / deeplink','',{type:'url',placeholder:'https://.../?ulp=https://store...'})}
-   <label>Coupons — one per line</label>
-   <p><small>Format: <code>Title | Code | Discount | Expiry YYYY-MM-DD | Link</code>. Code, expiry and link are optional if defaults are set. Only add real checked codes/discounts/dates.</small></p>
+   <label>Coupons — har line mein ek coupon</label>
+   <p><small>Har line is tarah likhen: <code>Title | Code | Discount | Aakhri date YYYY-MM-DD | Link</code>. Example: <code>20% off sitewide | SAVE20 | 20% OFF | 2026-12-31 | https://...</code>. Code/date/link khaali chhod sakte hain agar upar common values di hain. Sirf asli check kiye hue codes/discounts/dates likhen.</small></p>
    <textarea id="multi-lines" rows="10" placeholder="20% off sitewide | SAVE20 | 20% OFF | 2026-12-31 | https://..."></textarea>`,
   async fd=>{
     const get=n=>String(fd.get(n)||'').trim();
@@ -916,7 +1309,7 @@ function multipleCouponsForm(presetStore){
 
 /* ---------- Categories ---------- */
 let catQ='';
-function viewCats(v){
+function viewCats(v){syncListRoute();
   const counts={};
   DB.stores.forEach(s=>(s.categories||[]).forEach(c=>counts[c]=(counts[c]||0)+1));
   const names=allCategoryNames().filter(n=>!catQ||n.toLowerCase().includes(catQ))
@@ -937,7 +1330,7 @@ function viewCats(v){
     ${i>-1?`<button class="btn danger small" data-del="${i}">Delete</button>`:''}</td></tr>`}).join('')||'<tr><td colspan="7">No categories match.</td></tr>'}
   </table></div>
   <div class="panel"><h3>Category page content</h3>
-  <p class="sub">Edit the live /category page: content with images, meta title/description.</p>
+  <p class="sub">Live /category page edit karen: content, images, aur Google search wala SEO title/description.</p>
   <button class="btn" id="edit-cat-page">Edit category page content & SEO</button></div>`;
   $('#q').oninput=e=>{catQ=e.target.value.toLowerCase();render();const q=$('#q');q.focus();q.setSelectionRange(q.value.length,q.value.length)};
   $('#add-cat').onclick=()=>catForm(null);
@@ -949,14 +1342,14 @@ function viewCats(v){
   });
   $('#edit-cat-page').onclick=()=>pageEditor('category.html','Category page',()=>go('cats'));
 }
-function catForm(name){
+function catForm(name){if(name)openRoute('cats',{edit:name});else openRoute('cats',{add:1});
   const rec=name?DB.categories.find(c=>c.name===name):null;
   const c=rec||{name:name||''};
   const parents=allCategoryNames().filter(n=>n!==name);
   openModal(name?'Edit category':'Add category',`
    <div class="grid2"><div>${field('name','Category name',c.name||'',{required:true})}</div>
    <div>${field('slug','Slug',c.slug||c.id||slugify(c.name||''),{pattern:'[a-z0-9-]*'})}</div></div>
-   ${field('parent','Parent category',c.parent||'',{type:'select',options:[{value:'',label:'— No parent —'},...parents.map(n=>({value:n,label:n}))]})}
+   ${field('parent','Parent category (bari category, agar hai)',c.parent||'',{list:parents,placeholder:'Type karke search karen — khaali matlab koi parent nahi'})}
    ${field('description','Description',c.description||'',{type:'textarea',rows:3})}
    <div class="grid2"><div>${field('icon','Material icon name',c.icon||'',{placeholder:'e.g. shopping_bag'})}</div>
    <div>${field('position','Position',c.position??'',{type:'number'})}</div></div>
@@ -968,7 +1361,9 @@ function catForm(name){
    ${imageFieldHTML('cat-img','Category image',c.image||'')}`,
   async fd=>{
     const newName=String(fd.get('name')||'').trim();
-    if(!newName)throw new Error('Category name required.');
+    if(!newName)throw new Error('Category ka naam likhen.');
+    const parentName=String(fd.get('parent')||'').trim();
+    if(parentName&&!allCategoryNames().includes(parentName))throw new Error('Parent category list mein se select karen, ya khaali chhod den. Type karke matching naam par click karen.');
     let r=rec;
     if(!r){r={id:slugify(newName)};DB.categories.push(r)}
     if(name&&newName!==name){
@@ -1000,7 +1395,7 @@ function viewTypes(v){
   const types=[...(DB.couponTypes||[])].sort((a,b)=>(a.position??9999)-(b.position??9999));
   v.innerHTML=`<div class="page-head"><h2>Coupon Types</h2><button class="btn" id="add-type">+ New Type</button></div>
   <p class="sub">Badge label, colours and enabled state for offer types. Disabled types disappear from offer dropdowns; existing coupons keep their badge. Deleting a type moves its offers to SALE.</p>
-  <div class="panel"><table><tr><th>Badge preview</th><th>Key</th><th>Label</th><th>Offers</th><th>Position</th><th>Enabled</th><th>Actions</th></tr>
+  <div class="panel"><table><tr><th>Badge preview</th><th>System naam (key)</th><th>Label</th><th>Offers</th><th>Position</th><th>Enabled</th><th>Actions</th></tr>
   ${types.map(t=>`<tr><td>${typeBadge(t.key)}</td><td><code>${esc(t.key)}</code>${t.builtin?' <span class="pill">built-in</span>':''}</td>
   <td><b>${esc(t.label)}</b></td><td>${counts[t.key]||0}</td><td>${esc(t.position??'')}</td>
   <td><input type="checkbox" data-enabled="${esc(t.key)}" ${t.enabled!==false?'checked':''}></td>
@@ -1021,14 +1416,14 @@ function viewTypes(v){
     try{await save('couponTypes','Coupon type deleted');if(n)await save('coupons',n+' offers moved to SALE');render()}catch(e){msg(e.message,'err')}
   });
 }
-function typeForm(key){
+function typeForm(key){if(key)openRoute('types',{edit:key});else openRoute('types',{add:1});
   const existing=key?(DB.couponTypes||[]).find(t=>t.key===key):null;
   const t=existing||{label:'',key:'',color:'#f97316',textColor:'#ffffff',enabled:true};
   const swatches=['#f97316','#122f52','#16a34a','#dc2626','#7c3aed','#0891b2','#db2777','#eab308','#334155','#ffffff'];
   openModal(key?'Edit coupon type':'Add coupon type',`
    <div class="grid2"><div>${field('label','Badge label',t.label,{required:true,placeholder:'e.g. APP DEAL'})}</div>
    <div>${field('key','Key',t.key,{required:true,pattern:'[a-z0-9-]+',placeholder:'e.g. app-deal'})}</div></div>
-   <label>Badge colour</label>
+   <label>Badge ka rang</label><small class="help">Neeche rangon par click karen, ya Random colour dabayen. Preview neeche dikhega ke badge kaisa lagega.</small>
    <div class="swatches">${swatches.map(c=>`<button type="button" class="swatch" data-swatch="${c}" style="background:${c}" title="${c}"></button>`).join('')}
    <button type="button" class="btn alt small" id="random-color">Random colour</button></div>
    <div class="grid2"><div>${field('color','Badge colour (hex)',t.color||'#f97316',{type:'color'})}</div>
@@ -1083,9 +1478,9 @@ async function pageEditor(file,label,backFn,opts={}){
   }
   $('#page-body').innerHTML=`
    <div class="panel"><h3>SEO</h3>
-    ${field('title','Meta title',p.title,{limit:60,required:true})}
-    ${field('meta','Meta description',p.metaDescription,{type:'textarea',rows:3,limit:160})}
-    <p><small>Slug / file: <code>${esc(file)}</code> · H1 on page: <b>${esc(p.h1||'(none)')}</b></small></p>
+    ${field('title','SEO title — Google search mein dikhne wala title',p.title,{limit:60,required:true})}
+    ${field('meta','SEO description — Google search mein title ke neeche dikhne wala text',p.metaDescription,{type:'textarea',rows:3,limit:160})}
+    <p><small>Page ka URL/file: <code>${esc(file)}</code> · H1 on page: <b>${esc(p.h1||'(none)')}</b></small></p>
    </div>
    <div class="panel"><h3>Content</h3>
     <p class="sub">Rich text with headings, lists, links and images. <b>Upload image</b> inserts an image with alt text into the content.</p>
@@ -1115,7 +1510,7 @@ async function pageEditor(file,label,backFn,opts={}){
 
 /* ---------- Blog ---------- */
 let blogQ='',blogStatus='';
-function viewBlog(v){
+function viewBlog(v){syncListRoute();
   const blogRows=DB.blogs.map((b,i)=>({b,i})).filter(({b})=>(!blogStatus||(b.status||'published')===blogStatus)&&(!blogQ||((b.title||'')+' '+(b.category||'')).toLowerCase().includes(blogQ)));
   v.innerHTML=`<div class="page-head"><h2>Blog</h2><button class="btn" id="add-blog-top">+ New Post</button></div><p class="sub">${blogRows.length} of ${DB.blogs.length} blog posts. Edit opens the full post editor: content with images, featured image, FAQs, SEO, slug, tags, publish status.</p>
   <div class="panel"><div class="toolbar"><input id="q" placeholder="Search blog posts..." value="${esc(blogQ)}">
@@ -1140,30 +1535,52 @@ function viewBlog(v){
   });
 }
 function blogEditor(idx){
+  if(idx==null)openRoute('blog',{add:1});else openRoute('blog',{edit:(DB.blogs[idx].slug||DB.blogs[idx].url||DB.blogs[idx].id||'').replace(/\.html$/,'')});
   const v=$('#view');
   const isNew=idx==null;
   const b=isNew?{tags:[]}:DB.blogs[idx];
-  v.innerHTML=`<div class="row"><button class="btn alt small" id="back">← Blog</button>
+  v.innerHTML=`<div class="row"><button class="btn alt small" id="back">← Back to Blog list</button>
    <h2 style="margin:0">${isNew?'New blog post':'Edit post'}</h2></div>
-  <p class="sub" style="margin-top:8px">Listing details and featured image here; full article content, images, FAQs and SEO in the content editor.</p>
+  <p class="sub" style="margin-top:8px">${isNew?'Sab kuch ek hi form mein: title, featured image, article content, SEO aur FAQs. Ek Save se post aur us ka page ek saath ban jayega.':'Post ki basic maloomat yahan; article content, images, FAQs aur SEO content editor mein.'}</p>
   <div class="panel">
    ${field('title','Post title',b.title||'',{required:true,limit:70})}
    <div class="grid2">
     <div>${field('slug','Slug (page file, without .html)',(b.slug||b.url||'').replace(/\.html$/,''),{required:true,pattern:'[a-z0-9-]+',placeholder:'e.g. noon-ramadan-sale-guide'})}</div>
-    <div>${field('category','Category',b.category||'')}</div>
+    <div>${field('category','Category',b.category||'',{list:[...new Set(DB.blogs.map(x=>x.category).filter(Boolean))],placeholder:'Type karen, example: Shopping Guides'})}</div>
     <div>${field('tags','Tags (comma separated)',(b.tags||[]).join(', '))}</div>
     <div>${field('date','Date label',b.date||'',{placeholder:'December 2026'})}</div>
     <div>${field('author','Author',b.author||'PlayNewApps Editorial Team')}</div>
     <div>${field('status','Publish status',b.status||'published',{type:'select',options:[{value:'published',label:'Published'},{value:'draft',label:'Draft (hidden from listing data)'}]})}</div>
    </div>
    ${field('description','Excerpt (also meta description)',b.description||'',{type:'textarea',rows:3,limit:160})}
-   ${imageFieldHTML('blog-img','Featured image',b.image||'',true)}
+   ${imageFieldHTML('blog-img','Featured image — post ki bari tasveer',b.image||'',true,'Ye tasveer blog list aur article ke upar dikhegi. Example: sale/guide se mutalliq saaf tasveer.')}
+   ${isNew?`
+   <h3 style="margin-top:18px">Article content — post mein kya likha hoga</h3>
+   <p class="sub">Asal article yahan likhen. Toolbar se heading, bold, list, link aur image laga sakte hain.</p>
+   ${editorHTML('new-blog-content','<p>Write the article here.</p>')}
+   <h3 style="margin-top:18px">SEO — Google search mein kaisa dikhega</h3>
+   ${field('seoTitle','SEO title — Google search mein dikhne wala title','',{limit:60,placeholder:'Khaali chhoda to post title istemal hoga'})}
+   ${field('seoDescription','SEO description — Google search mein title ke neeche dikhne wala text','',{type:'textarea',rows:3,limit:160,placeholder:'Khaali chhoda to short summary istemal hogi'})}
+   ${field('focusKeyword','Focus keyword','',{placeholder:'Example: noon ramadan sale guide'})}
+   <h3 style="margin-top:18px">FAQs — aam sawaal jawaab</h3>
+   <p class="sub">Ye article ke neeche FAQ section mein dikhenge. Na hon to khaali chhod den.</p>
+   ${faqBuilderHTML('new-blog-faqs',[])}`:''}
    <div class="row"><button class="btn" id="save-blog">${isNew?'Create post':'Save post details'}</button>
    ${isNew?'':'<button class="btn alt" id="edit-content">Edit article content, images, FAQs & SEO</button>'}</div>
   </div>`;
   $('#back').onclick=()=>go('blog');
   wireCounts([['title',70],['description',160]]);
   wireImageField('blog-img','blog',()=>slugify($('#f-slug').value||$('#f-title').value));
+  let getBlogContent=null,getBlogFaqs=null;
+  if(isNew){
+    getBlogContent=wireEditor('new-blog-content','blog',()=>slugify($('#f-slug').value||$('#f-title').value||'post'));
+    getBlogFaqs=wireFaqBuilder('new-blog-faqs');
+    wireCounts([['seoTitle',60],['seoDescription',160]]);
+    $('#f-title').addEventListener('input',e=>{
+      if(!$('#f-slug').dataset.touched)$('#f-slug').value=slugify(e.target.value);
+    });
+    $('#f-slug').addEventListener('input',e=>e.target.dataset.touched='1');
+  }
   $('#save-blog').onclick=async()=>{
     try{
       const title=$('#f-title').value.trim(),slug=$('#f-slug').value.trim().toLowerCase();
@@ -1175,9 +1592,21 @@ function blogEditor(idx){
         description:$('#f-description').value.trim(),image:$('#blog-img').value.trim(),
         canonical:'https://www.playnewapps.store/'+slug});
       if(isNew){
-        await api({action:'page_create',path:slug+'.html',title:title+' | PlayNewApps',
-          metaDescription:rec.description,
-          mainHtml:'<h1>'+esc(title)+'</h1>'+(rec.image?'<figure style="margin:18px 0;text-align:center"><img src="'+esc(rec.image)+'" alt="'+esc(title)+'" style="max-width:100%;height:auto;border-radius:10px"></figure>':'')+'<p>Write the article here.</p>'});
+        const faqs=getBlogFaqs?getBlogFaqs():[];
+        rec.faqs=faqs;
+        rec.seoTitle=$('#f-seoTitle').value.trim();
+        rec.seoDescription=$('#f-seoDescription').value.trim();
+        rec.focusKeyword=$('#f-focusKeyword').value.trim();
+        let mainHtml=getBlogContent?getBlogContent().trim():'';
+        if(!mainHtml||mainHtml==='<p><br></p>')mainHtml='<p>Write the article here.</p>';
+        if(!/<h1[\s>]/i.test(mainHtml))mainHtml='<h1>'+esc(title)+'</h1>'+mainHtml;
+        if(rec.image&&!mainHtml.includes(rec.image))
+          mainHtml=mainHtml.replace('</h1>','</h1><figure style="margin:18px 0;text-align:center"><img src="'+esc(rec.image)+'" alt="'+esc(title)+'" style="max-width:100%;height:auto;border-radius:10px"></figure>');
+        if(faqs.length)mainHtml=spliceFaq(mainHtml,faqs,'');
+        await api({action:'page_create',path:slug+'.html',
+          title:rec.seoTitle||(title+' | PlayNewApps'),
+          metaDescription:rec.seoDescription||rec.description,
+          mainHtml});
         DB.blogs.unshift(rec);idx=0;
       }
       await save('blogs',isNew?'Blog post created':'Blog post saved');
@@ -1194,7 +1623,7 @@ function blogEditor(idx){
 
 /* ---------- Products ---------- */
 let prodQ='',prodPage=0,prodCat='',prodStore='',prodStatus='',prodFeatured='';
-function viewProducts(v){
+function viewProducts(v){syncListRoute();
   const per=perPage();
   const rows=DB.products.map((p,i)=>({p,i})).filter(({p})=>{
     if(prodCat&&(p.category||'')!==prodCat)return false;
@@ -1241,14 +1670,14 @@ function viewProducts(v){
     try{await save('products','Product deleted');renderNav();render()}catch(e){msg(e.message,'err')}
   });
 }
-function prodForm(idx){
+function prodForm(idx){if(idx==null)openRoute('products',{add:1});else openRoute('products',{edit:DB.products[idx].id||idx});
   const p=idx==null?{}:DB.products[idx];
   openModal(idx==null?'Add product':'Edit product',`
    ${field('title','Title',p.title||'',{required:true})}
    ${field('description','Description',p.description||'',{type:'textarea',rows:3})}
    <div class="grid2">
-    <div>${field('category','Category',p.category||'')}</div>
-    <div>${field('store','Store / merchant',p.merchantName||p.store||'')}</div>
+    <div>${field('category','Category',p.category||'',{list:[...new Set(DB.products.map(x=>x.category).filter(Boolean))].sort(),placeholder:'Type karen, example: Software'})}</div>
+    <div>${field('store','Store / merchant',p.merchantName||p.store||'',{list:DB.stores.map(x=>x.name),placeholder:'Type karen, example: noon'})}</div>
     <div>${field('salePrice','Sale price (as shown, e.g. $49.99)',p.salePrice||'')}</div>
     <div>${field('originalPrice','Original price (only if real)',p.originalPrice||'')}</div>
     <div>${field('discount','Discount label (only if real)',p.discount||'',{placeholder:'e.g. 24% OFF'})}</div>
@@ -1300,7 +1729,7 @@ function viewSlider(v){
   });
   if(pendingSlideAdd){pendingSlideAdd=false;slideForm(null)}
 }
-function slideForm(n){
+function slideForm(n){if(n==null)openRoute('slider',{add:1});else openRoute('slider',{edit:n});
   const home=DB.homepage;const b=n==null?{active:true,position:home.banners.length+1}:home.banners[n];
   openModal(n==null?'Add slide':'Edit slide',`
    ${field('headline','Title / headline',b.headline||b.title||'',{placeholder:'Only real offer text'})}
@@ -1355,17 +1784,17 @@ function viewHomepage(v){
   <button class="btn danger small" data-bdel="${n}">Delete</button></td></tr>`).join('')||'<tr><td colspan="6">No banners.</td></tr>'}
   </table></div>
 
-  <div class="panel"><h3>Saudi Arabia stores (${home.saudiStoreIds.length})</h3>
+  <div class="panel"><h3>Saudi Arabia stores (${home.saudiStoreIds.length})</h3><p><small>Ye stores homepage ke Saudi Arabia section mein isi order mein dikhte hain. Store add karte waqt Region Saudi Arabia select karne se store yahan khud aa jata hai.</small></p>
   <table><tr><th>#</th><th>Store</th><th>Order</th></tr>${listHTML(home.saudiStoreIds,'saudiStoreIds')}</table>
   <div class="row" style="margin-top:10px"><select id="add-saudi" style="width:auto;margin:0">${storeOptions()}</select>
   <button class="btn alt small" id="add-saudi-btn">Add to Saudi section</button></div></div>
 
-  <div class="panel"><h3>Featured Partner Stores (${home.featuredStoreIds.length})</h3>
+  <div class="panel"><h3>Featured Partner Stores (${home.featuredStoreIds.length})</h3><p><small>Homepage par khaas tor par dikhaye janay walay stores, isi order mein.</small></p>
   <table><tr><th>#</th><th>Store</th><th>Order</th></tr>${listHTML(home.featuredStoreIds,'featuredStoreIds')}</table>
   <div class="row" style="margin-top:10px"><select id="add-feat" style="width:auto;margin:0">${storeOptions()}</select>
   <button class="btn alt small" id="add-feat-btn">Add to Featured</button></div></div>
 
-  <div class="panel"><h3>Most Popular offers — one per store (${home.mostPopularOfferIds.length})</h3>
+  <div class="panel"><h3>Most Popular offers — one per store (${home.mostPopularOfferIds.length})</h3><p><small>Homepage ki Most Popular list. Har store ka sirf ek offer rakha jata hai taake list mein variety rahe.</small></p>
   <table><tr><th>#</th><th>Offer</th><th>Store</th><th>Order</th></tr>
   ${home.mostPopularOfferIds.map((id,n)=>{const c=DB.coupons.find(x=>x.id===id);const sid=c?(c.storeId||(c.store&&c.store.id)):'';return `<tr><td>${n+1}</td>
   <td>${esc(c?c.title:id)}</td><td>${esc(storeName(sid)||sid)}</td>
@@ -1385,11 +1814,12 @@ function viewHomepage(v){
   <button class="btn alt small" data-catmove="${n}:1" ${n===home.popularCategories.length-1?'disabled':''}>↓</button>
   <button class="btn alt small" data-catremove="${n}">Remove</button></td></tr>`).join('')||'<tr><td colspan="3">None selected; static homepage categories stay.</td></tr>'}
   </table>
-  <div class="row" style="margin-top:10px"><select id="add-popcat" style="width:auto;margin:0">
-  ${allCategoryNames().map(c=>`<option>${esc(c)}</option>`).join('')}</select>
+  <p><small>Category ka naam type karen, matching categories show hongi, select karke Add dabayen. Upar wali list homepage par isi order mein dikhegi.</small></p>
+  <div class="row" style="margin-top:10px"><input id="add-popcat" list="popcat-list" placeholder="Category search karen — example: Fashion" style="width:auto;margin:0;min-width:260px">
+  <datalist id="popcat-list">${allCategoryNames().map(c=>`<option value="${esc(c)}"></option>`).join('')}</datalist>
   <button class="btn alt small" id="add-popcat-btn">Add category</button></div></div>
 
-  <div class="panel"><h3>Homepage sections show / hide</h3>
+  <div class="panel"><h3>Homepage sections show / hide</h3><p><small>Tick wala section homepage par dikhega, untick wala chhup jayega. Data delete nahi hota. Change ke baad neeche Save homepage dabayen.</small></p>
   <div class="checkgrid">
    <label><input type="checkbox" data-section="slider" ${home.sections.slider?'checked':''}> Slider / banners</label>
    <label><input type="checkbox" data-section="saudi" ${home.sections.saudi?'checked':''}> Saudi Arabia stores</label>
@@ -1405,7 +1835,9 @@ function viewHomepage(v){
     [home.popularCategories[i],home.popularCategories[j]]=[home.popularCategories[j],home.popularCategories[i]];render();
   });
   v.querySelectorAll('[data-catremove]').forEach(b=>b.onclick=()=>{home.popularCategories.splice(+b.dataset.catremove,1);render()});
-  $('#add-popcat-btn').onclick=()=>{const c=$('#add-popcat').value;if(c&&!home.popularCategories.includes(c))home.popularCategories.push(c);render()};
+  $('#add-popcat-btn').onclick=()=>{const c=$('#add-popcat').value.trim();
+    if(!allCategoryNames().includes(c)){msg('Category list mein se select karen. Type karke matching naam par click karen.','warn');return}
+    if(!home.popularCategories.includes(c))home.popularCategories.push(c);render()};
   const saveHome=async()=>{
     v.querySelectorAll('[data-section]').forEach(c=>home.sections[c.dataset.section]=c.checked);
     try{await save('homepage','Homepage saved');render()}catch(e){msg(e.message,'err')}
@@ -1475,25 +1907,35 @@ function networkUsage(){
   DB.coupons.forEach(c=>{
     const st=DB.stores.find(s=>s.id===(c.storeId||(c.store&&c.store.id)));
     const n=st?networkRecordForStore(st):null;
-    const host=hostOf(c.link||c.affiliateUrl||c.url||'');
-    const byDomain=(DB.networks||[]).find(x=>x.domain===host);
-    const rec=byDomain||n;const key=rec?(rec.slug||slugify(rec.name||rec.domain)):'';
+    const key=n?n.slug:'';
     bump(key,'links');
   });
   return usage;
 }
-function viewNetworks(v){
+function viewNetworks(v){syncListRoute();
   const usage=networkUsage();
   const rows=(DB.networks||[]).filter(n=>!networkQ||((n.name||'')+' '+(n.slug||'')+' '+(n.domain||'')).toLowerCase().includes(networkQ))
     .sort((a,b)=>((usage[b.slug]?.links||0)-(usage[a.slug]?.links||0)));
   v.innerHTML=`<div class="page-head"><h2>Networks</h2><button class="btn" id="add-network">+ New Network</button></div>
-  <p class="sub">Affiliate networks. Stores can be assigned to a network in the store editor. A network cannot be deleted while stores use it.</p>
+  <p class="sub">Sirf asal affiliate networks yahan hain — Admitad, Awin, CJ waghera. Random website domains network nahi hote, wo neeche alag diagnostic mein hain. Store edit karke us ka network select karen. Jo network stores istemal kar rahe hon, wo delete nahi hoga.</p>
   <div class="panel"><div class="toolbar"><input id="q" placeholder="Search networks..." value="${esc(networkQ)}"></div>
-  <table><tr><th>Name</th><th>Slug</th><th>Link domain</th><th>Stores</th><th>Links</th><th>Notes / link format</th><th>Actions</th></tr>
+  <table><tr><th>Name</th><th>URL wala naam (slug)</th><th>Link ki website (domain)</th><th>Stores</th><th>Links</th><th>Notes / link format</th><th>Actions</th></tr>
   ${rows.map(n=>{const u=usage[n.slug]||{stores:0,links:0};return `<tr><td><b>${esc(n.name||'')}</b></td><td><code>${esc(n.slug||'')}</code></td>
   <td>${esc(n.domain||'')}</td><td>${u.stores}</td><td>${u.links}</td><td>${esc(n.notes||'')}</td>
   <td style="white-space:nowrap"><button class="btn alt small" data-edit="${esc(n.slug)}">Edit</button>
   <button class="btn danger small" data-del="${esc(n.slug)}">Delete</button></td></tr>`}).join('')||'<tr><td colspan="7">No networks match.</td></tr>'}
+  </table></div>
+  <div class="panel"><h3>Diagnostic — links mein mile domains (ye networks NAHI hain)</h3>
+  <p class="sub">Store/offer links ki websites gin kar dikhayi gayi hain taake pata chale link kahan jata hai. <code>/g/...</code> wale chhote domains Admitad ke deeplink domains hain — un stores ka network Admitad hai, domain khud network nahi hai.</p>
+  <table><tr><th>Link domain</th><th>Links</th><th>Samajh</th></tr>
+  ${(()=>{const counts={};const admitad=new Set();
+    const scan=(url)=>{const h=hostOf(url||'');if(!h)return;counts[h]=(counts[h]||0)+1;
+      if(/\/g\/[a-z0-9]+68b264a76/.test(url||''))admitad.add(h)};
+    DB.stores.forEach(st=>scan(st.affiliateLink||st.affiliateUrl));
+    DB.coupons.forEach(c=>scan(c.link||c.affiliateUrl||c.url));
+    return Object.entries(counts).sort((a,b)=>b[1]-a[1]).slice(0,60)
+      .map(([h,n])=>`<tr><td><code>${esc(h)}</code></td><td>${n}</td><td>${admitad.has(h)?'Admitad deeplink domain':'Direct store / other link'}</td></tr>`).join('');
+  })()}
   </table></div>`;
   $('#q').oninput=e=>{networkQ=e.target.value.toLowerCase();render();const q=$('#q');q.focus();q.setSelectionRange(q.value.length,q.value.length)};
   $('#add-network').onclick=()=>networkForm(null);
@@ -1506,13 +1948,13 @@ function viewNetworks(v){
     try{await save('networks','Network deleted');render()}catch(e){msg(e.message,'err')}
   });
 }
-function networkForm(slug){
+function networkForm(slug){if(slug)openRoute('networks',{edit:slug});else openRoute('networks',{add:1});
   const existing=slug?(DB.networks||[]).find(n=>n.slug===slug):null;
   const n=existing||{name:'',slug:'',domain:'',notes:''};
   openModal(slug?'Edit network':'Add network',`
-   ${field('name','Network name',n.name,{required:true,placeholder:'e.g. Admitad'})}
+   ${field('name','Network ka naam',n.name,{required:true,placeholder:'e.g. Admitad, Awin, CJ',help:'Asal affiliate network ka naam likhen. Kisi random website ka domain network nahi hota. Example: Admitad.'})}
    ${field('slug','Slug (auto from name if empty)',n.slug,{pattern:'[a-z0-9-]*',placeholder:'e.g. admitad'})}
-   ${field('domain','Link domain',n.domain,{placeholder:'e.g. ntzgd.com'})}
+   ${field('domain','Network ki main website (domain)',n.domain,{placeholder:'e.g. ad.admitad.com',help:'Network ki pehchan wali main website. Admitad ke deeplink domains alag alag hote hain, wo yahan nahi likhne. Example: ad.admitad.com.'})}
    ${field('notes','Notes / link format',n.notes,{type:'textarea',rows:3,placeholder:'e.g. Deeplink: base + ?ulp= + plain target URL, no encoding'})}`,
   async fd=>{
     const name=String(fd.get('name')||'').trim();
@@ -1674,8 +2116,8 @@ function viewSettings(v){
     ?`<p style="margin-top:14px">Main admin password is set in Cloudflare Pages environment variables (<code>ADMIN_PASSWORD_SHA256</code>). To change it, update that hash in Cloudflare and redeploy. Main admin username is set server-side; set <code>ADMIN_USERNAME</code> in Cloudflare to change it. This env login always works, even if the users list is empty.</p>`
     :`<p class="row" style="margin-top:14px"><button class="btn" id="own-pw">Change my password</button></p>`}
   </div>
-  <div class="panel"><h3>Diagnostics — data field names</h3>
-  <p class="sub">Field names currently present in each data file. Useful when checking imports or asking for help.</p>
+  <div class="panel"><h3>Diagnostics — data ki technical maloomat</h3>
+  <p class="sub">Ye sirf technical check ke liye hai: har data file mein kitni cheezen hain aur un ke field names kya hain. Roz ke kaam mein isay change nahi karna.</p>
   <table><tr><th>File</th><th>Records</th><th>Fields</th></tr>
   ${Object.keys(FILES).map(k=>{const d=DB[k];const fields=Array.isArray(d)?[...new Set(d.flatMap(x=>x&&typeof x==='object'?Object.keys(x):[]))].sort():Object.keys(d||{});
     return `<tr><td><code>${FILES[k]}</code></td><td>${Array.isArray(d)?d.length:'—'}</td><td><small>${esc(fields.join(', '))}</small></td></tr>`}).join('')}
@@ -1786,7 +2228,7 @@ async function start(){
   $('#login').style.display='none';$('#app').style.display='flex';
   try{
     await loadAll();
-    renderNav();render();
+    await applyRoute();
   }catch(e){
     renderNav();
     $('#view').innerHTML=`<div class="msg err">Could not load data: ${esc(e.message)}</div>`;
