@@ -8,7 +8,8 @@
       "headline": "UP TO 80% OFF",
       "sub": "Smart Tech, Drones & Wireless Audio",
       "cta": "Shop Deals",
-      "active": true
+      "active": true,
+      "position": 1
     },
     {
       "link": "/wondershare-filmora-coupons",
@@ -18,7 +19,8 @@
       "headline": "SAVE UP TO 60%",
       "sub": "Filmora 15, PDFelement & Recoverit",
       "cta": "Get Discounts",
-      "active": true
+      "active": true,
+      "position": 2
     },
     {
       "link": "/lenovo-coupons",
@@ -28,7 +30,8 @@
       "headline": "UP TO 60% OFF",
       "sub": "ThinkPad X1, Legion AI & Yoga PCs",
       "cta": "Explore Deals",
-      "active": true
+      "active": true,
+      "position": 3
     }
   ],
   "saudiStoreIds": [
@@ -69,5 +72,20 @@
     "1password-individual-annual-25-off",
     "expressvpn-12month-discount-3mo-free",
     "protonvpn-2year-plus-discount"
-  ]
+  ],
+  "popularCategories": [
+    "Software",
+    "Gaming",
+    "Apps",
+    "AI Tools",
+    "Productivity",
+    "PC Tools"
+  ],
+  "sections": {
+    "slider": true,
+    "saudi": true,
+    "featured": true,
+    "mostPopular": true,
+    "popularCategories": true
+  }
 }

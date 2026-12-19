@@ -1,0 +1,74 @@
+[
+  {
+    "key": "coupon",
+    "label": "COUPON",
+    "color": "#f97316",
+    "textColor": "#ffffff",
+    "enabled": true,
+    "builtin": true,
+    "position": 1
+  },
+  {
+    "key": "sale",
+    "label": "SALE",
+    "color": "#122f52",
+    "textColor": "#ffffff",
+    "enabled": true,
+    "builtin": true,
+    "position": 2
+  },
+  {
+    "key": "printable",
+    "label": "PRINTABLE",
+    "color": "#16a34a",
+    "textColor": "#ffffff",
+    "enabled": true,
+    "builtin": true,
+    "position": 3
+  },
+  {
+    "key": "code",
+    "label": "CODE",
+    "color": "#7c3aed",
+    "textColor": "#ffffff",
+    "enabled": true,
+    "builtin": false,
+    "position": 4
+  },
+  {
+    "key": "deal",
+    "label": "DEAL",
+    "color": "#0891b2",
+    "textColor": "#ffffff",
+    "enabled": true,
+    "builtin": false,
+    "position": 5
+  },
+  {
+    "key": "promo",
+    "label": "PROMO",
+    "color": "#334155",
+    "textColor": "#ffffff",
+    "enabled": true,
+    "builtin": false,
+    "position": 6
+  },
+  {
+    "key": "app-deal",
+    "label": "APP DEAL",
+    "color": "#334155",
+    "textColor": "#ffffff",
+    "enabled": true,
+    "builtin": false,
+    "position": 7
+  },
+  {
+    "key": "rewards",
+    "label": "REWARDS",
+    "color": "#334155",
+    "textColor": "#ffffff",
+    "enabled": true,
+    "builtin": false,
+    "position": 8
+  }
+]

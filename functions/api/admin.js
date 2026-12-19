@@ -16,7 +16,7 @@
 
 const DATA_FILES = new Set([
   'data/stores.json', 'data/coupons.json', 'data/categories.json',
-  'data/blogs.json', 'data/products.json', 'data/homepage.json',
+  'data/blogs.json', 'data/products.json', 'data/homepage.json', 'data/coupon-types.json',
   'data/settings.json', 'data/networks.json'
 ]);
 const UPLOAD_RE = /^assets\/images\/(brands|blog|products|categories|banners|site)\/[a-z0-9][a-z0-9._-]*\.(png|jpg|jpeg|webp|svg|gif|ico)$/;
@@ -169,7 +169,7 @@ async function saveUsers(env, users, sha, message) {
   return ghPutFile(env, USERS_PATH, JSON.stringify(users, null, 2) + '\n', sha, message);
 }
 function publicUser(u) {
-  return { username: u.username, role: u.role === 'admin' ? 'admin' : 'user', created: u.created || null };
+  return { username: u.username, email: u.email || '', firstName: u.firstName || '', lastName: u.lastName || '', role: u.role === 'admin' ? 'admin' : 'user', created: u.created || null };
 }
 async function hashPassword(password) {
   const saltBytes = crypto.getRandomValues(new Uint8Array(16));
@@ -333,7 +333,7 @@ export async function onRequestPost(context) {
       const { users } = await loadUsers(env);
       return json({
         ok: true,
-        mainAdmin: { username: mainUsername(env), role: 'admin', created: null, main: true },
+        mainAdmin: { username: mainUsername(env), email: mainUsername(env), firstName: '', lastName: '', role: 'admin', created: null, main: true },
         users: users.map(publicUser)
       });
     }
@@ -350,9 +350,24 @@ export async function onRequestPost(context) {
         return json({ ok: false, error: 'Username already exists' }, 400);
       }
       const { salt, hash } = await hashPassword(password);
-      users.push({ username, salt, hash, role, created: new Date().toISOString() });
+      users.push({ username, email: String(body.email || '').trim(), firstName: String(body.firstName || '').trim(), lastName: String(body.lastName || '').trim(), salt, hash, role, created: new Date().toISOString() });
       await saveUsers(env, users, sha, 'Admin: add user ' + username);
       return json({ ok: true, user: publicUser(users[users.length - 1]) });
+    }
+
+    if (body.action === 'users_update') {
+      if (!isAdmin) return json({ ok: false, error: 'Only admin can manage users' }, 403);
+      const username = String(body.currentUsername || body.username || '').trim().toLowerCase();
+      if (username === mainUsername(env)) return json({ ok: false, error: 'Main admin is set in Cloudflare, not here' }, 400);
+      const { users, sha } = await loadUsers(env);
+      const user = users.find(u => String(u.username || '').toLowerCase() === username);
+      if (!user) return json({ ok: false, error: 'User not found' }, 404);
+      user.email = String(body.email || '').trim();
+      user.firstName = String(body.firstName || '').trim();
+      user.lastName = String(body.lastName || '').trim();
+      if (username !== me.username) user.role = body.role === 'admin' ? 'admin' : 'user';
+      await saveUsers(env, users, sha, 'Admin: update user ' + username);
+      return json({ ok: true, user: publicUser(user) });
     }
     if (body.action === 'users_delete') {
       if (!isAdmin) return json({ ok: false, error: 'Only admin can manage users' }, 403);

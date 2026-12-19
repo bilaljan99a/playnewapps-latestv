@@ -43,10 +43,32 @@
   Promise.all([
     fetch('/data/homepage.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
     fetch('/data/stores.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
-    fetch('/data/coupons.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+    fetch('/data/coupons.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
+    fetch('/data/categories.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
   ]).then(function (res) {
-    var home = res[0], stores = res[1], coupons = res[2];
+    var home = res[0], stores = res[1], coupons = res[2], categories = res[3];
     if (!home) return;
+
+    var sections = home.sections || {};
+    [['slider','brand-banners'],['saudi','saudi-stores'],['featured','stores'],
+     ['mostPopular','deals'],['popularCategories','popular-categories']].forEach(function (pair) {
+      var el = document.getElementById(pair[1]);
+      if (el && sections[pair[0]] === false) el.style.display = 'none';
+    });
+    var catGrid = document.querySelector('.popular-categories-grid');
+    if (catGrid && Array.isArray(home.popularCategories) && home.popularCategories.length) {
+      var catByName = {};
+      if (Array.isArray(categories)) categories.forEach(function (c) { catByName[c.name] = c; });
+      var catHtml = home.popularCategories.map(function (name) {
+        var c = catByName[name] || {};
+        var icon = c.icon || 'category';
+        return '<a href="/stores?category=' + encodeURIComponent(name) + '" class="category-pill-card" aria-label="' + esc(name) + ' Category">' +
+          (c.image ? '<img src="' + esc(c.image) + '" alt="" width="28" height="28" loading="lazy" style="object-fit:contain">' :
+            '<span class="material-icons-round category-pill-icon" aria-hidden="true">' + esc(icon) + '</span>') +
+          '<span class="category-pill-text">' + esc(name) + '</span></a>';
+      }).join('');
+      if (catHtml) catGrid.innerHTML = catHtml;
+    }
     var grid = document.querySelector('.brand-banners-grid');
     if (grid && Array.isArray(home.banners)) {
       var active = home.banners.filter(function (b) { return b && b.active !== false && b.image; });

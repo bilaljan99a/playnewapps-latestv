@@ -78,6 +78,14 @@ small{color:#646970}.count{float:right;font-weight:400;color:#646970;font-size:1
 .editor .body img{max-width:100%;height:auto}
 .editor textarea.html{border:0;margin:0;border-radius:0 0 6px 6px;font-family:ui-monospace,monospace;font-size:12px;min-height:340px}
 .faqitem{border:1px solid #dcdcde;border-radius:6px;padding:12px 14px;margin-bottom:10px;background:#fcfcfc}
+
+.page-head{display:flex;align-items:flex-start;gap:14px}.page-head h2{flex:1}.quick{display:flex;gap:10px;flex-wrap:wrap}.quick .btn{padding:10px 16px}
+.star{background:none;border:0;font-size:22px;line-height:1;cursor:pointer;color:#c3c4c7;padding:2px}.star.on{color:#f59e0b}.star:hover{color:#ea580c}
+.type-badge{display:inline-block;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.3px}
+.avatar{width:38px;height:38px;border-radius:50%;background:#122f52;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-weight:800}
+.swatches{display:flex;gap:7px;flex-wrap:wrap;margin:6px 0 12px}.swatch{width:30px;height:30px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px #c3c4c7;cursor:pointer}
+.bulkbar{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.bulkbar select{width:auto;margin:0}
+.attention{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}.attention button{text-align:left;background:#fff7ed;border:1px solid #fed7aa;border-radius:6px;padding:12px;cursor:pointer;font:inherit}.attention button:hover{border-color:#f97316}
 @media(max-width:820px){.side{width:58px}.side .brand h1,.side .brand p,.side .who,.nav button span.lbl,.nav .badge{display:none}.nav button{justify-content:center;padding:11px 0}.main{padding:16px 12px}.grid2{grid-template-columns:1fr}}
 </style></head><body>
 
@@ -113,7 +121,7 @@ small{color:#646970}.count{float:right;font-weight:400;color:#646970;font-size:1
 <script>
 let token=sessionStorage.getItem('pna_admin_token')||'';
 let ME=null, view='dash';
-let DB={stores:[],coupons:[],categories:[],blogs:[],products:[],homepage:{},settings:{},networks:[]}, SHA={};
+let DB={stores:[],coupons:[],categories:[],couponTypes:[],blogs:[],products:[],homepage:{},settings:{},networks:[]}, SHA={};
 let USERS=null, ACTIVITY=null, REDIRECTS=null;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -124,7 +132,7 @@ async function api(body){
   if(!r.ok)throw new Error(d.error||('Request failed '+r.status));
   return d;
 }
-const FILES={stores:'data/stores.json',coupons:'data/coupons.json',categories:'data/categories.json',blogs:'data/blogs.json',products:'data/products.json',homepage:'data/homepage.json',settings:'data/settings.json',networks:'data/networks.json'};
+const FILES={stores:'data/stores.json',coupons:'data/coupons.json',categories:'data/categories.json',couponTypes:'data/coupon-types.json',blogs:'data/blogs.json',products:'data/products.json',homepage:'data/homepage.json',settings:'data/settings.json',networks:'data/networks.json'};
 async function loadFile(k){
   const d=await api({action:'get',path:FILES[k]});
   SHA[k]=d.sha; DB[k]=JSON.parse(d.content);
@@ -143,6 +151,27 @@ function setFeatured(x,v){x.featured=v;x.isFeatured=v}
 function slugify(s){return String(s||'').toLowerCase().trim().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
 function isExpired(c){const e=c.expiryDate||c.expiry;return e&&new Date(e)<new Date(new Date().toDateString())}
 function pageFileFor(url,id){let u=String(url||('/'+id+'-coupons')).replace(/^\//,'').replace(/\.html$/,'');return u+'.html'}
+function perPage(){const n=Number(DB.settings&&DB.settings.panelPerPage);return [25,50,100].includes(n)?n:50}
+function hostOf(url){try{return new URL(url).hostname.replace(/^www\./,'')}catch{return ''}}
+function networkRecordForStore(store){
+  const nets=DB.networks||[];
+  if(store.network)return nets.find(n=>n.slug===store.network||n.name===store.network||n.domain===store.network)||{slug:store.network,name:store.network};
+  const host=hostOf(store.affiliateLink||store.affiliateUrl||'');
+  return nets.find(n=>n.domain===host)||null;
+}
+function networkLabel(store){const n=networkRecordForStore(store);return n?(n.name||n.slug||n.domain):'—'}
+function typeKey(t){return slugify(String(t||'sale'))||'sale'}
+function typeRecord(t){
+  const key=typeKey(t);
+  return (DB.couponTypes||[]).find(x=>x.key===key)||{key,label:String(t||'SALE').toUpperCase(),color:'#dbeafe',textColor:'#1e40af',enabled:true};
+}
+function typeBadge(t){const r=typeRecord(t);return `<span class="type-badge" style="background:${esc(r.color||'#dbeafe')};color:${esc(r.textColor||'#1e40af')}">${esc(r.label||t||'SALE')}</span>`}
+function enabledTypes(current){
+  const list=(DB.couponTypes||[]).filter(t=>t.enabled!==false);
+  if(current&&!list.some(t=>t.key===typeKey(current)))list.push(typeRecord(current));
+  return list.length?list:[typeRecord('sale')];
+}
+let pendingSlideAdd=false;
 
 /* ---------- image upload ---------- */
 async function uploadImage(file,folder,baseName){
@@ -331,7 +360,7 @@ function wireCounts(pairs){pairs.forEach(([name,limit])=>charCount('f-'+name,lim
 const NAV=[
  ['dash','▦','Dashboard'],['stores','🏪','Stores'],['offers','🎟️','Offers & Coupons'],
  ['cats','🗂️','Categories'],['types','🏷️','Coupon Types'],['blog','📝','Blog'],
- ['products','🛍️','Products'],['homepage','🏠','Homepage'],['networks','🌐','Networks'],
+ ['products','🛍️','Products'],['slider','🖼️','Slider'],['homepage','🏠','Homepage'],['networks','🌐','Networks'],
  ['redirects','↪️','Redirects'],['activity','🕘','Activity Log'],['backup','💾','Backup'],
  ['settings','⚙️','Settings'],['users','👥','Users & Access']
 ];
@@ -353,6 +382,9 @@ async function viewDash(v){
   const expired=DB.coupons.filter(isExpired).length;
   const noCoupons=DB.stores.filter(s=>couponCount(s.id)===0);
   const inactive=DB.stores.filter(s=>s.status==='inactive').length;
+  const missingLinks=DB.stores.filter(s=>!(s.affiliateLink||s.affiliateUrl)).length;
+  const missingLogos=DB.stores.filter(s=>!s.logo).length;
+  const draftBlogs=DB.blogs.filter(b=>b.status==='draft').length;
   v.innerHTML=`<h2>Dashboard</h2><p class="sub">PlayNewApps store, offers and content at a glance. Every save is a GitHub commit, so anything can be rolled back.</p>
   <div class="cards">
    <button type="button" class="card clickable" data-dash="stores" title="Show all stores"><b>${DB.stores.length}</b><span>Stores</span><span class="go">View stores →</span></button>
@@ -365,6 +397,20 @@ async function viewDash(v){
    <button type="button" class="card clickable ${noCoupons.length?'warn':''}" data-dash="no-offers" title="Show stores without offers"><b>${noCoupons.length}</b><span>Stores without offers</span><span class="go">View these stores →</span></button>
    <button type="button" class="card clickable" data-dash="inactive" title="Show inactive stores"><b>${inactive}</b><span>Inactive stores</span><span class="go">View inactive →</span></button>
   </div>
+  <div class="panel"><h3>Needs attention</h3><div class="attention">
+   <button data-attn="expired"><b>${expired} expired offers</b><br><small>Update or delete expired offers</small></button>
+   <button data-attn="no-offers"><b>${noCoupons.length} stores without offers</b><br><small>Add offers to these stores</small></button>
+   <button data-attn="missing-links"><b>${missingLinks} stores without affiliate link</b><br><small>Check store affiliate links</small></button>
+   <button data-attn="inactive"><b>${inactive} inactive stores</b><br><small>Review inactive stores</small></button>
+   <button data-attn="drafts"><b>${draftBlogs} draft blog posts</b><br><small>Finish and publish drafts</small></button>
+   <button data-attn="logos"><b>${missingLogos} stores without logo</b><br><small>Upload missing store logos</small></button>
+  </div></div>
+  <div class="panel"><h3>Quick Add</h3><div class="quick">
+   <button class="btn" id="quick-store">+ Add Store</button>
+   <button class="btn" id="quick-coupon">+ Add Coupon</button>
+   <button class="btn" id="quick-blog">+ Add Blog Post</button>
+   <button class="btn" id="quick-slide">+ Add Slide</button>
+  </div></div>
   ${expired?`<div class="panel"><h3>⚠ Expired offers (${expired})</h3><p>These offers passed their expiry date. Update or delete them in Offers &amp; Coupons.</p><button class="btn alt small" id="dash-expired">Show expired offers</button></div>`:''}
   ${noCoupons.length?`<div class="panel"><h3>Stores without offers (${noCoupons.length})</h3><p>${noCoupons.slice(0,15).map(s=>esc(s.name)).join(', ')}${noCoupons.length>15?' …':''}</p><button class="btn alt small" id="dash-no-offers">Show stores without offers</button></div>`:''}
   <div class="panel"><h3>Recent activity</h3><div id="dash-activity">Loading...</div></div>
@@ -387,6 +433,19 @@ async function viewDash(v){
     'inactive':()=>openStores('','inactive')
   };
   v.querySelectorAll('[data-dash]').forEach(card=>card.onclick=()=>dashActions[card.dataset.dash]());
+  v.querySelectorAll('[data-attn]').forEach(b=>b.onclick=()=>{
+    const k=b.dataset.attn;
+    if(k==='expired')openOffers('expired');
+    else if(k==='no-offers')openStores('','no-offers');
+    else if(k==='missing-links')openStores('','missing-link');
+    else if(k==='inactive')openStores('','inactive');
+    else if(k==='logos')openStores('','missing-logo');
+    else {blogStatus='draft';go('blog')}
+  });
+  $('#quick-store').onclick=()=>storeEditor(null);
+  $('#quick-coupon').onclick=()=>offerForm(null);
+  $('#quick-blog').onclick=()=>blogEditor(null);
+  $('#quick-slide').onclick=()=>{pendingSlideAdd=true;go('slider')};
   const b=$('#dash-expired');if(b)b.onclick=()=>openOffers('expired');
   const nb=$('#dash-no-offers');if(nb)nb.onclick=()=>openStores('','no-offers');
   try{
@@ -400,14 +459,14 @@ function activityTable(commits){
 }
 
 /* ---------- Stores list ---------- */
-let storeQ='',storePage=0,storeRegion='',storeCat='',storeFilter='';
+let storeQ='',storePage=0,storeRegion='',storeCat='',storeFilter='',storeNetwork='',storeStatus='';
 function allCategoryNames(){
   const set=new Set(DB.categories.map(c=>c.name));
   DB.stores.forEach(s=>(s.categories||[]).forEach(c=>set.add(c)));
   return [...set].sort();
 }
 function viewStores(v){
-  const per=25;
+  const per=perPage();
   const rows=DB.stores.map((s,i)=>({s,i})).filter(({s})=>{
     if(storeRegion==='__global'&&s.region)return false;
     if(storeRegion&&storeRegion!=='__global'&&s.region!==storeRegion)return false;
@@ -415,13 +474,18 @@ function viewStores(v){
     if(storeFilter==='featured'&&!isFeatured(s))return false;
     if(storeFilter==='no-offers'&&couponCount(s.id)!==0)return false;
     if(storeFilter==='inactive'&&s.status!=='inactive')return false;
+    if(storeFilter==='missing-link'&&(s.affiliateLink||s.affiliateUrl))return false;
+    if(storeFilter==='missing-logo'&&s.logo)return false;
+    if(storeNetwork){const n=networkRecordForStore(s);if(!n||(n.slug||n.name)!==storeNetwork)return false}
+    if(storeStatus==='active'&&s.status==='inactive')return false;
+    if(storeStatus==='inactive'&&s.status!=='inactive')return false;
     if(storeQ&&!(s.name+' '+s.id+' '+(s.region||'')).toLowerCase().includes(storeQ))return false;
     return true;
   }).sort((a,b)=>(a.s.position??9999)-(b.s.position??9999));
   const pages=Math.max(1,Math.ceil(rows.length/per));if(storePage>=pages)storePage=pages-1;
   const page=rows.slice(storePage*per,storePage*per+per);
   const regions=[...new Set(DB.stores.map(s=>s.region).filter(Boolean))];
-  const filterLabel={'featured':'Featured stores','no-offers':'Stores without offers','inactive':'Inactive stores'}[storeFilter];
+  const filterLabel={'featured':'Featured stores','no-offers':'Stores without offers','inactive':'Inactive stores','missing-link':'Stores without affiliate link','missing-logo':'Stores without logo'}[storeFilter];
   v.innerHTML=`<h2>Stores</h2><p class="sub">${rows.length} of ${DB.stores.length} stores shown${storeRegion?' · Region: '+esc(storeRegion==='__global'?'Global / English':storeRegion):''}${filterLabel?' · '+filterLabel:''}. Edit opens the full store editor: logo upload, page content with images, SEO, FAQs and offers.</p>
   <div class="panel"><div class="toolbar">
    <input id="q" placeholder="Search stores..." value="${esc(storeQ)}">
@@ -434,21 +498,25 @@ function viewStores(v){
     <option value="featured" ${storeFilter==='featured'?'selected':''}>Featured only</option>
     <option value="no-offers" ${storeFilter==='no-offers'?'selected':''}>Without offers only</option>
     <option value="inactive" ${storeFilter==='inactive'?'selected':''}>Inactive only</option></select>
+   <select id="fnetwork"><option value="">All networks</option>${(DB.networks||[]).map(n=>`<option value="${esc(n.slug||n.name)}" ${storeNetwork===(n.slug||n.name)?'selected':''}>${esc(n.name||n.slug)}</option>`).join('')}</select>
+   <select id="fstatus"><option value="">All statuses</option><option value="active" ${storeStatus==='active'?'selected':''}>Active</option><option value="inactive" ${storeStatus==='inactive'?'selected':''}>Inactive</option></select>
    <span class="spacer"></span>
    <button class="btn alt" id="bulk-feat">Feature selected</button>
-   <button class="btn" id="add-store">+ Add store</button></div>
-  <div style="overflow:auto"><table><tr><th></th><th>Logo</th><th>Store</th><th>Offers</th><th>Categories</th><th>Region</th><th>Pos</th><th>Status</th><th>Featured</th><th>Actions</th></tr>
+   <button class="btn" id="add-store">+ New Store</button></div>
+  <div style="overflow:auto"><table><tr><th></th><th>Logo</th><th>Store</th><th>Network</th><th>Coupons</th><th>Categories</th><th>Region</th><th>Affiliate link</th><th>Pos</th><th>Status</th><th>Featured</th><th>Actions</th></tr>
   ${page.map(({s,i})=>`<tr>
    <td><input type="checkbox" data-sel="${i}"></td>
    <td>${s.logo?`<img class="logo" src="${esc(s.logo)}" alt="" onerror="this.style.display='none'">`:''}</td>
    <td><b>${esc(s.name)}</b><br><small><a href="${esc(s.storeUrl||('/'+s.id+'-coupons'))}" target="_blank">${esc(s.storeUrl||('/'+s.id+'-coupons'))}</a> · ${esc(s.id)}</small></td>
-   <td>${couponCount(s.id)}</td>
+   <td>${esc(networkLabel(s))}</td>
+   <td><button class="btn alt small" data-store-offers="${esc(s.id)}" title="Show this store's offers">${couponCount(s.id)}</button></td>
    <td>${esc((s.categories||[]).slice(0,3).join(', '))}</td>
    <td>${s.region?`<span class="pill green">${esc(s.region)}</span>`:'<span class="pill">Global / English</span>'}</td>
+   <td>${(s.affiliateLink||s.affiliateUrl)?'<span class="pill green">ready</span>':'<span class="pill red">missing</span>'} <button class="btn alt small" data-check-link="${i}">Check</button></td>
    <td>${esc(s.position??'')}</td>
    <td>${s.status==='inactive'?'<span class="pill red">inactive</span>':'<span class="pill green">active</span>'}</td>
-   <td><input type="checkbox" data-feat="${i}" ${isFeatured(s)?'checked':''}></td>
-   <td style="white-space:nowrap"><button class="btn small" data-edit="${i}">Edit</button> <button class="btn danger small" data-del="${i}">Delete</button></td></tr>`).join('')||'<tr><td colspan="10">No stores match this filter.</td></tr>'}
+   <td><button class="star ${isFeatured(s)?'on':''}" data-star="${i}" title="Toggle featured">${isFeatured(s)?'★':'☆'}</button><input type="checkbox" data-feat="${i}" ${isFeatured(s)?'checked':''} style="display:none"></td>
+   <td style="white-space:nowrap"><button class="btn small" data-edit="${i}">Edit</button> <button class="btn alt small" data-add-coupon="${i}">Add Coupon</button> <button class="btn danger small" data-del="${i}">Delete</button></td></tr>`).join('')||'<tr><td colspan="12">No stores match this filter.</td></tr>'}
   </table></div>
   <div class="pager"><button class="btn alt small" id="prev" ${storePage===0?'disabled':''}>← Prev</button>
   <span>Page ${storePage+1} of ${pages} · ${rows.length} stores</span>
@@ -458,6 +526,20 @@ function viewStores(v){
   $('#fregion').onchange=e=>{storeRegion=e.target.value;storePage=0;render()};
   $('#fcat').onchange=e=>{storeCat=e.target.value;storePage=0;render()};
   $('#fstorefilter').onchange=e=>{storeFilter=e.target.value;storePage=0;render()};
+  $('#fnetwork').onchange=e=>{storeNetwork=e.target.value;storePage=0;render()};
+  $('#fstatus').onchange=e=>{storeStatus=e.target.value;storePage=0;render()};
+  v.querySelectorAll('[data-store-offers]').forEach(b=>b.onclick=()=>{offerStore=b.dataset.storeOffers;offerQ='';offerType='';offerFilter='';offerPage=0;go('offers')});
+  v.querySelectorAll('[data-add-coupon]').forEach(b=>b.onclick=()=>offerForm(null,DB.stores[+b.dataset.addCoupon].id));
+  v.querySelectorAll('[data-star]').forEach(b=>b.onclick=async()=>{
+    const st=DB.stores[+b.dataset.star];setFeatured(st,!isFeatured(st));
+    try{await save('stores',(isFeatured(st)?'Featured ':'Unfeatured ')+st.name);render()}catch(e){msg(e.message,'err')}
+  });
+  v.querySelectorAll('[data-check-link]').forEach(b=>b.onclick=()=>{
+    const st=DB.stores[+b.dataset.checkLink],url=st.affiliateLink||st.affiliateUrl||'';
+    if(!url){msg(st.name+': affiliate link missing. Edit the store and add it.','warn');return}
+    try{const u=new URL(url);msg(st.name+' affiliate link format is valid. Domain: '+u.hostname+(u.searchParams.has('ulp')?' · deeplink target present.':' · no ulp deeplink target.'))}
+    catch{msg(st.name+' affiliate link is not a valid URL.','err')}
+  });
   $('#prev').onclick=()=>{storePage--;render()};$('#next').onclick=()=>{storePage++;render()};
   $('#save-feat').onclick=async()=>{v.querySelectorAll('[data-feat]').forEach(c=>setFeatured(DB.stores[+c.dataset.feat],c.checked));try{await save('stores','Featured stores');render()}catch(e){msg(e.message,'err')}};
   $('#bulk-feat').onclick=async()=>{
@@ -519,6 +601,10 @@ async function storeEditor(idx){
        <div>${field('website','Store website',s.website,{type:'url',placeholder:'https://...'})}</div>
        <div>${field('storeUrl','Page on this site',s.storeUrl||(s.id?'/'+s.id+'-coupons':''),{placeholder:'/noon-coupons'})}</div>
        <div>${field('affiliateLink','Affiliate link / deeplink base',s.affiliateLink||s.affiliateUrl,{type:'url',placeholder:'https://.../?ulp='})}</div>
+       <div><label>Network</label><select id="f-network"><option value="">— No network —</option>
+        ${(DB.networks||[]).map(n=>{const val=n.slug||slugify(n.name||n.domain);const cur=networkRecordForStore(s);return `<option value="${esc(val)}" ${cur&&(cur.slug||slugify(cur.name||cur.domain))===val?'selected':''}>${esc(n.name||val)}</option>`}).join('')}
+       </select></div>
+       <div>${field('shortDescription','Short description',s.shortDescription||'',{placeholder:'One-line store summary'})}</div>
        <div>${field('position','Position (order, lower first)',s.position??'',{type:'number'})}</div>
        <div>${field('status','Status',s.status||'active',{type:'select',options:[{value:'active',label:'Active'},{value:'inactive',label:'Inactive'}]})}</div>
       </div>
@@ -541,7 +627,7 @@ async function storeEditor(idx){
           Object.assign(rec,{id,name,website:$('#f-website').value.trim(),
             storeUrl:$('#f-storeUrl').value.trim()||('/'+id+'-coupons'),
             affiliateLink:$('#f-affiliateLink').value.trim(),affiliateUrl:$('#f-affiliateLink').value.trim(),
-            categories:chosen,about:$('#f-about').value.trim(),status:$('#f-status').value});
+            categories:chosen,about:$('#f-about').value.trim(),shortDescription:$('#f-shortDescription').value.trim(),network:$('#f-network').value,status:$('#f-status').value});
           const region=$('#f-region').value.trim();if(region)rec.region=region;else delete rec.region;
           const pos=$('#f-position').value;if(pos!=='')rec.position=Number(pos);else delete rec.position;
           setFeatured(rec,$('#f-featured').checked);
@@ -579,12 +665,15 @@ async function storeEditor(idx){
           body.innerHTML=`<div class="panel"><h3>SEO — ${esc(p.file)}</h3>
           ${field('title','Meta title',p.title,{limit:60,required:true})}
           ${field('meta','Meta description',p.metaDescription,{type:'textarea',rows:3,limit:160})}
+          ${field('focusKeyword','Focus keyword',s.focusKeyword||'',{placeholder:'e.g. noon coupon code'})}
           <p><small>Page heading (H1) on the live page: <b>${esc(p.h1||'(none)')}</b> — change it in Page Content.</small></p>
           <div class="row"><button class="btn" id="save-seo">Save SEO to live page</button></div></div>`;
           wireCounts([['title',60],['meta',160]]);
           $('#save-seo').onclick=async()=>{
             try{
               const d=await api({action:'page_put',path:p.file,sha:p.sha,title:$('#f-title').value,metaDescription:$('#f-meta').value,message:'Admin: SEO '+p.file});
+              s.focusKeyword=$('#f-focusKeyword').value.trim();s.seoTitle=$('#f-title').value.trim();s.seoDescription=$('#f-meta').value.trim();
+              await save('stores','Store SEO fields saved');
               pageCache=null;msg('SEO saved to live page. Commit '+d.commit.slice(0,7)+'. Live after deploy.');
             }catch(e){msg(e.message,'err')}
           };
@@ -638,7 +727,7 @@ async function storeEditor(idx){
     else if(storeTab==='offers'){
       const mine=DB.coupons.map((c,i)=>({c,i})).filter(({c})=>(c.storeId||(c.store&&c.store.id))===s.id);
       body.innerHTML=`<div class="panel"><div class="toolbar"><h3 style="margin:0">Offers for ${esc(s.name)} (${mine.length})</h3>
-      <span class="spacer"></span><button class="btn" id="add-offer">+ Add offer</button></div>
+      <span class="spacer"></span><button class="btn alt" id="add-multiple">Add multiple coupons</button><button class="btn" id="add-offer">+ New Coupon</button></div>
       <table><tr><th>Title</th><th>Code</th><th>Discount</th><th>Type</th><th>Expiry</th><th>Featured</th><th>Actions</th></tr>
       ${mine.map(({c,i})=>`<tr><td>${esc(c.title||'')}</td><td>${c.code?`<code>${esc(c.code)}</code>`:'—'}</td><td>${esc(c.discount||'')}</td>
       <td>${esc(c.type||'')}</td><td>${esc(c.expiryDate||'')}${isExpired(c)?' <span class="pill red">expired</span>':''}</td>
@@ -646,6 +735,7 @@ async function storeEditor(idx){
       <td style="white-space:nowrap"><button class="btn alt small" data-edit="${i}">Edit</button> <button class="btn danger small" data-del="${i}">Delete</button></td></tr>`).join('')||'<tr><td colspan="7">No offers yet for this store.</td></tr>'}
       </table></div>`;
       $('#add-offer').onclick=()=>offerForm(null,s.id,()=>storeEditor(idx));
+      $('#add-multiple').onclick=()=>multipleCouponsForm(s.id);
       body.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>offerForm(+b.dataset.edit,s.id,()=>storeEditor(idx)));
       body.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{
         if(!confirm('Delete this offer?'))return;
@@ -660,7 +750,7 @@ async function storeEditor(idx){
 /* ---------- Offers & Coupons ---------- */
 let offerQ='',offerStore='',offerPage=0,offerFilter='',offerType='';
 function viewOffers(v){
-  const per=25;
+  const per=perPage();
   const rows=DB.coupons.map((c,i)=>({c,i})).filter(({c})=>{
     const sid=c.storeId||(c.store&&c.store.id)||'';
     if(offerStore&&sid!==offerStore)return false;
@@ -668,36 +758,41 @@ function viewOffers(v){
     if(offerFilter==='expired'&&!isExpired(c))return false;
     if(offerFilter==='featured'&&!isFeatured(c))return false;
     if(offerFilter==='inactive'&&c.status!=='inactive')return false;
+    if(offerFilter==='active'&&c.status==='inactive')return false;
     if(offerQ&&!(sid+' '+(c.title||'')+' '+(c.code||'')).toLowerCase().includes(offerQ))return false;
     return true;
   }).sort((a,b)=>(a.c.position??9999)-(b.c.position??9999));
   const pages=Math.max(1,Math.ceil(rows.length/per));if(offerPage>=pages)offerPage=pages-1;
   const page=rows.slice(offerPage*per,offerPage*per+per);
-  const types=[...new Set(DB.coupons.map(c=>String(c.type||'').toLowerCase()).filter(Boolean))].sort();
+  const types=[...new Set([...(DB.couponTypes||[]).map(t=>t.key),...DB.coupons.map(c=>typeKey(c.type))])].sort();
   const offerFilterLabel={'expired':'Expired offers','featured':'Featured offers','inactive':'Inactive offers'}[offerFilter];
   v.innerHTML=`<h2>Offers &amp; Coupons</h2><p class="sub">${rows.length} of ${DB.coupons.length} offers shown${offerFilterLabel?' · '+offerFilterLabel:''}. Only add codes, discounts and expiry dates you have actually checked.</p>
   <div class="panel"><div class="toolbar">
    <input id="q" placeholder="Search offers..." value="${esc(offerQ)}">
    <select id="fstore"><option value="">All stores</option>${DB.stores.map(s=>`<option value="${esc(s.id)}" ${offerStore===s.id?'selected':''}>${esc(s.name)}</option>`).join('')}</select>
-   <select id="ftype"><option value="">All types</option>${types.map(t=>`<option value="${esc(t)}" ${offerType===t?'selected':''}>${esc(t)}</option>`).join('')}</select>
+   <select id="ftype"><option value="">All types</option>${types.map(t=>`<option value="${esc(t)}" ${offerType===t?'selected':''}>${esc(typeRecord(t).label)}</option>`).join('')}</select>
    <select id="ffilter"><option value="">All offers</option>
     <option value="expired" ${offerFilter==='expired'?'selected':''}>Expired only</option>
     <option value="featured" ${offerFilter==='featured'?'selected':''}>Featured only</option>
-    <option value="inactive" ${offerFilter==='inactive'?'selected':''}>Inactive only</option></select>
-   <span class="spacer"></span><button class="btn" id="add-offer">+ Add offer</button></div>
-  <div style="overflow:auto"><table><tr><th>Store</th><th>Title</th><th>Code</th><th>Discount</th><th>Type</th><th>Expiry</th><th>Status</th><th>Featured</th><th>Actions</th></tr>
+    <option value="active" ${offerFilter==='active'?'selected':''}>Active only</option><option value="inactive" ${offerFilter==='inactive'?'selected':''}>Inactive only</option></select>
+   <span class="spacer"></span><button class="btn alt" id="add-multiple">Add multiple coupons</button><button class="btn" id="add-offer">+ New Coupon</button></div>
+  <div class="bulkbar" style="margin-bottom:12px"><b>Bulk actions:</b>
+   <select id="bulk-action"><option value="">Choose action</option><option value="feature">Feature selected</option><option value="unfeature">Unfeature selected</option><option value="activate">Activate selected</option><option value="deactivate">Deactivate selected</option><option value="delete">Delete selected</option></select>
+   <button class="btn alt small" id="bulk-apply">Apply</button><span id="bulk-count"><small>Select offers with checkboxes</small></span></div>
+  <div style="overflow:auto"><table><tr><th></th><th>Store</th><th>Title</th><th>Code</th><th>Discount</th><th>Type</th><th>Expiry</th><th>Status</th><th>Featured</th><th>Actions</th></tr>
   ${page.map(({c,i})=>{const sid=c.storeId||(c.store&&c.store.id)||'';const st=DB.stores.find(x=>x.id===sid);return `<tr>
+   <td><input type="checkbox" data-bulk="${i}"></td>
    <td>${st&&st.logo?`<img class="logo" src="${esc(st.logo)}" alt="" onerror="this.style.display='none'"> `:''}<b>${esc(storeName(sid)||sid)}</b></td>
    <td>${esc(c.title||'')}<br><small>${esc(c.category||'')}</small></td>
    <td>${c.code?`<code>${esc(c.code)}</code>`:'—'}</td>
    <td>${esc(c.discount||'')}</td>
-   <td><span class="pill blue">${esc(c.type||'SALE')}</span></td>
+   <td>${typeBadge(c.type||'SALE')}</td>
    <td>${esc(c.expiryDate||'')}${isExpired(c)?' <span class="pill red">expired</span>':''}</td>
    <td>${c.status==='inactive'?'<span class="pill red">inactive</span>':'<span class="pill green">active</span>'}</td>
    <td><input type="checkbox" data-feat="${i}" ${isFeatured(c)?'checked':''}></td>
    <td style="white-space:nowrap"><button class="btn alt small" data-edit="${i}">Edit</button>
    <button class="btn alt small" data-dup="${i}">Duplicate</button>
-   <button class="btn danger small" data-del="${i}">Delete</button></td></tr>`}).join('')||'<tr><td colspan="9">No offers match this filter.</td></tr>'}
+   <button class="btn danger small" data-del="${i}">Delete</button></td></tr>`}).join('')||'<tr><td colspan="10">No offers match this filter.</td></tr>'}
   </table></div>
   <div class="pager"><button class="btn alt small" id="prev" ${offerPage===0?'disabled':''}>← Prev</button>
   <span>Page ${offerPage+1} of ${pages} · ${rows.length} offers</span>
@@ -709,6 +804,22 @@ function viewOffers(v){
   $('#ffilter').onchange=e=>{offerFilter=e.target.value;offerPage=0;render()};
   $('#prev').onclick=()=>{offerPage--;render()};$('#next').onclick=()=>{offerPage++;render()};
   $('#save-feat').onclick=async()=>{v.querySelectorAll('[data-feat]').forEach(c=>setFeatured(DB.coupons[+c.dataset.feat],c.checked));try{await save('coupons','Featured offers');render()}catch(e){msg(e.message,'err')}};
+  const bulkBoxes=()=>[...v.querySelectorAll('[data-bulk]:checked')];
+  v.querySelectorAll('[data-bulk]').forEach(c=>c.onchange=()=>{$('#bulk-count').innerHTML='<small>'+bulkBoxes().length+' selected</small>'});
+  $('#bulk-apply').onclick=async()=>{
+    const action=$('#bulk-action').value,sel=bulkBoxes().map(c=>+c.dataset.bulk);
+    if(!action||!sel.length){msg('Choose a bulk action and select offers first.','warn');return}
+    if(action==='delete'&&!confirm('Delete '+sel.length+' selected offers?'))return;
+    if(action==='delete')sel.sort((a,b)=>b-a).forEach(i=>DB.coupons.splice(i,1));
+    else sel.forEach(i=>{const c=DB.coupons[i];
+      if(action==='feature')setFeatured(c,true);
+      if(action==='unfeature')setFeatured(c,false);
+      if(action==='activate')c.status='active';
+      if(action==='deactivate')c.status='inactive';
+    });
+    try{await save('coupons','Bulk action: '+action+' ('+sel.length+' offers)');renderNav();render()}catch(e){msg(e.message,'err')}
+  };
+  $('#add-multiple').onclick=()=>multipleCouponsForm(offerStore||undefined);
   $('#add-offer').onclick=()=>offerForm(null,offerStore||undefined);
   v.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>offerForm(+b.dataset.edit));
   v.querySelectorAll('[data-dup]').forEach(b=>b.onclick=async()=>{
@@ -726,11 +837,11 @@ function viewOffers(v){
 function offerForm(idx,presetStore,after){
   const c=idx==null?{}:DB.coupons[idx];
   const sid=c.storeId||(c.store&&c.store.id)||presetStore||(DB.stores[0]&&DB.stores[0].id)||'';
-  const types=[...new Set(['CODE','SALE',...DB.coupons.map(x=>String(x.type||'').toUpperCase()).filter(Boolean)])];
+  const types=enabledTypes(c.type);
   openModal(idx==null?'Add offer':'Edit offer',`
    <div class="grid2">
     <div>${field('storeId','Store',sid,{type:'select',options:DB.stores.map(s=>({value:s.id,label:s.name}))})}</div>
-    <div>${field('type','Coupon type',String(c.type||'SALE').toUpperCase(),{type:'select',options:types.map(t=>({value:t,label:t}))})}</div>
+    <div>${field('type','Coupon type',typeKey(c.type||'sale'),{type:'select',options:types.map(t=>({value:t.key,label:t.label}))})}</div>
    </div>
    ${field('title','Title',c.title||'',{required:true})}
    ${field('description','Description',c.description||'',{type:'textarea',rows:3})}
@@ -745,6 +856,7 @@ function offerForm(idx,presetStore,after){
     <div>${field('status','Status',c.status==='inactive'?'inactive':'active',{type:'select',options:[{value:'active',label:'Active'},{value:'inactive',label:'Inactive'}]})}</div>
    </div>
    ${field('link','Affiliate link / deeplink',c.link||c.affiliateUrl||c.url||'',{type:'url',required:true,placeholder:'https://.../?ulp=https://store...'})}
+   ${imageFieldHTML('offer-img','Offer image (optional, store logo used if empty)',c.image||'',true)}
    ${field('terms','Terms (optional)',c.terms||'',{type:'textarea',rows:2})}
    ${field('featured','Featured offer',isFeatured(c),{type:'checkbox'})}
    <p><small>Offer image/logo is taken from the store logo automatically.</small></p>`,
@@ -757,7 +869,7 @@ function offerForm(idx,presetStore,after){
       type:get('type'),title:get('title'),description:get('description'),code:get('code'),
       discount:get('discount'),discountType:get('discountType'),discountValue:get('discountValue'),
       link:get('link'),affiliateUrl:get('link'),url:get('link'),category:get('category')||'Shopping',
-      terms:get('terms'),status:get('status')});
+      terms:get('terms'),status:get('status'),image:$('#offer-img').value.trim()});
     if(get('expiryDate'))rec.expiryDate=get('expiryDate');else delete rec.expiryDate;
     if(get('position')!=='')rec.position=Number(get('position'));else delete rec.position;
     setFeatured(rec,!!fd.get('featured'));
@@ -765,28 +877,69 @@ function offerForm(idx,presetStore,after){
     await save('coupons',idx==null?'Offer added':'Offer updated');
     renderNav();if(after)after();else render();
   },idx==null?'Add offer & save':'Save offer',true);
+  wireImageField('offer-img','banners',()=>slugify($('#f-title').value||'offer'));
+}
+function multipleCouponsForm(presetStore){
+  const sid=presetStore||(DB.stores[0]&&DB.stores[0].id)||'';
+  openModal('Add multiple coupons',`
+   <div class="grid2">
+    <div>${field('storeId','Store',sid,{type:'select',options:DB.stores.map(s=>({value:s.id,label:s.name}))})}</div>
+    <div>${field('type','Coupon type','sale',{type:'select',options:enabledTypes().map(t=>({value:t.key,label:t.label}))})}</div>
+    <div>${field('status','Status','active',{type:'select',options:[{value:'active',label:'Active'},{value:'inactive',label:'Inactive'}]})}</div>
+    <div>${field('expiryDate','Default expiry date (only if real)','',{type:'date'})}</div>
+   </div>
+   ${field('link','Default affiliate link / deeplink','',{type:'url',placeholder:'https://.../?ulp=https://store...'})}
+   <label>Coupons — one per line</label>
+   <p><small>Format: <code>Title | Code | Discount | Expiry YYYY-MM-DD | Link</code>. Code, expiry and link are optional if defaults are set. Only add real checked codes/discounts/dates.</small></p>
+   <textarea id="multi-lines" rows="10" placeholder="20% off sitewide | SAVE20 | 20% OFF | 2026-12-31 | https://..."></textarea>`,
+  async fd=>{
+    const get=n=>String(fd.get(n)||'').trim();
+    const st=DB.stores.find(s=>s.id===get('storeId'))||{};
+    const lines=$('#multi-lines').value.split('\n').map(x=>x.trim()).filter(Boolean);
+    if(!lines.length)throw new Error('Add at least one coupon line.');
+    const recs=lines.map((line,n)=>{
+      const [title,code='',discount='',expiry='',link='']=line.split('|').map(x=>x.trim());
+      if(!title)throw new Error('Line '+(n+1)+' has no title.');
+      const rec={id:get('storeId')+'-'+Date.now()+'-'+n,storeId:get('storeId'),
+        store:{id:get('storeId'),name:st.name||get('storeId'),logo:st.logo||'/assets/images/brands/default-store.svg'},
+        type:get('type'),title,code,discount,description:'',category:'Shopping',status:get('status'),
+        link:link||get('link'),affiliateUrl:link||get('link'),url:link||get('link')};
+      const exp=expiry||get('expiryDate');if(exp)rec.expiryDate=exp;
+      if(!rec.link)throw new Error('Line '+(n+1)+' needs a link or a default link.');
+      return rec;
+    });
+    DB.coupons.unshift(...recs);
+    await save('coupons',recs.length+' coupons added');
+    renderNav();render();
+  },'Add all coupons',true);
 }
 
 /* ---------- Categories ---------- */
+let catQ='';
 function viewCats(v){
   const counts={};
   DB.stores.forEach(s=>(s.categories||[]).forEach(c=>counts[c]=(counts[c]||0)+1));
-  const names=allCategoryNames();
-  v.innerHTML=`<h2>Categories</h2><p class="sub">${names.length} categories used by stores. Category page content is editable below the table.</p>
-  <div class="panel"><div class="toolbar"><span class="spacer"></span><button class="btn" id="add-cat">+ Add category</button></div>
-  <table><tr><th>Image/Icon</th><th>Name</th><th>Stores</th><th>Position</th><th>Actions</th></tr>
+  const names=allCategoryNames().filter(n=>!catQ||n.toLowerCase().includes(catQ))
+    .sort((a,b)=>{const ra=DB.categories.find(c=>c.name===a)||{},rb=DB.categories.find(c=>c.name===b)||{};return (ra.position??9999)-(rb.position??9999)||a.localeCompare(b)});
+  v.innerHTML=`<div class="page-head"><h2>Categories</h2><button class="btn" id="add-cat">+ New Category</button></div>
+  <p class="sub">${names.length} categories shown. Parent category, description, image, SEO, homepage visibility and position are editable.</p>
+  <div class="panel"><div class="toolbar"><input id="q" placeholder="Search categories..." value="${esc(catQ)}"></div>
+  <table><tr><th>Image/Icon</th><th>Name</th><th>Parent</th><th>Stores</th><th>Homepage</th><th>Position</th><th>Actions</th></tr>
   ${names.map(name=>{
     const rec=DB.categories.find(c=>c.name===name)||{};
     const i=DB.categories.indexOf(rec);
     return `<tr><td>${rec.image?`<img class="logo" src="${esc(rec.image)}" alt="" onerror="this.style.display='none'">`:esc(rec.icon||'category')}</td>
     <td><b>${esc(name)}</b><br><small>${esc(rec.description||'')}</small></td>
-    <td>${counts[name]||0}</td><td>${esc(rec.position??'')}</td>
+    <td>${esc(rec.parent||'—')}</td><td>${counts[name]||0}</td>
+    <td>${rec.showOnHomepage?'<span class="pill green">shown</span>':'<span class="pill">hidden</span>'}</td>
+    <td>${esc(rec.position??'')}</td>
     <td style="white-space:nowrap"><button class="btn alt small" data-edit="${esc(name)}">Edit</button>
-    ${i>-1?`<button class="btn danger small" data-del="${i}">Delete</button>`:''}</td></tr>`}).join('')}
+    ${i>-1?`<button class="btn danger small" data-del="${i}">Delete</button>`:''}</td></tr>`}).join('')||'<tr><td colspan="7">No categories match.</td></tr>'}
   </table></div>
   <div class="panel"><h3>Category page content</h3>
   <p class="sub">Edit the live /category page: content with images, meta title/description.</p>
   <button class="btn" id="edit-cat-page">Edit category page content & SEO</button></div>`;
+  $('#q').oninput=e=>{catQ=e.target.value.toLowerCase();render();const q=$('#q');q.focus();q.setSelectionRange(q.value.length,q.value.length)};
   $('#add-cat').onclick=()=>catForm(null);
   v.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>catForm(b.dataset.edit));
   v.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{
@@ -799,11 +952,19 @@ function viewCats(v){
 function catForm(name){
   const rec=name?DB.categories.find(c=>c.name===name):null;
   const c=rec||{name:name||''};
+  const parents=allCategoryNames().filter(n=>n!==name);
   openModal(name?'Edit category':'Add category',`
-   ${field('name','Category name',c.name||'',{required:true})}
+   <div class="grid2"><div>${field('name','Category name',c.name||'',{required:true})}</div>
+   <div>${field('slug','Slug',c.slug||c.id||slugify(c.name||''),{pattern:'[a-z0-9-]*'})}</div></div>
+   ${field('parent','Parent category',c.parent||'',{type:'select',options:[{value:'',label:'— No parent —'},...parents.map(n=>({value:n,label:n}))]})}
    ${field('description','Description',c.description||'',{type:'textarea',rows:3})}
    <div class="grid2"><div>${field('icon','Material icon name',c.icon||'',{placeholder:'e.g. shopping_bag'})}</div>
    <div>${field('position','Position',c.position??'',{type:'number'})}</div></div>
+   ${field('seoTitle','SEO title',c.seoTitle||'',{limit:60})}
+   ${field('seoDescription','SEO meta description',c.seoDescription||'',{type:'textarea',rows:2,limit:160})}
+   ${field('focusKeyword','Focus keyword',c.focusKeyword||'')}
+   ${field('featured','Featured category',!!c.featured,{type:'checkbox'})}
+   ${field('showOnHomepage','Show on homepage (Popular Categories)',!!c.showOnHomepage,{type:'checkbox'})}
    ${imageFieldHTML('cat-img','Category image',c.image||'')}`,
   async fd=>{
     const newName=String(fd.get('name')||'').trim();
@@ -812,49 +973,90 @@ function catForm(name){
     if(!r){r={id:slugify(newName)};DB.categories.push(r)}
     if(name&&newName!==name){
       DB.stores.forEach(s=>{s.categories=(s.categories||[]).map(x=>x===name?newName:x)});
+      DB.categories.forEach(x=>{if(x.parent===name)x.parent=newName});
+      if(DB.homepage&&Array.isArray(DB.homepage.popularCategories))
+        DB.homepage.popularCategories=DB.homepage.popularCategories.map(x=>x===name?newName:x);
     }
-    Object.assign(r,{name:newName,description:String(fd.get('description')||'').trim(),
-      icon:String(fd.get('icon')||'').trim()||'category',image:$('#cat-img').value.trim()});
+    Object.assign(r,{name:newName,slug:String(fd.get('slug')||'').trim()||slugify(newName),
+      parent:String(fd.get('parent')||''),description:String(fd.get('description')||'').trim(),
+      icon:String(fd.get('icon')||'').trim()||'category',image:$('#cat-img').value.trim(),
+      seoTitle:String(fd.get('seoTitle')||'').trim(),seoDescription:String(fd.get('seoDescription')||'').trim(),
+      focusKeyword:String(fd.get('focusKeyword')||'').trim(),featured:!!fd.get('featured'),
+      showOnHomepage:!!fd.get('showOnHomepage')});
     const pos=String(fd.get('position')||'');if(pos!=='')r.position=Number(pos);else delete r.position;
     r.count=DB.stores.filter(s=>(s.categories||[]).includes(newName)).length;
     await save('categories','Category saved');
-    if(name&&newName!==name)await save('stores','Store categories renamed');
+    if(name&&newName!==name){await save('stores','Store categories renamed');await save('homepage','Homepage categories renamed')}
     renderNav();render();
-  },'Save category');
+  },'Save category',true);
+  wireCounts([['seoTitle',60],['seoDescription',160]]);
   wireImageField('cat-img','categories',()=>slugify($('#f-name').value));
 }
 
 /* ---------- Coupon Types ---------- */
 function viewTypes(v){
   const counts={};
-  DB.coupons.forEach(c=>{const t=String(c.type||'(none)');counts[t]=(counts[t]||0)+1});
-  v.innerHTML=`<h2>Coupon Types</h2><p class="sub">Types used by offers. Add a type by using it on an offer, rename updates every offer, delete moves offers to SALE.</p>
-  <div class="panel"><div class="toolbar"><span class="spacer"></span><button class="btn" id="add-type">+ Add type</button></div>
-  <table><tr><th>Type</th><th>Offers</th><th>Actions</th></tr>
-  ${Object.entries(counts).sort((a,b)=>b[1]-a[1]).map(([t,n])=>`<tr><td><span class="pill blue">${esc(t)}</span></td><td>${n}</td>
-  <td style="white-space:nowrap">${t==='(none)'?'':`<button class="btn alt small" data-rename="${esc(t)}">Rename</button>
-  <button class="btn danger small" data-del="${esc(t)}">Delete</button>`}</td></tr>`).join('')}
-  </table><p><small>Standard types are CODE and SALE.</small></p></div>`;
-  $('#add-type').onclick=()=>openModal('Add coupon type',field('type','Type name','',{required:true,placeholder:'e.g. APP DEAL'}),
-    async fd=>{
-      const t=String(fd.get('type')||'').trim().toUpperCase();
-      if(!t)throw new Error('Type name required.');
-      msg('Type "'+t+'" is ready. Choose it in the offer editor Type dropdown when adding/editing an offer.','warn');
-    },'Add type');
-  v.querySelectorAll('[data-rename]').forEach(b=>b.onclick=()=>{
-    const old=b.dataset.rename;
-    openModal('Rename type: '+old,field('type','New type name',old,{required:true}),async fd=>{
-      const t=String(fd.get('type')||'').trim();let n=0;
-      DB.coupons.forEach(c=>{if(String(c.type||'')===old){c.type=t;n++}});
-      await save('coupons',n+' offers updated');render();
-    },'Rename & save');
+  DB.coupons.forEach(c=>{const t=typeKey(c.type);counts[t]=(counts[t]||0)+1});
+  const types=[...(DB.couponTypes||[])].sort((a,b)=>(a.position??9999)-(b.position??9999));
+  v.innerHTML=`<div class="page-head"><h2>Coupon Types</h2><button class="btn" id="add-type">+ New Type</button></div>
+  <p class="sub">Badge label, colours and enabled state for offer types. Disabled types disappear from offer dropdowns; existing coupons keep their badge. Deleting a type moves its offers to SALE.</p>
+  <div class="panel"><table><tr><th>Badge preview</th><th>Key</th><th>Label</th><th>Offers</th><th>Position</th><th>Enabled</th><th>Actions</th></tr>
+  ${types.map(t=>`<tr><td>${typeBadge(t.key)}</td><td><code>${esc(t.key)}</code>${t.builtin?' <span class="pill">built-in</span>':''}</td>
+  <td><b>${esc(t.label)}</b></td><td>${counts[t.key]||0}</td><td>${esc(t.position??'')}</td>
+  <td><input type="checkbox" data-enabled="${esc(t.key)}" ${t.enabled!==false?'checked':''}></td>
+  <td style="white-space:nowrap"><button class="btn alt small" data-edit="${esc(t.key)}">Edit</button>
+  ${t.builtin?'':`<button class="btn danger small" data-del="${esc(t.key)}">Delete</button>`}</td></tr>`).join('')}
+  </table></div>`;
+  $('#add-type').onclick=()=>typeForm(null);
+  v.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>typeForm(b.dataset.edit));
+  v.querySelectorAll('[data-enabled]').forEach(c=>c.onchange=async()=>{
+    const t=DB.couponTypes.find(x=>x.key===c.dataset.enabled);t.enabled=c.checked;
+    try{await save('couponTypes','Coupon type '+(c.checked?'enabled':'disabled'));render()}catch(e){msg(e.message,'err')}
   });
   v.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{
-    const old=b.dataset.del;
-    if(!confirm('Delete type "'+old+'"? Its offers become SALE.'))return;
-    let n=0;DB.coupons.forEach(c=>{if(String(c.type||'')===old){c.type='SALE';n++}});
-    try{await save('coupons',n+' offers moved to SALE');render()}catch(e){msg(e.message,'err')}
+    const key=b.dataset.del;
+    if(!confirm('Delete this coupon type? Its offers become SALE.'))return;
+    let n=0;DB.coupons.forEach(c=>{if(typeKey(c.type)===key){c.type='sale';n++}});
+    DB.couponTypes=DB.couponTypes.filter(t=>t.key!==key);
+    try{await save('couponTypes','Coupon type deleted');if(n)await save('coupons',n+' offers moved to SALE');render()}catch(e){msg(e.message,'err')}
   });
+}
+function typeForm(key){
+  const existing=key?(DB.couponTypes||[]).find(t=>t.key===key):null;
+  const t=existing||{label:'',key:'',color:'#f97316',textColor:'#ffffff',enabled:true};
+  const swatches=['#f97316','#122f52','#16a34a','#dc2626','#7c3aed','#0891b2','#db2777','#eab308','#334155','#ffffff'];
+  openModal(key?'Edit coupon type':'Add coupon type',`
+   <div class="grid2"><div>${field('label','Badge label',t.label,{required:true,placeholder:'e.g. APP DEAL'})}</div>
+   <div>${field('key','Key',t.key,{required:true,pattern:'[a-z0-9-]+',placeholder:'e.g. app-deal'})}</div></div>
+   <label>Badge colour</label>
+   <div class="swatches">${swatches.map(c=>`<button type="button" class="swatch" data-swatch="${c}" style="background:${c}" title="${c}"></button>`).join('')}
+   <button type="button" class="btn alt small" id="random-color">Random colour</button></div>
+   <div class="grid2"><div>${field('color','Badge colour (hex)',t.color||'#f97316',{type:'color'})}</div>
+   <div>${field('textColor','Badge text colour',t.textColor||'#ffffff',{type:'color'})}</div>
+   <div>${field('position','Position',t.position??'',{type:'number'})}</div></div>
+   <p>Preview: <span id="type-preview">${typeBadge(t.key||'sale')}</span></p>
+   ${field('enabled','Enabled (shown in offer dropdowns)',t.enabled!==false,{type:'checkbox'})}`,
+  async fd=>{
+    const label=String(fd.get('label')||'').trim(),newKey=slugify(fd.get('key')||label);
+    if(!label||!newKey)throw new Error('Label and key are required.');
+    if((DB.couponTypes||[]).some(x=>x.key===newKey&&x!==existing))throw new Error('Type key already exists.');
+    const rec=existing||{builtin:false};
+    Object.assign(rec,{key:newKey,label,color:$('#f-color').value,textColor:$('#f-textColor').value,enabled:!!fd.get('enabled')});
+    const pos=String(fd.get('position')||'');if(pos!=='')rec.position=Number(pos);else delete rec.position;
+    if(!existing)DB.couponTypes.push(rec);
+    let changed=0;
+    if(key&&newKey!==key)DB.coupons.forEach(c=>{if(typeKey(c.type)===key){c.type=newKey;changed++}});
+    await save('couponTypes','Coupon type saved');
+    if(changed)await save('coupons',changed+' offers updated to new type key');
+    render();
+  },'Save type');
+  const preview=()=>{
+    $('#type-preview').innerHTML=`<span class="type-badge" style="background:${esc($('#f-color').value)};color:${esc($('#f-textColor').value)}">${esc($('#f-label').value||'BADGE')}</span>`;
+  };
+  ['f-label','f-color','f-textColor'].forEach(id=>document.getElementById(id).addEventListener('input',preview));
+  document.querySelectorAll('[data-swatch]').forEach(b=>b.onclick=()=>{$('#f-color').value=b.dataset.swatch;preview()});
+  $('#random-color').onclick=()=>{$('#f-color').value='#'+Math.floor(Math.random()*16777215).toString(16).padStart(6,'0');preview()};
+  preview();
 }
 
 /* ---------- Generic live page editor (content + SEO + FAQ) ---------- */
@@ -912,17 +1114,24 @@ async function pageEditor(file,label,backFn,opts={}){
 }
 
 /* ---------- Blog ---------- */
+let blogQ='',blogStatus='';
 function viewBlog(v){
-  v.innerHTML=`<h2>Blog</h2><p class="sub">${DB.blogs.length} blog posts. Edit opens the full post editor: content with images, featured image, FAQs, SEO, slug, tags, publish status.</p>
-  <div class="panel"><div class="toolbar"><span class="spacer"></span><button class="btn" id="add-blog">+ New blog post</button></div>
+  const blogRows=DB.blogs.map((b,i)=>({b,i})).filter(({b})=>(!blogStatus||(b.status||'published')===blogStatus)&&(!blogQ||((b.title||'')+' '+(b.category||'')).toLowerCase().includes(blogQ)));
+  v.innerHTML=`<div class="page-head"><h2>Blog</h2><button class="btn" id="add-blog-top">+ New Post</button></div><p class="sub">${blogRows.length} of ${DB.blogs.length} blog posts. Edit opens the full post editor: content with images, featured image, FAQs, SEO, slug, tags, publish status.</p>
+  <div class="panel"><div class="toolbar"><input id="q" placeholder="Search blog posts..." value="${esc(blogQ)}">
+  <select id="fstatus"><option value="">All statuses</option><option value="published" ${blogStatus==='published'?'selected':''}>Published</option><option value="draft" ${blogStatus==='draft'?'selected':''}>Draft</option></select>
+  <span class="spacer"></span><button class="btn" id="add-blog">+ New blog post</button></div>
   <table><tr><th>Image</th><th>Title</th><th>Category</th><th>Date</th><th>Status</th><th>Actions</th></tr>
-  ${DB.blogs.map((b,i)=>`<tr><td>${b.image?`<img class="logo" src="${esc(b.image)}" alt="" onerror="this.style.display='none'">`:''}</td>
+  ${blogRows.map(({b,i})=>`<tr><td>${b.image?`<img class="logo" src="${esc(b.image)}" alt="" onerror="this.style.display='none'">`:''}</td>
   <td><b>${esc(b.title||'')}</b><br><small>${esc(b.url||b.slug||'')}</small></td><td>${esc(b.category||'')}</td><td>${esc(b.date||'')}</td>
   <td>${b.status==='draft'?'<span class="pill amber">draft</span>':'<span class="pill green">published</span>'}</td>
   <td style="white-space:nowrap"><button class="btn small" data-edit="${i}">Edit post</button>
   <button class="btn danger small" data-del="${i}">Delete</button></td></tr>`).join('')}
   </table></div>`;
+  $('#q').oninput=e=>{blogQ=e.target.value.toLowerCase();render();const q=$('#q');q.focus();q.setSelectionRange(q.value.length,q.value.length)};
+  $('#fstatus').onchange=e=>{blogStatus=e.target.value;render()};
   $('#add-blog').onclick=()=>blogEditor(null);
+  $('#add-blog-top').onclick=()=>blogEditor(null);
   v.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>blogEditor(+b.dataset.edit));
   v.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{
     if(!confirm('Delete this blog post from the listing? The page file stays.'))return;
@@ -947,7 +1156,7 @@ function blogEditor(idx){
     <div>${field('author','Author',b.author||'PlayNewApps Editorial Team')}</div>
     <div>${field('status','Publish status',b.status||'published',{type:'select',options:[{value:'published',label:'Published'},{value:'draft',label:'Draft (hidden from listing data)'}]})}</div>
    </div>
-   ${field('description','Excerpt / meta description',b.description||'',{type:'textarea',rows:3,limit:160})}
+   ${field('description','Excerpt (also meta description)',b.description||'',{type:'textarea',rows:3,limit:160})}
    ${imageFieldHTML('blog-img','Featured image',b.image||'',true)}
    <div class="row"><button class="btn" id="save-blog">${isNew?'Create post':'Save post details'}</button>
    ${isNew?'':'<button class="btn alt" id="edit-content">Edit article content, images, FAQs & SEO</button>'}</div>
@@ -984,19 +1193,31 @@ function blogEditor(idx){
 }
 
 /* ---------- Products ---------- */
-let prodQ='',prodPage=0;
+let prodQ='',prodPage=0,prodCat='',prodStore='',prodStatus='',prodFeatured='';
 function viewProducts(v){
-  const per=25;
-  const rows=DB.products.map((p,i)=>({p,i})).filter(({p})=>!prodQ||((p.title||'')+' '+(p.category||'')+' '+(p.store||'')).toLowerCase().includes(prodQ));
+  const per=perPage();
+  const rows=DB.products.map((p,i)=>({p,i})).filter(({p})=>{
+    if(prodCat&&(p.category||'')!==prodCat)return false;
+    if(prodStore&&(p.merchantName||p.store||'')!==prodStore)return false;
+    if(prodStatus==='active'&&p.status==='inactive')return false;
+    if(prodStatus==='inactive'&&p.status!=='inactive')return false;
+    if(prodFeatured==='featured'&&!isFeatured(p))return false;
+    return !prodQ||((p.title||'')+' '+(p.category||'')+' '+(p.store||'')).toLowerCase().includes(prodQ);
+  }).sort((a,b)=>(a.p.position??9999)-(b.p.position??9999));
   const pages=Math.max(1,Math.ceil(rows.length/per));if(prodPage>=pages)prodPage=pages-1;
   const page=rows.slice(prodPage*per,prodPage*per+per);
   v.innerHTML=`<h2>Products</h2><p class="sub">${DB.products.length} products. Only real prices — never invent a price, rating or review count.</p>
   <div class="panel"><div class="toolbar"><input id="q" placeholder="Search products..." value="${esc(prodQ)}">
-  <span class="spacer"></span><button class="btn" id="add-prod">+ Add product</button></div>
-  <div style="overflow:auto"><table><tr><th>Image</th><th>Product</th><th>Category</th><th>Store</th><th>Price</th><th>Status</th><th>Featured</th><th>Actions</th></tr>
+  <select id="fcat"><option value="">All categories</option>${[...new Set(DB.products.map(p=>p.category).filter(Boolean))].sort().map(c=>`<option ${prodCat===c?'selected':''}>${esc(c)}</option>`).join('')}</select>
+  <select id="fstore"><option value="">All stores</option>${[...new Set(DB.products.map(p=>p.merchantName||p.store).filter(Boolean))].sort().map(c=>`<option ${prodStore===c?'selected':''}>${esc(c)}</option>`).join('')}</select>
+  <select id="fstatus"><option value="">All statuses</option><option value="active" ${prodStatus==='active'?'selected':''}>Active</option><option value="inactive" ${prodStatus==='inactive'?'selected':''}>Inactive</option></select>
+  <select id="ffeat"><option value="">All products</option><option value="featured" ${prodFeatured==='featured'?'selected':''}>Featured only</option></select>
+  <span class="spacer"></span><button class="btn" id="add-prod">+ New Product</button></div>
+  <div style="overflow:auto"><table><tr><th>Image</th><th>Product</th><th>Category</th><th>Store</th><th>Price</th><th>Discount</th><th>Status</th><th>Featured</th><th>Actions</th></tr>
   ${page.map(({p,i})=>`<tr><td>${p.image?`<img class="logo" src="${esc(p.image)}" alt="" onerror="this.style.display='none'">`:''}</td>
   <td><b>${esc(p.title||'')}</b><br><small>${esc(p.id||'')}</small></td><td>${esc(p.category||'')}</td><td>${esc(p.merchantName||p.store||'')}</td>
   <td>${esc(p.salePrice||'')}${p.originalPrice?` <small><s>${esc(p.originalPrice)}</s></small>`:''}</td>
+  <td>${p.discount?`<span class="pill amber">${esc(p.discount)}</span>`:'—'}</td>
   <td>${p.status==='inactive'?'<span class="pill red">inactive</span>':'<span class="pill green">active</span>'}</td>
   <td><input type="checkbox" data-feat="${i}" ${isFeatured(p)?'checked':''}></td>
   <td style="white-space:nowrap"><button class="btn alt small" data-edit="${i}">Edit</button> <button class="btn danger small" data-del="${i}">Delete</button></td></tr>`).join('')}
@@ -1006,6 +1227,10 @@ function viewProducts(v){
   <button class="btn alt small" id="next" ${prodPage>=pages-1?'disabled':''}>Next →</button>
   <span class="spacer"></span><button class="btn" id="save-feat">Save featured changes</button></div></div>`;
   $('#q').oninput=e=>{prodQ=e.target.value.toLowerCase();prodPage=0;render();const q=$('#q');q.focus();q.setSelectionRange(q.value.length,q.value.length)};
+  $('#fcat').onchange=e=>{prodCat=e.target.value;prodPage=0;render()};
+  $('#fstore').onchange=e=>{prodStore=e.target.value;prodPage=0;render()};
+  $('#fstatus').onchange=e=>{prodStatus=e.target.value;prodPage=0;render()};
+  $('#ffeat').onchange=e=>{prodFeatured=e.target.value;prodPage=0;render()};
   $('#prev').onclick=()=>{prodPage--;render()};$('#next').onclick=()=>{prodPage++;render()};
   $('#save-feat').onclick=async()=>{v.querySelectorAll('[data-feat]').forEach(c=>setFeatured(DB.products[+c.dataset.feat],c.checked));try{await save('products','Featured products');render()}catch(e){msg(e.message,'err')}};
   $('#add-prod').onclick=()=>prodForm(null);
@@ -1026,6 +1251,7 @@ function prodForm(idx){
     <div>${field('store','Store / merchant',p.merchantName||p.store||'')}</div>
     <div>${field('salePrice','Sale price (as shown, e.g. $49.99)',p.salePrice||'')}</div>
     <div>${field('originalPrice','Original price (only if real)',p.originalPrice||'')}</div>
+    <div>${field('discount','Discount label (only if real)',p.discount||'',{placeholder:'e.g. 24% OFF'})}</div>
     <div>${field('status','Status',p.status==='inactive'?'inactive':'active',{type:'select',options:[{value:'active',label:'Active'},{value:'inactive',label:'Inactive'}]})}</div>
     <div>${field('position','Position',p.position??'',{type:'number'})}</div>
    </div>
@@ -1037,7 +1263,7 @@ function prodForm(idx){
     const rec=idx==null?{id:slugify(get('title'))+'-'+Date.now()}:DB.products[idx];
     Object.assign(rec,{title:get('title'),description:get('description'),category:get('category'),
       categorySlug:slugify(get('category')),store:get('store'),merchantName:get('store'),
-      salePrice:get('salePrice'),originalPrice:get('originalPrice'),image:$('#prod-img').value.trim(),
+      salePrice:get('salePrice'),originalPrice:get('originalPrice'),discount:get('discount'),image:$('#prod-img').value.trim(),
       affiliateUrl:get('affiliateUrl'),status:get('status')});
     if(get('position')!=='')rec.position=Number(get('position'));else delete rec.position;
     setFeatured(rec,!!fd.get('featured'));
@@ -1048,11 +1274,64 @@ function prodForm(idx){
   wireImageField('prod-img','products',()=>slugify($('#f-title').value));
 }
 
+/* ---------- Slider ---------- */
+function viewSlider(v){
+  const home=DB.homepage||{};home.banners=home.banners||[];DB.homepage=home;
+  v.innerHTML=`<div class="page-head"><h2>Slider</h2><button class="btn" id="add-slide">+ New Slide</button></div>
+  <p class="sub">Homepage hero slider slides. These are the same banners managed in Homepage; saving here publishes to the live homepage.</p>
+  <div class="panel"><table><tr><th>Image</th><th>Title</th><th>Link</th><th>CTA</th><th>Position</th><th>Active</th><th>Actions</th></tr>
+  ${home.banners.map((b,n)=>`<tr><td>${b.image?`<img class="logo" style="width:110px;height:62px;object-fit:cover" src="${esc(b.image)}" alt="" onerror="this.style.display='none'">`:''}</td>
+  <td><b>${esc(b.headline||b.title||'')}</b><br><small>${esc(b.sub||'')} ${esc(b.tag||'')}</small></td>
+  <td>${esc(b.link||'')}</td><td>${esc(b.cta||'Shop Deals')}</td><td>${esc(b.position??(n+1))}</td>
+  <td><input type="checkbox" data-slide-active="${n}" ${b.active!==false?'checked':''}></td>
+  <td style="white-space:nowrap"><button class="btn alt small" data-slide-edit="${n}">Edit</button>
+  <button class="btn danger small" data-slide-del="${n}">Delete</button></td></tr>`).join('')||'<tr><td colspan="7">No slides yet.</td></tr>'}
+  </table></div>`;
+  $('#add-slide').onclick=()=>slideForm(null);
+  v.querySelectorAll('[data-slide-edit]').forEach(b=>b.onclick=()=>slideForm(+b.dataset.slideEdit));
+  v.querySelectorAll('[data-slide-del]').forEach(b=>b.onclick=async()=>{
+    if(!confirm('Delete this slide?'))return;
+    home.banners.splice(+b.dataset.slideDel,1);
+    try{await save('homepage','Slide deleted');render()}catch(e){msg(e.message,'err')}
+  });
+  v.querySelectorAll('[data-slide-active]').forEach(c=>c.onchange=async()=>{
+    home.banners[+c.dataset.slideActive].active=c.checked;
+    try{await save('homepage','Slide '+(c.checked?'activated':'deactivated'));render()}catch(e){msg(e.message,'err')}
+  });
+  if(pendingSlideAdd){pendingSlideAdd=false;slideForm(null)}
+}
+function slideForm(n){
+  const home=DB.homepage;const b=n==null?{active:true,position:home.banners.length+1}:home.banners[n];
+  openModal(n==null?'Add slide':'Edit slide',`
+   ${field('headline','Title / headline',b.headline||b.title||'',{placeholder:'Only real offer text'})}
+   ${imageFieldHTML('slide-img','Slide image',b.image||'',true)}
+   ${imageFieldHTML('slide-logo','Logo pill image',b.logo||'')}
+   ${field('sub','Sub text',b.sub||'')}
+   <div class="grid2"><div>${field('tag','Tag',b.tag||'')}</div>
+   <div>${field('cta','CTA button text',b.cta||'Shop Deals')}</div>
+   <div>${field('position','Position',b.position??(n==null?home.banners.length+1:n+1),{type:'number'})}</div></div>
+   ${field('link','Link',b.link||'',{placeholder:'/noon-coupons'})}
+   ${field('active','Active',b.active!==false,{type:'checkbox'})}`,
+  async fd=>{
+    const get=k=>String(fd.get(k)||'').trim();
+    const rec={image:$('#slide-img').value.trim(),logo:$('#slide-logo').value.trim(),headline:get('headline'),
+      sub:get('sub'),tag:get('tag'),cta:get('cta')||'Shop Deals',link:get('link'),active:!!fd.get('active'),
+      position:Number(get('position'))||home.banners.length+1};
+    if(n==null)home.banners.push(rec);else home.banners[n]=rec;
+    home.banners.sort((a,b)=>(a.position??9999)-(b.position??9999));
+    await save('homepage','Slide saved');render();
+  },'Save slide',true);
+  wireImageField('slide-img','banners',()=>slugify($('#f-headline').value||'slide')+'-'+Date.now());
+  wireImageField('slide-logo','brands',()=>'slide-logo');
+}
+
 /* ---------- Homepage ---------- */
 function viewHomepage(v){
   const home=DB.homepage||{};
   home.banners=home.banners||[];home.saudiStoreIds=home.saudiStoreIds||[];
   home.featuredStoreIds=home.featuredStoreIds||[];home.mostPopularOfferIds=home.mostPopularOfferIds||[];
+  home.popularCategories=home.popularCategories||[];
+  home.sections=Object.assign({slider:true,saudi:true,featured:true,mostPopular:true,popularCategories:true},home.sections||{});
   DB.homepage=home;
   const storeOptions=sel=>DB.stores.map(s=>`<option value="${esc(s.id)}" ${sel===s.id?'selected':''}>${esc(s.name)}</option>`).join('');
   const listHTML=(ids,kind)=>ids.map((id,n)=>{
@@ -1099,8 +1378,38 @@ function viewHomepage(v){
   </select><button class="btn alt small" id="add-pop-btn">Add offer</button></div>
   <p><small>Only featured offers are listed. Tick Featured in Offers &amp; Coupons first if an offer is missing.</small></p></div>
 
+  <div class="panel"><h3>Popular Categories (${home.popularCategories.length})</h3>
+  <table><tr><th>#</th><th>Category</th><th>Order</th></tr>
+  ${home.popularCategories.map((name,n)=>`<tr><td>${n+1}</td><td><b>${esc(name)}</b></td>
+  <td style="white-space:nowrap"><button class="btn alt small" data-catmove="${n}:-1" ${n===0?'disabled':''}>↑</button>
+  <button class="btn alt small" data-catmove="${n}:1" ${n===home.popularCategories.length-1?'disabled':''}>↓</button>
+  <button class="btn alt small" data-catremove="${n}">Remove</button></td></tr>`).join('')||'<tr><td colspan="3">None selected; static homepage categories stay.</td></tr>'}
+  </table>
+  <div class="row" style="margin-top:10px"><select id="add-popcat" style="width:auto;margin:0">
+  ${allCategoryNames().map(c=>`<option>${esc(c)}</option>`).join('')}</select>
+  <button class="btn alt small" id="add-popcat-btn">Add category</button></div></div>
+
+  <div class="panel"><h3>Homepage sections show / hide</h3>
+  <div class="checkgrid">
+   <label><input type="checkbox" data-section="slider" ${home.sections.slider?'checked':''}> Slider / banners</label>
+   <label><input type="checkbox" data-section="saudi" ${home.sections.saudi?'checked':''}> Saudi Arabia stores</label>
+   <label><input type="checkbox" data-section="featured" ${home.sections.featured?'checked':''}> Featured Partner Stores</label>
+   <label><input type="checkbox" data-section="mostPopular" ${home.sections.mostPopular?'checked':''}> Most Popular offers</label>
+   <label><input type="checkbox" data-section="popularCategories" ${home.sections.popularCategories?'checked':''}> Popular Categories</label>
+  </div></div>
+
   <div class="row"><button class="btn" id="save-home">Save homepage</button></div>`;
-  const saveHome=async()=>{try{await save('homepage','Homepage saved');render()}catch(e){msg(e.message,'err')}};
+  v.querySelectorAll('[data-catmove]').forEach(b=>b.onclick=()=>{
+    const [n,dir]=b.dataset.catmove.split(':');const i=+n,j=i+ +dir;
+    if(j<0||j>=home.popularCategories.length)return;
+    [home.popularCategories[i],home.popularCategories[j]]=[home.popularCategories[j],home.popularCategories[i]];render();
+  });
+  v.querySelectorAll('[data-catremove]').forEach(b=>b.onclick=()=>{home.popularCategories.splice(+b.dataset.catremove,1);render()});
+  $('#add-popcat-btn').onclick=()=>{const c=$('#add-popcat').value;if(c&&!home.popularCategories.includes(c))home.popularCategories.push(c);render()};
+  const saveHome=async()=>{
+    v.querySelectorAll('[data-section]').forEach(c=>home.sections[c.dataset.section]=c.checked);
+    try{await save('homepage','Homepage saved');render()}catch(e){msg(e.message,'err')}
+  };
   $('#save-home').onclick=saveHome;
   v.querySelectorAll('[data-move]').forEach(b=>b.onclick=()=>{
     const [kind,n,dir]=b.dataset.move.split(':');const arr=home[kind];const i=+n,j=i+ +dir;
@@ -1155,34 +1464,70 @@ function viewHomepage(v){
 }
 
 /* ---------- Networks ---------- */
-function viewNetworks(v){
-  const counts={};
-  const add=url=>{try{const h=new URL(url).hostname.replace(/^www\./,'');counts[h]=(counts[h]||0)+1}catch{}};
-  DB.coupons.forEach(c=>add(c.link||c.affiliateUrl||c.url||''));
-  DB.stores.forEach(s=>add(s.affiliateLink||s.affiliateUrl||''));
-  const saved={};(DB.networks||[]).forEach(n=>saved[n.domain]=n);
-  const domains=[...new Set([...Object.keys(counts),...Object.keys(saved)])].sort((a,b)=>(counts[b]||0)-(counts[a]||0));
-  v.innerHTML=`<h2>Networks</h2><p class="sub">Affiliate link domains used by stores and offers, counted from live data. Name and notes are editable and saved.</p>
-  <div class="panel"><table><tr><th>Link domain</th><th>Network name</th><th>Links</th><th>Notes / link format</th><th>Actions</th></tr>
-  ${domains.map(d=>{const n=saved[d]||{};return `<tr><td><b>${esc(d)}</b></td><td>${esc(n.name||'')}</td><td>${counts[d]||0}</td>
-  <td>${esc(n.notes||'')}</td>
-  <td><button class="btn alt small" data-edit="${esc(d)}">Edit</button></td></tr>`}).join('')||'<tr><td colspan="5">No affiliate links found.</td></tr>'}
-  </table></div>`;
-  v.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>{
-    const d=b.dataset.edit;const n=saved[d]||{domain:d};
-    openModal('Network: '+d,`
-     ${field('name','Network name',n.name||'',{placeholder:'e.g. Admitad'})}
-     ${field('notes','Notes / link format',n.notes||'',{type:'textarea',rows:3,placeholder:'e.g. Deeplink: base + ?ulp= + plain target URL, no encoding'})}`,
-    async fd=>{
-      DB.networks=DB.networks||[];
-      let rec=DB.networks.find(x=>x.domain===d);
-      if(!rec){rec={domain:d};DB.networks.push(rec)}
-      rec.name=String(fd.get('name')||'').trim();
-      rec.notes=String(fd.get('notes')||'').trim();
-      rec.links=counts[d]||0;
-      await save('networks','Network saved');render();
-    },'Save network');
+let networkQ='';
+function networkUsage(){
+  const usage={};
+  const bump=(key,kind)=>{if(!key)return;usage[key]=usage[key]||{stores:0,links:0};usage[key][kind]++};
+  DB.stores.forEach(s=>{
+    const n=networkRecordForStore(s);const key=n?(n.slug||slugify(n.name||n.domain)):'';
+    bump(key,'stores');if(s.affiliateLink||s.affiliateUrl)bump(key,'links');
   });
+  DB.coupons.forEach(c=>{
+    const st=DB.stores.find(s=>s.id===(c.storeId||(c.store&&c.store.id)));
+    const n=st?networkRecordForStore(st):null;
+    const host=hostOf(c.link||c.affiliateUrl||c.url||'');
+    const byDomain=(DB.networks||[]).find(x=>x.domain===host);
+    const rec=byDomain||n;const key=rec?(rec.slug||slugify(rec.name||rec.domain)):'';
+    bump(key,'links');
+  });
+  return usage;
+}
+function viewNetworks(v){
+  const usage=networkUsage();
+  const rows=(DB.networks||[]).filter(n=>!networkQ||((n.name||'')+' '+(n.slug||'')+' '+(n.domain||'')).toLowerCase().includes(networkQ))
+    .sort((a,b)=>((usage[b.slug]?.links||0)-(usage[a.slug]?.links||0)));
+  v.innerHTML=`<div class="page-head"><h2>Networks</h2><button class="btn" id="add-network">+ New Network</button></div>
+  <p class="sub">Affiliate networks. Stores can be assigned to a network in the store editor. A network cannot be deleted while stores use it.</p>
+  <div class="panel"><div class="toolbar"><input id="q" placeholder="Search networks..." value="${esc(networkQ)}"></div>
+  <table><tr><th>Name</th><th>Slug</th><th>Link domain</th><th>Stores</th><th>Links</th><th>Notes / link format</th><th>Actions</th></tr>
+  ${rows.map(n=>{const u=usage[n.slug]||{stores:0,links:0};return `<tr><td><b>${esc(n.name||'')}</b></td><td><code>${esc(n.slug||'')}</code></td>
+  <td>${esc(n.domain||'')}</td><td>${u.stores}</td><td>${u.links}</td><td>${esc(n.notes||'')}</td>
+  <td style="white-space:nowrap"><button class="btn alt small" data-edit="${esc(n.slug)}">Edit</button>
+  <button class="btn danger small" data-del="${esc(n.slug)}">Delete</button></td></tr>`}).join('')||'<tr><td colspan="7">No networks match.</td></tr>'}
+  </table></div>`;
+  $('#q').oninput=e=>{networkQ=e.target.value.toLowerCase();render();const q=$('#q');q.focus();q.setSelectionRange(q.value.length,q.value.length)};
+  $('#add-network').onclick=()=>networkForm(null);
+  v.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>networkForm(b.dataset.edit));
+  v.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{
+    const slug=b.dataset.del;const used=DB.stores.filter(s=>{const n=networkRecordForStore(s);return n&&(n.slug||slugify(n.name||n.domain))===slug});
+    if(used.length){msg('Cannot delete: '+used.length+' store(s) use this network ('+used.slice(0,5).map(s=>s.name).join(', ')+'). Reassign them first.','warn');return}
+    if(!confirm('Delete this network?'))return;
+    DB.networks=DB.networks.filter(n=>n.slug!==slug);
+    try{await save('networks','Network deleted');render()}catch(e){msg(e.message,'err')}
+  });
+}
+function networkForm(slug){
+  const existing=slug?(DB.networks||[]).find(n=>n.slug===slug):null;
+  const n=existing||{name:'',slug:'',domain:'',notes:''};
+  openModal(slug?'Edit network':'Add network',`
+   ${field('name','Network name',n.name,{required:true,placeholder:'e.g. Admitad'})}
+   ${field('slug','Slug (auto from name if empty)',n.slug,{pattern:'[a-z0-9-]*',placeholder:'e.g. admitad'})}
+   ${field('domain','Link domain',n.domain,{placeholder:'e.g. ntzgd.com'})}
+   ${field('notes','Notes / link format',n.notes,{type:'textarea',rows:3,placeholder:'e.g. Deeplink: base + ?ulp= + plain target URL, no encoding'})}`,
+  async fd=>{
+    const name=String(fd.get('name')||'').trim();
+    const newSlug=slugify(fd.get('slug')||name);
+    if(!name||!newSlug)throw new Error('Name and slug are required.');
+    if((DB.networks||[]).some(x=>x.slug===newSlug&&x!==existing))throw new Error('Network slug already exists.');
+    const rec=existing||{};
+    Object.assign(rec,{name,slug:newSlug,domain:String(fd.get('domain')||'').trim().replace(/^https?:\/\//,'').replace(/\/.*$/,''),
+      notes:String(fd.get('notes')||'').trim()});
+    if(!existing)DB.networks.push(rec);
+    if(slug&&newSlug!==slug)DB.stores.forEach(s=>{if(s.network===slug)s.network=newSlug});
+    await save('networks','Network saved');
+    if(slug&&newSlug!==slug)await save('stores','Store network assignments updated');
+    render();
+  },'Save network');
 }
 
 /* ---------- Redirects (table editor) ---------- */
@@ -1193,14 +1538,14 @@ async function viewRedirects(v){
   }catch(e){v.innerHTML=`<h2>Redirects</h2><div class="msg err">${esc(e.message)}</div>`;return}
   const parse=text=>text.split('\n').map(l=>l.trim()).filter(l=>l&&!l.startsWith('#'))
     .map(l=>{const p=l.split(/\s+/);return{from:p[0]||'',to:p[1]||'',code:p[2]||'301'}});
-  let rows=parse(REDIRECTS.text);
+  let rows=parse(REDIRECTS.text);let redirQ='';
   const draw=()=>{
     v.innerHTML=`<h2>Redirects</h2><p class="sub">${rows.length} redirect rules. Never put query strings in these rules — they break pages on Cloudflare.</p>
-    <div class="panel"><div class="toolbar"><span class="spacer"></span>
+    <div class="panel"><div class="toolbar"><input id="redir-q" placeholder="Search redirects..." value="${esc(redirQ)}"><span class="spacer"></span>
     <button class="btn alt" id="add-redir">+ Add redirect</button>
     <button class="btn" id="save-redir">Save redirects</button></div>
     <table><tr><th>From</th><th>To</th><th>Type</th><th>Actions</th></tr>
-    ${rows.map((r,i)=>`<tr><td><code>${esc(r.from)}</code></td><td><code>${esc(r.to)}</code></td><td>${esc(r.code)}</td>
+    ${rows.map((r,i)=>({r,i})).filter(({r})=>!redirQ||(r.from+' '+r.to).toLowerCase().includes(redirQ)).map(({r,i})=>`<tr><td><code>${esc(r.from)}</code></td><td><code>${esc(r.to)}</code></td><td>${esc(r.code)}</td>
     <td style="white-space:nowrap"><button class="btn alt small" data-edit="${i}">Edit</button>
     <button class="btn danger small" data-del="${i}">Delete</button></td></tr>`).join('')}
     </table></div>`;
@@ -1219,6 +1564,7 @@ async function viewRedirects(v){
         draw();msg('Redirect ready in the list. Click Save redirects to publish.','warn');
       },idx==null?'Add to list':'Update list');
     };
+    $('#redir-q').oninput=e=>{redirQ=e.target.value.toLowerCase();draw();const q=$('#redir-q');q.focus();q.setSelectionRange(q.value.length,q.value.length)};
     $('#add-redir').onclick=()=>form(null);
     v.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>form(+b.dataset.edit));
     v.querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{rows.splice(+b.dataset.del,1);draw()});
@@ -1235,19 +1581,39 @@ async function viewRedirects(v){
 }
 
 /* ---------- Activity Log ---------- */
+let activityQ='',activityUser='';
 async function viewActivity(v){
   v.innerHTML=`<h2>Activity Log</h2><p class="sub">Latest changes to the site repository. Every panel save appears here with who made it.</p>
   <div class="panel" id="act">Loading...</div>`;
   try{
     ACTIVITY=(await api({action:'activity'})).commits;
-    $('#act').innerHTML=activityTable(ACTIVITY);
+    const users=[...new Set(ACTIVITY.map(c=>{
+      const m=String(c.message||'').match(/\(by ([^)]+)\)/);return m?m[1]:c.author;
+    }).filter(Boolean))].sort();
+    const draw=()=>{
+      const rows=ACTIVITY.filter(c=>{
+        const m=String(c.message||'').match(/\(by ([^)]+)\)/);const user=m?m[1]:c.author;
+        if(activityUser&&user!==activityUser)return false;
+        return !activityQ||(c.message+' '+user+' '+c.sha).toLowerCase().includes(activityQ);
+      });
+      $('#act').innerHTML=`<div class="toolbar"><input id="q" placeholder="Search action or item..." value="${esc(activityQ)}">
+      <select id="fuser"><option value="">All users</option>${users.map(u=>`<option ${activityUser===u?'selected':''}>${esc(u)}</option>`).join('')}</select></div>
+      <table><tr><th>Date / time</th><th>User</th><th>Action / item</th><th>Commit</th></tr>
+      ${rows.map(c=>{const m=String(c.message||'').match(/\(by ([^)]+)\)/);const user=m?m[1]:c.author;
+        return `<tr><td>${esc(c.date?new Date(c.date).toLocaleString():'')}</td><td>${esc(user||'')}</td>
+        <td>${esc(c.message)}</td><td><code>${esc(c.sha)}</code></td></tr>`}).join('')||'<tr><td colspan="4">No activity matches.</td></tr>'}
+      </table>`;
+      $('#q').oninput=e=>{activityQ=e.target.value.toLowerCase();draw();const q=$('#q');q.focus();q.setSelectionRange(q.value.length,q.value.length)};
+      $('#fuser').onchange=e=>{activityUser=e.target.value;draw()};
+    };
+    draw();
   }catch(e){$('#act').innerHTML=`<div class="msg err">${esc(e.message)}</div>`}
 }
 
 /* ---------- Backup & Restore ---------- */
 function viewBackup(v){
   const files=Object.keys(FILES);
-  v.innerHTML=`<h2>Backup</h2><p class="sub">Download data files, or restore from a backup JSON. Full history is also in GitHub — every save is a commit.</p>
+  v.innerHTML=`<h2>Backup</h2><p class="sub">Create/download a backup of panel data, or restore/import a backup JSON. Restore replaces the sections in the file after confirmation. Full history is also in GitHub — every save is a commit, so any change can be rolled back.</p>
   <div class="panel"><table><tr><th>File</th><th>Records</th><th></th></tr>
   ${files.map(k=>`<tr><td><code>${FILES[k]}</code></td><td>${Array.isArray(DB[k])?DB[k].length:'—'}</td>
   <td><button class="btn alt small" data-dl="${k}">Download JSON</button></td></tr>`).join('')}
@@ -1298,6 +1664,7 @@ function viewSettings(v){
     <div>${field('youtube','YouTube URL',s.youtube||'')}</div>
    </div>
    ${field('disclosure','Affiliate disclosure text',s.disclosure||'',{type:'textarea',rows:3})}
+   ${field('panelPerPage','Admin list items per page',String(s.panelPerPage||50),{type:'select',options:[{value:'25',label:'25'},{value:'50',label:'50'},{value:'100',label:'100'}]})}
    <div class="row"><button class="btn" id="save-settings">Save settings</button></div>
   </div>
   <div class="panel"><h3>Your account</h3>
@@ -1307,6 +1674,12 @@ function viewSettings(v){
     ?`<p style="margin-top:14px">Main admin password is set in Cloudflare Pages environment variables (<code>ADMIN_PASSWORD_SHA256</code>). To change it, update that hash in Cloudflare and redeploy. Main admin username is set server-side; set <code>ADMIN_USERNAME</code> in Cloudflare to change it. This env login always works, even if the users list is empty.</p>`
     :`<p class="row" style="margin-top:14px"><button class="btn" id="own-pw">Change my password</button></p>`}
   </div>
+  <div class="panel"><h3>Diagnostics — data field names</h3>
+  <p class="sub">Field names currently present in each data file. Useful when checking imports or asking for help.</p>
+  <table><tr><th>File</th><th>Records</th><th>Fields</th></tr>
+  ${Object.keys(FILES).map(k=>{const d=DB[k];const fields=Array.isArray(d)?[...new Set(d.flatMap(x=>x&&typeof x==='object'?Object.keys(x):[]))].sort():Object.keys(d||{});
+    return `<tr><td><code>${FILES[k]}</code></td><td>${Array.isArray(d)?d.length:'—'}</td><td><small>${esc(fields.join(', '))}</small></td></tr>`}).join('')}
+  </table></div>
   <div class="panel"><h3>Panel rules</h3>
   <p>Only real, checked coupon codes, discounts and expiry dates. No invented success percentages, ratings or verified/tested claims. Gambling, loan/credit, dating, adult and insurance offers are never published. Added users can manage stores, offers, categories, blog, products and homepage; only admins can manage users and redirects.</p></div>`;
   wireImageField('set-logo','site',()=>'logo');
@@ -1316,7 +1689,7 @@ function viewSettings(v){
       contactEmail:$('#f-contactEmail').value.trim(),logo:$('#set-logo').value.trim(),
       favicon:$('#set-favicon').value.trim(),facebook:$('#f-facebook').value.trim(),
       twitter:$('#f-twitter').value.trim(),instagram:$('#f-instagram').value.trim(),
-      youtube:$('#f-youtube').value.trim(),disclosure:$('#f-disclosure').value.trim()};
+      youtube:$('#f-youtube').value.trim(),disclosure:$('#f-disclosure').value.trim(),panelPerPage:Number($('#f-panelPerPage').value)||50};
     try{await save('settings','Settings saved');render()}catch(e){msg(e.message,'err')}
   };
   const b=$('#own-pw');
@@ -1329,33 +1702,60 @@ function viewSettings(v){
 }
 
 /* ---------- Users & Access ---------- */
+function initials(name,username){
+  const parts=String(name||username||'?').trim().split(/\s+/).filter(Boolean);
+  return ((parts[0]||'?')[0]+(parts[1]?parts[1][0]:'')).toUpperCase();
+}
 async function viewUsers(v){
   v.innerHTML=`<h2>Users &amp; Access</h2><p class="sub">Loading users...</p>`;
   try{USERS=await api({action:'users_list'})}
   catch(e){v.innerHTML=`<h2>Users &amp; Access</h2><div class="msg err">${esc(e.message)}</div>`;return}
   const main=USERS.mainAdmin;
-  v.innerHTML=`<h2>Users &amp; Access</h2><p class="sub">Admins can do everything, including users and redirects. Users can manage stores, offers, categories, blog, products and homepage. Passwords are stored hashed only.</p>
-  <div class="panel"><div class="toolbar"><span class="spacer"></span><button class="btn" id="add-user">+ Add user</button></div>
-  <table><tr><th>Username</th><th>Role</th><th>Created</th><th>Actions</th></tr>
-  <tr><td><b>${esc(main.username)}</b> <span class="pill green">main admin</span></td><td>admin</td><td>—</td>
+  v.innerHTML=`<div class="page-head"><h2>Users &amp; Access</h2><button class="btn" id="add-user">+ New User</button></div>
+  <p class="sub">Admins can do everything, including users and redirects. Users can manage stores, offers, categories, blog, products, slider and homepage. Passwords are stored hashed only.</p>
+  <div class="panel"><table><tr><th>User</th><th>Username</th><th>Email</th><th>Role</th><th>Created</th><th>Actions</th></tr>
+  <tr><td><span class="avatar">${esc(initials(main.firstName||main.username,main.username))}</span> <b>${esc([main.firstName,main.lastName].filter(Boolean).join(' ')||'Main admin')}</b> <span class="pill green">main admin</span></td>
+  <td>${esc(main.username)}</td><td>${esc(main.email||main.username)}</td><td>admin</td><td>—</td>
   <td><small>Password set in Cloudflare, cannot be deleted</small></td></tr>
-  ${USERS.users.map(u=>`<tr><td><b>${esc(u.username)}</b></td>
+  ${USERS.users.map(u=>`<tr><td><span class="avatar">${esc(initials([u.firstName,u.lastName].filter(Boolean).join(' '),u.username))}</span>
+  <b>${esc([u.firstName,u.lastName].filter(Boolean).join(' ')||u.username)}</b></td>
+  <td>${esc(u.username)}</td><td>${esc(u.email||'')}</td>
   <td><span class="pill ${u.role==='admin'?'blue':'amber'}">${esc(u.role)}</span></td>
   <td>${esc(u.created?new Date(u.created).toLocaleDateString():'')}</td>
   <td style="white-space:nowrap">
+   <button class="btn alt small" data-edit-user="${esc(u.username)}">Edit</button>
    <button class="btn alt small" data-role="${esc(u.username)}" data-to="${u.role==='admin'?'user':'admin'}">Make ${u.role==='admin'?'user':'admin'}</button>
    <button class="btn alt small" data-pw="${esc(u.username)}">Reset password</button>
    <button class="btn danger small" data-del="${esc(u.username)}">Delete</button></td></tr>`).join('')}
   </table></div>`;
-  $('#add-user').onclick=()=>openModal('Add user',`
-   ${field('username','Username','',{required:true,pattern:'[a-zA-Z0-9._@-]{3,64}',placeholder:'e.g. ali or ali@gmail.com'})}
-   ${field('password','Password (at least 6 characters)','',{type:'password',required:true})}
-   ${field('role','Role','user',{type:'select',options:[{value:'user',label:'User — manage content'},{value:'admin',label:'Admin — everything'}]})}`,
-  async fd=>{
-    await api({action:'users_add',username:String(fd.get('username')||''),password:String(fd.get('password')||''),role:String(fd.get('role')||'user')});
-    msg('User added. They sign in at /admin with this username and password.');
-    render();
-  },'Add user');
+  const userForm=(u)=>{
+    const isNew=!u;u=u||{};
+    openModal(isNew?'Add user':'Edit user: '+u.username,`
+     <div class="grid2"><div>${field('firstName','First name',u.firstName||'')}</div>
+     <div>${field('lastName','Last name',u.lastName||'')}</div></div>
+     ${field('username','Username',u.username||'',{required:true,pattern:'[a-zA-Z0-9._@-]{3,64}',placeholder:'e.g. ali or ali@gmail.com'})}
+     ${field('email','Email',u.email||'',{type:'email',placeholder:'name@example.com'})}
+     ${isNew?field('password','Password (at least 6 characters)','',{type:'password',required:true}):'<p><small>Use Reset password to change the password.</small></p>'}
+     ${field('role','Role',u.role||'user',{type:'select',options:[{value:'user',label:'User — manage content'},{value:'admin',label:'Admin — everything'}]})}
+     <p><label><input type="checkbox" id="send-notification" disabled> Send notification email</label><br>
+     <small>Email sending is not set up for this panel, so no notification will be sent. Share the username/password with the user yourself.</small></p>`,
+    async fd=>{
+      const payload={username:String(fd.get('username')||''),email:String(fd.get('email')||''),
+        firstName:String(fd.get('firstName')||''),lastName:String(fd.get('lastName')||''),
+        role:String(fd.get('role')||'user')};
+      if(isNew){
+        await api({action:'users_add',...payload,password:String(fd.get('password')||'')});
+        msg('User added. They sign in at /admin with this username and password.');
+      }else{
+        await api({action:'users_update',currentUsername:u.username,...payload});
+        msg('User updated.');
+      }
+      render();
+    },isNew?'Add user':'Save user');
+    if(!isNew)$('#f-username').readOnly=true;
+  };
+  $('#add-user').onclick=()=>userForm(null);
+  v.querySelectorAll('[data-edit-user]').forEach(b=>b.onclick=()=>userForm(USERS.users.find(u=>u.username===b.dataset.editUser)));
   v.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{
     if(!confirm('Delete user "'+b.dataset.del+'"? They will no longer be able to sign in.'))return;
     try{await api({action:'users_delete',username:b.dataset.del});msg('User deleted.');render()}catch(e){msg(e.message,'err')}
@@ -1373,7 +1773,7 @@ async function viewUsers(v){
 
 /* ---------- render + init ---------- */
 const VIEWS={dash:viewDash,stores:viewStores,offers:viewOffers,cats:viewCats,types:viewTypes,
-  blog:viewBlog,products:viewProducts,homepage:viewHomepage,networks:viewNetworks,
+  blog:viewBlog,products:viewProducts,slider:viewSlider,homepage:viewHomepage,networks:viewNetworks,
   redirects:viewRedirects,activity:viewActivity,backup:viewBackup,settings:viewSettings,users:viewUsers};
 function render(){(VIEWS[view]||viewDash)($('#view'))}
 async function start(){

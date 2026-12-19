@@ -123,7 +123,8 @@
         "verified": true,
         "usersUsed": 1410
       }
-    ]
+    ],
+    "network": "admitad"
   },
   {
     "id": "the-luxury-closet",
@@ -186,7 +187,8 @@
         "question": "Can I sell or consign my designer bags on The Luxury Closet?",
         "answer": "Yes! The Luxury Closet accepts pre-owned luxury items for consignment or direct cash buyout. Sellers can receive up to 85% payout depending on item value, with complimentary courier collection and professional authentication and photography included."
       }
-    ]
+    ],
+    "network": "ad-admitad-com"
   },
   {
     "id": "kkday",
@@ -274,7 +276,8 @@
         "buttonText": "Book City Passes",
         "badge": "INSTANT CONFIRMATION"
       }
-    ]
+    ],
+    "network": "rcpsj-com"
   },
   {
     "id": "woodestic",
@@ -357,7 +360,8 @@
         "buttonText": "Shop Carrom & Games",
         "badge": "ARTISAN QUALITY"
       }
-    ]
+    ],
+    "network": "admitad"
   },
   {
     "id": "metrobrazil",
@@ -412,7 +416,8 @@
         "question": "What is the return and exchange policy at Metro Brazil?",
         "answer": "Metro Brazil provides a customer-friendly international exchange and return policy for unworn, unwashed items in original packaging with hygiene seals intact within 14 days of delivery."
       }
-    ]
+    ],
+    "network": "wpmsx-com"
   },
   {
     "id": "gamivo",
@@ -471,7 +476,8 @@
         "question": "What is the GAMIVO Customer Protection Program (CPP)?",
         "answer": "CPP is GAMIVO buyer protection service guaranteeing that if any digital key fails to activate, the buyer receives priority mediation, instant key replacement, or full credit/refund."
       }
-    ]
+    ],
+    "network": "tywhh-com"
   },
   {
     "id": "casetify",
@@ -530,7 +536,8 @@
         "question": "What is CASETiFY's return and warranty policy?",
         "answer": "CASETiFY offers a 10-day no-questions-asked money-back guarantee on unused merchandise, alongside a 6-month product warranty (extended to 12 months for Club Casetify Gold members) covering manufacturing defects and material delamination."
       }
-    ]
+    ],
+    "network": "bywiola-com"
   },
   {
     "id": "mytriv",
@@ -588,7 +595,8 @@
         "question": "Can I get free cancellation on hotel reservations booked through MyTriv?",
         "answer": "Yes. Many hotels featured on MyTriv provide flexible booking with free cancellation up to 24 to 48 hours before check-in. Always check the cancellation policy badge on the hotel room listing before finalizing your reservation."
       }
-    ]
+    ],
+    "network": "admitad"
   },
   {
     "id": "myheritage",
@@ -650,7 +658,8 @@
         "question": "Can I upload DNA data from AncestryDNA or 23andMe to MyHeritage?",
         "answer": "Yes! MyHeritage allows free raw DNA data uploads from AncestryDNA, 23andMe, and FamilyTreeDNA. Uploading allows you to view shared DNA matches and contact living relatives at zero upfront cost."
       }
-    ]
+    ],
+    "network": "admitad"
   },
   {
     "id": "elevenlabs",
@@ -712,7 +721,8 @@
     "featured": true,
     "isFeatured": true,
     "isTop": true,
-    "priority": 1
+    "priority": 1,
+    "network": "elevenlabs-io"
   },
   {
     "id": "1password",
@@ -766,7 +776,8 @@
         "question": "Does 1Password offer a free trial?",
         "answer": "Yes, 1Password provides an unrestricted 14-day free trial on all Individual, Families, Teams, and Business plans with full access to Watchtower, passkeys, and multi-device synchronization."
       }
-    ]
+    ],
+    "network": "1password-com"
   },
   {
     "id": "expressvpn",
@@ -820,7 +831,8 @@
         "question": "How does ExpressVPN TrustedServer technology protect my privacy?",
         "answer": "TrustedServer ensures that servers run entirely in volatile RAM memory without ever writing data to physical hard drives. Every server is cryptographically reloaded from a clean OS image upon every reboot."
       }
-    ]
+    ],
+    "network": "expressvpn-com"
   },
   {
     "id": "protonvpn",
@@ -874,7 +886,8 @@
         "question": "Where is Proton VPN headquartered and why does it matter?",
         "answer": "Proton VPN is headquartered in Geneva, Switzerland. Swiss data privacy laws (FADP) are among the strongest in the world, ensuring user data is completely immune to EU and US 14-Eyes surveillance directives."
       }
-    ]
+    ],
+    "network": "admitad"
   },
   {
     "id": "sitpack",
@@ -930,7 +943,8 @@
         "question": "How compact is the Sitpack Campster II when folded?",
         "answer": "The Campster II collapses down to 13.7 inches by 3 inches (35 x 8 cm), weighing just 3.23 lbs (1.46 kg), making it small enough to slip into backpack water bottle pockets or carry using its included shoulder strap."
       }
-    ]
+    ],
+    "network": "ujhjj-com"
   },
   {
     "id": "chicme",
@@ -983,7 +997,8 @@
         "question": "Does ChicMe offer free shipping?",
         "answer": "Yes, ChicMe provides free standard shipping on orders over $69 to the United States and most international destinations, with free express shipping available on orders over 29."
       }
-    ]
+    ],
+    "network": "rzekl-com"
   },
   {
     "id": "tiqets",
@@ -1039,7 +1054,8 @@
         "question": "What payment methods does Tiqets accept?",
         "answer": "Tiqets accepts all major credit and debit cards (Visa, Mastercard, American Express, Maestro), Apple Pay, Google Pay, PayPal, iDEAL, Bancontact, Sofort, and Alipay with 256-bit bank-level encryption."
       }
-    ]
+    ],
+    "network": "ad-admitad-com"
   },
   {
     "id": "asaptickets",
@@ -1094,7 +1110,8 @@
         "question": "What payment methods are supported on ASAP Tickets?",
         "answer": "ASAP Tickets accepts all major credit and debit cards including Visa, Mastercard, American Express, and Discover, with bank-grade SSL and PCI DSS encryption for secure transaction processing."
       }
-    ]
+    ],
+    "network": "yknhc-com"
   },
   {
     "id": "kissandfly",
@@ -1149,7 +1166,8 @@
         "question": "What payment methods does KissAndFly accept?",
         "answer": "KissAndFly accepts all major credit and debit cards including Visa, Mastercard, American Express, Maestro, as well as digital payment methods such as Revolut, Google Pay, and localized bank transfer systems."
       }
-    ]
+    ],
+    "network": "bywiola-com"
   },
   {
     "id": "gomlab",
@@ -1208,7 +1226,8 @@
         "question": "What AI features are included in GOM Mix?",
         "answer": "GOM Mix includes powerful AI features such as AI Speech-to-Text auto-subtitles (transcribing spoken dialogue into synced subtitle tracks automatically), AI Text-to-Speech voiceovers in multiple languages, automatic background noise removal, and intelligent object tracking."
       }
-    ]
+    ],
+    "network": "yjfca-com"
   },
   {
     "id": "keeper-security",
@@ -1267,7 +1286,8 @@
         "question": "What is the difference between Keeper Unlimited and Keeper Family?",
         "answer": "Keeper Unlimited provides a single user with unlimited password records, passkeys, payment cards, and synchronized devices. Keeper Family includes 5 completely separate, private zero-knowledge vaults for up to five family members, shared folder capabilities, and 10GB of encrypted cloud file storage at a substantial package savings."
       }
-    ]
+    ],
+    "network": "ziejy-com"
   },
   {
     "id": "walmart",
@@ -1327,7 +1347,8 @@
         "question": "Can I use multiple promo codes on a single Walmart order?",
         "answer": "Walmart generally permits one promotional coupon code per transaction. However, coupon codes can stack on top of existing Rollback prices, Special Buy markdowns, and manufacturer instant rebates for maximum savings."
       }
-    ]
+    ],
+    "network": "bednari-com"
   },
   {
     "id": "italiarail",
@@ -1385,7 +1406,8 @@
         "question": "What benefits are included with an ItaliaPass membership?",
         "answer": "ItaliaPass members receive an instant $50 refund on their first train booking, access to the private ItaliaPass VIP Lounge at Rome Termini station, complimentary luggage storage, free admission tickets to iconic Italian museums, and 24/7 concierge assistance."
       }
-    ]
+    ],
+    "network": "ujhjj-com"
   },
   {
     "id": "naga",
@@ -1445,7 +1467,8 @@
         "question": "Can I trade cryptocurrencies and real shares on one platform?",
         "answer": "Yes. NAGA is designed as an all-in-one super-app, offering seamless portfolio switching between real equities, crypto assets, precious metals, indices, and currency pairs under a single unified dashboard."
       }
-    ]
+    ],
+    "network": "cafxq-com"
   },
   {
     "id": "klook",
@@ -1503,7 +1526,8 @@
         "question": "How do Klook Credits work?",
         "answer": "Every time you complete a booking and leave a photo review on Klook, you earn Klook Credits (typically 10-80 credits per review). Every 10 credits equals approximately $0.10, which can be applied directly at checkout to offset your total bill."
       }
-    ]
+    ],
+    "network": "bjpql-com"
   },
   {
     "id": "headway",
@@ -1561,7 +1585,8 @@
         "question": "What is the difference between Headway and Blinkist?",
         "answer": "While both platforms offer 15-minute nonfiction summaries, Headway specializes in gamified habit building with interactive visual infographics, spaced repetition memory flashcards, and personalized daily self-growth challenges."
       }
-    ]
+    ],
+    "network": "dorinebeaumont-com"
   },
   {
     "id": "sanatoriums",
@@ -1619,7 +1644,8 @@
         "question": "What happens if I need to cancel my spa booking?",
         "answer": "Most sanatoriums booked through Sanatoriums.com offer free cancellation up to 7 to 14 days prior to your scheduled check-in date without any cancellation penalty or fee."
       }
-    ]
+    ],
+    "network": "kjuzv-com"
   },
   {
     "id": "cheapvuelos",
@@ -1677,7 +1703,8 @@
         "question": "How many airlines are compared on Cheapvuelos?",
         "answer": "Cheapvuelos aggregates real-time airfares from over 500 airlines worldwide, including major legacy carriers and budget airlines, giving you the lowest price guarantee."
       }
-    ]
+    ],
+    "network": "yknhc-com"
   },
   {
     "id": "eurowings",
@@ -1732,7 +1759,8 @@
       }
     ],
     "isPopular": true,
-    "featured": true
+    "featured": true,
+    "network": "codeaven-com"
   },
   {
     "id": "discovercars",
@@ -1785,7 +1813,8 @@
         "question": "Do I need a credit card for the security deposit?",
         "answer": "While online reservations can be paid with debit or credit cards, most local suppliers require a physical credit card in the primary driver's name for the counter security deposit. DiscoverCars also has a filter for suppliers accepting debit cards for deposits."
       }
-    ]
+    ],
+    "network": "admitad"
   },
   {
     "id": "crsed",
@@ -1828,7 +1857,8 @@
         "question": "What platforms can I play CRSED on?",
         "answer": "CRSED: F.O.A.D. is available with full crossplay support on PC (Windows via Gaijin Launcher, Steam, Epic), PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S, and Nintendo Switch."
       }
-    ]
+    ],
+    "network": "bednari-com"
   },
   {
     "id": "placeit",
@@ -1872,7 +1902,8 @@
         "question": "Can I use Placeit mockups for commercial Print-on-Demand products?",
         "answer": "Yes, all downloads from Placeit include a perpetual commercial license allowing you to sell printed merchandise on Etsy, Amazon Merch, Shopify, and Redbubble."
       }
-    ]
+    ],
+    "network": "ogsib-com"
   },
   {
     "id": "f-secure",
@@ -1915,7 +1946,8 @@
         "question": "How do I redeem an F-Secure coupon code?",
         "answer": "Click Show Code on PlayNewApps to copy the coupon, visit the official F-Secure portal, and paste the code during checkout to apply your discount."
       }
-    ]
+    ],
+    "network": "thevospad-com"
   },
   {
     "id": "lenovo",
@@ -1976,7 +2008,8 @@
     "featured": true,
     "isFeatured": true,
     "isTop": true,
-    "priority": 1
+    "priority": 1,
+    "network": "bednari-com"
   },
   {
     "id": "forcedrop",
@@ -2027,7 +2060,8 @@
         "question": "Are there free cases on ForceDrop?",
         "answer": "Yes, ForceDrop provides daily free bonus cases and reward wheel progression for active registered players."
       }
-    ]
+    ],
+    "network": "hvjjg-com"
   },
   {
     "id": "purevpn",
@@ -2085,7 +2119,8 @@
     "featured": true,
     "isFeatured": true,
     "isTop": true,
-    "priority": 1
+    "priority": 1,
+    "network": "plrvq-com"
   },
   {
     "id": "vectorstock",
@@ -2137,7 +2172,8 @@
         "question": "Are there free vectors available on VectorStock?",
         "answer": "Yes! VectorStock hosts over 300,000 free vector graphics, logos, icons, and background patterns that can be downloaded with a free attribution license."
       }
-    ]
+    ],
+    "network": "grfpr-com"
   },
   {
     "id": "enlisted",
@@ -2183,7 +2219,8 @@
         "question": "Are there any promo codes required for Enlisted?",
         "answer": "No promo code is needed. The game is free-to-play, and all new player registration bonuses are applied automatically via verified official links."
       }
-    ]
+    ],
+    "network": "plrvq-com"
   },
   {
     "id": "crossout",
@@ -2233,7 +2270,8 @@
         "question": "Can I trade vehicle parts and coins with other players?",
         "answer": "Yes, Crossout features an active player-driven Market system. You can buy and sell weapons, cabin parts, tracks, paint, and cosmetic items using in-game Crossout Coins."
       }
-    ]
+    ],
+    "network": "bywiola-com"
   },
   {
     "id": "doctronic-us",
@@ -2283,7 +2321,8 @@
         "question": "Can Doctronic doctors provide prescriptions and doctor's notes?",
         "answer": "Yes. When clinically appropriate, licensed U.S. doctors on Doctronic can send prescriptions directly to your local pharmacy and issue official doctor's notes for work or school."
       }
-    ]
+    ],
+    "network": "tsygg-com"
   },
   {
     "id": "adguard",
@@ -2332,7 +2371,8 @@
         "question": "How do I apply the discount for AdGuard VPN?",
         "answer": "Click 'Get 75% Off' to copy the promo code, select the AdGuard VPN annual subscription plan at checkout, enter the code into the promo box, and instantly receive 75% off standard annual pricing."
       }
-    ]
+    ],
+    "network": "dhwnh-com"
   },
   {
     "id": "movavi",
@@ -2390,7 +2430,8 @@
         "question": "Can I use Movavi software on both Windows and macOS?",
         "answer": "Movavi develops native applications for both Microsoft Windows (Windows 11/10/8/7) and macOS (macOS 10.15+ including Apple Silicon M1/M2/M3 chips)."
       }
-    ]
+    ],
+    "network": "bednari-com"
   },
   {
     "id": "lennuabi",
@@ -2477,7 +2518,8 @@
         "question": "How do I receive my money when Lennuabi wins my claim?",
         "answer": "Once the airline remits funds, Lennuabi transfers your net compensation directly to your bank account via SEPA, IBAN, or international bank wire transfer."
       }
-    ]
+    ],
+    "network": "cafxq-com"
   },
   {
     "id": "retouch4me",
@@ -2513,7 +2555,8 @@
     "featured": true,
     "isFeatured": true,
     "isTop": true,
-    "priority": 1
+    "priority": 1,
+    "network": "plrvq-com"
   },
   {
     "id": "hidemyname",
@@ -2545,7 +2588,8 @@
         "question": "Does HideMyname VPN support WireGuard?",
         "answer": "Yes, HideMy.name natively supports WireGuard for high-speed 4K streaming and low-latency gaming."
       }
-    ]
+    ],
+    "network": "codeaven-com"
   },
   {
     "id": "aliexpress",
@@ -2674,7 +2718,8 @@
     "featured": true,
     "isFeatured": true,
     "isTop": true,
-    "priority": 1
+    "priority": 1,
+    "network": "rzekl-com"
   },
   {
     "id": "wps-office",
@@ -2741,7 +2786,8 @@
     "featured": true,
     "isFeatured": true,
     "isTop": true,
-    "priority": 1
+    "priority": 1,
+    "network": "yynbx-com"
   },
   {
     "id": "nordpass",
@@ -2863,7 +2909,8 @@
     "brandHistory": "Developed by Nord Security—the creators of NordVPN founded in 2012—NordPass was launched to modernize credential management with next-generation XChaCha20 encryption and FIDO2 passkey infrastructure.",
     "whoIsItFor": "NordPass is engineered for individuals, families, remote workers, and businesses seeking modern, zero-knowledge password and passkey security across all operating systems without technical complexity.",
     "keyFeatures": "Key features include XChaCha20 encryption, FIDO2 biometric passkeys, automated dark web data breach scanning, password health scoring, emergency access handover, and multi-device synchronization.",
-    "buyingGuide": "Maximize your savings by choosing the 2-year plan with 3 bonus months free, lowering effective cost to $1.49/mo, or get the 6-user Family Plan for $2.79/mo total ($0.47/user)."
+    "buyingGuide": "Maximize your savings by choosing the 2-year plan with 3 bonus months free, lowering effective cost to $1.49/mo, or get the 6-user Family Plan for $2.79/mo total ($0.47/user).",
+    "network": "admitad"
   },
   {
     "id": "nordvpn",
@@ -3003,7 +3050,8 @@
     "featured": true,
     "isFeatured": true,
     "isTop": true,
-    "priority": 1
+    "priority": 1,
+    "network": "qwpeg-com"
   },
   {
     "id": "grammarly",
@@ -3132,7 +3180,8 @@
         "answer": "Yes, you can cancel your Grammarly Premium subscription at any time with zero hassle or penalty. Simply log into your account portal, navigate to 'Account Settings', select 'Subscription', and click 'Cancel Subscription'. You will retain complete access to all Grammarly Premium features until the end of your current paid billing period, and no further automatic renewals or charges will ever occur."
       }
     ],
-    "storeUrl": "/grammarly-coupons"
+    "storeUrl": "/grammarly-coupons",
+    "network": "grammarly-com"
   },
   {
     "id": "hostinger",
@@ -3268,7 +3317,8 @@
     "featured": true,
     "isFeatured": true,
     "isTop": true,
-    "priority": 1
+    "priority": 1,
+    "network": "hostinger-com"
   },
   {
     "id": "adobe",
@@ -3421,7 +3471,8 @@
         "answer": "Yes! Adobe Creative Cloud for Teams is designed for businesses, agencies, and institutions requiring multi-user deployment. Creative Cloud for Teams provides central administrative consoles to easily assign and reassign software licenses as team members join or leave. Team plans also include pooled 1TB cloud storage per user, 24/7 dedicated technical support, advanced asset security, and 1-on-1 expert coaching sessions with Adobe product specialists, alongside volume pricing discounts for large corporate orders."
       }
     ],
-    "storeUrl": "/adobe-coupons"
+    "storeUrl": "/adobe-coupons",
+    "network": "adobe-com"
   },
   {
     "id": "canva",
@@ -3556,7 +3607,8 @@
     "featured": true,
     "isFeatured": true,
     "isTop": true,
-    "priority": 1
+    "priority": 1,
+    "network": "canva-com"
   },
   {
     "id": "envato",
@@ -3681,7 +3733,8 @@
         "answer": "Placeit is a specialized sister platform within the broader Envato ecosystem, focusing on instant browser-based product mockups, t-shirt design tools, and automated logo creation. While Placeit primarily operates as a distinct standalone subscription, select Placeit mockup templates and graphics are directly integrated into the Envato Elements library, and active Envato Elements subscribers often receive exclusive cross-promotional discounts for full Placeit unlimited access."
       }
     ],
-    "storeUrl": "/envato-coupons"
+    "storeUrl": "/envato-coupons",
+    "network": "elements-envato-com"
   },
   {
     "id": "hacoo",
@@ -3808,7 +3861,8 @@
         "answer": "Yes, every Hacoo order is assigned a unique tracking number as soon as the package dispatches from the fulfillment center. You can view real-time shipping updates directly in your Hacoo account under 'My Orders' or paste the tracking ID into global parcel tracking portals for full location visibility and delivery status updates from initial dispatch to arrival at your home address."
       }
     ],
-    "storeUrl": "/hacoo-coupons"
+    "storeUrl": "/hacoo-coupons",
+    "network": "dorinebeaumont-com"
   },
   {
     "id": "notta-ai",
@@ -3942,7 +3996,8 @@
         "content": "PlayNewApps is your trusted destination for verified software deals, tech discounts, and verified promotional codes. Our dedicated team continuously audits, tests, and updates coupon offers for leading AI tools, productivity software, design platforms, and VPN services. When you access Notta AI through PlayNewApps, you are guaranteed authentic discount codes (such as NOTTA30 and NOTTA40), transparent subscription breakdowns, and direct affiliate links to official provider portals without hidden fees, expired coupons, or security risks. Save time and money on your favorite AI software subscriptions by shopping through PlayNewApps."
       }
     ],
-    "storeUrl": "/notta-ai-coupons"
+    "storeUrl": "/notta-ai-coupons",
+    "network": "ypetp-com"
   },
   {
     "id": "wondershare",
@@ -4106,7 +4161,8 @@
     "featured": true,
     "isFeatured": true,
     "isTop": true,
-    "priority": 1
+    "priority": 1,
+    "network": "kjuzv-com"
   },
   {
     "id": "war-thunder",
@@ -4262,7 +4318,8 @@
         "content": "PlayNewApps is your trusted source for official War Thunder promotions, verified Gaijin Store discounts, and starter bonus packages. We continuously monitor official Gaijin announcements to provide gamers with active affiliate links, transparent purchase guides, and zero misleading claims. When you download War Thunder or purchase War Thunder Golden Eagles and vehicle packs through PlayNewApps, you get direct access to official Gaijin Store checkouts with full purchase protection and exclusive new player rewards."
       }
     ],
-    "storeUrl": "/war-thunder-coupons"
+    "storeUrl": "/war-thunder-coupons",
+    "network": "admitad"
   },
   {
     "id": "flyfi",
@@ -4424,7 +4481,8 @@
         "content": "PlayNewApps is your premier destination for verified software discounts, travel deals, and Web3 platform guides. Our team continuously verifies active Flyfi Deals, affiliate links, and promotional hotel rates to ensure guaranteed value for travelers.<br><br>By booking through PlayNewApps, you get direct access to official Flyfi checkouts with verified purchase protection, zero hidden markups, and direct access to exclusive crypto hotel packages worldwide."
       }
     ],
-    "storeUrl": "/flyfi-coupons"
+    "storeUrl": "/flyfi-coupons",
+    "network": "xcdus-com"
   },
   {
     "id": "alibaba",
@@ -4534,7 +4592,8 @@
         "question": "What payment methods are accepted on Alibaba?",
         "answer": "Alibaba supports Credit/Debit cards (Visa, MasterCard), Wire Transfer (T/T), PayPal, Apple Pay, Google Pay, Online Bank Payments, and Alibaba Pay Later terms."
       }
-    ]
+    ],
+    "network": "rzekl-com"
   },
   {
     "id": "fiverr",
@@ -4629,7 +4688,8 @@
         "answer": "Yes, through Fiverr's Referral Program, invited friends receive 10% OFF their first Fiverr order, while referrers earn Fiverr Credits up to US$500."
       }
     ],
-    "storeUrl": "/fiverr"
+    "storeUrl": "/fiverr",
+    "network": "twnfz-com"
   },
   {
     "id": "way",
@@ -4734,7 +4794,8 @@
         "answer": "Way.com integrates with over 200 leading insurance carriers (such as Progressive, Geico, and State Farm). By filling out a single 2-minute form, drivers receive real side-by-side quotes and can save an average of $1,050 per year."
       }
     ],
-    "storeUrl": "/way"
+    "storeUrl": "/way",
+    "network": "yyczo-com"
   },
   {
     "id": "adheart",
@@ -4827,7 +4888,8 @@
     "whoIsItFor": "Built for performance marketers, media buyers, e-commerce dropshippers, digital advertising agencies, and affiliate marketers seeking proven ad creatives.",
     "keyFeatures": "Meta Ad Intelligence, TikTok Spy, Creative Downloader, Advertiser Database, Landing Page Finder, and Keyword Search Engine.",
     "buyingGuide": "Select the Pro Plan for 300 daily searches and full video downloading capabilities. Use the annual option to lock in a 25% discount.",
-    "storeUrl": "/adheart"
+    "storeUrl": "/adheart",
+    "network": "ypetp-com"
   },
   {
     "id": "jetpac",
@@ -4912,7 +4974,8 @@
     "whoIsItFor": "Designed for international travelers, digital nomads, business executives, and backpackers looking for reliable 5G data without high roaming fees.",
     "keyFeatures": "200+ Country Coverage, Reusable Single eSIM, SmartDelay Lounge Pass, Emergency App Access, 5G Multi-Carrier Auto-Switching, In-App Top-Ups.",
     "buyingGuide": "Use promo code JETPACGO or JPVOYAGE at checkout to receive 10% off plans above $10.",
-    "storeUrl": "/jetpac"
+    "storeUrl": "/jetpac",
+    "network": "wbbsv-com"
   },
   {
     "id": "box",
@@ -4952,7 +5015,8 @@
     "featured": true,
     "isFeatured": true,
     "isTop": true,
-    "priority": 1
+    "priority": 1,
+    "network": "bjpql-com"
   },
   {
     "id": "applicantally",
@@ -5006,7 +5070,8 @@
       "Sign up for a free account to automatically claim 15 free trial minutes with zero credit card needed.",
       "Choose the 9-Hour Value Pack ($58.00) to get the lowest rate ($6.44/hr) and save 35%.",
       "Pause tracking during waiting rooms or casual intro talk to maximize your minute balance."
-    ]
+    ],
+    "network": "xqjeo-com"
   },
   {
     "id": "italki",
@@ -5140,7 +5205,8 @@
       }
     ],
     "title": "italki Review (2026): 1-on-1 Online Language Lessons & Tutors",
-    "storeUrl": "/italki-coupons"
+    "storeUrl": "/italki-coupons",
+    "network": "flcoz-com"
   },
   {
     "id": "hide-expert-vpn",
@@ -5189,7 +5255,8 @@
         "answer": "Yes, Hide Expert VPN provides a 3-day money-back guarantee on paid subscriptions."
       }
     ],
-    "title": "Hide Expert VPN Deals, Pricing & VPN Offers (2026)"
+    "title": "Hide Expert VPN Deals, Pricing & VPN Offers (2026)",
+    "network": "admitad"
   },
   {
     "id": "3dlabprint",
@@ -5262,7 +5329,8 @@
       "movavi",
       "wps-office",
       "aliexpress"
-    ]
+    ],
+    "network": "tjzuh-com"
   },
   {
     "id": "presenti-ai",
@@ -5333,7 +5401,8 @@
       "canva",
       "adobe",
       "wps-office"
-    ]
+    ],
+    "network": "rcpsj-com"
   },
   {
     "id": "godlike-host",
@@ -5390,7 +5459,8 @@
         "question": "What DDoS protection is included with GODLIKE servers?",
         "answer": "All GODLIKE servers are shielded by Cosmic Guard enterprise DDoS defense capable of mitigating up to 2.5 Tbps of volumetric attacks automatically with zero lag."
       }
-    ]
+    ],
+    "network": "yjfca-com"
   },
   {
     "id": "star-conflict",
@@ -5442,7 +5512,8 @@
         "question": "What platforms are supported by Star Conflict?",
         "answer": "Star Conflict runs natively on 64-bit Windows PC (via official Gaijin launcher and Steam) and Linux operating systems."
       }
-    ]
+    ],
+    "network": "rthsu-com"
   },
   {
     "id": "aomei",
@@ -5501,7 +5572,8 @@
         "question": "Can AOMEI Partition Assistant convert MBR to GPT without data loss?",
         "answer": "Yes! AOMEI Partition Assistant Pro can safely convert system or data disks from MBR to GPT without deleting partitions or losing files, making your system compatible with UEFI and Windows 11."
       }
-    ]
+    ],
+    "network": "kpwfp-com"
   },
   {
     "id": "qustodio",
@@ -5550,7 +5622,8 @@
         "question": "What is the difference between Qustodio Basic and Complete?",
         "answer": "Qustodio Basic covers up to 5 devices with standard web filtering and time limits. Qustodio Complete protects unlimited devices and adds YouTube monitoring, AI behavioral alerts, individual app time caps, and Care Plus support."
       }
-    ]
+    ],
+    "network": "zejcl-com"
   },
   {
     "id": "keycense",
@@ -5603,7 +5676,8 @@
         "question": "What payment methods are supported on Keycense?",
         "answer": "Keycense supports PayPal, Apple Pay, Google Pay, Visa, Mastercard, and Klarna pay-in-3 installments, secured by 256-bit SSL encryption."
       }
-    ]
+    ],
+    "network": "grfpr-com"
   },
   {
     "id": "ufl",
@@ -5654,7 +5728,8 @@
         "question": "Is UFL pay-to-win?",
         "answer": "No. Strikerz Inc. built UFL on a \"Fair to Play\" model where player skill, tactical formations, and pitch decision-making determine match outcomes rather than pay-to-win squad handicaps."
       }
-    ]
+    ],
+    "network": "admitad"
   },
   {
     "id": "wau",
@@ -5706,7 +5781,8 @@
         "question": "What warranty and shipping options does WAU offer?",
         "answer": "WAU offers a 1-year official manufacturer warranty, 30-day money-back satisfaction guarantee, and reliable tracked global shipping with free shipping thresholds on qualifying orders."
       }
-    ]
+    ],
+    "network": "axavl-com"
   },
   {
     "id": "redmagic",
@@ -5765,7 +5841,8 @@
         "question": "What is the return policy for REDMAGIC gaming devices?",
         "answer": "REDMAGIC provides an official 15-day risk-free return window for unopened or defective devices in original packaging with all included cables and accessories, backed by dedicated 24/7 technical customer support."
       }
-    ]
+    ],
+    "network": "yyczo-com"
   },
   {
     "id": "vevor",
@@ -5826,7 +5903,8 @@
         "question": "Are Vevor tools suitable for commercial and professional use?",
         "answer": "Yes. Vevor equipment is widely utilized by commercial auto shops, metal fabricators, food trucks, commercial kitchens, landscaping contractors, and manufacturing workshops requiring heavy-duty durability without inflated brand markups."
       }
-    ]
+    ],
+    "network": "rzekl-com"
   },
   {
     "id": "xp-pen",
@@ -5885,7 +5963,8 @@
         "question": "What makes XP-PEN's X3 Pro Smart Chip 16K pressure levels special?",
         "answer": "XP-PEN's proprietary X3 Pro Smart Chip technology provides 16,384 levels of pressure sensitivity—double the industry standard—offering unprecedented line precision, lower initial activation force (as light as 3 grams), zero lag, and no spring mechanism wear."
       }
-    ]
+    ],
+    "network": "admitad"
   },
   {
     "id": "openhagen",
@@ -5941,7 +6020,8 @@
         "question": "What is Openhagen's return and trial policy?",
         "answer": "Openhagen offers a 30-day risk-free in-home trial. If you are not completely satisfied with the aesthetic or build quality of your wall mount or stand, you can return it within 30 days of delivery for a full refund."
       }
-    ]
+    ],
+    "network": "plrvq-com"
   },
   {
     "id": "surfshark",
@@ -5996,7 +6076,8 @@
         "question": "What is the difference between Surfshark Starter, One, and One+?",
         "answer": "Surfshark Starter includes the high-speed VPN, Alternative ID, and CleanWeb ad blocker. Surfshark One adds real-time Antivirus, Dark Web Alert monitoring, and Surfshark Search. Surfshark One+ includes all previous features plus automated data broker removal powered by Incogni."
       }
-    ]
+    ],
+    "network": "surfshark-com"
   },
   {
     "id": "planner5d",
@@ -6054,7 +6135,8 @@
         "question": "Can Planner 5D convert paper blueprints into 3D models?",
         "answer": "Yes, Planner 5D features an AI Plan Recognition tool that automatically scans uploaded blueprint PDFs, floor plan images, or hand-drawn sketches to generate an interactive 3D layout."
       }
-    ]
+    ],
+    "network": "thevospad-com"
   },
   {
     "id": "corsair",
@@ -6111,7 +6193,8 @@
         "question": "Can I stack multiple coupon codes at Corsair checkout?",
         "answer": "Corsair checkout software accepts one promo code per transaction. However, percentage-off vouchers stack seamlessly on top of automatic sales, refurbished discounts, and free shipping thresholds."
       }
-    ]
+    ],
+    "network": "admitad"
   },
   {
     "id": "aovica",
@@ -6194,7 +6277,8 @@
         "buttonText": "Shop Swimwear Collection",
         "badge": "15% OFF VOUCHER"
       }
-    ]
+    ],
+    "network": "rcpsj-com"
   },
   {
     "id": "amazon-prime-video",
@@ -6252,7 +6336,8 @@
         "question": "How many devices can stream Amazon Prime Video simultaneously?",
         "answer": "You can stream up to 3 titles at the same time using the same Amazon account. However, you can stream the same title on no more than 2 devices simultaneously."
       }
-    ]
+    ],
+    "network": "kdbov-com"
   },
   {
     "id": "appygamer",
@@ -6315,7 +6400,8 @@
         "question": "How often are the gaming discounts and promo codes updated?",
         "answer": "Our editorial and verification team audits all gaming deals and coupon codes daily. Offers are marked with real-time verification timestamps, discount percentages, and user success rates so you always get working codes."
       }
-    ]
+    ],
+    "network": "playnewapps-store"
   },
   {
     "id": "temu",
@@ -6487,7 +6573,8 @@
         "verified": true,
         "usersUsed": 3100
       }
-    ]
+    ],
+    "network": "uhtkc-com"
   },
   {
     "id": "italo-jewelry",
@@ -6636,7 +6723,8 @@
         "verified": true,
         "usersUsed": 3620
       }
-    ]
+    ],
+    "network": "ad-admitad-com"
   },
   {
     "id": "kicks-crew",
@@ -6785,7 +6873,8 @@
         "verified": true,
         "usersUsed": 2840
       }
-    ]
+    ],
+    "network": "dkfrh-com"
   },
   {
     "id": "sunsky-online",
@@ -6958,7 +7047,8 @@
         "verified": true,
         "usersUsed": 3410
       }
-    ]
+    ],
+    "network": "dorinebeaumont-com"
   },
   {
     "id": "noon",
@@ -6994,7 +7084,8 @@
     "faqs": [],
     "featured": true,
     "isFeatured": true,
-    "region": "Saudi Arabia"
+    "region": "Saudi Arabia",
+    "network": "noon-com"
   },
   {
     "id": "namshi",
@@ -7028,7 +7119,8 @@
     "faqs": [],
     "featured": true,
     "isFeatured": true,
-    "region": "Saudi Arabia"
+    "region": "Saudi Arabia",
+    "network": "namshi-com"
   },
   {
     "id": "trendyol",
@@ -7063,7 +7155,8 @@
     "faqs": [],
     "featured": true,
     "isFeatured": true,
-    "region": "Saudi Arabia"
+    "region": "Saudi Arabia",
+    "network": "trendyol-com"
   },
   {
     "id": "shein",
@@ -7097,7 +7190,8 @@
     "faqs": [],
     "featured": true,
     "isFeatured": true,
-    "region": "Saudi Arabia"
+    "region": "Saudi Arabia",
+    "network": "ar-shein-com"
   },
   {
     "id": "iherb",
@@ -7131,7 +7225,8 @@
     "faqs": [],
     "featured": true,
     "isFeatured": true,
-    "region": "Saudi Arabia"
+    "region": "Saudi Arabia",
+    "network": "sa-iherb-com"
   },
   {
     "id": "nice-one",
@@ -7165,7 +7260,8 @@
     "faqs": [],
     "featured": true,
     "isFeatured": true,
-    "region": "Saudi Arabia"
+    "region": "Saudi Arabia",
+    "network": "niceonesa-com"
   },
   {
     "id": "ounass",
@@ -7199,7 +7295,8 @@
     "faqs": [],
     "featured": true,
     "isFeatured": true,
-    "region": "Saudi Arabia"
+    "region": "Saudi Arabia",
+    "network": "ounass-com"
   },
   {
     "id": "amazon-sa",
@@ -7234,6 +7331,7 @@
     "faqs": [],
     "featured": true,
     "isFeatured": true,
-    "region": "Saudi Arabia"
+    "region": "Saudi Arabia",
+    "network": "amazon-sa"
   }
 ]
