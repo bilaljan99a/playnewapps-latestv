@@ -204,16 +204,16 @@ function networkRecordForStore(store){
   return nets.find(n=>n.domain&&n.domain===host)||null;
 }
 function networkLabel(store){const n=networkRecordForStore(store);return n?n.name:'Other / Unassigned'}
-function typeKey(t){return slugify(String(t||'sale'))||'sale'}
+function typeKey(t){const k=slugify(String(t||'deal'))||'deal';return ['sale','coupon','printable','promo','app-deal','rewards'].includes(k)?'deal':k}
 function typeRecord(t){
   const key=typeKey(t);
-  return (DB.couponTypes||[]).find(x=>x.key===key)||{key,label:String(t||'SALE').toUpperCase(),color:'#dbeafe',textColor:'#1e40af',enabled:true};
+  return (DB.couponTypes||[]).find(x=>x.key===key)||{key,label:String(t||'DEAL').toUpperCase(),color:'#dbeafe',textColor:'#1e40af',enabled:true};
 }
 function typeBadge(t){const r=typeRecord(t);return `<span class="type-badge" style="background:${esc(r.color||'#dbeafe')};color:${esc(r.textColor||'#1e40af')}">${esc(r.label||t||'SALE')}</span>`}
 function enabledTypes(current){
   const list=(DB.couponTypes||[]).filter(t=>t.enabled!==false);
   if(current&&!list.some(t=>t.key===typeKey(current)))list.push(typeRecord(current));
-  return list.length?list:[typeRecord('sale')];
+  return list.length?list:[typeRecord('deal')];
 }
 let pendingSlideAdd=false;
 function categoryPickerHTML(id,selected){
@@ -1467,7 +1467,7 @@ function offerForm(idx,presetStore,after){
     <div>${field('category','Category',c.category||((DB.stores.find(x=>x.id===sid)||{}).categories||[])[0]||'',{list:allCategoryNames(),placeholder:'Category'})}</div>
     <div>${field('status','Status',c.status==='inactive'?'inactive':'active',{type:'select',options:[{value:'active',label:'Active'},{value:'inactive',label:'Inactive'}]})}</div>
    </div>
-   ${field('link','Affiliate link / deeplink',c.link||c.affiliateUrl||c.url||'',{type:'url',required:true,placeholder:'https://.../?ulp=https://store...'})}
+   ${field('link','Affiliate link (empty = store link)',c.link||c.affiliateUrl||c.url||'',{type:'url',placeholder:'Empty = store affiliate link'})}
    ${imageFieldHTML('offer-img','Offer image (optional, store logo used if empty)',c.image||'',true)}
    ${field('terms','Terms (optional)',c.terms||'',{type:'textarea',rows:2})}
    ${field('featured','Featured offer',isFeatured(c),{type:'checkbox'})}
@@ -2194,15 +2194,15 @@ function viewNetworks(v){syncListRoute();
   const rows=(DB.networks||[]).filter(n=>!networkQ||((n.name||'')+' '+(n.slug||'')+' '+(n.domain||'')).toLowerCase().includes(networkQ))
     .sort((a,b)=>((usage[b.slug]?.links||0)-(usage[a.slug]?.links||0)));
   v.innerHTML=`<div class="page-head"><h2>Networks</h2><button class="btn" id="add-network">+ New Network</button></div>
-  <p class="sub">Sirf asal affiliate networks yahan hain — Admitad, Awin, CJ waghera. Random website domains network nahi hote, wo neeche alag diagnostic mein hain. Store edit karke us ka network select karen. Jo network stores istemal kar rahe hon, wo delete nahi hoga.</p>
+  <p class="sub">Affiliate networks. Store edit karke network select karen.</p>
   <div class="panel"><div class="toolbar"><input id="q" placeholder="Search networks..." value="${esc(networkQ)}"></div>
-  <table><tr><th>Name</th><th>URL wala naam (slug)</th><th>Link ki website (domain)</th><th>Stores</th><th>Links</th><th>Notes / link format</th><th>Actions</th></tr>
+  <table><tr><th>Name</th><th>Slug</th><th>Domain</th><th>Stores</th><th>Actions</th></tr>
   ${rows.map(n=>{const u=usage[n.slug]||{stores:0,links:0};return `<tr><td><b>${esc(n.name||'')}</b></td><td><code>${esc(n.slug||'')}</code></td>
-  <td>${esc(n.domain||'')}</td><td>${u.stores}</td><td>${u.links}</td><td>${esc(n.notes||'')}</td>
+  <td>${esc(n.domain||'')}</td><td>${u.stores}</td>
   <td style="white-space:nowrap"><button class="btn alt small" data-edit="${esc(n.slug)}">Edit</button>
-  <button class="btn danger small" data-del="${esc(n.slug)}">Delete</button></td></tr>`}).join('')||'<tr><td colspan="7">No networks match.</td></tr>'}
+  <button class="btn danger small" data-del="${esc(n.slug)}">Delete</button></td></tr>`}).join('')||'<tr><td colspan="5">No networks match.</td></tr>'}
   </table></div>
-  <div class="panel"><h3>Diagnostic — links mein mile domains (ye networks NAHI hain)</h3>
+  <div class="panel"><details><summary style="cursor:pointer;font-weight:600">Diagnostic — link domains</summary>
   <p class="sub">Store/offer links ki websites gin kar dikhayi gayi hain taake pata chale link kahan jata hai. <code>/g/...</code> wale chhote domains Admitad ke deeplink domains hain — un stores ka network Admitad hai, domain khud network nahi hai.</p>
   <table><tr><th>Link domain</th><th>Links</th><th>Samajh</th></tr>
   ${(()=>{const counts={};const admitad=new Set();
@@ -2213,7 +2213,7 @@ function viewNetworks(v){syncListRoute();
     return Object.entries(counts).sort((a,b)=>b[1]-a[1]).slice(0,60)
       .map(([h,n])=>`<tr><td><code>${esc(h)}</code></td><td>${n}</td><td>${admitad.has(h)?'Admitad deeplink domain':'Direct store / other link'}</td></tr>`).join('');
   })()}
-  </table></div>`;
+  </table></details></div>`;
   $('#q').oninput=e=>{networkQ=e.target.value.toLowerCase();render();const q=$('#q');q.focus();q.setSelectionRange(q.value.length,q.value.length)};
   $('#add-network').onclick=()=>networkForm(null);
   v.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>networkForm(b.dataset.edit));

@@ -90,3 +90,6 @@ When creating dedicated in-depth software, app, or game review pages (e.g. `[bra
 - Ensure all images have valid SVG/PNG paths and proper dimensions (`width`, `height`, `loading="lazy"`).
 - Always verify the app with `compile_applet` and `lint_applet` after creating or editing pages.
 
+
+## Data push safety (2026-12-19)
+- Before pushing any `data/*.json` file, fetch origin and base the edit on the current origin version. Admin saves commit directly to GitHub; pushing a stale local data file resurrects deleted offers (AliExpress sa-1/2/3 incident, 19 Dec 2026).
