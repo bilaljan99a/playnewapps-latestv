@@ -35,7 +35,6 @@
     }
   ],
   "saudiStoreIds": [
-    "noon",
     "namshi",
     "trendyol",
     "shein",
@@ -47,7 +46,8 @@
     "eyewa",
     "dkny",
     "nazih",
-    "reebok"
+    "reebok",
+    "noon"
   ],
   "featuredStoreIds": [
     "nordvpn",
