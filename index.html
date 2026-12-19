@@ -98,7 +98,17 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap">
     <link rel="stylesheet" href="/assets/css/i18n-rtl.css?v=20261219-6">
     <script src="/assets/js/i18n.js?v=20261219-6"></script>
-</head>
+<style id="pna-home-css">
+.pna-hero{padding:30px 0 22px!important;text-align:center}.pna-hero .hero-title{font-size:clamp(28px,4vw,44px)!important;margin:0 0 6px!important;line-height:1.15}.pna-hero .hero-subtitle{margin:0 auto 16px!important;font-size:16px}
+.pna-banner-wrap{padding-top:14px}.pna-slider{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:21/7;background:#eef2f7}.pna-slide{position:absolute;inset:0;opacity:0;transition:opacity .5s;pointer-events:none}.pna-slide.on{opacity:1;pointer-events:auto}.pna-slide>img{width:100%;height:100%;object-fit:cover;display:block}
+.pna-slide-cap{position:absolute;left:16px;bottom:16px;background:rgba(255,255,255,.95);border-radius:12px;padding:10px 14px;display:flex;flex-direction:column;gap:2px;color:#12233f;max-width:70%}.pna-slide-cap img{height:26px;width:auto;object-fit:contain;align-self:flex-start}.pna-slide-cap b{font-size:20px}.pna-slide-cap small{color:#52627a}
+.pna-dots{text-align:center;padding:8px}.pna-dots button{width:9px;height:9px;border-radius:50%;border:0;background:#c4cfdd;margin:0 3px;cursor:pointer}.pna-dots button.on{background:#1668dc}
+.pna-sec{padding-top:22px!important;padding-bottom:8px!important}.pna-tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 0 12px;scrollbar-width:none}.pna-tabs button{white-space:nowrap;border:1px solid #d7e0ec;background:#fff;color:#24344d;border-radius:999px;padding:8px 16px;cursor:pointer;font-weight:600}.pna-tabs button.on{background:#12233f;color:#fff;border-color:#12233f}
+.pna-store-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}.pna-store{background:#fff;border:1px solid #e3eaf2;border-radius:14px;padding:16px 10px;text-align:center;text-decoration:none;color:#12233f}.pna-store:hover{border-color:#1668dc}.pna-store img{height:44px;max-width:90%;object-fit:contain}.pna-store b{display:block;margin:8px 0 2px;font-size:14px}.pna-store small{color:#1668dc;font-weight:600}
+.pna-offer-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.pna-offer{background:#fff;border:1px solid #e3eaf2;border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px}.pna-offer img{height:36px;object-fit:contain;align-self:flex-start;max-width:70%}.pna-offer b{color:#12233f;font-size:15px;line-height:1.35}.pna-offer .disc{color:#0a7a42;font-weight:800}.pna-offer a{margin-top:auto;text-align:center;background:#0a7a42;color:#fff;border-radius:10px;padding:10px;text-decoration:none;font-weight:700}.pna-offer a.deal{background:#1668dc}
+@media(max-width:900px){.pna-store-grid{grid-template-columns:repeat(4,1fr)}.pna-offer-grid{grid-template-columns:repeat(2,1fr)}.pna-slider{aspect-ratio:16/8}}
+@media(max-width:560px){.pna-hero{padding:18px 0 14px!important}.pna-hero .hero-subtitle{font-size:14px}.pna-store-grid{grid-template-columns:repeat(3,1fr);gap:8px}.pna-store{padding:12px 6px}.pna-store img{height:34px}.pna-offer-grid{grid-template-columns:1fr}.pna-slide-cap b{font-size:16px}.pna-sec{padding-top:14px!important}}
+</style></head>
 <body>
     <a href="#main-content" class="skip-link">Skip to main content</a>
     <noscript>
@@ -195,31 +205,19 @@
     </header>
 
     <main id="main-content">
-        <section class="hero">
-            <div class="container hero-content">
-                <h1 class="hero-title">Discover Coupons, Software Deals & Hot Products</h1>
-                <p class="hero-subtitle">In-depth software reviews, verified discount codes, and hand-picked product deals across tech, gaming, lifestyle, and global stores.</p>
-                
-                <div class="search-box-wrapper animate-fade-in-up delay-2">
-                    <form class="search-box" action="#" role="search" id="search-form">
-                        <span class="material-icons-round search-icon" aria-hidden="true">search</span>
-                        <input type="search" id="search-input" placeholder="Search products, stores, coupons, software, or games..." aria-label="Search products, software, coupons, and stores" autocomplete="off">
-                        <button type="button" id="search-clear-btn" class="search-clear-btn" aria-label="Clear Search Input" style="display: none;">
-                            <span class="material-icons-round" aria-hidden="true">close</span>
-                        </button>
-                        <button type="submit" class="btn btn-primary" aria-label="Submit Search">Search</button>
-                    </form>
-                    <div class="search-suggestions" id="search-suggestions" aria-live="polite"></div>
-                </div>
-            </div>
-        </section>
+        <section class="hero pna-hero"><div class="container hero-content">
+<h1 class="hero-title">Coupon Codes &amp; Deals</h1>
+<p class="hero-subtitle">Real offers from Saudi and global stores.</p>
+<div class="search-box-wrapper"><form class="search-box" action="#" role="search" id="search-form">
+<span class="material-icons-round search-icon" aria-hidden="true">search</span>
+<input type="search" id="search-input" placeholder="Search stores or coupons..." aria-label="Search stores or coupons" autocomplete="off">
+<button type="button" id="search-clear-btn" class="search-clear-btn" aria-label="Clear Search Input" style="display:none"><span class="material-icons-round" aria-hidden="true">close</span></button>
+<button type="submit" class="btn btn-primary" aria-label="Submit Search">Search</button></form>
+<div class="search-suggestions" id="search-suggestions" aria-live="polite"></div></div>
+</div></section><!--pna-banner-slider--><section class="container pna-banner-wrap"><div class="pna-slider" id="pna-slider"><a class="pna-slide" href="/aliexpress-coupons"><img src="/assets/images/banners/aliexpress-real-promo.svg" alt="Choice Day Sale - UP TO 80% OFF" loading="eager"><span class="pna-slide-cap"><img src="/assets/stores/aliexpress/logo.svg" alt=""><b>UP TO 80% OFF</b><small>Smart Tech, Drones &amp; Wireless Audio</small></span></a><a class="pna-slide" href="/wondershare-filmora-coupons"><img src="/assets/images/banners/wondershare-real-promo.svg" alt="Official Partner - SAVE UP TO 60%" loading="eager"><span class="pna-slide-cap"><img src="/assets/stores/wondershare/logo.svg" alt=""><b>SAVE UP TO 60%</b><small>Filmora 15, PDFelement &amp; Recoverit</small></span></a><a class="pna-slide" href="/lenovo-coupons"><img src="/assets/images/banners/lenovo-hero-banner.jpg" alt="Exclusive Deals - UP TO 60% OFF" loading="eager"><span class="pna-slide-cap"><img src="/assets/stores/lenovo/logo.svg" alt=""><b>UP TO 60% OFF</b><small>ThinkPad X1, Legion AI &amp; Yoga PCs</small></span></a></div><div class="pna-dots" id="pna-dots"></div></section><!--/pna-banner-slider--><!--pna-trending--><section class="section container pna-sec"><div class="section-header"><h2 class="section-title">Trending Stores</h2><a href="/stores" class="view-all">All Stores</a></div>
+<div class="pna-tabs" id="pna-tabs"></div><div class="pna-store-grid" id="pna-trending-grid"></div></section><!--/pna-trending-->
 
-        <nav class="container breadcrumbs" aria-label="Breadcrumb">
-            <ol>
-                <li><a href="/">Home</a></li>
-                <li aria-current="page">Discover</li>
-            </ol>
-        </nav>
+        
 
         <!-- Dynamic Live Search Results Section -->
         <section id="search-results-section" class="section container search-results-section" style="display: none;">
@@ -289,7 +287,7 @@
         <!-- Brand Banners Section (Real Product Photography Showcase) -->
         <section id="saudi-stores" class="section container reveal">
 <div class="section-header"><h2 class="section-title">Saudi Arabia Stores & Offers</h2><a href="/stores" class="view-all" aria-label="Explore Stores">Explore All Stores <span class="material-icons-round" aria-hidden="true">arrow_forward</span></a></div>
-<p class="section-subtitle">Shopping guides, current offers and money-saving tips for the stores Saudi shoppers use most: payment options including cash on delivery and instalments, shipping, returns and the Ramadan, National Day and White Friday sale calendar.</p>
+
 <div class="grid store-grid" id="saudi-stores-grid"><a href="/noon-coupons" class="store-card-item" data-store-id="noon"><div class="store-card-logo-wrap"><img src="/assets/images/brands/noon.svg" alt="noon Logo" width="68" height="68" loading="lazy" onerror="this.src='/assets/images/brands/default-store.svg'"></div><div class="store-card-info"><h3 class="store-card-name" title="noon">noon</h3><div class="store-card-meta"><span class="store-card-deals-count">Electronics, fashion & grocery</span></div></div><span class="material-icons-round store-card-arrow" aria-hidden="true">arrow_forward</span></a><a href="/namshi-coupons" class="store-card-item" data-store-id="namshi"><div class="store-card-logo-wrap"><img src="/assets/stores/namshi/logo.svg" alt="Namshi Logo" width="68" height="68" loading="lazy" onerror="this.src='/assets/images/brands/default-store.svg'"></div><div class="store-card-info"><h3 class="store-card-name" title="Namshi">Namshi</h3><div class="store-card-meta"><span class="store-card-deals-count">Fashion, shoes & beauty</span></div></div><span class="material-icons-round store-card-arrow" aria-hidden="true">arrow_forward</span></a><a href="/trendyol-coupons" class="store-card-item" data-store-id="trendyol"><div class="store-card-logo-wrap"><img src="/assets/stores/trendyol/logo.svg" alt="Trendyol Logo" width="68" height="68" loading="lazy" onerror="this.src='/assets/images/brands/default-store.svg'"></div><div class="store-card-info"><h3 class="store-card-name" title="Trendyol">Trendyol</h3><div class="store-card-meta"><span class="store-card-deals-count">Affordable fashion & home</span></div></div><span class="material-icons-round store-card-arrow" aria-hidden="true">arrow_forward</span></a><a href="/shein-coupons" class="store-card-item" data-store-id="shein"><div class="store-card-logo-wrap"><img src="/assets/stores/shein/logo.svg" alt="SHEIN Logo" width="68" height="68" loading="lazy" onerror="this.src='/assets/images/brands/default-store.svg'"></div><div class="store-card-info"><h3 class="store-card-name" title="SHEIN">SHEIN</h3><div class="store-card-meta"><span class="store-card-deals-count">Fast fashion & accessories</span></div></div><span class="material-icons-round store-card-arrow" aria-hidden="true">arrow_forward</span></a><a href="/temu-coupons" class="store-card-item" data-store-id="temu"><div class="store-card-logo-wrap"><img src="/assets/stores/temu/logo.svg" alt="Temu Logo" width="68" height="68" loading="lazy" onerror="this.src='/assets/images/brands/default-store.svg'"></div><div class="store-card-info"><h3 class="store-card-name" title="Temu">Temu</h3><div class="store-card-meta"><span class="store-card-deals-count">Marketplace deals & gadgets</span></div></div><span class="material-icons-round store-card-arrow" aria-hidden="true">arrow_forward</span></a><a href="/iherb-coupons" class="store-card-item" data-store-id="iherb"><div class="store-card-logo-wrap"><img src="/assets/stores/iherb/logo.svg" alt="iHerb Logo" width="68" height="68" loading="lazy" onerror="this.src='/assets/images/brands/default-store.svg'"></div><div class="store-card-info"><h3 class="store-card-name" title="iHerb">iHerb</h3><div class="store-card-meta"><span class="store-card-deals-count">Vitamins & natural beauty</span></div></div><span class="material-icons-round store-card-arrow" aria-hidden="true">arrow_forward</span></a><a href="/nice-one-coupons" class="store-card-item" data-store-id="nice-one"><div class="store-card-logo-wrap"><img src="/assets/stores/nice-one/logo.svg" alt="Nice One Logo" width="68" height="68" loading="lazy" onerror="this.src='/assets/images/brands/default-store.svg'"></div><div class="store-card-info"><h3 class="store-card-name" title="Nice One">Nice One</h3><div class="store-card-meta"><span class="store-card-deals-count">Saudi beauty store</span></div></div><span class="material-icons-round store-card-arrow" aria-hidden="true">arrow_forward</span></a><a href="/ounass-coupons" class="store-card-item" data-store-id="ounass"><div class="store-card-logo-wrap"><img src="/assets/stores/ounass/logo.svg" alt="Ounass Logo" width="68" height="68" loading="lazy" onerror="this.src='/assets/images/brands/default-store.svg'"></div><div class="store-card-info"><h3 class="store-card-name" title="Ounass">Ounass</h3><div class="store-card-meta"><span class="store-card-deals-count">Luxury fashion & beauty</span></div></div><span class="material-icons-round store-card-arrow" aria-hidden="true">arrow_forward</span></a><a href="/amazon-sa-coupons" class="store-card-item" data-store-id="amazon-sa"><div class="store-card-logo-wrap"><img src="/assets/stores/amazon-sa/logo.svg" alt="Amazon.sa Logo" width="68" height="68" loading="lazy" onerror="this.src='/assets/images/brands/default-store.svg'"></div><div class="store-card-info"><h3 class="store-card-name" title="Amazon.sa">Amazon.sa</h3><div class="store-card-meta"><span class="store-card-deals-count">Electronics, home & more</span></div></div><span class="material-icons-round store-card-arrow" aria-hidden="true">arrow_forward</span></a><a href="/eyewa-coupons" class="store-card-item" data-store-id="eyewa"><div class="store-card-logo-wrap"><img src="/assets/stores/eyewa/logo.svg" alt="Eyewa Logo" width="68" height="68" loading="lazy" onerror="this.src='/assets/images/brands/default-store.svg'"></div><div class="store-card-info"><h3 class="store-card-name" title="Eyewa">Eyewa</h3><div class="store-card-meta"><span class="store-card-deals-count">Glasses & contact lenses</span></div></div><span class="material-icons-round store-card-arrow" aria-hidden="true">arrow_forward</span></a><a href="/dkny-coupons" class="store-card-item" data-store-id="dkny"><div class="store-card-logo-wrap"><img src="/assets/stores/dkny/logo.svg" alt="DKNY Logo" width="68" height="68" loading="lazy" onerror="this.src='/assets/images/brands/default-store.svg'"></div><div class="store-card-info"><h3 class="store-card-name" title="DKNY">DKNY</h3><div class="store-card-meta"><span class="store-card-deals-count">Fashion, bags & fragrance</span></div></div><span class="material-icons-round store-card-arrow" aria-hidden="true">arrow_forward</span></a><a href="/nazih-coupons" class="store-card-item" data-store-id="nazih"><div class="store-card-logo-wrap"><img src="/assets/stores/nazih/logo.svg" alt="Nazih Logo" width="68" height="68" loading="lazy" onerror="this.src='/assets/images/brands/default-store.svg'"></div><div class="store-card-info"><h3 class="store-card-name" title="Nazih">Nazih</h3><div class="store-card-meta"><span class="store-card-deals-count">Beauty & salon brands</span></div></div><span class="material-icons-round store-card-arrow" aria-hidden="true">arrow_forward</span></a><a href="/reebok-coupons" class="store-card-item" data-store-id="reebok"><div class="store-card-logo-wrap"><img src="/assets/stores/reebok/logo.svg" alt="Reebok Logo" width="68" height="68" loading="lazy" onerror="this.src='/assets/images/brands/default-store.svg'"></div><div class="store-card-info"><h3 class="store-card-name" title="Reebok">Reebok</h3><div class="store-card-meta"><span class="store-card-deals-count">Shoes & sportswear</span></div></div><span class="material-icons-round store-card-arrow" aria-hidden="true">arrow_forward</span></a></div>
 </section>
 <section id="brand-banners" class="section container brand-banners-section">
@@ -630,7 +628,8 @@
 
         
 
-        <section id="stores" class="section container reveal">
+        <!--pna-top-offers--><section class="section container pna-sec"><div class="section-header"><h2 class="section-title">Top Coupon Offers</h2><a href="/coupon" class="view-all">All Coupons</a></div>
+<div class="pna-offer-grid" id="pna-top-grid"></div></section><!--/pna-top-offers--><section id="stores" class="section container reveal">
             <div class="section-header">
                 <h2 class="section-title">Featured Partner Stores</h2>
                 <a href="/stores" class="view-all" aria-label="Explore Stores">Explore All Stores <span class="material-icons-round" aria-hidden="true">arrow_forward</span></a>
@@ -1830,5 +1829,21 @@
 <script src="/assets/js/homepage-data.js?v=20261219-6" defer></script>
 <script src="/assets/js/site-settings.js?v=20261219-5" defer></script>
 <script src="/assets/js/site-search.js?v=20261219-1" defer></script>
-</body>
+<script id="pna-home-js">
+(function(){var sl=[].slice.call(document.querySelectorAll('.pna-slide')),dots=document.getElementById('pna-dots'),i=0;
+sl.forEach(function(_,k){var b=document.createElement('button');b.setAttribute('aria-label','Banner '+(k+1));b.onclick=function(){go(k)};dots.appendChild(b)});
+function go(k){i=k;sl.forEach(function(s,j){s.classList.toggle('on',j===k)});[].slice.call(dots.children).forEach(function(d,j){d.classList.toggle('on',j===k)})}
+if(sl.length){go(0);setInterval(function(){go((i+1)%sl.length)},4500)}
+Promise.all([fetch('/data/stores.json').then(function(r){return r.json()}),fetch('/data/coupons.json').then(function(r){return r.json()})]).then(function(d){
+var stores=d[0],coupons=d[1],counts={};coupons.forEach(function(c){if(c.status!=='expired')counts[c.storeId]=(counts[c.storeId]||0)+1});
+var cats=['All','Saudi Arabia','Fashion','Beauty & Personal Care','Electronics','Travel','Software & Apps','VPN & Security'];
+var tabs=document.getElementById('pna-tabs'),grid=document.getElementById('pna-trending-grid');
+function render(cat){var list=stores.filter(function(s){return cat==='All'||(s.categories||[]).indexOf(cat)>-1}).sort(function(a,b){return (counts[b.id]||0)-(counts[a.id]||0)}).slice(0,12);
+grid.innerHTML=list.map(function(s){return '<a class="pna-store" href="'+s.storeUrl+'"><img src="'+s.logo+'" alt="'+s.name+' logo" loading="lazy" onerror="this.src=\'/assets/images/brands/default-store.svg\'"><b>'+s.name+'</b><small>'+(counts[s.id]||0)+' offers</small></a>'}).join('')}
+cats.forEach(function(c,k){var b=document.createElement('button');b.textContent=c;if(k===0)b.className='on';b.onclick=function(){[].slice.call(tabs.children).forEach(function(x){x.classList.remove('on')});b.classList.add('on');render(c)};tabs.appendChild(b)});render('All');
+var top=coupons.filter(function(c){return c.status!=='expired'&&(c.featured||c.isTop)}).slice(0,8);
+document.getElementById('pna-top-grid').innerHTML=top.map(function(c){var s=stores.filter(function(x){return x.id===c.storeId})[0]||{};var has=!!c.code;
+return '<article class="pna-offer"><img src="'+(s.logo||'')+'" alt="'+(s.name||'')+' logo" loading="lazy"><span class="disc">'+(c.discount||'')+'</span><b>'+c.title+'</b><a class="'+(has?'':'deal')+'" href="'+(s.storeUrl||'/coupon')+'">'+(has?'Show Code':'Get Deal')+'</a></article>'}).join('');
+}).catch(function(){})})();
+</script></body>
 </html>
