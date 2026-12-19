@@ -67,3 +67,11 @@ span[class*="border-dashed"] { white-space: nowrap !important; flex-shrink: 0; }
   hyphens: none !important;
   text-wrap: balance;
 }
+
+/* No flash of old static cards: hide them until admin offers render.
+   Fallback animation reveals them if JS/data fails. */
+body:has(> script[data-store]) article:not(.pna-admin-offer) {
+  opacity: 0;
+  animation: pnaStaticReveal 0.01s ease 2.6s forwards;
+}
+@keyframes pnaStaticReveal { to { opacity: 1; } }
