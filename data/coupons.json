@@ -11,7 +11,7 @@
     "description": "Unlock 56% off the NordPass Premium 2-year subscription plus receive 3 extra months free (.49/month effective rate). Includes unlimited password storage, biometrics, passkeys, and dark web data breach scanning.",
     "code": "SAVE56PRO",
     "discount": "56% OFF + 3 MO FREE",
-    "type": "SALE",
+    "type": "code",
     "category": "Password Managers",
     "verified": true,
     "featured": true,
@@ -35,7 +35,7 @@
     "description": "Protect your entire household with up to 6 separate, completely private user accounts for only .79 per month total (under sh.47 per user). Each member gets private encrypted vaults and passkeys.",
     "code": "FAMILY53",
     "discount": "53% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Password Managers",
     "verified": true,
     "featured": true,
@@ -59,7 +59,7 @@
     "description": "Save 40% when opting for 1-year annual billing on NordPass Premium (.39/month). Enjoy seamless cross-device synchronization across Windows, macOS, iOS, Android, and Linux.",
     "code": "ANNUAL40",
     "discount": "40% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Password Managers",
     "verified": true,
     "featured": false,
@@ -83,7 +83,7 @@
     "description": "Verified university students and youths aged 18–26 receive an additional 15% off any 1-year or 2-year NordPass subscription tier via Student Beans or Youth Discount instant verification.",
     "code": "STUDENT15",
     "discount": "EXTRA 15% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Student Discount",
     "verified": true,
     "featured": false,
@@ -107,7 +107,7 @@
     "description": "Empower your organization with enterprise password security starting at .59 per user per month. Includes Admin Panel, SSO integration with Okta and Azure AD, and company-wide password health metrics.",
     "code": "BIZ30",
     "discount": "30% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Business & Teams",
     "verified": true,
     "featured": false,
@@ -131,7 +131,7 @@
     "description": "Store unlimited logins, credit cards, and secure notes with zero expiration on one active device with NordPass Free. Test full Premium multi-device synchronization risk-free with the 30-day money-back guarantee.",
     "code": "NO CODE NEEDED",
     "discount": "100% FREE TRIAL",
-    "type": "SALE",
+    "type": "deal",
     "category": "Free Trial",
     "verified": true,
     "featured": false,
@@ -151,7 +151,7 @@
     "description": "Save 10% on your very first order at The Luxury Closet with discount. Maximum discount savings of $250 on authenticated designer bags, watches, fine jewelry, and luxury apparel.",
     "code": "NEW10",
     "discount": "10% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "First Order",
     "verified": true,
     "featured": true,
@@ -171,7 +171,7 @@
     "description": "Exclusive discount for Australian shoppers: Get 10% off your order with discount at checkout. Capped at a maximum discount of $60 on authentic pre-owned designer luxury.",
     "code": "AU10",
     "discount": "10% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Regional Deals",
     "verified": true,
     "featured": true,
@@ -191,7 +191,7 @@
     "description": "Shop iconic authentic luxury handbags with discounts reaching up to 80% off original retail. Discover Hermès Birkin & Kelly, Chanel Classic Flap, Louis Vuitton Neverfull, and Dior Saddle bags.",
     "code": "HANDBAGS80",
     "discount": "80% OFF",
-    "type": "SALE",
+    "type": "code",
     "category": "Handbags",
     "verified": true,
     "featured": true,
@@ -211,7 +211,7 @@
     "description": "Explore certified authentic Swiss timepieces from Rolex, Cartier, Omega, Patek Philippe, and Breitling with instant savings up to 70% off MSRP. Master watchmaker tested with authenticity certificate.",
     "code": "WATCHES70",
     "discount": "70% OFF",
-    "type": "SALE",
+    "type": "code",
     "category": "Watches",
     "verified": true,
     "featured": true,
@@ -231,7 +231,7 @@
     "description": "Discover authenticated gold, diamond, and platinum fine jewelry from Cartier, Van Cleef & Arpels, Bvlgari, and Tiffany & Co. at up to 75% off retail prices.",
     "code": "JEWELRY75",
     "discount": "75% OFF",
-    "type": "SALE",
+    "type": "code",
     "category": "Fine Jewelry",
     "verified": true,
     "featured": false,
@@ -251,7 +251,7 @@
     "description": "Step out in authentic Christian Louboutin red soles, Gucci sneakers, Manolo Blahnik pumps, and luxury runway dresses with price cuts reaching 85% off.",
     "code": "SHOES85",
     "discount": "85% OFF",
-    "type": "SALE",
+    "type": "code",
     "category": "Shoes & Apparel",
     "verified": true,
     "featured": false,
@@ -271,7 +271,7 @@
     "description": "Enjoy complimentary expedited worldwide shipping with full transit insurance on luxury orders exceeding $1,000 threshold via DHL Express.",
     "code": "FREESHIP1000",
     "discount": "FREE SHIPPING",
-    "type": "SALE",
+    "type": "code",
     "category": "Shipping",
     "verified": true,
     "featured": false,
@@ -291,7 +291,7 @@
     "description": "Monetize your luxury wardrobe with The Luxury Closet. Receive free doorstep courier pickup, professional catalog photography, and payouts up to 85% when your item sells.",
     "code": "SELLTLC85",
     "discount": "SELL & EARN",
-    "type": "SALE",
+    "type": "code",
     "category": "Consignment",
     "verified": true,
     "featured": false,
@@ -311,7 +311,7 @@
     "description": "Save 10% on your next travel experience, attraction ticket, private day tour, or eSIM booking with no minimum purchase requirement (maximum discount ).",
     "code": "ADMITADNEW10",
     "discount": "10% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Sitewide",
     "verified": true,
     "featured": true,
@@ -331,7 +331,7 @@
     "description": "Explore limited-time discounts on top-rated day trips, city walking tours, island excursions, and landmark sightseeing passes.",
     "code": "",
     "discount": "Up to 50% OFF",
-    "type": "SALE",
+    "type": "deal",
     "category": "Tours & Sightseeing",
     "verified": true,
     "featured": true,
@@ -351,7 +351,7 @@
     "description": "Stay seamlessly connected in Japan, Korea, Taiwan, Southeast Asia, Europe, and the USA with instant QR-code eSIM activation.",
     "code": "",
     "discount": "From .99",
-    "type": "SALE",
+    "type": "deal",
     "category": "Connectivity & SIM",
     "verified": true,
     "featured": false,
@@ -371,7 +371,7 @@
     "description": "Skip the ticket lines at Tokyo Disneyland, Universal Studios Japan, Warner Bros Studio Tour, Taipei 101, and Lotte World.",
     "code": "",
     "discount": "Official E-Tickets",
-    "type": "PROMO",
+    "type": "deal",
     "category": "Attractions & Parks",
     "verified": true,
     "featured": false,
@@ -391,7 +391,7 @@
     "description": "Download the official KKday mobile app on iOS or Android and receive an instant bonus coupon applied automatically to your first booking.",
     "code": "",
     "discount": " OFF",
-    "type": "APP DEAL",
+    "type": "deal",
     "category": "App Exclusive",
     "verified": true,
     "featured": false,
@@ -411,7 +411,7 @@
     "description": "Accumulate KKday loyalty points with every confirmed activity or ticket purchase to offset future travel bookings.",
     "code": "",
     "discount": "Loyalty Cash",
-    "type": "REWARDS",
+    "type": "deal",
     "category": "Member Rewards",
     "verified": true,
     "featured": false,
@@ -431,7 +431,7 @@
     "description": "Enjoy an instant 10% discount across all handcrafted Crokinole boards, Carrom sets, Shuffleboard, and tournament accessories at checkout.",
     "code": "WOOD10",
     "discount": "10% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Sitewide",
     "verified": true,
     "featured": true,
@@ -451,7 +451,7 @@
     "description": "Save 0 on handcrafted Crokinole Tournament Bronze and Exclusive Bronze sets complete with competition discs and scoring trays.",
     "code": "CROKINOLE50",
     "discount": "0 OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Crokinole",
     "verified": true,
     "featured": true,
@@ -471,7 +471,7 @@
     "description": "Claim 0 savings on regulation-grade Woodestic Carrom boards featuring high-rebound hardwood rails and mirror surface glide.",
     "code": "CARROM40",
     "discount": "0 OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Carrom",
     "verified": true,
     "featured": true,
@@ -491,7 +491,7 @@
     "description": "Get an authentic 90g container of Woodestic Ultra-Speed Gliss Powder added free of charge to your game board order.",
     "code": "FREEGLISS",
     "discount": "FREE GIFT",
-    "type": "CODE",
+    "type": "code",
     "category": "Accessories",
     "verified": true,
     "featured": false,
@@ -511,7 +511,7 @@
     "description": "Save up to 0 on handcrafted beechwood tabletop shuffleboard tables with magnetic scorepeekers and weighted chrome pucks.",
     "code": "SHUFFLE70",
     "discount": "0 OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Shuffleboard",
     "verified": true,
     "featured": false,
@@ -531,7 +531,7 @@
     "description": "Enjoy 15% off compact travel Crokinole boards with custom protective carry cases, ideal for vacations and family gatherings.",
     "code": "TRAVEL15",
     "discount": "15% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Crokinole",
     "verified": true,
     "featured": false,
@@ -551,7 +551,7 @@
     "description": "Subscribe to the official Woodestic newsletter for an exclusive 5% coupon code on your first handcrafted game purchase plus care guides.",
     "code": "WELCOME5",
     "discount": "5% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Newsletter",
     "verified": true,
     "featured": false,
@@ -571,7 +571,7 @@
     "description": "Every Woodestic board is backed by a 30-day satisfaction guarantee and secure damage-proof shock-absorbent international shipping.",
     "code": "",
     "discount": "GUARANTEE",
-    "type": "SALE",
+    "type": "deal",
     "category": "Guarantee",
     "verified": true,
     "featured": false,
@@ -591,7 +591,7 @@
     "description": "Unlock up to 60% off your gaming basket based on order value when activating a new GAMIVO SMART VIP subscription. Enjoy monthly free games, exclusive pricing, and 24/7 VIP support.",
     "code": "BASKET-SMART",
     "discount": "UP TO 60% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "GAMIVO SMART",
     "verified": true,
     "featured": true,
@@ -611,7 +611,7 @@
     "description": "Save an extra 9% across Steam keys, Xbox codes, PSN gift cards, and PC software for baskets up to €75 at checkout.",
     "code": "ONCLOUD9",
     "discount": "9% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Sitewide",
     "verified": true,
     "featured": true,
@@ -631,7 +631,7 @@
     "description": "Subscribe to GAMIVO SMART for guaranteed lower prices across the catalog, a free monthly PC game, priority pre-orders, and 24/7 live chat.",
     "code": "",
     "discount": "UP TO 20% OFF",
-    "type": "SALE",
+    "type": "deal",
     "category": "GAMIVO SMART",
     "verified": true,
     "featured": true,
@@ -651,7 +651,7 @@
     "description": "Save up to 85% on top video game keys, AAA releases, and pre-orders across Steam, EA App, Epic Games, GOG, and Ubisoft Connect.",
     "code": "",
     "discount": "UP TO 85% OFF",
-    "type": "SALE",
+    "type": "deal",
     "category": "PC Games",
     "verified": true,
     "featured": true,
@@ -671,7 +671,7 @@
     "description": "Secure authentic lifetime activation keys for Windows 11 Pro, Office 2024 Pro Plus, and cybersecurity suites at massive discounts.",
     "code": "",
     "discount": "UP TO 90% OFF",
-    "type": "SALE",
+    "type": "deal",
     "category": "Software",
     "verified": true,
     "featured": false,
@@ -691,7 +691,7 @@
     "description": "Top up your console digital wallet for less with discounted PSN vouchers, Xbox Game Pass subscriptions, and Nintendo Switch eShop cards.",
     "code": "",
     "discount": "UP TO 15% OFF",
-    "type": "SALE",
+    "type": "deal",
     "category": "Console",
     "verified": true,
     "featured": false,
@@ -711,7 +711,7 @@
     "description": "Limited-time price drops on high-demand PC and console games with deep markdowns while stock lasts.",
     "code": "",
     "discount": "SPECIAL DEAL",
-    "type": "SALE",
+    "type": "deal",
     "category": "Deals",
     "verified": true,
     "featured": false,
@@ -731,7 +731,7 @@
     "description": "Shop with peace of mind knowing all key purchases backed by CPP include instant mediation, code replacement, or 100% money-back guarantee.",
     "code": "",
     "discount": "FREE PERK",
-    "type": "SALE",
+    "type": "deal",
     "category": "Perks",
     "verified": true,
     "featured": false,
@@ -751,7 +751,7 @@
     "description": "Save 10% off any smartphone case, iPad folio, MacBook sleeve, or tech accessory with this CASETiFY promo code.",
     "code": "IMPACT2026",
     "discount": "10% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Phone Cases",
     "verified": true,
     "featured": true,
@@ -771,7 +771,7 @@
     "description": "Bundle and save: Buy any 1 product for 10% off, or purchase 2 or more products to unlock 20% off your entire order with coupon coupon code.",
     "code": "BTS22",
     "discount": "20% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Bundles",
     "verified": true,
     "featured": true,
@@ -791,7 +791,7 @@
     "description": "Receive free standard doorstep delivery with real-time tracking on all eligible orders with no minimum spending threshold.",
     "code": "",
     "discount": "FREE SHIPPING",
-    "type": "SALE",
+    "type": "deal",
     "category": "Shipping",
     "verified": true,
     "featured": true,
@@ -811,7 +811,7 @@
     "description": "Sign up for the official Club Casetify rewards program for free to instantly unlock a 15% off voucher, member-only drops, and anniversary perks.",
     "code": "",
     "discount": "15% OFF",
-    "type": "SALE",
+    "type": "deal",
     "category": "Membership",
     "verified": true,
     "featured": true,
@@ -831,7 +831,7 @@
     "description": "Get maximum drop protection engineered with EcoShock™ material and ribbed corner air bags tested to survive drops up to 32.8 feet.",
     "code": "BOUNCE25",
     "discount": "25% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Phone Cases",
     "verified": true,
     "featured": true,
@@ -851,7 +851,7 @@
     "description": "College, university, and high school students as well as teachers receive an exclusive 15% discount code through instant UNiDAYS verification.",
     "code": "",
     "discount": "15% OFF",
-    "type": "SALE",
+    "type": "deal",
     "category": "Student",
     "verified": true,
     "featured": true,
@@ -871,7 +871,7 @@
     "description": "Send back your old case from any brand to be recycled into new Re/CASETiFY pellets and receive a 15% discount credit for your next upgrade.",
     "code": "",
     "discount": "15% OFF",
-    "type": "SALE",
+    "type": "deal",
     "category": "Sustainability",
     "verified": true,
     "featured": false,
@@ -891,7 +891,7 @@
     "description": "Upgrade your EDC setup with ultra-strong magnetic phone grips, dual-kickstand cardholders, and wireless power banks.",
     "code": "SNAPPY15",
     "discount": "15% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Accessories",
     "verified": true,
     "featured": false,
@@ -911,7 +911,7 @@
     "description": "Discover authentic licensed Co-Lab releases featuring Evangelion, Jujutsu Kaisen, Disney, Marvel, Keith Haring, and limited creator collabs.",
     "code": "",
     "discount": "SPECIAL DROP",
-    "type": "SALE",
+    "type": "deal",
     "category": "Co-Lab",
     "verified": true,
     "featured": false,
@@ -931,7 +931,7 @@
     "description": "Protect your laptop and wearables with snap-on hardshell MacBook cases, shockproof iPad folios, and premium Apple Watch link bands.",
     "code": "WATCH10",
     "discount": "10% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Watches & Laptops",
     "verified": true,
     "featured": false,
@@ -951,7 +951,7 @@
     "description": "Compare rates across 8 booking partners for Aman Tokyo Otemachi luxury suites with panoramic skyline views, indoor pool, and breakfast included.",
     "code": "TOKYO35",
     "discount": "35% OFF",
-    "type": "SALE",
+    "type": "code",
     "category": "Hotels",
     "verified": true,
     "featured": true,
@@ -971,7 +971,7 @@
     "description": "Lock in discounted room rates at Hotel Indonesia Kempinski Jakarta in central Thamrin with swimming pool access, city views, and free cancellation.",
     "code": "KEMPINSKI40",
     "discount": "40% OFF",
-    "type": "SALE",
+    "type": "code",
     "category": "Hotels",
     "verified": true,
     "featured": true,
@@ -991,7 +991,7 @@
     "description": "Design personalized luggage, vintage passport visa hoodies, and AI boarding pass travel gear with real-time photorealistic 3D preview.",
     "code": "STUDIO20",
     "discount": "20% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Travel Merch",
     "verified": true,
     "featured": true,
@@ -1011,7 +1011,7 @@
     "description": "Compare prices across top partners for luxury oceanfront pavilions and villas at Amanpuri Phuket with secluded Pansea Beach access.",
     "code": "PHUKET30",
     "discount": "30% OFF",
-    "type": "SALE",
+    "type": "code",
     "category": "Hotels",
     "verified": true,
     "featured": true,
@@ -1031,7 +1031,7 @@
     "description": "Save 15% on destination-printed hardshell suitcases, carry-on luggage, travel mugs, and backpacks with worldwide delivery.",
     "code": "TRIVSHOP15",
     "discount": "15% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Luggage & Bags",
     "verified": true,
     "featured": true,
@@ -1051,7 +1051,7 @@
     "description": "Browse interactive travel maps to pinpoint hotel deals near transit stations and landmarks in Tokyo, London, Paris, and Bali.",
     "code": "MAPDEAL",
     "discount": "50% OFF",
-    "type": "SALE",
+    "type": "code",
     "category": "Interactive Map",
     "verified": true,
     "featured": true,
@@ -1071,7 +1071,7 @@
     "description": "Search multi-city and round-trip flights across major airline aggregators with direct comparison and zero markup fees.",
     "code": "FLIGHTS65",
     "discount": "$65 OFF",
-    "type": "SALE",
+    "type": "code",
     "category": "Flights",
     "verified": true,
     "featured": true,
@@ -1091,7 +1091,7 @@
     "description": "Compare rates across Agoda, Expedia, and Booking partners for central London hotels near Covent Garden, Soho, and Westminster.",
     "code": "LONDON30",
     "discount": "30% OFF",
-    "type": "SALE",
+    "type": "code",
     "category": "Hotels",
     "verified": true,
     "featured": false,
@@ -1111,7 +1111,7 @@
     "description": "Take an extra 10% off your entire cart of custom travel gear, apparel, and vacation accessories on MyTriv Studio & Shop.",
     "code": "MYTRIV10",
     "discount": "10% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Travel Merch",
     "verified": true,
     "featured": false,
@@ -1131,7 +1131,7 @@
     "description": "Get instant AI-driven personalized hotel recommendations, trip budgeting, and weather forecasts with zero subscription fees.",
     "code": "AIFREE",
     "discount": "FREE ACCESS",
-    "type": "SALE",
+    "type": "code",
     "category": "AI Travel Tools",
     "verified": true,
     "featured": true,
@@ -1151,7 +1151,7 @@
     "description": "Save 75% on MyHeritage DNA Traits to discover how your genetics influence 30+ physical traits, behavioral predispositions, and sensory perceptions.",
     "code": "TRAITS75",
     "discount": "75% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "DNA Traits",
     "verified": true,
     "featured": true,
@@ -1171,7 +1171,7 @@
     "description": "Get the official MyHeritage DNA kit starting at just €29 with an additional 10% promo code. Uncover 2,114+ genetic regions and global relative matches.",
     "code": "DNAEXTRA10",
     "discount": "€29 + 10% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "DNA Kits",
     "verified": true,
     "featured": true,
@@ -1191,7 +1191,7 @@
     "description": "Save up to $60 on autosomal DNA testing kits plus receive an extended 30-day free trial to the MyHeritage Complete genealogy plan.",
     "code": "HERITAGE60",
     "discount": "$60 OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "DNA Kits",
     "verified": true,
     "featured": true,
@@ -1211,7 +1211,7 @@
     "description": "Unlock 50% savings on the MyHeritage Complete annual plan with 14 days of free access. Enjoy 20+ billion records and unlimited family trees.",
     "code": "MEMBERSHIP50",
     "discount": "50% OFF",
-    "type": "SALE",
+    "type": "code",
     "category": "Membership",
     "verified": true,
     "featured": true,
@@ -1231,7 +1231,7 @@
     "description": "Bring historical family portraits to life with licensed deep-learning face animation technology from MyHeritage completely free of charge.",
     "code": "DEEPNOSTALGIA",
     "discount": "FREE TRIAL",
-    "type": "SALE",
+    "type": "code",
     "category": "AI Photo Tools",
     "verified": true,
     "featured": true,
@@ -1251,7 +1251,7 @@
     "description": "Make still memories move, smile, and blink naturally using LiveMemory AI video synthesis included with MyHeritage.",
     "code": "LIVEMEMORY",
     "discount": "FREE TRIAL",
-    "type": "SALE",
+    "type": "code",
     "category": "AI Photo Tools",
     "verified": true,
     "featured": true,
@@ -1271,7 +1271,7 @@
     "description": "Upscale low-resolution vintage photos and bring blurry faces into crystal-clear focus with AI Photo Enhancer for free.",
     "code": "RESTOREFREE",
     "discount": "FREE TOOL",
-    "type": "SALE",
+    "type": "code",
     "category": "AI Photo Tools",
     "verified": true,
     "featured": true,
@@ -1291,7 +1291,7 @@
     "description": "Transfer your raw DNA file from 23andMe, AncestryDNA, or FamilyTreeDNA to MyHeritage for free to discover new European and global DNA matches.",
     "code": "FREEUPLOAD",
     "discount": "FREE ACCESS",
-    "type": "SALE",
+    "type": "code",
     "category": "DNA Matching",
     "verified": true,
     "featured": true,
@@ -1311,7 +1311,7 @@
     "description": "Automatically infuse realistic, historical colors into black-and-white family portraits with deep-learning colorization algorithms.",
     "code": "INCOLORFREE",
     "discount": "FREE ACCESS",
-    "type": "SALE",
+    "type": "code",
     "category": "AI Photo Tools",
     "verified": true,
     "featured": false,
@@ -1331,7 +1331,7 @@
     "description": "Eliminate scratches, folds, stains, and faded tears from damaged historical photographs automatically with AI Photo Repair.",
     "code": "REPAIRPHOTO",
     "discount": "FREE TOOL",
-    "type": "SALE",
+    "type": "code",
     "category": "AI Photo Tools",
     "verified": true,
     "featured": false,
@@ -1351,7 +1351,7 @@
     "description": "Save $30 when purchasing 2 or more MyHeritage DNA test kits for parents, siblings, or grandparents in a single order.",
     "code": "FAMILYBUNDLE",
     "discount": "$30 OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "DNA Kits",
     "verified": true,
     "featured": false,
@@ -1371,7 +1371,7 @@
     "description": "Get 60% off PremiumPlus to build unlimited family trees, receive smart matches across 100M+ users, and use Family Tree Builder software.",
     "code": "PREMPLUS60",
     "discount": "60% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Membership",
     "verified": true,
     "featured": false,
@@ -1391,7 +1391,7 @@
     "description": "Download MyHeritage's award-winning offline family tree building software with 3D charts, consistency checker, and cloud sync for $0.",
     "code": "FTBFREE",
     "discount": "FREE DOWNLOAD",
-    "type": "SALE",
+    "type": "code",
     "category": "Software",
     "verified": true,
     "featured": false,
@@ -1411,7 +1411,7 @@
     "description": "Search millions of birth records, immigration passenger lists, census databases, and military archives worldwide with a 14-day free trial.",
     "code": "DATATRIAL",
     "discount": "FREE TRIAL",
-    "type": "SALE",
+    "type": "code",
     "category": "Historical Records",
     "verified": true,
     "featured": false,
@@ -1431,7 +1431,7 @@
     "description": "Send a 1-year Complete Plan or DNA kit as a gift to a family member with an instant 30% discount applied.",
     "code": "GIFT30",
     "discount": "30% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Gifts",
     "verified": true,
     "featured": false,
@@ -1451,7 +1451,7 @@
     "description": "Receive automatic intelligent notifications when newly uploaded trees or historical documents match ancestors in your tree.",
     "code": "SMARTMATCH",
     "discount": "FREE FEATURE",
-    "type": "SALE",
+    "type": "code",
     "category": "Genealogy",
     "verified": true,
     "featured": false,
@@ -1471,7 +1471,7 @@
     "description": "Explore family trees on the go, scan historical photos with your camera, and generate historical AI avatars for free.",
     "code": "APPFREE",
     "discount": "FREE APP",
-    "type": "SALE",
+    "type": "code",
     "category": "Mobile App",
     "verified": true,
     "featured": false,
@@ -1491,7 +1491,7 @@
     "description": "Save an additional 20% on any annual family history subscription with verified seasonal promo code.",
     "code": "ANCESTRY20",
     "discount": "20% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Membership",
     "verified": true,
     "featured": false,
@@ -1511,7 +1511,7 @@
     "description": "Get your first month of ElevenLabs Starter plan for only $1 (80% discount from standard $5/mo). Includes 30,000 character credits, instant voice cloning, and commercial license.",
     "code": "START1",
     "discount": "80% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "AI Voice & Audio",
     "verified": true,
     "featured": true,
@@ -1531,7 +1531,7 @@
     "description": "Save 50% when you pay annually for the ElevenLabs Creator Plan. Get 100,000 characters per month, Professional Voice Cloning (PVC), high quality 192kbps audio export, and full commercial usage rights.",
     "code": "CREATOR50",
     "discount": "50% OFF",
-    "type": "SALE",
+    "type": "code",
     "category": "AI Voice & Audio",
     "verified": true,
     "featured": true,
@@ -1551,7 +1551,7 @@
     "description": "Sign up for a free ElevenLabs account with zero credit card required. Includes 10,000 monthly speech synthesis characters, 3 custom voice slots, Multilingual v2 models, and ElevenLabs Reader app access.",
     "code": "FREEVOICE",
     "discount": "FREE TIER",
-    "type": "SALE",
+    "type": "code",
     "category": "AI Voice & Audio",
     "verified": true,
     "featured": true,
@@ -1571,7 +1571,7 @@
     "description": "Save up to 20% on Pro (500,000 characters/mo) and Scale (2,000,000 characters/mo) plans with annual billing. Includes ultra-low latency WebSocket API access and 44.1kHz studio exports.",
     "code": "DEVSCALE20",
     "discount": "20% OFF",
-    "type": "SALE",
+    "type": "code",
     "category": "AI Voice & Audio",
     "verified": true,
     "featured": false,
@@ -1591,7 +1591,7 @@
     "description": "Download the ElevenLabs Reader app on iOS and Android to listen to any PDF, article, newsletter, or e-book with ultra-realistic AI voice narration for free.",
     "code": "READERAPP",
     "discount": "100% FREE",
-    "type": "SALE",
+    "type": "code",
     "category": "AI Voice & Audio",
     "verified": true,
     "featured": false,
@@ -1611,7 +1611,7 @@
     "description": "Apply for the ElevenLabs Grants program for early-stage AI startups, indie developers, and researchers to receive up to $11,000 in free compute character credits and dedicated engineering support.",
     "code": "GRANT11K",
     "discount": "$11,000 VALUE",
-    "type": "SALE",
+    "type": "code",
     "category": "AI Voice & Audio",
     "verified": true,
     "featured": false,
@@ -1678,7 +1678,7 @@
     "description": "Experience zero-knowledge dual-key encryption, unlimited vault items, cross-device auto-fill, and Watchtower breach reports risk-free for 14 full days. No upfront credit card required.",
     "code": "",
     "discount": "14-DAY TRIAL",
-    "type": "sale",
+    "type": "deal",
     "category": "Password Managers",
     "verified": true,
     "featured": true,
@@ -1702,7 +1702,7 @@
     "description": "Enterprise-grade password management with SSO integration, custom role-based access, automated audit logs, and a complimentary 1Password Families account for every worker.",
     "code": "",
     "discount": "FREE FAMILY PERK",
-    "type": "sale",
+    "type": "deal",
     "category": "Password Managers",
     "verified": true,
     "featured": false,
@@ -1726,7 +1726,7 @@
     "description": "Affordable security designed for small startups and boutique agencies. Unlimited shared vaults, admin controls, 5 guest accounts, and 1GB encrypted document storage per user.",
     "code": "",
     "discount": "FLAT RATE DEAL",
-    "type": "sale",
+    "type": "deal",
     "category": "Password Managers",
     "verified": true,
     "featured": false,
@@ -1750,7 +1750,7 @@
     "description": "Manage API tokens, infrastructure secrets, and SSH keys securely. Biometric git commit signing, shell environment injection, and VS Code integration included free with all accounts.",
     "code": "",
     "discount": "100% FREE DEV TOOLS",
-    "type": "sale",
+    "type": "deal",
     "category": "Developer Tools",
     "verified": true,
     "featured": false,
@@ -1774,7 +1774,7 @@
     "description": "Real-time database monitoring for pwned passwords, vulnerable websites, 2FA opportunities, and native passwordless passkey synchronization across all browsers.",
     "code": "",
     "discount": "FREE SECURITY SUITE",
-    "type": "sale",
+    "type": "deal",
     "category": "Password Managers",
     "verified": true,
     "featured": false,
@@ -1798,7 +1798,7 @@
     "description": "Eligible students, university faculty, and registered 501(c)(3) non-profit teams can claim up to 50% discount on password management security plans.",
     "code": "",
     "discount": "SPECIAL DISCOUNTS",
-    "type": "sale",
+    "type": "deal",
     "category": "Password Managers",
     "verified": true,
     "featured": false,
@@ -1870,7 +1870,7 @@
     "description": "Billed 9.95 every 6 months (.99/mo). Full access to 105 countries, Lightway speeds, Threat Manager, and 24/7 customer support.",
     "code": "",
     "discount": "20% OFF",
-    "type": "sale",
+    "type": "deal",
     "category": "VPN & Security",
     "verified": true,
     "featured": false,
@@ -1894,7 +1894,7 @@
     "description": "Unlimited zero-knowledge password and 2FA vault included free with every active ExpressVPN subscription. Syncs securely across iOS, Android, and desktop browsers.",
     "code": "",
     "discount": "100% FREE VAULT",
-    "type": "sale",
+    "type": "deal",
     "category": "VPN & Security",
     "verified": true,
     "featured": false,
@@ -1918,7 +1918,7 @@
     "description": "Block malicious tracker domains, phishing websites, and adult content at the DNS level. Enabled with one click inside all ExpressVPN desktop and mobile apps.",
     "code": "",
     "discount": "FREE INCLUDED",
-    "type": "sale",
+    "type": "deal",
     "category": "VPN & Security",
     "verified": true,
     "featured": false,
@@ -1942,7 +1942,7 @@
     "description": "Protect unlimited smart TVs, gaming consoles (PS5, Xbox), IoT devices, and smartphones simultaneously with hardware-level VPN routing and 5 device groups.",
     "code": "",
     "discount": "HARDWARE DEALS",
-    "type": "sale",
+    "type": "deal",
     "category": "VPN & Security",
     "verified": true,
     "featured": false,
@@ -1966,7 +1966,7 @@
     "description": "Download the official ExpressVPN mobile app and test full unthrottled Lightway speeds and 105 server countries risk-free for 7 full days.",
     "code": "",
     "discount": "7-DAY TRIAL",
-    "type": "sale",
+    "type": "deal",
     "category": "VPN & Security",
     "verified": true,
     "featured": false,
@@ -1990,7 +1990,7 @@
     "description": "Test ExpressVPN for 30 days. If you are not 100% satisfied for any reason, request a full instant refund via 24/7 live chat support with no hassle.",
     "code": "",
     "discount": "100% REFUND",
-    "type": "sale",
+    "type": "deal",
     "category": "VPN & Security",
     "verified": true,
     "featured": false,
@@ -2038,7 +2038,7 @@
     "description": "Protect your everyday browsing with completely free, unlimited bandwidth Swiss VPN servers. No speed limits, no surveillance tracking, and zero advertising.",
     "code": "",
     "discount": "100% FREE FOREVER",
-    "type": "sale",
+    "type": "deal",
     "category": "VPN & Security",
     "verified": true,
     "featured": true,
@@ -2062,7 +2062,7 @@
     "description": "Enjoy high-speed buffer-free 4K UHD streaming on Netflix, BBC iPlayer, Disney+, and Prime Video with optimized streaming servers across 110+ countries.",
     "code": "",
     "discount": "60% OFF 1-YEAR",
-    "type": "sale",
+    "type": "deal",
     "category": "VPN & Security",
     "verified": true,
     "featured": false,
@@ -2086,7 +2086,7 @@
     "description": "Get total encrypted digital freedom. Bundle Proton VPN Plus, Proton Mail with custom domain support, 500 GB Proton Drive encrypted cloud storage, and Proton Pass password manager.",
     "code": "",
     "discount": "50% OFF UNLIMITED",
-    "type": "sale",
+    "type": "deal",
     "category": "VPN & Security",
     "verified": true,
     "featured": false,
@@ -2134,7 +2134,7 @@
     "description": "Disguise encrypted VPN traffic as regular HTTPS web traffic to effortlessly bypass advanced Deep Packet Inspection (DPI) in heavily censored regions.",
     "code": "",
     "discount": "FREE STEALTH TECH",
-    "type": "sale",
+    "type": "deal",
     "category": "VPN & Security",
     "verified": true,
     "featured": false,
@@ -2158,7 +2158,7 @@
     "description": "Deploy enterprise-grade Swiss encryption for your remote workforce with dedicated company IPs, single sign-on (SSO/SAML), and granular access control.",
     "code": "",
     "discount": "SAVE 33% BUSINESS",
-    "type": "sale",
+    "type": "deal",
     "category": "VPN & Security",
     "verified": true,
     "featured": false,
@@ -2182,7 +2182,7 @@
     "description": "Try Proton VPN Plus with complete peace of mind. If you are not completely satisfied for any reason, request a full refund within 30 days of purchase.",
     "code": "",
     "discount": "100% RISK-FREE",
-    "type": "sale",
+    "type": "deal",
     "category": "VPN & Security",
     "verified": true,
     "featured": false,
@@ -2279,7 +2279,7 @@
     "storeId": "sitpack",
     "title": "Up to 80% Off Sitpack ZEN XII Carbon Portable Stool Clearance",
     "description": "Save up to 80% on premium carbon fiber Sitpack ZEN XII portable seating in the official outlet sale.",
-    "type": "sale",
+    "type": "deal",
     "discount": "80% OFF",
     "expiryDate": "2026-12-31",
     "isVerified": true,
@@ -2308,7 +2308,7 @@
     "storeId": "sitpack",
     "title": "40% Off Campster II Anti-Sink Multi-Terrain Ground Sheet",
     "description": "Prevent your chair legs from sinking into sand, snow, or mud with 40% off the official ground sheet.",
-    "type": "sale",
+    "type": "deal",
     "discount": "40% OFF",
     "expiryDate": "2026-12-31",
     "isVerified": true,
@@ -2352,7 +2352,7 @@
     "storeId": "sitpack",
     "title": "Sitpack Campster II Foldable Chair Starting from $99 Sale",
     "description": "Snag the ultra-compact, 3.23 lbs Campster II chair direct from Sitpack starting at just $99.",
-    "type": "sale",
+    "type": "deal",
     "discount": "FROM $99",
     "expiryDate": "2026-12-31",
     "isVerified": true,
@@ -2366,7 +2366,7 @@
     "storeId": "sitpack",
     "title": "Save 30% on Sitpack Campster 2.0 Ultra-Lightweight Bundle",
     "description": "Get the complete Campster II setup including chair, ground sheet, and seat warmer with 30% savings.",
-    "type": "sale",
+    "type": "deal",
     "discount": "30% OFF",
     "expiryDate": "2026-12-31",
     "isVerified": true,
@@ -2380,7 +2380,7 @@
     "storeId": "sitpack",
     "title": "15% Off Newsletter Sign-Up Welcome Discount on Any Order",
     "description": "Subscribe to the official Sitpack email newsletter and receive an instant 15% promo code.",
-    "type": "sale",
+    "type": "deal",
     "discount": "15% OFF",
     "expiryDate": "2026-12-31",
     "isVerified": true,
@@ -2394,7 +2394,7 @@
     "storeId": "sitpack",
     "title": "Sitpack Refurbished Certified Units from $49 Special Deal",
     "description": "Get factory-inspected, fully certified Sitpack 2.0 and ZEN stools starting from only $49.",
-    "type": "sale",
+    "type": "deal",
     "discount": "FROM $49",
     "expiryDate": "2026-12-31",
     "isVerified": true,
@@ -2408,7 +2408,7 @@
     "storeId": "sitpack",
     "title": "Sitpack 2.0 Telescopic Pocket Stool Value Pack Discount",
     "description": "Save 25% on the beer-can-sized Sitpack 2.0 telescopic stool when purchasing 2 or more units.",
-    "type": "sale",
+    "type": "deal",
     "discount": "25% OFF",
     "expiryDate": "2026-12-31",
     "isVerified": true,
@@ -2437,7 +2437,7 @@
     "storeId": "sitpack",
     "title": "Free Worldwide Express Delivery on Qualifying Sitpack Bundles",
     "description": "Enjoy zero shipping costs when you purchase multi-chair bundles or qualify for order thresholds.",
-    "type": "sale",
+    "type": "deal",
     "discount": "FREE SHIPPING",
     "expiryDate": "2026-12-31",
     "isVerified": true,
@@ -2451,7 +2451,7 @@
     "storeId": "sitpack",
     "title": "20% Off Sitpack Folding Aluminum Table Accessory",
     "description": "Complete your ultra-portable camp setup with 20% off the matching folding aluminum camp table.",
-    "type": "sale",
+    "type": "deal",
     "discount": "20% OFF",
     "expiryDate": "2026-12-31",
     "isVerified": true,
@@ -2480,7 +2480,7 @@
     "storeId": "sitpack",
     "title": "Sitpack ZEN X Ballistic Nylon Replacement Covers from $19",
     "description": "Refresh your Sitpack ZEN stool with durable, waterproof ballistic nylon seat covers starting at $19.",
-    "type": "sale",
+    "type": "deal",
     "discount": "FROM $19",
     "expiryDate": "2026-12-31",
     "isVerified": true,
@@ -2494,7 +2494,7 @@
     "storeId": "sitpack",
     "title": "10% Off Sitpack S-Carabiners & Carry Shoulder Straps",
     "description": "Equip your backpack with heavy-duty S-carabiners and padded shoulder carry straps at 10% off.",
-    "type": "sale",
+    "type": "deal",
     "discount": "10% OFF",
     "expiryDate": "2026-12-31",
     "isVerified": true,
@@ -2508,7 +2508,7 @@
     "storeId": "sitpack",
     "title": "Up to 35% Off Seasonal Outdoor Festival & Tailgating Deals",
     "description": "Get ready for concerts, music festivals, and tailgates with up to 35% off portable seating sets.",
-    "type": "sale",
+    "type": "deal",
     "discount": "35% OFF",
     "expiryDate": "2026-12-31",
     "isVerified": true,
@@ -2522,7 +2522,7 @@
     "storeId": "sitpack",
     "title": "Sitpack Travel & Commuter Bundle: Save $35 Instantly",
     "description": "Bundle the Sitpack 2.0 pocket stool with neoprene sleeve and carabiner to save $35 instantly.",
-    "type": "sale",
+    "type": "deal",
     "discount": "$35 OFF",
     "expiryDate": "2026-12-31",
     "isVerified": true,
@@ -2551,7 +2551,7 @@
     "storeId": "sitpack",
     "title": "Official Lifetime Guarantee Included on All Sitpack Frames",
     "description": "Every authentic Sitpack Campster II and ZEN chair comes protected by an official Lifetime Warranty.",
-    "type": "sale",
+    "type": "deal",
     "discount": "LIFETIME",
     "expiryDate": "2026-12-31",
     "isVerified": true,
@@ -2565,7 +2565,7 @@
     "storeId": "sitpack",
     "title": "Zero EU Import Duties & Fast 2-5 Day EU Dispatch Deal",
     "description": "All European Union customer orders are shipped direct from Denmark with 0% extra import duties.",
-    "type": "sale",
+    "type": "deal",
     "discount": "EU DUTY FREE",
     "expiryDate": "2026-12-31",
     "isVerified": true,
@@ -2594,7 +2594,7 @@
     "storeId": "sitpack",
     "title": "Sitpack Campster II Insulated Bottle Holder Discount from $14",
     "description": "Keep hydration close at hand with official clip-on insulated bottle holders starting from $14.",
-    "type": "sale",
+    "type": "deal",
     "discount": "FROM $14",
     "expiryDate": "2026-12-31",
     "isVerified": true,
@@ -2623,7 +2623,7 @@
     "storeId": "sitpack",
     "title": "Sitpack Friend Referral Reward: Give $15, Get $15 Credit",
     "description": "Refer fellow travelers to Sitpack and receive a $15 store credit when they make their first purchase.",
-    "type": "sale",
+    "type": "deal",
     "discount": "$15 BONUS",
     "expiryDate": "2026-12-31",
     "isVerified": true,
@@ -2637,7 +2637,7 @@
     "storeId": "sitpack",
     "title": "10% Off Campster II TPE Anti-Slip Replacement Feet 4-Pack",
     "description": "Maintain maximum traction on slick surfaces with 10% off genuine Sitpack replacement rubber feet.",
-    "type": "sale",
+    "type": "deal",
     "discount": "10% OFF",
     "expiryDate": "2026-12-31",
     "isVerified": true,
@@ -2756,7 +2756,7 @@
     "storeId": "chicme",
     "title": "Free Standard Shipping on All Orders Over $59",
     "description": "Get 100% free standard delivery to the United States and international destinations when you spend $59 or more on ChicMe.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "FREE SHIPPING",
     "expiryDate": "2026-12-31",
@@ -2771,7 +2771,7 @@
     "storeId": "chicme",
     "title": "Up to 80% Off Flash Sale & Daily Clearance Markdowns",
     "description": "Score massive discounts up to 80% off original retail prices on limited-time flash deals and clearance stock.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "UP TO 80% OFF",
     "expiryDate": "2026-12-31",
@@ -2786,7 +2786,7 @@
     "storeId": "chicme",
     "title": "Up to 60% Off Trendy Dresses: Maxi, Bodycon, Mini & Cocktail",
     "description": "Save up to 60% on thousands of women's dresses including bodycon, maxi, cocktail, summer florals, and party styles.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "UP TO 60% OFF",
     "expiryDate": "2026-12-31",
@@ -2801,7 +2801,7 @@
     "storeId": "chicme",
     "title": "Matching 2-Piece Sets & Stylish Jumpsuits from $14.99",
     "description": "Shop stylish knit coordinates, blazer-and-short combos, wide-leg loungewear, and one-piece jumpsuits starting at $14.99.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "FROM $14.99",
     "expiryDate": "2026-12-31",
@@ -2816,7 +2816,7 @@
     "storeId": "chicme",
     "title": "Up to 70% Off ChicMe Curve & Plus-Size Fashion (Sizes 0XL-5XL)",
     "description": "Flattering plus-size dresses, tops, bottoms, and swimwear specifically tailored for sizes 0XL to 5XL at up to 70% off.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "UP TO 70% OFF",
     "expiryDate": "2026-12-31",
@@ -2831,7 +2831,7 @@
     "storeId": "chicme",
     "title": "Bikinis, Monokinis & Beach Cover-Ups from $6.99",
     "description": "Explore chic swimwear, high-waisted bikinis, monokinis, and sheer resort cover-ups starting at $6.99.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "FROM $6.99",
     "expiryDate": "2026-12-31",
@@ -2846,7 +2846,7 @@
     "storeId": "chicme",
     "title": "Women's Tops, Graphic Tees & Elegant Blouses from $7.99",
     "description": "Discover versatile crop tops, romantic lace blouses, bodysuits, and everyday tees starting from $7.99.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "FROM $7.99",
     "expiryDate": "2026-12-31",
@@ -2861,7 +2861,7 @@
     "storeId": "chicme",
     "title": "Up to 50% Off Jeans, High-Waist Pants, Leggings & Skirts",
     "description": "Save up to 50% on stretch denim, wide-leg palazzo pants, pleated mini skirts, and faux-leather leggings.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "UP TO 50% OFF",
     "expiryDate": "2026-12-31",
@@ -2876,7 +2876,7 @@
     "storeId": "chicme",
     "title": "Trendy Footwear: Strappy Heels, Sneakers, Boots & Sandals from $13.99",
     "description": "Upgrade your shoe collection with strappy heels, chunky sneakers, ankle boots, and slide sandals from $13.99.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "FROM $13.99",
     "expiryDate": "2026-12-31",
@@ -2891,7 +2891,7 @@
     "storeId": "chicme",
     "title": "Fashion Accessories, Handbags & Layered Jewelry from $2.99",
     "description": "Accessorize your outfits with trendy handbags, sunglasses, belts, and layered jewelry sets starting from $2.99.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "FROM $2.99",
     "expiryDate": "2026-12-31",
@@ -2906,7 +2906,7 @@
     "storeId": "chicme",
     "title": "Buy 2, Get 1 at 50% Off on Selected Styles",
     "description": "Mix and match participating dresses, tops, and sets to get the 3rd item at half price during this bundle promo.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "BUY 2 GET 1 50% OFF",
     "expiryDate": "2026-12-31",
@@ -2921,7 +2921,7 @@
     "storeId": "chicme",
     "title": "Earn VIP Points on Every $1 Spent to Redeem for Cash Discounts",
     "description": "Join ChicMe VIP Club for free and earn 1 point for every $1 spent. Redeem points at checkout for up to 70% off your order value.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "VIP REWARDS",
     "expiryDate": "2026-12-31",
@@ -2936,7 +2936,7 @@
     "storeId": "chicme",
     "title": "Cozy Loungewear, Silk Pajamas & Robes from $9.99",
     "description": "Relax in style with soft ribbed knit loungewear, satin pajama sets, and cozy bathrobes starting from $9.99.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "FROM $9.99",
     "expiryDate": "2026-12-31",
@@ -2951,7 +2951,7 @@
     "storeId": "chicme",
     "title": "Lace Bodysuits, Bralettes & Intimates Sets from $8.99",
     "description": "Discover feminine lace bralettes, sheer bodysuits, and sexy lingerie sets starting from $8.99.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "FROM $8.99",
     "expiryDate": "2026-12-31",
@@ -2966,7 +2966,7 @@
     "storeId": "chicme",
     "title": "15% Student Discount with Instant Status Verification",
     "description": "College and university students enjoy an exclusive 15% discount across all fashion collections upon verifying student status.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "15% OFF",
     "expiryDate": "2026-12-31",
@@ -2981,7 +2981,7 @@
     "storeId": "chicme",
     "title": "Free Express Delivery on Orders Over $129",
     "description": "Enjoy free expedited express delivery on qualifying fashion haul orders exceeding $129.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "FREE EXPRESS",
     "expiryDate": "2026-12-31",
@@ -2996,7 +2996,7 @@
     "storeId": "chicme",
     "title": "Winter Coats, Trench Jackets & Blazers from $24.99",
     "description": "Stay warm in style with trench coats, tailored blazers, faux-fur jackets, and puffer coats starting from $24.99.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "FROM $24.99",
     "expiryDate": "2026-12-31",
@@ -3011,7 +3011,7 @@
     "storeId": "chicme",
     "title": "Party & Night Out Glamour Styles Up to 65% Off",
     "description": "Turn heads with sequin cocktail dresses, satin slips, cut-out gowns, and party tops at up to 65% off.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "UP TO 65% OFF",
     "expiryDate": "2026-12-31",
@@ -3026,7 +3026,7 @@
     "storeId": "chicme",
     "title": "30-Day Hassle-Free Return Policy on Eligible Items",
     "description": "Shop with peace of mind thanks to ChicMe's 30-day return policy on unworn, unwashed items with original tags intact.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "30-DAY RETURN",
     "expiryDate": "2026-12-31",
@@ -3041,7 +3041,7 @@
     "storeId": "chicme",
     "title": "Last Chance Final Clearance: Everything Under $9.99",
     "description": "Grab amazing bargains on tops, accessories, and seasonal fashion items all priced under $9.99.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "UNDER $10",
     "expiryDate": "2026-12-31",
@@ -3056,7 +3056,7 @@
     "storeId": "chicme",
     "title": "Buy 3 Tops or Tees, Get 1 Free on Selected Styles",
     "description": "Stock up on everyday t-shirts, camis, and casual blouses with this limited-time buy 3 get 1 free promotional bundle.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "BUY 3 GET 1 FREE",
     "expiryDate": "2026-12-31",
@@ -3071,7 +3071,7 @@
     "storeId": "chicme",
     "title": "Exclusive Birthday Discount Voucher for Registered Members",
     "description": "Receive a personalized birthday discount voucher and double reward points during your birthday month as a ChicMe member.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "BIRTHDAY PERK",
     "expiryDate": "2026-12-31",
@@ -3086,7 +3086,7 @@
     "storeId": "chicme",
     "title": "Tiered Haul Savings: Up to Extra $30 Off Large Orders",
     "description": "Stock up on complete wardrobe updates with tiered discounts: save $8 off $69, $15 off $98, or $20 to $30 off larger qualifying orders.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "UP TO $30 OFF",
     "expiryDate": "2026-12-31",
@@ -3101,7 +3101,7 @@
     "storeId": "chicme",
     "title": "10% Off Instant Discount Voucher on Newsletter Signup",
     "description": "Subscribe to the ChicMe email newsletter and receive an instant 10% off welcome voucher directly in your inbox.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "10% OFF",
     "expiryDate": "2026-12-31",
@@ -3116,7 +3116,7 @@
     "storeId": "chicme",
     "title": "Free Shopping Credits with Daily App Check-In",
     "description": "Open the ChicMe app each day to claim free check-in points and coins redeemable for discounts at checkout.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "FREE COINS",
     "expiryDate": "2026-12-31",
@@ -3589,7 +3589,7 @@
     "description": "Get the ultimate multimedia bundle including GOM Player+, GOM Mix, GOM Cam, and GOM Voice at up to 65% off regular individual retail price with permanent lifetime access.",
     "code": "GOMPACKAGE65",
     "discount": "65% OFF",
-    "type": "sale",
+    "type": "code",
     "category": "Video Editing",
     "verified": true,
     "featured": true,
@@ -3613,7 +3613,7 @@
     "description": "Download free baseline editions of GOM Player, GOM Mix, and GOM Cam with zero upfront credit card or trial expiration.",
     "code": "FREEVERSION",
     "discount": "FREE DOWNLOAD",
-    "type": "sale",
+    "type": "code",
     "category": "Multimedia Software",
     "verified": true,
     "featured": false,
@@ -3637,7 +3637,7 @@
     "description": "Start your 30-day risk-free evaluation of Keeper Security. Enjoy unlimited password and passkey storage, cross-device synchronization, KeeperFill auto-fill, and biometric authentication with zero commitment.",
     "code": "FREETRIAL",
     "discount": "FREE TRIAL",
-    "type": "sale",
+    "type": "code",
     "category": "Cybersecurity",
     "verified": true,
     "featured": true,
@@ -3685,7 +3685,7 @@
     "description": "Unlock 50% off Keeper Unlimited for college and university students. Protect your student portals, financial apps, and personal passwords with zero-knowledge security.",
     "code": "STUDENT50",
     "discount": "50% OFF",
-    "type": "sale",
+    "type": "code",
     "category": "Cybersecurity",
     "verified": true,
     "featured": true,
@@ -3709,7 +3709,7 @@
     "description": "Exclusive 30% discount on Keeper Security annual plans for active duty military, veterans, doctors, nurses, and first responders.",
     "code": "HERO30",
     "discount": "30% OFF",
-    "type": "sale",
+    "type": "code",
     "category": "Cybersecurity",
     "verified": true,
     "featured": true,
@@ -3733,7 +3733,7 @@
     "description": "Evaluate Keeper Business with up to 50 employees. Test centralized admin controls, Role-Based Access Controls (RBAC), SSO/SAML 2.0 integration, and automated SCIM provisioning.",
     "code": "BIZTRIAL",
     "discount": "FREE TRIAL",
-    "type": "sale",
+    "type": "code",
     "category": "Business & Enterprise",
     "verified": true,
     "featured": false,
@@ -3781,7 +3781,7 @@
     "description": "Add BreachWatch to your Keeper vault for real-time alerts if your passwords, emails, or personal credentials are exposed in cybercriminal breach databases.",
     "code": "BREACHWATCH20",
     "discount": "20% OFF",
-    "type": "sale",
+    "type": "code",
     "category": "Cybersecurity",
     "verified": true,
     "featured": false,
@@ -3805,7 +3805,7 @@
     "description": "Protect private conversations, documents, and media with zero-knowledge end-to-end encryption, self-destruct timers, and screenshot detection.",
     "code": "CHAT30",
     "discount": "30% OFF",
-    "type": "sale",
+    "type": "code",
     "category": "Privacy & Security",
     "verified": true,
     "featured": false,
@@ -3829,7 +3829,7 @@
     "description": "Zero-trust secrets management for DevOps teams. Secure API keys, certificates, database passwords, and Kubernetes secrets without hardcoded credentials.",
     "code": "KSMFREE",
     "discount": "FREE TIER",
-    "type": "sale",
+    "type": "code",
     "category": "Developer Tools",
     "verified": true,
     "featured": false,
@@ -3877,7 +3877,7 @@
     "description": "Massive price drops on Samsung, LG, Hisense, TCL 4K Smart TVs, Apple iPads, HP laptops, Sony headphones, and smart home tech during seasonal Rollback events.",
     "code": "TECHROLL60",
     "discount": "UP TO 60% OFF",
-    "type": "sale",
+    "type": "code",
     "category": "Electronics & Tech",
     "verified": true,
     "featured": true,
@@ -3901,7 +3901,7 @@
     "description": "Unlock 30 days of free unlimited home grocery delivery ($35 min), free standard shipping with zero order minimum, 10¢/gal gas savings at 14,000+ stations, and free Paramount+ Essential.",
     "code": "WMTPLUSFREE",
     "discount": "30 DAYS FREE",
-    "type": "deal",
+    "type": "code",
     "category": "Department Store",
     "verified": true,
     "featured": true,
@@ -3949,7 +3949,7 @@
     "description": "Get instant manufacturer rebates up to $100 on Goodyear, Michelin, Cooper, and Bridgestone tires when installed at Walmart Auto Care Centers nationwide.",
     "code": "AUTOTIRE100",
     "discount": "UP TO $100 OFF",
-    "type": "sale",
+    "type": "code",
     "category": "Automotive & Tires",
     "verified": true,
     "featured": false,
@@ -3973,7 +3973,7 @@
     "description": "Huge discounts on top toy brands, PlayStation 5 games, Nintendo Switch bundles, board games, and outdoor play sets with verified rollback pricing.",
     "code": "TOYSAVE40",
     "discount": "UP TO 40% OFF",
-    "type": "sale",
+    "type": "code",
     "category": "Toys & Video Games",
     "verified": true,
     "featured": false,
@@ -3997,7 +3997,7 @@
     "description": "Save on Time and Tru, George, Wonder Nation, Avia, Free Assembly, and Scoop designer collaborations for men, women, and kids.",
     "code": "FASHION65",
     "discount": "UP TO 65% OFF",
-    "type": "sale",
+    "type": "code",
     "category": "Fashion & Apparel",
     "verified": true,
     "featured": false,
@@ -4021,7 +4021,7 @@
     "description": "Get professionally inspected, tested, and cleaned Apple iPhones, MacBooks, Samsung Galaxy phones, Dyson vacuums, and Dell laptops with 90-day minimum warranty.",
     "code": "RESTORED60",
     "discount": "UP TO 60% OFF",
-    "type": "deal",
+    "type": "code",
     "category": "Electronics & Tech",
     "verified": true,
     "featured": false,
@@ -4237,7 +4237,7 @@
     "description": "Book your Italian high-speed rail trips 30 to 90 days in advance to unlock Super Economy and Economy promo tiers with massive savings on Rome, Florence, Venice, and Milan routes.",
     "code": "",
     "discount": "UP TO 60% OFF",
-    "type": "sale",
+    "type": "deal",
     "category": "Travel",
     "verified": true,
     "featured": true,
@@ -4261,7 +4261,7 @@
     "description": "Family groups of 2 to 5 passengers travel with children under 15 completely free in Standard, Premium, and Business class on Frecciarossa and Frecciargento high-speed services.",
     "code": "",
     "discount": "KIDS TRAVEL FREE",
-    "type": "sale",
+    "type": "deal",
     "category": "Travel",
     "verified": true,
     "featured": true,
@@ -4285,7 +4285,7 @@
     "description": "Planning a day trip between Rome and Florence, Milan and Bologna, or Venice and Padua? Save up to 50% on your return ticket when departing and returning on the same calendar day.",
     "code": "",
     "discount": "UP TO 50% OFF",
-    "type": "sale",
+    "type": "deal",
     "category": "Travel",
     "verified": true,
     "featured": false,
@@ -4333,7 +4333,7 @@
     "description": "Replicate top-performing trading leaders in real time with 0% copy fee across all NAGA VIP User Levels. Zero management charges or hidden copy overhead.",
     "code": "",
     "discount": "0% COPY FEE",
-    "type": "sale",
+    "type": "deal",
     "category": "Finance",
     "verified": true,
     "featured": true,
@@ -4357,7 +4357,7 @@
     "description": "Invest in real shares of major US and European companies (Apple, Tesla, Microsoft, Nvidia, Amazon) with 0% brokerage commission and zero management fees.",
     "code": "",
     "discount": "0% COMMISSION",
-    "type": "sale",
+    "type": "deal",
     "category": "Finance",
     "verified": true,
     "featured": true,
@@ -4405,7 +4405,7 @@
     "description": "Master market trends, backtest algorithmic strategies, and test copy trading with a complimentary $10,000 virtual balance and live real-time price feeds.",
     "code": "",
     "discount": "FREE $10,000 PRACTICE",
-    "type": "sale",
+    "type": "deal",
     "category": "Finance",
     "verified": true,
     "featured": false,
@@ -4429,7 +4429,7 @@
     "description": "Open a free European IBAN bank account with physical and virtual NAGA Pay Visa debit cards, 0% monthly account maintenance fees, and instant seamless crypto-to-fiat spending worldwide.",
     "code": "",
     "discount": "FREE VISA CARD + IBAN",
-    "type": "sale",
+    "type": "deal",
     "category": "Finance",
     "verified": true,
     "featured": false,
@@ -4453,7 +4453,7 @@
     "description": "Access daily actionable technical analysis setups, automated chart pattern recognition via Autochartist, and live trading masterclasses for free.",
     "code": "",
     "discount": "FREE PRO SIGNALS",
-    "type": "sale",
+    "type": "deal",
     "category": "Finance",
     "verified": true,
     "featured": false,
@@ -4477,7 +4477,7 @@
     "description": "Become a recognized NAGA Trading Leader and earn copy payouts of up to $0.32 per CFD trade and up to $1.00 per FX pair trade whenever community members copy your positions.",
     "code": "",
     "discount": "EARN UP TO $1.00/TRADE",
-    "type": "sale",
+    "type": "deal",
     "category": "Finance",
     "verified": true,
     "featured": false,
@@ -4501,7 +4501,7 @@
     "description": "Access over 4,000 financial instruments across global exchanges with transparent execution, deep liquidity, and flexible leverage on MT4, MT5, or NAGA Web.",
     "code": "",
     "discount": "4,000+ ASSETS",
-    "type": "sale",
+    "type": "deal",
     "category": "Finance",
     "verified": true,
     "featured": false,
@@ -4525,7 +4525,7 @@
     "description": "Unlock student, youth, and senior citizen flight fare reductions on major domestic and international airlines through verified partner deals.",
     "code": "",
     "discount": "$30 OFF",
-    "type": "sale",
+    "type": "deal",
     "category": "Travel",
     "verified": true,
     "featured": false,
@@ -4549,7 +4549,7 @@
     "description": "Traveling with family or friends? Receive an automatic flat $15 discount per passenger on group flight bookings across 500+ partner carriers.",
     "code": "",
     "discount": "$15/PAX OFF",
-    "type": "sale",
+    "type": "deal",
     "category": "Travel",
     "verified": true,
     "featured": false,
@@ -4573,7 +4573,7 @@
     "description": "Compare last-minute standby and unsold airline tickets across 500+ airlines for spontaneous getaways with up to 40% discount off standard rates.",
     "code": "",
     "discount": "40% OFF",
-    "type": "sale",
+    "type": "deal",
     "category": "Travel",
     "verified": true,
     "featured": true,
@@ -5373,7 +5373,7 @@
     "description": "Save 20% on eligible AutoDesk products with with promo code.",
     "code": "BTS20",
     "discount": "20% Off",
-    "type": "coupon",
+    "type": "code",
     "verified": true,
     "isVerified": true,
     "expiry": "2026-12-31",
@@ -5393,7 +5393,7 @@
     "description": "Get 15% off Office 2021 Professional Plus with with promo code.",
     "code": "BTS15",
     "discount": "15% Off",
-    "type": "coupon",
+    "type": "code",
     "verified": true,
     "isVerified": true,
     "expiry": "2026-12-31",
@@ -5413,7 +5413,7 @@
     "description": "Save 10% on AnyViewer Pro with with promo code.",
     "code": "BTS10",
     "discount": "10% Off",
-    "type": "coupon",
+    "type": "code",
     "verified": true,
     "isVerified": true,
     "expiry": "2026-12-31",
@@ -7093,7 +7093,7 @@
     "description": "Save 30% on the 3-in-1 video editor, screen recorder, and 180+ format media converter bundle. Includes AI background removal and 4K processing.",
     "code": "AUTOMATIC30",
     "discount": "30% OFF",
-    "type": "deal",
+    "type": "code",
     "verified": true,
     "isVerified": true,
     "expiry": "2026-12-31",
@@ -7133,7 +7133,7 @@
     "description": "Get unlimited access to all 10+ Movavi creative apps, plus full access to the Effects Store title packs, LUTs, and transitions.",
     "code": "UNLIMITEDPASS",
     "discount": "ALL-ACCESS",
-    "type": "deal",
+    "type": "code",
     "verified": true,
     "isVerified": true,
     "expiry": "2026-12-31",
@@ -7153,7 +7153,7 @@
     "description": "Record online streams, webinars, gameplay, and video calls in crisp 4K or Full HD with dual microphone & system audio recording.",
     "code": "CAPTURE4K",
     "discount": "SPECIAL DEAL",
-    "type": "deal",
+    "type": "code",
     "verified": true,
     "isVerified": true,
     "expiry": "2026-12-31",
@@ -7173,7 +7173,7 @@
     "description": "AI object removal, automatic portrait retouching, color restoration, and background swapping for digital photography.",
     "code": "PHOTOAI2026",
     "discount": "AI SPECIAL",
-    "type": "deal",
+    "type": "code",
     "verified": true,
     "isVerified": true,
     "expiry": "2026-12-31",
@@ -7193,7 +7193,7 @@
     "description": "Special promotional pricing for students, educators, and educational institutions on Movavi Video Editor & Academic software.",
     "code": "MOVEDU2026",
     "discount": "EDU OFFER",
-    "type": "deal",
+    "type": "code",
     "verified": true,
     "isVerified": true,
     "expiry": "2026-12-31",
@@ -7224,7 +7224,7 @@
     "storeId": "italki",
     "title": "Up to 50% Off Trial Lessons",
     "description": "New to italki? Book up to 3 trial lessons at significantly discounted rates (often 50% off or more) to find the perfect teacher for you.",
-    "type": "deal",
+    "type": "code",
     "code": "Automatically applied",
     "affiliateUrl": "https://flcoz.com/g/9ks8krpbbqb68b264a769911c0dd7a/",
     "verified": true,
@@ -7253,7 +7253,7 @@
     "storeId": "italki",
     "title": "Get a $10 italki Credit Bonus",
     "description": "Register a new account through our verified link, purchase at least $20 in italki Credits, and receive an additional $10 bonus credit in your wallet.",
-    "type": "deal",
+    "type": "code",
     "code": "No Promo Code Required",
     "affiliateUrl": "https://flcoz.com/g/9ks8krpbbqb68b264a769911c0dd7a/",
     "verified": true,
@@ -7269,7 +7269,8 @@
     "expiryDate": "2026-12-31",
     "affiliateUrl": "https://plrvq.com/g/gp8po8i1u7b68b264a7645d8e108c6/?ulp=https%3A%2F%2Fretouch4.me%2Fpricing",
     "url": "https://plrvq.com/g/gp8po8i1u7b68b264a7645d8e108c6/?ulp=https%3A%2F%2Fretouch4.me%2Fpricing",
-    "isVerified": true
+    "isVerified": true,
+    "type": "code"
   },
   {
     "id": "retouch4me-annual-31-off",
@@ -7281,7 +7282,8 @@
     "expiryDate": "2026-12-31",
     "affiliateUrl": "https://plrvq.com/g/gp8po8i1u7b68b264a7645d8e108c6/?ulp=https%3A%2F%2Fretouch4.me%2Fpricing",
     "url": "https://plrvq.com/g/gp8po8i1u7b68b264a7645d8e108c6/?ulp=https%3A%2F%2Fretouch4.me%2Fpricing",
-    "isVerified": true
+    "isVerified": true,
+    "type": "code"
   },
   {
     "id": "retouch4me-payg-extended",
@@ -7293,7 +7295,8 @@
     "expiryDate": "2026-12-31",
     "affiliateUrl": "https://plrvq.com/g/gp8po8i1u7b68b264a7645d8e108c6/?ulp=https%3A%2F%2Fretouch4.me%2Fpricing",
     "url": "https://plrvq.com/g/gp8po8i1u7b68b264a7645d8e108c6/?ulp=https%3A%2F%2Fretouch4.me%2Fpricing",
-    "isVerified": true
+    "isVerified": true,
+    "type": "code"
   },
   {
     "id": "retouch4me-monthly-pro",
@@ -7305,7 +7308,8 @@
     "expiryDate": "2026-12-31",
     "affiliateUrl": "https://plrvq.com/g/gp8po8i1u7b68b264a7645d8e108c6/?ulp=https%3A%2F%2Fretouch4.me%2Fpricing",
     "url": "https://plrvq.com/g/gp8po8i1u7b68b264a7645d8e108c6/?ulp=https%3A%2F%2Fretouch4.me%2Fpricing",
-    "isVerified": true
+    "isVerified": true,
+    "type": "code"
   },
   {
     "id": "hidemyname-50-off-annual",
@@ -7317,7 +7321,8 @@
     "expiryDate": "2026-12-31",
     "affiliateUrl": "https://codeaven.com/g/d6ig17yj38b68b264a76cfba9fca8a/?ulp=https%3A%2F%2Fhide.mn%2Fen%2Forder%2Fvpn%2F",
     "url": "https://codeaven.com/g/d6ig17yj38b68b264a76cfba9fca8a/?ulp=https%3A%2F%2Fhide.mn%2Fen%2Forder%2Fvpn%2F",
-    "isVerified": true
+    "isVerified": true,
+    "type": "code"
   },
   {
     "id": "hidemyname-38-off-6months",
@@ -7329,7 +7334,8 @@
     "expiryDate": "2026-12-31",
     "affiliateUrl": "https://codeaven.com/g/d6ig17yj38b68b264a76cfba9fca8a/?ulp=https%3A%2F%2Fhide.mn%2Fen%2Forder%2Fvpn%2F",
     "url": "https://codeaven.com/g/d6ig17yj38b68b264a76cfba9fca8a/?ulp=https%3A%2F%2Fhide.mn%2Fen%2Forder%2Fvpn%2F",
-    "isVerified": true
+    "isVerified": true,
+    "type": "code"
   },
   {
     "id": "hidemyname-free-trial",
@@ -7341,7 +7347,8 @@
     "expiryDate": "2026-12-31",
     "affiliateUrl": "https://codeaven.com/g/d6ig17yj38b68b264a76cfba9fca8a/?ulp=https%3A%2F%2Fhide.mn%2Fen%2Fdemo%2F",
     "url": "https://codeaven.com/g/d6ig17yj38b68b264a76cfba9fca8a/?ulp=https%3A%2F%2Fhide.mn%2Fen%2Fdemo%2F",
-    "isVerified": true
+    "isVerified": true,
+    "type": "code"
   },
   {
     "id": "hidemyname-2-year-deal",
@@ -7353,7 +7360,8 @@
     "expiryDate": "2026-12-31",
     "affiliateUrl": "https://codeaven.com/g/d6ig17yj38b68b264a76cfba9fca8a/?ulp=https%3A%2F%2Fhide.mn%2Fen%2Forder%2Fvpn%2F",
     "url": "https://codeaven.com/g/d6ig17yj38b68b264a76cfba9fca8a/?ulp=https%3A%2F%2Fhide.mn%2Fen%2Forder%2Fvpn%2F",
-    "isVerified": true
+    "isVerified": true,
+    "type": "code"
   },
   {
     "id": "hidemyname-1month-deal",
@@ -7365,7 +7373,8 @@
     "expiryDate": "2026-12-31",
     "affiliateUrl": "https://codeaven.com/g/d6ig17yj38b68b264a76cfba9fca8a/?ulp=https%3A%2F%2Fhide.mn%2Fen%2Forder%2Fvpn%2F",
     "url": "https://codeaven.com/g/d6ig17yj38b68b264a76cfba9fca8a/?ulp=https%3A%2F%2Fhide.mn%2Fen%2Forder%2Fvpn%2F",
-    "isVerified": true
+    "isVerified": true,
+    "type": "code"
   },
   {
     "id": "hidemyname-crypto-bonus",
@@ -7377,7 +7386,8 @@
     "expiryDate": "2026-12-31",
     "affiliateUrl": "https://codeaven.com/g/d6ig17yj38b68b264a76cfba9fca8a/?ulp=https%3A%2F%2Fhide.mn%2Fen%2Forder%2Fvpn%2F",
     "url": "https://codeaven.com/g/d6ig17yj38b68b264a76cfba9fca8a/?ulp=https%3A%2F%2Fhide.mn%2Fen%2Forder%2Fvpn%2F",
-    "isVerified": true
+    "isVerified": true,
+    "type": "code"
   },
   {
     "id": "wondershare-drfone-business",
@@ -7390,7 +7400,8 @@
     "affiliateUrl": "https://kjuzv.com/g/8u3trxihmwb68b264a76ef655e4ac9/?ulp=https%3A%2F%2Fdrfone.wondershare.com%2Fstore%2Findex-lb.html%3Ffrom%3Dhomepage",
     "url": "https://kjuzv.com/g/8u3trxihmwb68b264a76ef655e4ac9/?ulp=https%3A%2F%2Fdrfone.wondershare.com%2Fstore%2Findex-lb.html%3Ffrom%3Dhomepage",
     "softwareId": "wondershare-drfone-review",
-    "isVerified": true
+    "isVerified": true,
+    "type": "code"
   },
   {
     "id": "wondershare-drfone-student-50",
@@ -7403,7 +7414,8 @@
     "affiliateUrl": "https://kjuzv.com/g/8u3trxihmwb68b264a76ef655e4ac9/?ulp=https%3A%2F%2Fdrfone.wondershare.com%2Fstore%2Findex-lb.html%3Ffrom%3Dhomepage",
     "url": "https://kjuzv.com/g/8u3trxihmwb68b264a76ef655e4ac9/?ulp=https%3A%2F%2Fdrfone.wondershare.com%2Fstore%2Findex-lb.html%3Ffrom%3Dhomepage",
     "softwareId": "wondershare-drfone-review",
-    "isVerified": true
+    "isVerified": true,
+    "type": "code"
   },
   {
     "id": "wondershare-drfone-deal-59",
@@ -7416,7 +7428,8 @@
     "affiliateUrl": "https://kjuzv.com/g/8u3trxihmwb68b264a76ef655e4ac9/?ulp=https%3A%2F%2Fdrfone.wondershare.com%2Fstore%2Findex-lb.html%3Ffrom%3Dhomepage",
     "url": "https://kjuzv.com/g/8u3trxihmwb68b264a76ef655e4ac9/?ulp=https%3A%2F%2Fdrfone.wondershare.com%2Fstore%2Findex-lb.html%3Ffrom%3Dhomepage",
     "softwareId": "wondershare-drfone-review",
-    "isVerified": true
+    "isVerified": true,
+    "type": "code"
   },
   {
     "id": "alibaba-20off-hh12",
@@ -7437,7 +7450,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://rzekl.com/g/pm1aev55clb68b264a76219aa26f6f/?ulp=https%3A%2F%2Fwww.alibaba.com",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "type": "code"
   },
   {
     "id": "alibaba-saving-spotlight",
@@ -7458,7 +7472,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://rzekl.com/g/pm1aev55clb68b264a76219aa26f6f/?ulp=https%3A%2F%2Fwww.alibaba.com",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "alibaba-trade-assurance-deal",
@@ -7479,7 +7494,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://rzekl.com/g/pm1aev55clb68b264a76219aa26f6f/?ulp=https%3A%2F%2Fwww.alibaba.com",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "alibaba-sample-order-discount",
@@ -7500,7 +7516,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://rzekl.com/g/pm1aev55clb68b264a76219aa26f6f/?ulp=https%3A%2F%2Fwww.alibaba.com",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "wondershare-filmora-student-20off",
@@ -7521,7 +7538,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://kjuzv.com/g/8u3trxihmwb68b264a76ef655e4ac9/?ulp=https://filmora.wondershare.com/store/buy-education.html?",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "type": "code"
   },
   {
     "id": "flyfi-hotels-crypto",
@@ -7543,7 +7561,8 @@
     "affiliateLink": "https://xcdus.com/g/0xtgjon8aeb68b264a76a2e4f55a9f/",
     "isTop": true,
     "status": "active",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "type": "deal"
   },
   {
     "id": "flyfi-dubai-uae",
@@ -7564,7 +7583,8 @@
     "affiliateLink": "https://xcdus.com/g/0xtgjon8aeb68b264a76a2e4f55a9f/",
     "isTop": true,
     "status": "active",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "type": "deal"
   },
   {
     "id": "flyfi-bitcoin-travel",
@@ -7586,7 +7606,8 @@
     "affiliateLink": "https://xcdus.com/g/0xtgjon8aeb68b264a76a2e4f55a9f/",
     "isTop": true,
     "status": "active",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "type": "deal"
   },
   {
     "id": "flyfi-ethereum-payments",
@@ -7607,7 +7628,8 @@
     "affiliateLink": "https://xcdus.com/g/0xtgjon8aeb68b264a76a2e4f55a9f/",
     "isTop": false,
     "status": "active",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "type": "deal"
   },
   {
     "id": "flyfi-zero-account",
@@ -7628,7 +7650,8 @@
     "affiliateLink": "https://xcdus.com/g/0xtgjon8aeb68b264a76a2e4f55a9f/",
     "isTop": false,
     "status": "active",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "type": "deal"
   },
   {
     "id": "flyfi-stablecoin-rates",
@@ -7649,7 +7672,8 @@
     "affiliateLink": "https://xcdus.com/g/0xtgjon8aeb68b264a76a2e4f55a9f/",
     "isTop": false,
     "status": "active",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "type": "deal"
   },
   {
     "id": "flyfi-conference-packages",
@@ -7670,7 +7694,8 @@
     "affiliateLink": "https://xcdus.com/g/0xtgjon8aeb68b264a76a2e4f55a9f/",
     "isTop": false,
     "status": "active",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "type": "deal"
   },
   {
     "id": "flyfi-luxury-collection",
@@ -7691,7 +7716,8 @@
     "affiliateLink": "https://xcdus.com/g/0xtgjon8aeb68b264a76a2e4f55a9f/",
     "isTop": false,
     "status": "active",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "type": "deal"
   },
   {
     "id": "flyfi-best-price",
@@ -7712,7 +7738,8 @@
     "affiliateLink": "https://xcdus.com/g/0xtgjon8aeb68b264a76a2e4f55a9f/",
     "isTop": false,
     "status": "active",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "type": "deal"
   },
   {
     "id": "flyfi-instant-voucher",
@@ -7733,7 +7760,8 @@
     "affiliateLink": "https://xcdus.com/g/0xtgjon8aeb68b264a76a2e4f55a9f/",
     "isTop": false,
     "status": "active",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "type": "deal"
   },
   {
     "id": "war-thunder-bonus",
@@ -7755,7 +7783,8 @@
     "affiliateLink": "https://naiawork.com/g/3oqdtx0q5jb68b264a761715a9e553/",
     "isTop": true,
     "status": "active",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "type": "deal"
   },
   {
     "id": "war-thunder-mmo",
@@ -7776,7 +7805,8 @@
     "affiliateLink": "https://naiawork.com/g/3oqdtx0q5jb68b264a761715a9e553/",
     "isTop": true,
     "status": "active",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "type": "deal"
   },
   {
     "id": "war-thunder-premium",
@@ -7798,7 +7828,8 @@
     "affiliateLink": "https://naiawork.com/g/3oqdtx0q5jb68b264a761715a9e553/",
     "isTop": true,
     "status": "active",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "type": "deal"
   },
   {
     "id": "war-thunder-eagles",
@@ -7819,7 +7850,8 @@
     "affiliateLink": "https://naiawork.com/g/3oqdtx0q5jb68b264a761715a9e553/",
     "isTop": true,
     "status": "active",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "type": "deal"
   },
   {
     "id": "war-thunder-vehicle-packs",
@@ -7840,7 +7872,8 @@
     "affiliateLink": "https://naiawork.com/g/3oqdtx0q5jb68b264a761715a9e553/",
     "isTop": false,
     "status": "active",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "type": "deal"
   },
   {
     "id": "war-thunder-starter",
@@ -7861,7 +7894,8 @@
     "affiliateLink": "https://naiawork.com/g/3oqdtx0q5jb68b264a761715a9e553/",
     "isTop": false,
     "status": "active",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "type": "deal"
   },
   {
     "id": "war-thunder-vehicles",
@@ -7882,7 +7916,8 @@
     "affiliateLink": "https://naiawork.com/g/3oqdtx0q5jb68b264a761715a9e553/",
     "isTop": false,
     "status": "active",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "type": "deal"
   },
   {
     "id": "war-thunder-events",
@@ -7903,7 +7938,8 @@
     "affiliateLink": "https://naiawork.com/g/3oqdtx0q5jb68b264a761715a9e553/",
     "isTop": false,
     "status": "active",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "type": "deal"
   },
   {
     "id": "war-thunder-battle-pass",
@@ -7924,7 +7960,8 @@
     "affiliateLink": "https://naiawork.com/g/3oqdtx0q5jb68b264a761715a9e553/",
     "isTop": false,
     "status": "active",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "type": "deal"
   },
   {
     "id": "war-thunder-gaijin-store",
@@ -7945,7 +7982,8 @@
     "affiliateLink": "https://naiawork.com/g/3oqdtx0q5jb68b264a761715a9e553/",
     "isTop": false,
     "status": "active",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "type": "deal"
   },
   {
     "id": "aliexpress-afa2",
@@ -7999,7 +8037,8 @@
     "affiliateLink": "https://rzekl.com/g/9y2j6lirzeb68b264a7616525dc3e8/?i=3",
     "isTop": true,
     "status": "active",
-    "expiryDate": "2026-08-07"
+    "expiryDate": "2026-08-07",
+    "type": "code"
   },
   {
     "id": "aliexpress-afa55",
@@ -8020,7 +8059,8 @@
     "affiliateLink": "https://rzekl.com/g/9y2j6lirzeb68b264a7616525dc3e8/?i=3",
     "isTop": true,
     "status": "active",
-    "expiryDate": "2026-08-07"
+    "expiryDate": "2026-08-07",
+    "type": "code"
   },
   {
     "id": "aliexpress-sitewide-summer",
@@ -8041,7 +8081,8 @@
     "affiliateLink": "https://rzekl.com/g/1e8d114494b68b264a7616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fssr%2F300002660%2FDeals-HomePage%3F",
     "isTop": true,
     "status": "active",
-    "expiryDate": "2026-08-07"
+    "expiryDate": "2026-08-07",
+    "type": "deal"
   },
   {
     "id": "aliexpress-choice-day",
@@ -8061,7 +8102,8 @@
     "expiry": "Updated Daily",
     "affiliateLink": "https://rzekl.com/g/1e8d114494b68b264a7616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fssr%2F300000556%2FzQFHEaEPNJ%3F",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "aliexpress-bundle-deals",
@@ -8081,7 +8123,8 @@
     "expiry": "Updated Daily",
     "affiliateLink": "https://rzekl.com/g/1e8d114494b68b264a7616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fssr%2F300000512%2FBundleDeals2%3F",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "aliexpress-favorite-items",
@@ -8101,7 +8144,8 @@
     "expiry": "Updated Daily",
     "affiliateLink": "https://rzekl.com/g/1e8d114494b68b264a7616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2F",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "wps-office-70pro",
@@ -8119,7 +8163,8 @@
     "expiry": "Updated Daily",
     "affiliateLink": "https://yynbx.com/g/nv5qc75bd9b68b264a760e10b6b7ca/?ulp=https%3A%2F%2Fwww.wps.com%2Fbuy%2F%3Fsource%3Dpromotion",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "wps-office-free",
@@ -8137,7 +8182,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://yynbx.com/g/nv5qc75bd9b68b264a760e10b6b7ca/",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "hacoo-newuser14",
@@ -8159,7 +8205,8 @@
     "affiliateLink": "https://dorinebeaumont.com/g/84e1j7pvh1b68b264a76f271888eea/",
     "isTop": true,
     "status": "active",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "type": "code"
   },
   {
     "id": "hacoo-top20",
@@ -8180,7 +8227,8 @@
     "affiliateLink": "https://dorinebeaumont.com/g/84e1j7pvh1b68b264a76f271888eea/",
     "isTop": true,
     "status": "active",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "type": "code"
   },
   {
     "id": "hacoo-ol39",
@@ -8201,7 +8249,8 @@
     "affiliateLink": "https://dorinebeaumont.com/g/84e1j7pvh1b68b264a76f271888eea/",
     "isTop": true,
     "status": "active",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "type": "code"
   },
   {
     "id": "hacoo-sauk11",
@@ -8222,7 +8271,8 @@
     "affiliateLink": "https://dorinebeaumont.com/g/84e1j7pvh1b68b264a76f271888eea/",
     "isTop": true,
     "status": "active",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "type": "code"
   },
   {
     "id": "hacoo-up-to-80-off",
@@ -8243,7 +8293,8 @@
     "affiliateLink": "https://dorinebeaumont.com/g/84e1j7pvh1b68b264a76f271888eea/",
     "isTop": true,
     "status": "active",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "type": "deal"
   },
   {
     "id": "hacoo-fashion-shoes-accessories",
@@ -8264,7 +8315,8 @@
     "affiliateLink": "https://dorinebeaumont.com/g/84e1j7pvh1b68b264a76f271888eea/",
     "isTop": true,
     "status": "active",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "type": "deal"
   },
   {
     "id": "hacoo-trending-best-sellers",
@@ -8285,7 +8337,8 @@
     "affiliateLink": "https://dorinebeaumont.com/g/84e1j7pvh1b68b264a76f271888eea/",
     "isTop": true,
     "status": "active",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "type": "deal"
   },
   {
     "id": "hacoo-new-arrivals",
@@ -8306,7 +8359,8 @@
     "affiliateLink": "https://dorinebeaumont.com/g/84e1j7pvh1b68b264a76f271888eea/",
     "isTop": false,
     "status": "active",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "type": "deal"
   },
   {
     "id": "hacoo-daily-flash-deals",
@@ -8327,7 +8381,8 @@
     "affiliateLink": "https://dorinebeaumont.com/g/84e1j7pvh1b68b264a76f271888eea/",
     "isTop": false,
     "status": "active",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "type": "deal"
   },
   {
     "id": "hacoo-seasonal-clearance-sale",
@@ -8348,7 +8403,8 @@
     "affiliateLink": "https://dorinebeaumont.com/g/84e1j7pvh1b68b264a76f271888eea/",
     "isTop": false,
     "status": "active",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "type": "deal"
   },
   {
     "id": "hacoo-shipping-from-5",
@@ -8369,7 +8425,8 @@
     "affiliateLink": "https://dorinebeaumont.com/g/84e1j7pvh1b68b264a76f271888eea/",
     "isTop": false,
     "status": "active",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "type": "deal"
   },
   {
     "id": "adobe-student-discount",
@@ -8389,7 +8446,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://www.adobe.com/creativecloud/buy/students.html",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "adobe-free-trial",
@@ -8409,7 +8467,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://www.adobe.com/creativecloud/plans.html",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "adobe-photography-plan",
@@ -8429,7 +8488,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://www.adobe.com/creativecloud/plans.html",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "adobe-express-free",
@@ -8449,7 +8509,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://www.adobe.com/express/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "adobe-teams-discount",
@@ -8469,7 +8530,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://www.adobe.com/creativecloud/business/teams.html",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "canva-pro-trial",
@@ -8489,7 +8551,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://www.canva.com/pro/",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "canva-annual-savings",
@@ -8509,7 +8572,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://www.canva.com/pro/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "canva-education-free",
@@ -8529,7 +8593,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://www.canva.com/education/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "canva-nonprofits-free",
@@ -8549,7 +8614,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://www.canva.com/canva-for-nonprofits/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "canva-teams-deal",
@@ -8569,7 +8635,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://www.canva.com/for-teams/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "envato-annual-50",
@@ -8589,7 +8656,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://elements.envato.com/pricing",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "envato-student-30",
@@ -8609,7 +8677,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://elements.envato.com/subscribe/student",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "envato-free-files",
@@ -8629,7 +8698,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://elements.envato.com/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "envato-teams-pricing",
@@ -8649,7 +8719,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://elements.envato.com/teams",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "envato-themeforest-deals",
@@ -8669,7 +8740,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://themeforest.net/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "grammarly-annual-60",
@@ -8689,7 +8761,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://www.grammarly.com/premium",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "grammarly-free-assistant",
@@ -8709,7 +8782,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://www.grammarly.com/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "grammarly-quarterly-33",
@@ -8729,7 +8803,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://www.grammarly.com/premium",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "grammarly-business-plan",
@@ -8749,7 +8824,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://www.grammarly.com/business",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "grammarly-ai-prompts",
@@ -8769,7 +8845,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://www.grammarly.com/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "hostinger-code-save10",
@@ -8789,7 +8866,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://www.hostinger.com/web-hosting",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "type": "code"
   },
   {
     "id": "hostinger-free-domain",
@@ -8809,7 +8887,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://www.hostinger.com/web-hosting",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "hostinger-wordpress-70",
@@ -8829,7 +8908,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://www.hostinger.com/wordpress-hosting",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "hostinger-cloud-65",
@@ -8849,7 +8929,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://www.hostinger.com/cloud-hosting",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "hostinger-vps-60",
@@ -8869,7 +8950,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://www.hostinger.com/vps-hosting",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "notta-ai-30off-assistant",
@@ -8890,7 +8972,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://ypetp.com/g/7gbdp8tygub68b264a76f50bb56640/",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "type": "code"
   },
   {
     "id": "notta-ai-40off-annual",
@@ -8911,7 +8994,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://ypetp.com/g/7gbdp8tygub68b264a76f50bb56640/",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "type": "code"
   },
   {
     "id": "notta-ai-meeting-minutes",
@@ -8931,7 +9015,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://ypetp.com/g/7gbdp8tygub68b264a76f50bb56640/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "notta-ai-audio-transcription",
@@ -8951,7 +9036,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://ypetp.com/g/7gbdp8tygub68b264a76f50bb56640/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "notta-ai-auto-join",
@@ -8971,7 +9057,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://ypetp.com/g/7gbdp8tygub68b264a76f50bb56640/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "notta-ai-free-trial",
@@ -8991,7 +9078,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://ypetp.com/g/7gbdp8tygub68b264a76f50bb56640/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "notta-ai-multi-language",
@@ -9011,7 +9099,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://ypetp.com/g/7gbdp8tygub68b264a76f50bb56640/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "notta-ai-pro-plan",
@@ -9031,7 +9120,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://ypetp.com/g/7gbdp8tygub68b264a76f50bb56640/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "notta-ai-business-plan",
@@ -9051,7 +9141,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://ypetp.com/g/7gbdp8tygub68b264a76f50bb56640/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "nordvpn-75off-deal",
@@ -9072,7 +9163,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://qwpeg.com/g/mai1uhgx16b68b264a76004ed038cb/",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "nordvpn-complete-72",
@@ -9093,7 +9185,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://qwpeg.com/g/mai1uhgx16b68b264a76004ed038cb/",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "nordvpn-nordpass-70",
@@ -9113,7 +9206,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://qwpeg.com/g/mai1uhgx16b68b264a76004ed038cb/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "nordvpn-nordlocker-deal",
@@ -9133,7 +9227,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://qwpeg.com/g/mai1uhgx16b68b264a76004ed038cb/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "nordvpn-business-solutions",
@@ -9153,7 +9248,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://qwpeg.com/g/mai1uhgx16b68b264a76004ed038cb/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "nordvpn-student-discount",
@@ -9173,7 +9269,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://qwpeg.com/g/mai1uhgx16b68b264a76004ed038cb/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "code"
   },
   {
     "id": "nordvpn-2yr-max-savings",
@@ -9193,7 +9290,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://qwpeg.com/g/mai1uhgx16b68b264a76004ed038cb/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "nordvpn-30day-guarantee",
@@ -9213,7 +9311,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://qwpeg.com/g/mai1uhgx16b68b264a76004ed038cb/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "nordvpn-threat-protection-pro",
@@ -9233,7 +9332,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://qwpeg.com/g/mai1uhgx16b68b264a76004ed038cb/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "nordvpn-10-devices-support",
@@ -9253,7 +9353,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://qwpeg.com/g/mai1uhgx16b68b264a76004ed038cb/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "wondershare-filmora-20off",
@@ -9274,7 +9375,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://kjuzv.com/g/8u3trxihmwb68b264a76ef655e4ac9/?ulp=https%3A%2F%2Ffilmora.wondershare.com%2Fshop%2Fbuy%2Fbuy-video-editor.html",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "type": "code"
   },
   {
     "id": "wondershare-pdfelement-15off",
@@ -9295,7 +9397,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://kjuzv.com/g/8u3trxihmwb68b264a76ef655e4ac9/",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "type": "code"
   },
   {
     "id": "wondershare-60off-bundle",
@@ -9317,7 +9420,8 @@
     "affiliateLink": "https://kjuzv.com/g/8u3trxihmwb68b264a76ef655e4ac9/",
     "isTop": true,
     "status": "active",
-    "url": "https://kjuzv.com/g/8u3trxihmwb68b264a76ef655e4ac9/?ulp=https%3A%2F%2Fvideoconverter.wondershare.com%2Fstore%2Fbundles.html%3Fsysparam%3Dwin"
+    "url": "https://kjuzv.com/g/8u3trxihmwb68b264a76ef655e4ac9/?ulp=https%3A%2F%2Fvideoconverter.wondershare.com%2Fstore%2Fbundles.html%3Fsysparam%3Dwin",
+    "type": "deal"
   },
   {
     "id": "wondershare-recoverit-deal",
@@ -9337,7 +9441,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://kjuzv.com/g/8u3trxihmwb68b264a76ef655e4ac9/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "code"
   },
   {
     "id": "wondershare-drfone-unlock",
@@ -9357,7 +9462,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://kjuzv.com/g/8u3trxihmwb68b264a76ef655e4ac9/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "wondershare-uniconverter-deal",
@@ -9378,7 +9484,8 @@
     "affiliateLink": "https://kjuzv.com/g/8u3trxihmwb68b264a76ef655e4ac9/",
     "isTop": false,
     "status": "active",
-    "url": "https://kjuzv.com/g/8u3trxihmwb68b264a76ef655e4ac9/?ulp=https%3A%2F%2Fvideoconverter.wondershare.com%2Fstore%2Fbundles.html%3Fsysparam%3Dwin"
+    "url": "https://kjuzv.com/g/8u3trxihmwb68b264a76ef655e4ac9/?ulp=https%3A%2F%2Fvideoconverter.wondershare.com%2Fstore%2Fbundles.html%3Fsysparam%3Dwin",
+    "type": "deal"
   },
   {
     "id": "wondershare-student-discount",
@@ -9398,7 +9505,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://kjuzv.com/g/8u3trxihmwb68b264a76ef655e4ac9/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "wondershare-free-trial",
@@ -9418,7 +9526,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://kjuzv.com/g/8u3trxihmwb68b264a76ef655e4ac9/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "wondershare-30day-guarantee",
@@ -9438,7 +9547,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://kjuzv.com/g/8u3trxihmwb68b264a76ef655e4ac9/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "fiverr-referral-program",
@@ -9459,7 +9569,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://twnfz.com/g/oqcmadzidpb68b264a76acbbb3152e/?ulp=https%3A%2F%2Fwww.fiverr.com%2Freferral_program%3Fsource%3Dfooter",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "fiverr-hire-freelancers",
@@ -9480,7 +9591,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://twnfz.com/g/oqcmadzidpb68b264a76acbbb3152e/",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "fiverr-pro-talent",
@@ -9501,7 +9613,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://twnfz.com/g/oqcmadzidpb68b264a76acbbb3152e/",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "way-referral-100",
@@ -9522,7 +9635,8 @@
     "expiry": "Unlimited",
     "affiliateLink": "https://yyczo.com/g/vln7ctwgqjb68b264a7612f7a14e01/",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "type": "deal"
   },
   {
     "id": "way-airport-12off",
@@ -9543,7 +9657,8 @@
     "expiry": "Unlimited",
     "affiliateLink": "https://yyczo.com/g/vln7ctwgqjb68b264a7612f7a14e01/",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "type": "code"
   },
   {
     "id": "way-airport-8off",
@@ -9564,7 +9679,8 @@
     "expiry": "Unlimited",
     "affiliateLink": "https://yyczo.com/g/vln7ctwgqjb68b264a7612f7a14e01/",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "type": "code"
   },
   {
     "id": "way-monthly-10off",
@@ -9585,7 +9701,8 @@
     "expiry": "Unlimited",
     "affiliateLink": "https://yyczo.com/g/vln7ctwgqjb68b264a7612f7a14e01/",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "type": "code"
   },
   {
     "id": "way-monthly-30off",
@@ -9606,7 +9723,8 @@
     "expiry": "Unlimited",
     "affiliateLink": "https://yyczo.com/g/vln7ctwgqjb68b264a7612f7a14e01/",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "type": "code"
   },
   {
     "id": "adheart-annual-pro-25off",
@@ -9627,7 +9745,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://ypetp.com/g/cdd0bc5003b68b264a7635ff050c24/",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "type": "code"
   },
   {
     "id": "adheart-monthly-pro-10off",
@@ -9648,7 +9767,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://ypetp.com/g/cdd0bc5003b68b264a7635ff050c24/",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "type": "code"
   },
   {
     "id": "adheart-starter-70mo",
@@ -9668,7 +9788,8 @@
     "expiry": "Ongoing Offer",
     "affiliateLink": "https://ypetp.com/g/cdd0bc5003b68b264a7635ff050c24/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "code"
   },
   {
     "id": "jetpac-go-10off",
@@ -9688,7 +9809,8 @@
     "expiry": "Working 2026",
     "affiliateLink": "https://wbbsv.com/g/aoxs44cafqb68b264a7635ff050c24/",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "type": "code"
   },
   {
     "id": "jetpac-voyage-10off",
@@ -9708,7 +9830,8 @@
     "expiry": "Working 2026",
     "affiliateLink": "https://wbbsv.com/g/aoxs44cafqb68b264a7635ff050c24/",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "type": "code"
   },
   {
     "id": "jetpac-fly-10off",
@@ -9728,7 +9851,8 @@
     "expiry": "Working 2026",
     "affiliateLink": "https://wbbsv.com/g/aoxs44cafqb68b264a7635ff050c24/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "code"
   },
   {
     "id": "jetpac-jetfly-10off",
@@ -9748,7 +9872,8 @@
     "expiry": "Working 2026",
     "affiliateLink": "https://wbbsv.com/g/aoxs44cafqb68b264a7635ff050c24/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "code"
   },
   {
     "id": "jetpac-trip-10off",
@@ -9768,7 +9893,8 @@
     "expiry": "Working 2026",
     "affiliateLink": "https://wbbsv.com/g/aoxs44cafqb68b264a7635ff050c24/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "type": "code"
   },
   {
     "id": "box-annual-25",
@@ -9822,7 +9948,8 @@
     "expiryDate": "2026-12-31",
     "affiliateUrl": "https://xqjeo.com/g/p8sdxttwkob68b264a7630360631df/",
     "url": "https://xqjeo.com/g/p8sdxttwkob68b264a7630360631df/",
-    "isVerified": true
+    "isVerified": true,
+    "type": "code"
   },
   {
     "id": "applicantally-free-15-min-trial",
@@ -9834,7 +9961,8 @@
     "expiryDate": "2026-12-31",
     "affiliateUrl": "https://xqjeo.com/g/p8sdxttwkob68b264a7630360631df/",
     "url": "https://xqjeo.com/g/p8sdxttwkob68b264a7630360631df/",
-    "isVerified": true
+    "isVerified": true,
+    "type": "deal"
   },
   {
     "id": "applicantally-4-hours-pack",
@@ -9846,7 +9974,8 @@
     "expiryDate": "2026-12-31",
     "affiliateUrl": "https://xqjeo.com/g/p8sdxttwkob68b264a7630360631df/",
     "url": "https://xqjeo.com/g/p8sdxttwkob68b264a7630360631df/",
-    "isVerified": true
+    "isVerified": true,
+    "type": "code"
   },
   {
     "id": "applicantally-8-hours-pack",
@@ -9858,7 +9987,8 @@
     "expiryDate": "2026-12-31",
     "affiliateUrl": "https://xqjeo.com/g/p8sdxttwkob68b264a7630360631df/",
     "url": "https://xqjeo.com/g/p8sdxttwkob68b264a7630360631df/",
-    "isVerified": true
+    "isVerified": true,
+    "type": "code"
   },
   {
     "id": "applicantally-12-hours-pack",
@@ -9870,7 +10000,8 @@
     "expiryDate": "2026-12-31",
     "affiliateUrl": "https://xqjeo.com/g/p8sdxttwkob68b264a7630360631df/",
     "url": "https://xqjeo.com/g/p8sdxttwkob68b264a7630360631df/",
-    "isVerified": true
+    "isVerified": true,
+    "type": "code"
   },
   {
     "id": "hide-expert-12-month",
@@ -9882,7 +10013,8 @@
     "expiryDate": "2026-12-31",
     "affiliateUrl": "https://naiawork.com/g/mqr3z6v616b68b264a76d41095e078/",
     "url": "https://naiawork.com/g/mqr3z6v616b68b264a76d41095e078/",
-    "isVerified": true
+    "isVerified": true,
+    "type": "code"
   },
   {
     "id": "hide-expert-6-month",
@@ -9894,7 +10026,8 @@
     "expiryDate": "2026-12-31",
     "affiliateUrl": "https://naiawork.com/g/mqr3z6v616b68b264a76d41095e078/",
     "url": "https://naiawork.com/g/mqr3z6v616b68b264a76d41095e078/",
-    "isVerified": true
+    "isVerified": true,
+    "type": "code"
   },
   {
     "id": "hide-expert-1-month",
@@ -9906,7 +10039,8 @@
     "expiryDate": "2026-12-31",
     "affiliateUrl": "https://naiawork.com/g/mqr3z6v616b68b264a76d41095e078/",
     "url": "https://naiawork.com/g/mqr3z6v616b68b264a76d41095e078/",
-    "isVerified": true
+    "isVerified": true,
+    "type": "code"
   },
   {
     "id": "3dlabprint-hawker-tempest-value-pack",
@@ -10610,7 +10744,8 @@
     "isTop": true,
     "isExclusive": true,
     "status": "active",
-    "terms": "Valid on all WAU devices and cosmetics. Enter code at checkout."
+    "terms": "Valid on all WAU devices and cosmetics. Enter code at checkout.",
+    "type": "code"
   },
   {
     "id": "wau-c2",
@@ -10625,7 +10760,8 @@
     "isTop": true,
     "isExclusive": false,
     "status": "active",
-    "terms": "Applies to first-time orders on wauglobal.com."
+    "terms": "Applies to first-time orders on wauglobal.com.",
+    "type": "code"
   },
   {
     "id": "wau-d1",
@@ -10640,7 +10776,8 @@
     "isTop": true,
     "isExclusive": false,
     "status": "active",
-    "terms": "Instant markdown applied directly to bundle packages."
+    "terms": "Instant markdown applied directly to bundle packages.",
+    "type": "deal"
   },
   {
     "id": "wau-d2",
@@ -10655,7 +10792,8 @@
     "isTop": true,
     "isExclusive": false,
     "status": "active",
-    "terms": "Limited-time price reduction on wauglobal.com."
+    "terms": "Limited-time price reduction on wauglobal.com.",
+    "type": "deal"
   },
   {
     "id": "wau-d3",
@@ -10670,7 +10808,8 @@
     "isTop": false,
     "isExclusive": false,
     "status": "active",
-    "terms": "Direct discount on eligible facial massagers."
+    "terms": "Direct discount on eligible facial massagers.",
+    "type": "deal"
   },
   {
     "id": "wau-d4",
@@ -10685,7 +10824,8 @@
     "isTop": false,
     "isExclusive": false,
     "status": "active",
-    "terms": "Includes styling nozzles and magnetic diffuser."
+    "terms": "Includes styling nozzles and magnetic diffuser.",
+    "type": "deal"
   },
   {
     "id": "wau-d5",
@@ -10700,7 +10840,8 @@
     "isTop": false,
     "isExclusive": false,
     "status": "active",
-    "terms": "Instant discount on WAU dental care line."
+    "terms": "Instant discount on WAU dental care line.",
+    "type": "deal"
   },
   {
     "id": "wau-d6",
@@ -10715,7 +10856,8 @@
     "isTop": false,
     "isExclusive": false,
     "status": "active",
-    "terms": "Valid while promotional inventory lasts."
+    "terms": "Valid while promotional inventory lasts.",
+    "type": "deal"
   },
   {
     "id": "purevpn-deal-1",
@@ -10725,7 +10867,8 @@
     "description": "Get an extra 20% discount on 2-Year, 1-Year, and Monthly PureVPN plans (Standard, Plus, and Max tiers). Auto-revealed on click.",
     "discount": "20% OFF",
     "code": "admitad20",
-    "link": "https://plrvq.com/g/ayvzzawv40b68b264a76dd63dd688c/"
+    "link": "https://plrvq.com/g/ayvzzawv40b68b264a76dd63dd688c/",
+    "type": "code"
   },
   {
     "id": "purevpn-deal-2",
@@ -10735,7 +10878,8 @@
     "description": "Unlock maximum sitewide savings on PureVPN 2-Year subscriptions starting at just .11/mo with zero setup fees.",
     "discount": "85% OFF",
     "code": "",
-    "link": "https://plrvq.com/g/ayvzzawv40b68b264a76dd63dd688c/"
+    "link": "https://plrvq.com/g/ayvzzawv40b68b264a76dd63dd688c/",
+    "type": "deal"
   },
   {
     "id": "purevpn-deal-3",
@@ -10745,7 +10889,8 @@
     "description": "Get 27 full months of premium VPN protection, 10 simultaneous connections, and 20Gbps WireGuard servers at up to 85% discount.",
     "discount": "+3 MO FREE",
     "code": "",
-    "link": "https://plrvq.com/g/ayvzzawv40b68b264a76dd63dd688c/"
+    "link": "https://plrvq.com/g/ayvzzawv40b68b264a76dd63dd688c/",
+    "type": "deal"
   },
   {
     "id": "purevpn-deal-4",
@@ -10755,7 +10900,8 @@
     "description": "Save 65% on standard monthly billing with the 12-month PureVPN subscription with full device suite access.",
     "discount": "65% OFF",
     "code": "",
-    "link": "https://plrvq.com/g/ayvzzawv40b68b264a76dd63dd688c/"
+    "link": "https://plrvq.com/g/ayvzzawv40b68b264a76dd63dd688c/",
+    "type": "deal"
   },
   {
     "id": "purevpn-deal-5",
@@ -10765,7 +10911,8 @@
     "description": "Add a dedicated static IP address to your VPN account for clean banking, remote database access, and whitelisted IP security.",
     "discount": "DEDICATED IP",
     "code": "",
-    "link": "https://plrvq.com/g/ayvzzawv40b68b264a76dd63dd688c/"
+    "link": "https://plrvq.com/g/ayvzzawv40b68b264a76dd63dd688c/",
+    "type": "deal"
   },
   {
     "id": "purevpn-deal-6",
@@ -10775,7 +10922,8 @@
     "description": "Enable port forwarding for optimized P2P seeding, uninterrupted remote desktop access, and direct gaming server hosting.",
     "discount": "PORT FORWARD",
     "code": "",
-    "link": "https://plrvq.com/g/ayvzzawv40b68b264a76dd63dd688c/"
+    "link": "https://plrvq.com/g/ayvzzawv40b68b264a76dd63dd688c/",
+    "type": "deal"
   },
   {
     "id": "purevpn-deal-7",
@@ -10785,7 +10933,8 @@
     "description": "Try PureVPN completely risk-free for 30 full days with 100% unconditional refund coverage and 24/7 live chat support.",
     "discount": "30-DAY RISK-FREE",
     "code": "",
-    "link": "https://plrvq.com/g/ayvzzawv40b68b264a76dd63dd688c/"
+    "link": "https://plrvq.com/g/ayvzzawv40b68b264a76dd63dd688c/",
+    "type": "deal"
   },
   {
     "id": "vevor-hotsale-18",
@@ -10876,7 +11025,7 @@
     "description": "Huge discounts up to 55% off overstocked machinery, hydraulic lifts, power tools, and commercial kitchen supplies with fast US delivery.",
     "discount": "55% OFF",
     "code": "",
-    "type": "sale",
+    "type": "deal",
     "verified": true,
     "link": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/",
     "affiliateUrl": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/"
@@ -10889,7 +11038,7 @@
     "description": "Receive free standard doorstep shipping on nearly all heavy machinery and tools dispatched rapidly from domestic US warehouses.",
     "discount": "FREE SHIPPING",
     "code": "",
-    "type": "sale",
+    "type": "deal",
     "verified": true,
     "link": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/",
     "affiliateUrl": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/"
@@ -10902,7 +11051,7 @@
     "description": "Join the Vevor Pro Member program to unlock tiered bulk pricing, priority customer support, tax-exempt purchasing, and member-only coupons.",
     "discount": "PRO PERKS",
     "code": "",
-    "type": "sale",
+    "type": "deal",
     "verified": true,
     "link": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/",
     "affiliateUrl": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/"
@@ -10915,7 +11064,7 @@
     "description": "Equip food trucks, bakeries, bars, and catering setups with commercial ice makers, stainless steel work tables, pizza ovens, and meat slicers at up to 40% off.",
     "discount": "40% OFF",
     "code": "",
-    "type": "sale",
+    "type": "deal",
     "verified": true,
     "link": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/",
     "affiliateUrl": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/"
@@ -10928,7 +11077,7 @@
     "description": "Equip your garage with heavy-duty air jacks, OBD2 diagnostic scanners, EV chargers, diesel air heaters, and tire changers with factory-direct savings.",
     "discount": "35% OFF",
     "code": "",
-    "type": "sale",
+    "type": "deal",
     "verified": true,
     "link": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/",
     "affiliateUrl": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/"
@@ -10941,7 +11090,7 @@
     "description": "Industrial grade IGBT inverter multi-process welders, non-touch pilot arc plasma cutters, and welding helmets at up to 30% off.",
     "discount": "30% OFF",
     "code": "",
-    "type": "sale",
+    "type": "deal",
     "verified": true,
     "link": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/",
     "affiliateUrl": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/"
@@ -10980,7 +11129,7 @@
     "description": "Save up to 45% on top-rated digital drawing monitors, Deco pen tablets, and wireless creative peripherals during limited-time official flash sales.",
     "discount": "45% OFF",
     "code": "",
-    "type": "sale",
+    "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
     "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
@@ -10993,7 +11142,7 @@
     "description": "Massive price drops on Artist Pro 24 (Gen 2) 4K 165Hz and Artist Pro 19 (Gen 2) featuring X3 Pro smart chip stylus, 99% Adobe RGB color gamut, and Calman verification.",
     "discount": "$300 OFF",
     "code": "",
-    "type": "sale",
+    "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
     "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
@@ -11006,7 +11155,7 @@
     "description": "Save up to 35% on the Artist 22 Plus, Artist 16 (2nd Gen), and Artist 12 (2nd Gen) with fully laminated anti-glare screens and multi-color shell designs.",
     "discount": "35% OFF",
     "code": "",
-    "type": "sale",
+    "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
     "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
@@ -11019,7 +11168,7 @@
     "description": "Save on Deco Pro MW / LW (Gen 2) featuring paper-like surface texture, wireless Bluetooth 5.0 connectivity, ergonomic curved wrist rest, and X3 Pro 16K pressure stylus.",
     "discount": "30% OFF",
     "code": "",
-    "type": "sale",
+    "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
     "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
@@ -11032,7 +11181,7 @@
     "description": "Save big on best-selling Deco 01 V2 with 10x6.25 inch active area, 8 express keys, 60 degrees tilt support, and Android compatibility.",
     "discount": "40% OFF",
     "code": "",
-    "type": "sale",
+    "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
     "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
@@ -11045,7 +11194,7 @@
     "description": "The revolutionary standalone digital sketchbook with 12.2-inch X-Paper AG etched display, 16K pressure pencil, 256GB storage, and pre-installed ibis Paint X.",
     "discount": "25% OFF",
     "code": "",
-    "type": "sale",
+    "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
     "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
@@ -11058,7 +11207,7 @@
     "description": "Compact, ultra-responsive drawing tablet available in Classic Black, Space Blue, Apple Green, and Carmine Red with plug-and-play Chromebook and Android support.",
     "discount": "30% OFF",
     "code": "",
-    "type": "sale",
+    "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
     "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
@@ -11071,7 +11220,7 @@
     "description": "Ultra-slim 9mm profile design with dual mechanic and virtual dial wheels, 8 customized shortcut keys, and 125% sRGB high color fidelity screen.",
     "discount": "$100 OFF",
     "code": "",
-    "type": "sale",
+    "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
     "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
@@ -11084,7 +11233,7 @@
     "description": "Every tablet purchase unlocks complimentary software keys for openCanvas, Clip Studio Paint, Cartoon Animator 4, and Explain Everything via your XP-PEN account.",
     "discount": "FREE",
     "code": "",
-    "type": "sale",
+    "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
     "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
@@ -11097,7 +11246,7 @@
     "description": "Students and teachers can verify their academic status for exclusive extra discount coupons on drawing displays, tablets, and animation workstations.",
     "discount": "EXTRA 5% OFF",
     "code": "",
-    "type": "sale",
+    "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
     "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
@@ -11110,7 +11259,7 @@
     "description": "Enjoy massive savings on factory-tested certified refurbished drawing monitors and graphic pads backed by an official 1-year warranty and complete accessories.",
     "discount": "50% OFF",
     "code": "",
-    "type": "sale",
+    "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
     "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
@@ -11123,7 +11272,7 @@
     "description": "Automatic free shipping applied to your cart when total order value reaches $50 or more. Fast delivery from local fulfillment warehouses across the US and worldwide.",
     "discount": "FREE SHIPPING",
     "code": "",
-    "type": "sale",
+    "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
     "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
@@ -11136,7 +11285,7 @@
     "description": "Save on X3 Pro Smart Chip styluses, replacement felt nibs, AC18 multi-angle metal stands, anti-fouling artist gloves, and ACK05 shortcut keypads.",
     "discount": "35% OFF",
     "code": "",
-    "type": "sale",
+    "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
     "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
@@ -11149,7 +11298,7 @@
     "description": "Join the free XP-PEN Membership Club to collect X-Points on every purchase, product review, and anniversary. Redeem points for direct cash deduction vouchers.",
     "discount": "REWARDS",
     "code": "",
-    "type": "sale",
+    "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
     "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
@@ -11162,7 +11311,7 @@
     "description": "Get complete digital artist workstation sets including pen display, ACK05 wireless shortcut remote, AC18 ergonomic stand, drawing glove, and protective carry bag.",
     "discount": "35% OFF",
     "code": "",
-    "type": "sale",
+    "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
     "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
@@ -11175,7 +11324,7 @@
     "description": "The most affordable entry-level drawing tablets on the market, perfect for digital signature capture, beginner sketching, remote classroom math, and osu! rhythm gameplay.",
     "discount": "25% OFF",
     "code": "",
-    "type": "sale",
+    "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
     "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
@@ -11188,7 +11337,7 @@
     "description": "Reach the $150 order tier to automatically deduct $15 off your cart total during XP-PEN brand day and seasonal promotional campaigns.",
     "discount": "$15 OFF",
     "code": "",
-    "type": "sale",
+    "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
     "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
@@ -11201,7 +11350,7 @@
     "description": "Save $30 instantly on premium artist workstation orders exceeding $300, including 4K display monitors and dual-screen monitor arms.",
     "discount": "$30 OFF",
     "code": "",
-    "type": "sale",
+    "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
     "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
@@ -11214,7 +11363,7 @@
     "description": "Smart digital notebook that converts traditional handwritten notes and sketches on standard paper into editable digital files in real-time via Bluetooth sync.",
     "discount": "30% OFF",
     "code": "",
-    "type": "sale",
+    "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
     "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
@@ -11227,7 +11376,7 @@
     "description": "Shop with total confidence. All official XP-PEN tablets and displays are protected by an industry-leading 18-month warranty and 30-day risk-free money-back returns.",
     "discount": "18-MO WARRANTY",
     "code": "",
-    "type": "sale",
+    "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
     "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
@@ -11240,7 +11389,7 @@
     "description": "9x6 inch working area featuring 4 customizable shortcut keys, 60-degree tilt recognition, and PH2 battery-free stylus with a built-in digital eraser tip.",
     "discount": "35% OFF",
     "code": "",
-    "type": "sale",
+    "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
     "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
@@ -11253,7 +11402,7 @@
     "description": "Durable water-resistant canvas cases with thick shock-absorbing foam padding custom designed to protect your 12\" to 16\" pen displays and drawing tablets while on the move.",
     "discount": "40% OFF",
     "code": "",
-    "type": "sale",
+    "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
     "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
@@ -11353,7 +11502,7 @@
     "storeId": "openhagen",
     "title": "Up to 25% Off Multi-Pack Wall Mount Bundles (Duo & Trio Sets)",
     "description": "Save up to 25% instantly when purchasing Duo (2-pack) or Trio (3-pack) HangWithMe guitar wall mount packages.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "25% OFF",
     "expiryDate": "2026-12-31",
@@ -11368,7 +11517,7 @@
     "storeId": "openhagen",
     "title": "Free Global Shipping on All Openhagen Orders Over $75",
     "description": "Enjoy free trackable standard international and domestic shipping on all qualifying orders exceeding $75.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "FREE SHIPPING",
     "expiryDate": "2026-12-31",
@@ -11533,7 +11682,7 @@
     "storeId": "openhagen",
     "title": "Up to 40% Off Openhagen Seasonal Clearance & Overstock Deals",
     "description": "Enjoy up to 40% discount on select open-box studio displays, outlet accessories, and past-season wood tones.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "40% OFF",
     "expiryDate": "2026-12-31",
@@ -11548,7 +11697,7 @@
     "storeId": "openhagen",
     "title": "HangWithMe Ukulele & Violin Solid Wood Wall Mount from $49",
     "description": "Mount your soprano, concert, tenor ukulele or violin with the custom-narrowed HangWithMe starting at just $49.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "FROM $49",
     "expiryDate": "2026-12-31",
@@ -11563,7 +11712,7 @@
     "storeId": "openhagen",
     "title": "StillStanding Attachable Ukulele Stand Starting from $19",
     "description": "Transform your ukulele into a self-standing instrument anywhere you travel with StillStanding from $19.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "FROM $19",
     "expiryDate": "2026-12-31",
@@ -11578,7 +11727,7 @@
     "storeId": "openhagen",
     "title": "StayWithMe Attachable Guitar Pick Holder Starting from $9",
     "description": "Attach your favorite guitar pick non-destructively to your guitar body or headstock starting at only $9.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "FROM $9",
     "expiryDate": "2026-12-31",
@@ -11593,7 +11742,7 @@
     "storeId": "openhagen",
     "title": "30-Day Money-Back Risk-Free In-Home Acoustic Trial Guarantee",
     "description": "Test Openhagen wall hangers and stands in your home or studio with 30 days to return for a 100% full refund.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "RISK-FREE",
     "expiryDate": "2026-12-31",
@@ -11608,7 +11757,7 @@
     "storeId": "openhagen",
     "title": "Official 2-Year Danish Manufacturer Warranty on All Hardware",
     "description": "Every solid wood mount, aluminum fixture, and mechanical hinge is protected by an official 2-year warranty.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "2-YR WARRANTY",
     "expiryDate": "2026-12-31",
@@ -11623,7 +11772,7 @@
     "storeId": "openhagen",
     "title": "Up to $50 Off NordicCase Versatile Dual-Purpose Guitar Bag",
     "description": "Protect your instrument during global travel with the waterproof, shock-absorbing NordicCase guitar gig bag.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "SAVE $50",
     "expiryDate": "2026-12-31",
@@ -11638,7 +11787,7 @@
     "storeId": "openhagen",
     "title": "GUI Sculptural Guitar Coffee Table Pre-Order Discount: Save $100",
     "description": "Pre-order the architectural solid wood GUI guitar lounge table and receive an instant $100 early-adopter credit.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "SAVE $100",
     "expiryDate": "2026-12-31",
@@ -11653,7 +11802,7 @@
     "storeId": "openhagen",
     "title": "20% Off Natural European Oak Collection Bundle Deal",
     "description": "Coordinate your room aesthetic with 20% off matched European Oak HangWithMe hangers, LittleMajor capo, and StandByMe.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "20% OFF",
     "expiryDate": "2026-12-31",
@@ -11668,7 +11817,7 @@
     "storeId": "openhagen",
     "title": "20% Off American Walnut Studio Master Set",
     "description": "Upgrade to rich American Walnut with 20% savings on matched wall mounts and folding floor stands.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "20% OFF",
     "expiryDate": "2026-12-31",
@@ -11683,7 +11832,7 @@
     "storeId": "openhagen",
     "title": "Smoked Oak Limited Edition Wall Hanger Series from $59",
     "description": "Upgrade to dark, rich smoked European oak crafted for vintage and boutique instruments starting at $59.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "FROM $59",
     "expiryDate": "2026-12-31",
@@ -11743,7 +11892,7 @@
     "storeId": "openhagen",
     "title": "Buy 2 HangWithMe Hangers, Get 1 at 30% Off Promotion",
     "description": "Build your studio guitar wall display: buy 2 HangWithMe wall mounts and receive the third hanger at 30% off.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "30% OFF 3RD",
     "expiryDate": "2026-12-31",
@@ -11758,7 +11907,7 @@
     "storeId": "openhagen",
     "title": "100% Sustainably Harvested FSC-Certified Hardwoods Pledge",
     "description": "Every Openhagen product is crafted using sustainably sourced European and American timber respecting forest ecosystems.",
-    "type": "sale",
+    "type": "deal",
     "code": null,
     "discount": "ECO-CERTIFIED",
     "expiryDate": "2026-12-31",
@@ -11943,7 +12092,7 @@
     "description": "Start designing immediately without entering payment details. Create limitless room layouts, switch seamlessly between 2D drafting and 3D walk-through modes, and explore the core furniture catalog.",
     "code": "STARTFREE2026",
     "discount": "FREE PLAN",
-    "type": "sale",
+    "type": "code",
     "category": "Free Access",
     "verified": true,
     "featured": true,
@@ -12087,7 +12236,7 @@
     "description": "Access brand-name sofas, ergonomic chairs, modern kitchen cabinetry, bathroom fixtures, outdoor landscape greenery, and seasonal holiday decorations.",
     "code": "CATALOGACCESS2026",
     "discount": "SAVE 50%",
-    "type": "sale",
+    "type": "code",
     "category": "Sales",
     "verified": true,
     "featured": false,
@@ -12111,7 +12260,7 @@
     "description": "Measure real-world walls and ceilings using your smartphone LiDAR camera and project realistic 3D furnishings straight into your living room with augmented reality.",
     "code": "ARFREE2026",
     "discount": "FREE APP",
-    "type": "sale",
+    "type": "code",
     "category": "Free Access",
     "verified": true,
     "featured": false,
@@ -12184,7 +12333,7 @@
     "description": "Take 20% off your entire fashion order at Aovica, including two-piece blazer sets, summer dresses, bodycon styles, and trendy matching outfits.",
     "code": "AOVICA20",
     "discount": "20% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Sitewide",
     "verified": true,
     "featured": true,
@@ -12204,7 +12353,7 @@
     "description": "Enjoy free international standard delivery with end-to-end tracking automatically applied at checkout when your cart subtotal reaches 9.",
     "code": "",
     "discount": "FREE SHIPPING",
-    "type": "SALE",
+    "type": "deal",
     "category": "Shipping",
     "verified": true,
     "featured": true,
@@ -12224,7 +12373,7 @@
     "description": "Save 5 instantly on elegant two-piece pant suits, pearl-accented blazers, and coordinated formal sets on orders over 0.",
     "code": "SUIT15",
     "discount": "5 OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Blazers & Sets",
     "verified": true,
     "featured": false,
@@ -12244,7 +12393,7 @@
     "description": "Enjoy 15% off high-waist bikini sets, one-piece bathing suits, push-up swim tops, and vacation beach kimonos.",
     "code": "SWIM15",
     "discount": "15% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Swimwear",
     "verified": true,
     "featured": false,
@@ -12264,7 +12413,7 @@
     "description": "Browse limited-time markdowns of up to 50% off seasonal dresses, floral prints, knitted sets, and trending pieces while supplies last.",
     "code": "",
     "discount": "UP TO 50% OFF",
-    "type": "SALE",
+    "type": "deal",
     "category": "Clearance",
     "verified": true,
     "featured": false,
@@ -12284,7 +12433,7 @@
     "description": "Join the Aovica style newsletter and receive an instant 10% discount promo code for your first fashion purchase.",
     "code": "WELCOME10",
     "discount": "10% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Welcome",
     "verified": true,
     "featured": false,
@@ -12302,7 +12451,7 @@
     "description": "Enjoy 30 days of unlimited streaming on Amazon Prime Video completely free. Stream thousands of award-winning movies, TV shows, Amazon Originals, and live Thursday Night Football with no commitment.",
     "code": "",
     "discount": "30-DAY FREE TRIAL",
-    "type": "sale",
+    "type": "deal",
     "category": "Streaming & Entertainment",
     "verified": true,
     "featured": true,
@@ -12350,7 +12499,7 @@
     "description": "Stream all Amazon Original series and on-demand movies without the full shopping membership for just .99 per month. Includes 4K UHD streaming, multi-profile support, and offline mobile downloads.",
     "code": "",
     "discount": "SAVE /MO",
-    "type": "sale",
+    "type": "deal",
     "category": "Streaming & Entertainment",
     "verified": true,
     "featured": false,
@@ -12374,7 +12523,7 @@
     "description": "Access premier add-on streaming networks directly through the Prime Video app. Enjoy 7-day free trials or promotional introductory pricing starting from sh.99/month on select premium channels.",
     "code": "",
     "discount": "FROM sh.99/MO",
-    "type": "sale",
+    "type": "deal",
     "category": "Streaming & Entertainment",
     "verified": true,
     "featured": false,
@@ -12398,7 +12547,7 @@
     "description": "Pay 39 per year instead of 4.99 per month to save over 0 annually. Unlocks Prime Video, free two-day delivery, Amazon Music Prime, Prime Reading, and exclusive member deals.",
     "code": "",
     "discount": "SAVE 0/YR",
-    "type": "sale",
+    "type": "deal",
     "category": "Streaming & Entertainment",
     "verified": true,
     "featured": false,
@@ -12446,7 +12595,7 @@
     "description": "Rent the latest theatrical blockbusters and top-rated catalog movies in ultra-high-definition 4K HDR with 48-hour viewing windows after initial playback starts.",
     "code": "",
     "discount": "FROM .99",
-    "type": "sale",
+    "type": "deal",
     "category": "Streaming & Entertainment",
     "verified": true,
     "featured": false,
@@ -12470,7 +12619,7 @@
     "description": "Watch hit movies, full television seasons, and exclusive Freevee Originals (like Jury Duty and Bosch: Legacy) completely free with ad-supported streaming on any device.",
     "code": "",
     "discount": "100% FREE",
-    "type": "sale",
+    "type": "deal",
     "category": "Streaming & Entertainment",
     "verified": true,
     "featured": false,
@@ -12500,7 +12649,7 @@
     "description": "Save 15% on premium dual-color lichi texture protective cases for iPhone 16 Pro Max, 16 Pro, 16 Plus, and iPhone 16 in Orange, Black, Green, and White.",
     "code": "EDA0070271",
     "discount": "15% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Electronics & Wholesale",
     "verified": true,
     "featured": true,
@@ -12524,7 +12673,7 @@
     "description": "Unlock 15% off heavy-duty TPU hybrid PC armor cases with integrated 360-degree rotating metal ring stand and card slot for Pixel 9 Pro XL, Pixel 9 Pro, and Pixel 9.",
     "code": "EDA0070272",
     "discount": "15% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Electronics & Wholesale",
     "verified": true,
     "featured": true,
@@ -12548,7 +12697,7 @@
     "description": "Take 15% off luxury calf-grain texture phone cases with reinforced black protective camera frames for iPhone 16 Pro Max, Pro, Plus, and standard models.",
     "code": "EDA0070273",
     "discount": "15% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Electronics & Wholesale",
     "verified": true,
     "featured": true,
@@ -12572,7 +12721,7 @@
     "description": "Claim 15% savings on ultra-soft skin-feel magnetic phone cases engineered with built-in MagSafe wireless charging rings for Google Pixel 9 series.",
     "code": "EDA0070274",
     "discount": "15% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Electronics & Wholesale",
     "verified": true,
     "featured": false,
@@ -12596,7 +12745,7 @@
     "description": "Receive an instant 15% discount on DIY woodworking penmaking lathe collet chucks with Morse taper shank or straight shank fittings.",
     "code": "TBD06051669",
     "discount": "15% OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Electronics & Wholesale",
     "verified": true,
     "featured": false,
@@ -12620,7 +12769,7 @@
     "description": "Explore weekly factory-fresh arrivals in smart home gadgets, wireless audio, USB-C chargers, and automotive tech at introductory wholesale prices.",
     "code": "NEWARRIVALS",
     "discount": "25% OFF",
-    "type": "SALE",
+    "type": "code",
     "category": "Electronics & Wholesale",
     "verified": true,
     "featured": false,
@@ -12644,7 +12793,7 @@
     "description": "Automatic tiered price breaks save you up to 35% on volume orders of phone repair parts, protective cases, and cables with zero minimum order quantity.",
     "code": "BULKSAVE35",
     "discount": "35% OFF",
-    "type": "SALE",
+    "type": "code",
     "category": "Electronics & Wholesale",
     "verified": true,
     "featured": false,
@@ -12668,7 +12817,7 @@
     "description": "Join the SUNSKY Dropshipping Program with zero joining fees. Enjoy custom packing slips, blind shipping, and CSV/API automated inventory fulfillment.",
     "code": "DROPSHIPVIP",
     "discount": "FREE VIP",
-    "type": "SALE",
+    "type": "code",
     "category": "Electronics & Wholesale",
     "verified": true,
     "featured": false,
@@ -12692,7 +12841,7 @@
     "description": "Massive warehouse clearance savings on thousands of overstock mobile accessories, tablet holders, car mounts, and adapters while supplies last.",
     "code": "FLASH70",
     "discount": "70% OFF",
-    "type": "SALE",
+    "type": "code",
     "category": "Electronics & Wholesale",
     "verified": true,
     "featured": false,
@@ -12716,7 +12865,7 @@
     "description": "Register a new buyer account on SUNSKY and apply this coupon code at checkout to take $5 off orders of $50 or more across the catalog.",
     "code": "WELCOME5",
     "discount": "$5 OFF",
-    "type": "CODE",
+    "type": "code",
     "category": "Electronics & Wholesale",
     "verified": true,
     "featured": false,
@@ -12809,7 +12958,7 @@
     "description": "Download full-featured installers for Windows, macOS, or Linux, or launch EdrawMax Online directly in your web browser. Access 280+ diagram templates, 15,000+ vector shapes, and real-time team collaboration with zero initial cost.",
     "code": "",
     "discount": "FREE TRIAL",
-    "type": "sale",
+    "type": "deal",
     "category": "Design & Graphics",
     "featured": false,
     "isFeatured": false,
@@ -12902,7 +13051,7 @@
     "description": "Complimentary international express shipping via DHL Express & FedEx straight to your doorstep worldwide.",
     "code": "",
     "discount": "",
-    "type": "sale",
+    "type": "deal",
     "category": "Brazilian Corsets & Cinchers",
     "featured": false,
     "isFeatured": false,
@@ -12971,7 +13120,7 @@
     "description": "Medical-grade therapeutic compression shapers designed for gentle postpartum recovery and surgical healing.",
     "code": "",
     "discount": "20% OFF",
-    "type": "sale",
+    "type": "deal",
     "category": "Brazilian Corsets & Cinchers",
     "featured": false,
     "isFeatured": false,
@@ -13063,7 +13212,7 @@
     "description": "",
     "code": "",
     "discount": "UP TO 85% OFF",
-    "type": "sale",
+    "type": "deal",
     "category": "Travel",
     "featured": false,
     "isFeatured": false,
@@ -13201,7 +13350,7 @@
     "description": "",
     "code": "",
     "discount": "FREE TRIAL",
-    "type": "sale",
+    "type": "deal",
     "category": "Education",
     "featured": false,
     "isFeatured": false,
@@ -13293,7 +13442,7 @@
     "description": "",
     "code": "",
     "discount": "FREE PERK",
-    "type": "sale",
+    "type": "deal",
     "category": "Education",
     "featured": false,
     "isFeatured": false,
@@ -13362,7 +13511,7 @@
     "description": "",
     "code": "",
     "discount": "GUARANTEE",
-    "type": "sale",
+    "type": "deal",
     "category": "Education",
     "featured": false,
     "isFeatured": false,
@@ -13500,7 +13649,7 @@
     "description": "Get completely free expert medical advice via phone, WhatsApp, Telegram, or online chat before booking to select the right mineral spring and sanatorium program.",
     "code": "",
     "discount": "FREE DOCTOR",
-    "type": "sale",
+    "type": "deal",
     "category": "Travel",
     "featured": false,
     "isFeatured": false,
@@ -13523,7 +13672,7 @@
     "description": "Reserve your preferred spa hotel without paying any advance deposit. Settle your accommodation and treatment balance directly upon checking in.",
     "code": "",
     "discount": "0% PREPAY",
-    "type": "sale",
+    "type": "deal",
     "category": "Travel",
     "featured": false,
     "isFeatured": false,
@@ -13615,7 +13764,7 @@
     "description": "Enjoy flexible travel peace of mind with 100% penalty-free cancellation up to 7-14 days before check-in across top wellness resorts.",
     "code": "",
     "discount": "FREE CANCEL",
-    "type": "sale",
+    "type": "deal",
     "category": "Travel",
     "featured": false,
     "isFeatured": false,
@@ -13661,7 +13810,7 @@
     "description": "Select luxury sanatoriums provide roundtrip private or shared chauffeur transfers from Prague, Vienna, or Budapest airports included in the stay price.",
     "code": "",
     "discount": "TRANSFER INCL",
-    "type": "sale",
+    "type": "deal",
     "category": "Travel",
     "featured": false,
     "isFeatured": false,
@@ -13684,7 +13833,7 @@
     "description": "Receive embassy-compliant hotel reservation confirmation vouchers with medical treatment annotations to support your tourist or medical Schengen visa application.",
     "code": "",
     "discount": "VISA SUPPORT",
-    "type": "sale",
+    "type": "deal",
     "category": "Travel",
     "featured": false,
     "isFeatured": false,
@@ -13799,7 +13948,7 @@
     "description": "Receive complimentary ground shipping on PC cases, power supplies, liquid coolers, and gaming peripherals with zero handling charges.",
     "code": "",
     "discount": "",
-    "type": "sale",
+    "type": "deal",
     "category": "PC Components & DIY",
     "featured": false,
     "isFeatured": false,
@@ -13868,7 +14017,7 @@
     "description": "Score pristine factory-recertified gaming gear and power supplies thoroughly tested to original factory specifications with comprehensive warranty coverage.",
     "code": "",
     "discount": "",
-    "type": "sale",
+    "type": "deal",
     "category": "PC Components & DIY",
     "featured": false,
     "isFeatured": false,
@@ -13937,7 +14086,7 @@
     "description": "Save up to 50% on prior-generation gaming headsets, mechanical keyboards, custom water-cooling reservoirs, and PC accessories.",
     "code": "",
     "discount": "",
-    "type": "sale",
+    "type": "deal",
     "category": "PC Components & DIY",
     "featured": false,
     "isFeatured": false,
@@ -13983,7 +14132,7 @@
     "description": "Claim free permanent video game titles every single Thursday. Keep the games forever in your digital library with zero recurring subscription fees.",
     "code": "",
     "discount": "",
-    "type": "sale",
+    "type": "deal",
     "category": "Gaming",
     "featured": false,
     "isFeatured": false,
@@ -14075,7 +14224,7 @@
     "description": "Grab top Nintendo Switch digital games, multiplayer hits, and family indie titles with direct eShop price cuts.",
     "code": "",
     "discount": "",
-    "type": "sale",
+    "type": "deal",
     "category": "Gaming",
     "featured": false,
     "isFeatured": false,
@@ -14121,7 +14270,7 @@
     "description": "Download the official Temu app and register an account to receive a verified $100 multi-voucher discount bundle on electronics, home goods, and apparel.",
     "code": "",
     "discount": "",
-    "type": "sale",
+    "type": "deal",
     "category": "Shopping",
     "featured": false,
     "isFeatured": false,
@@ -14144,7 +14293,7 @@
     "description": "Save an additional 30% across flash sale gadgets, kitchen accessories, pet supplies, and trending tech accessories.",
     "code": "",
     "discount": "",
-    "type": "sale",
+    "type": "deal",
     "category": "Shopping",
     "featured": false,
     "isFeatured": false,
@@ -14167,7 +14316,7 @@
     "description": "Enjoy door-to-door tracking and free shipping with no minimum spend threshold on eligible marketplace merchandise.",
     "code": "",
     "discount": "",
-    "type": "sale",
+    "type": "deal",
     "category": "Shopping",
     "featured": false,
     "isFeatured": false,
@@ -14190,7 +14339,7 @@
     "description": "Save up to 60% on advance reservations across top international holiday destinations, beach resorts, and city centers worldwide.",
     "code": "",
     "discount": "60% OFF",
-    "type": "sale",
+    "type": "deal",
     "category": "Travel",
     "featured": false,
     "isFeatured": false,
@@ -14259,7 +14408,7 @@
     "description": "Discover curated last-minute deals for weekend escapes, metropolitan staycations, and spa retreats at up to 40% off standard rates.",
     "code": "",
     "discount": "40% OFF",
-    "type": "sale",
+    "type": "deal",
     "category": "Travel",
     "featured": false,
     "isFeatured": false,
@@ -14305,7 +14454,7 @@
     "description": "Book risk-free accommodations with 100% free cancellation up to 24-48 hours before check-in and zero prepayment required on select rooms.",
     "code": "",
     "discount": "",
-    "type": "sale",
+    "type": "deal",
     "category": "Travel",
     "featured": false,
     "isFeatured": false,
@@ -14328,7 +14477,7 @@
     "description": "Take advantage of limited-time discounts on tropical resorts, Mediterranean coastal stays, and seaside villas.",
     "code": "",
     "discount": "35% OFF",
-    "type": "sale",
+    "type": "deal",
     "category": "Travel",
     "featured": false,
     "isFeatured": false,
@@ -14397,7 +14546,7 @@
     "description": "Purchase any qualifying engagement ring and receive a matching wedding band or fashion ring completely free.",
     "code": "",
     "discount": "BOGO",
-    "type": "sale",
+    "type": "deal",
     "category": "Jewelry & Watches",
     "featured": false,
     "isFeatured": false,
@@ -14443,7 +14592,7 @@
     "description": "Explore limited-time flash discounts on halo, solitaire, three-stone, and vintage engagement rings.",
     "code": "",
     "discount": "60% OFF",
-    "type": "sale",
+    "type": "deal",
     "category": "Jewelry & Watches",
     "featured": false,
     "isFeatured": false,
@@ -14489,7 +14638,7 @@
     "description": "Enjoy fast and reliable door-to-door insured shipping at no extra cost on all purchases of $79 or more.",
     "code": "",
     "discount": "FREE",
-    "type": "sale",
+    "type": "deal",
     "category": "Jewelry & Watches",
     "featured": false,
     "isFeatured": false,
@@ -14604,7 +14753,7 @@
     "description": "Shop marked-down Nike, Jordan, adidas, and New Balance styles in the limited-time seasonal clearance event.",
     "code": "",
     "discount": "60% OFF",
-    "type": "sale",
+    "type": "deal",
     "category": "Sneakers & Streetwear",
     "featured": false,
     "isFeatured": false,
@@ -14673,7 +14822,7 @@
     "description": "Enjoy door-to-door insured worldwide courier delivery with tracking at zero additional cost on selected pairs.",
     "code": "",
     "discount": "FREE",
-    "type": "sale",
+    "type": "deal",
     "category": "Sneakers & Streetwear",
     "featured": false,
     "isFeatured": false,
@@ -14788,7 +14937,7 @@
     "description": "Watch how genuine Electronic Software Delivery (ESD) licensing operates, from instantaneous product key dispatch to official Microsoft, AutoDesk, and antivirus server authentication.",
     "code": "",
     "discount": "UP TO 65% OFF",
-    "type": "sale",
+    "type": "deal",
     "category": "Software",
     "featured": false,
     "isFeatured": false,
@@ -14811,7 +14960,7 @@
     "description": "Submit your custom interior layouts into weekly themed community design battles. Win free 4K HD render packs, premium item unlocks, and community recognition.",
     "code": "",
     "discount": "",
-    "type": "sale",
+    "type": "deal",
     "category": "Design & Creative",
     "featured": false,
     "isFeatured": false,
@@ -14834,7 +14983,7 @@
     "description": "Harness local GPU rendering speeds, offline project editing, multi-monitor drafting windows, and instant cloud sync across your desktop workstations.",
     "code": "",
     "discount": "",
-    "type": "sale",
+    "type": "deal",
     "category": "Design & Creative",
     "featured": false,
     "isFeatured": false,
@@ -14857,7 +15006,7 @@
     "description": "Equip entire design studios, real estate teams, or university computer labs with centralized license management, shared asset libraries, and volume discounts.",
     "code": "",
     "discount": "",
-    "type": "sale",
+    "type": "deal",
     "category": "Design & Creative",
     "featured": false,
     "isFeatured": false,
@@ -14903,7 +15052,7 @@
     "description": "Discover vibrant dashiki robes, flowing bohemian maxi dresses, and elegant kaftans with rich cultural prints from just $29.",
     "code": "",
     "discount": "",
-    "type": "sale",
+    "type": "deal",
     "category": "Women's Fashion & Clothing",
     "featured": false,
     "isFeatured": false,
@@ -15760,75 +15909,6 @@
     "link": "https://ficca2021.com/g/c03arsuvrub68b264a76f3199c6ed1/?ulp=https://www.reebok.sa/ar",
     "affiliateUrl": "https://ficca2021.com/g/c03arsuvrub68b264a76f3199c6ed1/?ulp=https://www.reebok.sa/ar",
     "url": "https://ficca2021.com/g/c03arsuvrub68b264a76f3199c6ed1/?ulp=https://www.reebok.sa/ar",
-    "expiryDate": "",
-    "status": "active",
-    "position": 3,
-    "terms": "Prices and offers change on the store site. Check the final total at checkout."
-  },
-  {
-    "id": "aliexpress-sa-1",
-    "store": {
-      "id": "aliexpress",
-      "name": "AliExpress",
-      "logo": "/assets/images/brands/aliexpress.svg"
-    },
-    "storeId": "aliexpress",
-    "title": "AliExpress Arabic store: Choice deals and daily sale prices",
-    "description": "Shop the Arabic AliExpress store through our affiliate link. Choice items, bundle deals and coin rewards change daily.",
-    "code": "",
-    "discount": "",
-    "type": "deal",
-    "category": "Shopping",
-    "featured": true,
-    "link": "https://rzekl.com/g/1e8d114494b68b264a7616525dc3e8/?ulp=https://ar.aliexpress.com/",
-    "affiliateUrl": "https://rzekl.com/g/1e8d114494b68b264a7616525dc3e8/?ulp=https://ar.aliexpress.com/",
-    "url": "https://rzekl.com/g/1e8d114494b68b264a7616525dc3e8/?ulp=https://ar.aliexpress.com/",
-    "expiryDate": "",
-    "status": "active",
-    "position": 1,
-    "terms": "Prices and offers change on the store site. Check the final total at checkout."
-  },
-  {
-    "id": "aliexpress-sa-2",
-    "store": {
-      "id": "aliexpress",
-      "name": "AliExpress",
-      "logo": "/assets/images/brands/aliexpress.svg"
-    },
-    "storeId": "aliexpress",
-    "title": "AliExpress Choice Day and bundle deals",
-    "description": "Look for Choice items and bundle deals where buying several items can reduce delivery cost. Check the final total at checkout.",
-    "code": "",
-    "discount": "",
-    "type": "deal",
-    "category": "Shopping",
-    "featured": false,
-    "link": "https://rzekl.com/g/1e8d114494b68b264a7616525dc3e8/?ulp=https://ar.aliexpress.com/",
-    "affiliateUrl": "https://rzekl.com/g/1e8d114494b68b264a7616525dc3e8/?ulp=https://ar.aliexpress.com/",
-    "url": "https://rzekl.com/g/1e8d114494b68b264a7616525dc3e8/?ulp=https://ar.aliexpress.com/",
-    "expiryDate": "",
-    "status": "active",
-    "position": 2,
-    "terms": "Prices and offers change on the store site. Check the final total at checkout."
-  },
-  {
-    "id": "aliexpress-sa-3",
-    "store": {
-      "id": "aliexpress",
-      "name": "AliExpress",
-      "logo": "/assets/images/brands/aliexpress.svg"
-    },
-    "storeId": "aliexpress",
-    "title": "AliExpress new user and app offers",
-    "description": "New-user and app offers appear in the AliExpress app and Arabic store. Confirm the offer on the product page before you pay.",
-    "code": "",
-    "discount": "",
-    "type": "deal",
-    "category": "Shopping",
-    "featured": false,
-    "link": "https://rzekl.com/g/1e8d114494b68b264a7616525dc3e8/?ulp=https://ar.aliexpress.com/",
-    "affiliateUrl": "https://rzekl.com/g/1e8d114494b68b264a7616525dc3e8/?ulp=https://ar.aliexpress.com/",
-    "url": "https://rzekl.com/g/1e8d114494b68b264a7616525dc3e8/?ulp=https://ar.aliexpress.com/",
     "expiryDate": "",
     "status": "active",
     "position": 3,
