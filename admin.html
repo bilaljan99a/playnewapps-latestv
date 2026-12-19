@@ -78,6 +78,13 @@ small{color:#646970}.count{float:right;font-weight:400;color:#646970;font-size:1
 .editor .body img{max-width:100%;height:auto}
 .editor textarea.html{border:0;margin:0;border-radius:0 0 6px 6px;font-family:ui-monospace,monospace;font-size:12px;min-height:340px}
 .faqitem{border:1px solid #dcdcde;border-radius:6px;padding:12px 14px;margin-bottom:10px;background:#fcfcfc}
+.posctl{display:inline-flex;gap:4px;align-items:center;white-space:nowrap}
+.posctl .posnum{width:54px;margin:0;padding:3px 5px;text-align:center;font-weight:700}
+.drag-handle{cursor:grab;font-size:17px;line-height:1;color:#8c8f94;padding:3px 2px;user-select:none;-webkit-user-select:none}
+.drag-handle:hover{color:#ea580c}.drag-handle:active{cursor:grabbing}
+tr.dragging{opacity:.45}
+tr.drop-above td{box-shadow:inset 0 3px 0 #f97316}
+tr.drop-below td{box-shadow:inset 0 -3px 0 #f97316}
 
 .page-head{display:flex;align-items:flex-start;gap:14px}.page-head h2{flex:1}.quick{display:flex;gap:10px;flex-wrap:wrap}.quick .btn{padding:10px 16px}
 .star{background:none;border:0;font-size:22px;line-height:1;cursor:pointer;color:#c3c4c7;padding:2px}.star.on{color:#f59e0b}.star:hover{color:#ea580c}
@@ -782,37 +789,142 @@ function activityTable(commits){
 }
 
 
-/* ---------- Position up/down arrows ---------- */
-function posArrows(kind,key,pos){
- return `<span style="white-space:nowrap"><b>${esc(pos??'')}</b>
- <button type="button" class="btn alt small" data-move="${kind}|${esc(key)}|-1" title="Upar le jayen">↑</button>
- <button type="button" class="btn alt small" data-move="${kind}|${esc(key)}|1" title="Neeche le jayen">↓</button></span>`;
+/* ---------- Ordering: drag & drop + position number + arrows ---------- */
+/* Offers order hamesha usi store ke andar hota hai (page par wohi order
+   dikhta hai). Baqi lists (stores, categories, products, slider, coupon
+   types) ka order poori list mein hota hai. Position number khaali ho to
+   maujooda order hi number ban jata hai, taake har row par number dikhe. */
+let reorderRefresh=null;
+function sortedByPos(arr){
+ return arr.map((x,i)=>({x,i}))
+  .sort((a,b)=>((a.x.position??9999)-(b.x.position??9999))||(a.i-b.i))
+  .map(o=>o.x);
 }
-async function movePos(kind,key,dir){
- const byPos=(a,b)=>((a.position??9999)-(b.position??9999));
- let arr,file,label;
- if(kind==='stores'){arr=[...DB.stores].sort(byPos);file='stores';label='Store order'}
- else if(kind==='products'){arr=[...DB.products].sort(byPos);file='products';label='Product order'}
- else if(kind==='categories'){arr=[...DB.categories].sort(byPos);file='categories';label='Category order'}
- else if(kind==='coupon-types'){arr=[...(DB.couponTypes||[])].sort(byPos);file='couponTypes';label='Coupon type order'}
- else if(kind==='slider'){arr=[...(DB.homepage.banners||[])].sort(byPos);file='homepage';label='Slide order'}
+function orderContext(kind,key){
+ let arr,file,label,idx=-1;
+ if(kind==='stores'){arr=sortedByPos(DB.stores);file='stores';label='Store order';idx=arr.indexOf(DB.stores[Number(key)])}
+ else if(kind==='products'){arr=sortedByPos(DB.products);file='products';label='Product order';idx=arr.indexOf(DB.products[Number(key)])}
+ else if(kind==='categories'){
+   arr=sortedByPos(allCategoryNames().map(n=>DB.categories.find(c=>c.name===n)||{name:n,slug:slugify(n)}));
+   file='categories';label='Category order';idx=arr.findIndex(x=>x.name===key);
+ }
+ else if(kind==='coupon-types'){arr=sortedByPos(DB.couponTypes||[]);file='couponTypes';label='Coupon type order';idx=arr.findIndex(x=>x.key===key)}
+ else if(kind==='slider'){arr=sortedByPos(DB.homepage.banners||[]);file='homepage';label='Slide order';idx=arr.indexOf((DB.homepage.banners||[])[Number(key)])}
  else if(kind==='offers'){
-   const me=DB.coupons.find(c=>c.id===key);if(!me)return;
+   const me=DB.coupons[Number(key)];if(!me)return null;
    const sid=me.storeId||(me.store&&me.store.id);
-   arr=DB.coupons.filter(c=>(c.storeId||(c.store&&c.store.id))===sid).sort(byPos);file='coupons';label='Offer order ('+storeName(sid)+')';
- } else return;
- const idx=kind==='slider'?Number(key):arr.findIndex(x=>(x.id||x.name||x.key)===key);
- const j=idx+dir;
- if(idx<0||j<0||j>=arr.length){msg(dir<0?'Ye pehle hi sab se upar hai.':'Ye pehle hi sab se neeche hai.','warn');return}
- [arr[idx],arr[j]]=[arr[j],arr[idx]];
+   arr=sortedByPos(DB.coupons.filter(c=>(c.storeId||(c.store&&c.store.id))===sid));
+   file='coupons';label='Offer order ('+storeName(sid)+')';idx=arr.indexOf(me);
+ } else return null;
+ return {arr,file,label,idx};
+}
+function posCell(kind,key){
+ const ctx=orderContext(kind,key);
+ const eff=ctx&&ctx.idx>-1?ctx.idx+1:'';
+ const k=kind+'|'+encodeURIComponent(key);
+ return `<span class="posctl">
+ <span class="drag-handle" draggable="true" data-drag="${k}" title="Drag karke upar/neeche karen">⠿</span>
+ <input class="posnum" type="number" min="1" value="${eff}" data-posnum="${k}" title="Position number likhen aur Enter dabayen (1 = sab se pehle)">
+ <button type="button" class="btn alt small" data-pos-move="${k}|-1" title="Upar le jayen">↑</button>
+ <button type="button" class="btn alt small" data-pos-move="${k}|1" title="Neeche le jayen">↓</button></span>`;
+}
+async function applyOrder(kind,key,targetIdx){
+ const ctx=orderContext(kind,key);if(!ctx||ctx.idx<0)return;
+ const {arr,file,label,idx}=ctx;
+ const to=Math.max(0,Math.min(arr.length-1,targetIdx));
+ if(to===idx){msg('Ye pehle hi position '+(idx+1)+' par hai.','warn');refreshAfterOrder();return}
+ const [item]=arr.splice(idx,1);arr.splice(to,0,item);
  arr.forEach((x,n)=>x.position=n+1);
  if(kind==='slider')DB.homepage.banners=arr;
- try{await save(file,label+' updated');render()}catch(e){msg(e.message,'err')}
+ if(kind==='categories')DB.categories=arr;
+ try{await save(file,label+' updated — ab position '+(to+1)+' par hai');refreshAfterOrder()}
+ catch(e){msg(e.message,'err');refreshAfterOrder()}
+}
+function refreshAfterOrder(){
+ if(reorderRefresh){const f=reorderRefresh;f()}else render();
 }
 document.addEventListener('click',e=>{
- const b=e.target.closest('[data-move]');if(!b)return;
- const [kind,key,dir]=b.dataset.move.split('|');
- movePos(kind,key,Number(dir));
+ const b=e.target.closest('[data-pos-move]');if(!b)return;
+ const parts=b.dataset.posMove.split('|');
+ const kind=parts[0],key=decodeURIComponent(parts[1]),dir=Number(parts[2]);
+ const ctx=orderContext(kind,key);if(!ctx)return;
+ const to=ctx.idx+dir;
+ if(to<0||to>=ctx.arr.length){msg(dir<0?'Ye pehle hi sab se upar hai.':'Ye pehle hi sab se neeche hai.','warn');return}
+ applyOrder(kind,key,to);
+});
+document.addEventListener('keydown',e=>{
+ const inp=e.target.closest&&e.target.closest('[data-posnum]');
+ if(!inp||e.key!=='Enter')return;
+ e.preventDefault();
+ const [kind,rawKey]=inp.dataset.posnum.split('|');
+ const n=Number(inp.value);
+ if(!Number.isInteger(n)||n<1){msg('Position number 1 ya us se bara likhen, example: 1, 2, 3.','warn');refreshAfterOrder();return}
+ applyOrder(kind,decodeURIComponent(rawKey),n-1);
+});
+document.addEventListener('change',e=>{
+ const inp=e.target.closest&&e.target.closest('[data-posnum]');
+ if(!inp)return;
+ const [kind,rawKey]=inp.dataset.posnum.split('|');
+ const key=decodeURIComponent(rawKey),ctx=orderContext(kind,key);
+ const n=Number(inp.value);
+ if(!ctx||!Number.isInteger(n)||n<1||n-1===ctx.idx)return; // Enter already handled / no change
+ applyOrder(kind,key,n-1);
+});
+/* Drag & drop rows (handle pakar kar drag karen) */
+let dragState=null;
+function clearDropMarks(){document.querySelectorAll('tr.drop-above,tr.drop-below').forEach(r=>r.classList.remove('drop-above','drop-below'))}
+document.addEventListener('dragstart',e=>{
+ const h=e.target.closest&&e.target.closest('[data-drag]');if(!h)return;
+ const [kind,rawKey]=h.dataset.drag.split('|');
+ dragState={kind,key:decodeURIComponent(rawKey)};
+ const row=h.closest('tr');if(row)row.classList.add('dragging');
+ if(e.dataTransfer){e.dataTransfer.effectAllowed='move';try{e.dataTransfer.setData('text/plain',h.dataset.drag)}catch(_){}}
+});
+document.addEventListener('dragover',e=>{
+ if(!dragState)return;
+ const row=e.target.closest&&e.target.closest('tr[data-drag-row]');
+ if(!row)return;
+ const [kind]=row.dataset.dragRow.split('|');
+ if(kind!==dragState.kind)return;
+ e.preventDefault();
+ if(e.dataTransfer)e.dataTransfer.dropEffect='move';
+ const rect=row.getBoundingClientRect();
+ const after=e.clientY>rect.top+rect.height/2;
+ clearDropMarks();row.classList.add(after?'drop-below':'drop-above');
+ row.dataset.dropAfter=after?'1':'';
+});
+document.addEventListener('dragleave',e=>{
+ const row=e.target.closest&&e.target.closest('tr[data-drag-row]');
+ if(row&&!row.contains(e.relatedTarget))row.classList.remove('drop-above','drop-below');
+});
+document.addEventListener('drop',e=>{
+ if(!dragState)return;
+ const row=e.target.closest&&e.target.closest('tr[data-drag-row]');
+ const state=dragState;dragState=null;clearDropMarks();
+ document.querySelectorAll('tr.dragging').forEach(r=>r.classList.remove('dragging'));
+ if(!row)return;
+ const [kind,rawKey]=row.dataset.dragRow.split('|');
+ if(kind!==state.kind)return;
+ e.preventDefault();
+ const targetKey=decodeURIComponent(rawKey);
+ if(targetKey===state.key)return;
+ if(kind==='offers'){
+   const src=DB.coupons[Number(state.key)],tgt=DB.coupons[Number(targetKey)];
+   const sidOf=c=>c&&(c.storeId||(c.store&&c.store.id));
+   if(sidOf(src)!==sidOf(tgt)){
+     msg('Offers ka order sirf ek store ke andar badalta hai. Upar Store filter se pehle ek store select karen, phir drag karen.','warn');
+     return;
+   }
+ }
+ const ctx=orderContext(kind,targetKey);if(!ctx||ctx.idx<0)return;
+ let to=ctx.idx+(row.dataset.dropAfter?1:0);
+ const srcCtx=orderContext(kind,state.key);
+ if(srcCtx&&srcCtx.idx<to)to-=1; // source removal shifts target up
+ applyOrder(kind,state.key,to);
+});
+document.addEventListener('dragend',()=>{
+ dragState=null;clearDropMarks();
+ document.querySelectorAll('tr.dragging').forEach(r=>r.classList.remove('dragging'));
 });
 
 /* ---------- Stores list ---------- */
@@ -861,7 +973,7 @@ function viewStores(v){syncListRoute();
    <button class="btn alt" id="bulk-feat">Feature selected</button>
    <button class="btn" id="add-store">+ New Store</button></div>
   <div style="overflow:auto"><table><tr><th></th><th>Logo</th><th>Store</th><th>Network</th><th>Coupons</th><th>Categories</th><th>Region</th><th>Affiliate link</th><th>Pos</th><th>Status</th><th>Featured</th><th>Actions</th></tr>
-  ${page.map(({s,i})=>`<tr>
+  ${page.map(({s,i})=>`<tr data-drag-row="stores|${i}">
    <td><input type="checkbox" data-sel="${i}"></td>
    <td>${s.logo?`<img class="logo" src="${esc(s.logo)}" alt="" onerror="this.style.display='none'">`:''}</td>
    <td><b>${esc(s.name)}</b><br><small><a href="${esc(s.storeUrl||('/'+s.id+'-coupons'))}" target="_blank">${esc(s.storeUrl||('/'+s.id+'-coupons'))}</a> · ${esc(s.id)}</small></td>
@@ -870,7 +982,7 @@ function viewStores(v){syncListRoute();
    <td>${esc((s.categories||[]).slice(0,3).join(', '))}</td>
    <td>${s.region?`<span class="pill green">${esc(s.region)}</span>`:'<span class="pill">Global / English</span>'}</td>
    <td>${(s.affiliateLink||s.affiliateUrl)?'<span class="pill green">ready</span>':'<span class="pill red">missing</span>'} <button class="btn alt small" data-check-link="${i}">Check</button></td>
-   <td>${posArrows('stores',s.id,s.position)}</td>
+   <td>${posCell('stores',i)}</td>
    <td>${s.status==='inactive'?'<span class="pill red">inactive</span>':'<span class="pill green">active</span>'}</td>
    <td><button class="star ${isFeatured(s)?'on':''}" data-star="${i}" title="Toggle featured">${isFeatured(s)?'★':'☆'}</button><input type="checkbox" data-feat="${i}" ${isFeatured(s)?'checked':''} style="display:none"></td>
    <td style="white-space:nowrap"><button class="btn small" data-edit="${i}">Edit</button> <button class="btn alt small" data-add-coupon="${i}">Add Coupon</button> <button class="btn danger small" data-del="${i}">Delete</button></td></tr>`).join('')||'<tr><td colspan="12">No stores match this filter.</td></tr>'}
@@ -1054,6 +1166,7 @@ async function storeEditor(idx,tab){
     return pageCache;
   }
   function drawTab(){
+    reorderRefresh=null;
     const body=$('#stab-body');
     if(storeTab==='general'){
       const cats=allCategoryNames();
@@ -1185,15 +1298,18 @@ async function storeEditor(idx,tab){
       };
     }
     else if(storeTab==='offers'){
-      const mine=DB.coupons.map((c,i)=>({c,i})).filter(({c})=>(c.storeId||(c.store&&c.store.id))===s.id);
+      reorderRefresh=()=>storeEditor(idx,'offers');
+      const mine=DB.coupons.map((c,i)=>({c,i})).filter(({c})=>(c.storeId||(c.store&&c.store.id))===s.id)
+        .sort((a,b)=>((a.c.position??9999)-(b.c.position??9999))||(a.i-b.i));
       body.innerHTML=`<div class="panel"><div class="toolbar"><h3 style="margin:0">Offers for ${esc(s.name)} (${mine.length})</h3>
       <span class="spacer"></span><button class="btn alt" id="add-multiple">Add multiple coupons</button><button class="btn" id="add-offer">+ New Coupon</button></div>
+      <p class="sub">Order badalne ke liye row ko <b>⠿</b> se drag karen, ya position number likh kar Enter dabayen. Page par offers isi order mein dikhenge.</p>
       <table><tr><th>Title</th><th>Code</th><th>Discount</th><th>Type</th><th>Expiry</th><th>Pos</th><th>Featured</th><th>Actions</th></tr>
-      ${mine.map(({c,i})=>`<tr><td>${esc(c.title||'')}</td><td>${c.code?`<code>${esc(c.code)}</code>`:'—'}</td><td>${esc(c.discount||'')}</td>
+      ${mine.map(({c,i})=>`<tr data-drag-row="offers|${i}"><td>${esc(c.title||'')}</td><td>${c.code?`<code>${esc(c.code)}</code>`:'—'}</td><td>${esc(c.discount||'')}</td>
       <td>${esc(c.type||'')}</td><td>${esc(c.expiryDate||'')}${isExpired(c)?' <span class="pill red">expired</span>':''}</td>
-   <td>${posArrows('offers',c.id,c.position)}</td>
+   <td>${posCell('offers',i)}</td>
       <td>${isFeatured(c)?'★':''}</td>
-      <td style="white-space:nowrap"><button class="btn alt small" data-edit="${i}">Edit</button> <button class="btn danger small" data-del="${i}">Delete</button></td></tr>`).join('')||'<tr><td colspan="7">No offers yet for this store.</td></tr>'}
+      <td style="white-space:nowrap"><button class="btn alt small" data-edit="${i}">Edit</button> <button class="btn danger small" data-del="${i}">Delete</button></td></tr>`).join('')||'<tr><td colspan="8">No offers yet for this store.</td></tr>'}
       </table></div>`;
       $('#add-offer').onclick=()=>offerForm(null,s.id,()=>storeEditor(idx));
       $('#add-multiple').onclick=()=>multipleCouponsForm(s.id);
@@ -1222,12 +1338,15 @@ function viewOffers(v){syncListRoute();
     if(offerFilter==='active'&&c.status==='inactive')return false;
     if(offerQ&&!(sid+' '+(c.title||'')+' '+(c.code||'')).toLowerCase().includes(offerQ))return false;
     return true;
-  }).sort((a,b)=>(a.c.position??9999)-(b.c.position??9999));
+  }).sort((a,b)=>{
+    const sa=storeName(a.c.storeId||(a.c.store&&a.c.store.id)||''),sb=storeName(b.c.storeId||(b.c.store&&b.c.store.id)||'');
+    return sa.localeCompare(sb)||((a.c.position??9999)-(b.c.position??9999))||(a.i-b.i);
+  });
   const pages=Math.max(1,Math.ceil(rows.length/per));if(offerPage>=pages)offerPage=pages-1;
   const page=rows.slice(offerPage*per,offerPage*per+per);
   const types=[...new Set([...(DB.couponTypes||[]).map(t=>t.key),...DB.coupons.map(c=>typeKey(c.type))])].sort();
   const offerFilterLabel={'expired':'Expired offers','featured':'Featured offers','inactive':'Inactive offers'}[offerFilter];
-  v.innerHTML=`<h2>Offers &amp; Coupons</h2><p class="sub">${rows.length} of ${DB.coupons.length} offers shown${offerFilterLabel?' · '+offerFilterLabel:''}. Only add codes, discounts and expiry dates you have actually checked.</p>
+  v.innerHTML=`<h2>Offers &amp; Coupons</h2><p class="sub">${rows.length} of ${DB.coupons.length} offers shown${offerFilterLabel?' · '+offerFilterLabel:''}. Only add codes, discounts and expiry dates you have actually checked. Order ke liye row ko <b>⠿</b> se drag karen ya position number likh kar Enter dabayen — order har store ke andar hota hai, drag ke liye pehle Store filter se ek store select karen.</p>
   <div class="panel"><div class="toolbar">
    <input id="q" placeholder="Search offers..." value="${esc(offerQ)}">
    ${storeSearchInputHTML('fstore-search','Store filter — naam type karen')}
@@ -1241,7 +1360,7 @@ function viewOffers(v){syncListRoute();
    <select id="bulk-action"><option value="">Choose action</option><option value="feature">Feature selected</option><option value="unfeature">Unfeature selected</option><option value="activate">Activate selected</option><option value="deactivate">Deactivate selected</option><option value="delete">Delete selected</option></select>
    <button class="btn alt small" id="bulk-apply">Apply</button><span id="bulk-count"><small>Select offers with checkboxes</small></span></div>
   <div style="overflow:auto"><table><tr><th></th><th>Store</th><th>Title</th><th>Code</th><th>Discount</th><th>Type</th><th>Expiry</th><th>Pos</th><th>Status</th><th>Featured</th><th>Actions</th></tr>
-  ${page.map(({c,i})=>{const sid=c.storeId||(c.store&&c.store.id)||'';const st=DB.stores.find(x=>x.id===sid);return `<tr>
+  ${page.map(({c,i})=>{const sid=c.storeId||(c.store&&c.store.id)||'';const st=DB.stores.find(x=>x.id===sid);return `<tr data-drag-row="offers|${i}">
    <td><input type="checkbox" data-bulk="${i}"></td>
    <td>${st&&st.logo?`<img class="logo" src="${esc(st.logo)}" alt="" onerror="this.style.display='none'"> `:''}<b>${esc(storeName(sid)||sid)}</b></td>
    <td>${esc(c.title||'')}<br><small>${esc(c.category||'')}</small></td>
@@ -1249,7 +1368,7 @@ function viewOffers(v){syncListRoute();
    <td>${esc(c.discount||'')}</td>
    <td>${typeBadge(c.type||'SALE')}</td>
    <td>${esc(c.expiryDate||'')}${isExpired(c)?' <span class="pill red">expired</span>':''}</td>
-   <td>${posArrows('offers',c.id,c.position)}</td>
+   <td>${posCell('offers',i)}</td>
    <td>${c.status==='inactive'?'<span class="pill red">inactive</span>':'<span class="pill green">active</span>'}</td>
    <td><input type="checkbox" data-feat="${i}" ${isFeatured(c)?'checked':''}></td>
    <td style="white-space:nowrap"><button class="btn alt small" data-edit="${i}">Edit</button>
@@ -1417,11 +1536,11 @@ function viewCats(v){syncListRoute();
   ${names.map(name=>{
     const rec=DB.categories.find(c=>c.name===name)||{};
     const i=DB.categories.indexOf(rec);
-    return `<tr><td>${rec.image?`<img class="logo" src="${esc(rec.image)}" alt="" onerror="this.style.display='none'">`:esc(rec.icon||'category')}</td>
+    return `<tr data-drag-row="categories|${encodeURIComponent(name)}"><td>${rec.image?`<img class="logo" src="${esc(rec.image)}" alt="" onerror="this.style.display='none'">`:esc(rec.icon||'category')}</td>
     <td><b>${esc(name)}</b><br><small>${esc(rec.description||'')}</small></td>
     <td>${esc(rec.parent||'—')}</td><td>${counts[name]||0}</td>
     <td>${rec.showOnHomepage?'<span class="pill green">shown</span>':'<span class="pill">hidden</span>'}</td>
-    <td>${posArrows('categories',name,rec.position)}</td>
+    <td>${posCell('categories',name)}</td>
     <td style="white-space:nowrap"><button class="btn alt small" data-edit="${esc(name)}">Edit</button>
     ${i>-1?`<button class="btn danger small" data-del="${i}">Delete</button>`:''}</td></tr>`}).join('')||'<tr><td colspan="7">No categories match.</td></tr>'}
   </table></div>
@@ -1494,8 +1613,8 @@ function viewTypes(v){
   v.innerHTML=`<div class="page-head"><h2>Coupon Types</h2><button class="btn" id="add-type">+ New Type</button></div>
   <p class="sub">Badge label, colours and enabled state for offer types. Disabled types disappear from offer dropdowns; existing coupons keep their badge. Deleting a type moves its offers to SALE.</p>
   <div class="panel"><table><tr><th>Badge preview</th><th>System naam (key)</th><th>Label</th><th>Offers</th><th>Position</th><th>Enabled</th><th>Actions</th></tr>
-  ${types.map(t=>`<tr><td>${typeBadge(t.key)}</td><td><code>${esc(t.key)}</code>${t.builtin?' <span class="pill">built-in</span>':''}</td>
-  <td><b>${esc(t.label)}</b></td><td>${counts[t.key]||0}</td><td>${posArrows('coupon-types',t.key,t.position)}</td>
+  ${types.map(t=>`<tr data-drag-row="coupon-types|${encodeURIComponent(t.key)}"><td>${typeBadge(t.key)}</td><td><code>${esc(t.key)}</code>${t.builtin?' <span class="pill">built-in</span>':''}</td>
+  <td><b>${esc(t.label)}</b></td><td>${counts[t.key]||0}</td><td>${posCell('coupon-types',t.key)}</td>
   <td><input type="checkbox" data-enabled="${esc(t.key)}" ${t.enabled!==false?'checked':''}></td>
   <td style="white-space:nowrap"><button class="btn alt small" data-edit="${esc(t.key)}">Edit</button>
   ${t.builtin?'':`<button class="btn danger small" data-del="${esc(t.key)}">Delete</button>`}</td></tr>`).join('')}
@@ -1741,11 +1860,11 @@ function viewProducts(v){syncListRoute();
   <select id="ffeat"><option value="">All products</option><option value="featured" ${prodFeatured==='featured'?'selected':''}>Featured only</option></select>
   <span class="spacer"></span><button class="btn" id="add-prod">+ New Product</button></div>
   <div style="overflow:auto"><table><tr><th>Image</th><th>Product</th><th>Category</th><th>Store</th><th>Price</th><th>Discount</th><th>Pos</th><th>Status</th><th>Featured</th><th>Actions</th></tr>
-  ${page.map(({p,i})=>`<tr><td>${p.image?`<img class="logo" src="${esc(p.image)}" alt="" onerror="this.style.display='none'">`:''}</td>
+  ${page.map(({p,i})=>`<tr data-drag-row="products|${i}"><td>${p.image?`<img class="logo" src="${esc(p.image)}" alt="" onerror="this.style.display='none'">`:''}</td>
   <td><b>${esc(p.title||'')}</b><br><small>${esc(p.id||'')}</small></td><td>${esc(p.category||'')}</td><td>${esc(p.merchantName||p.store||'')}</td>
   <td>${esc(p.salePrice||'')}${p.originalPrice?` <small><s>${esc(p.originalPrice)}</s></small>`:''}</td>
   <td>${p.discount?`<span class="pill amber">${esc(p.discount)}</span>`:'—'}</td>
-  <td>${posArrows('products',p.id,p.position)}</td>
+  <td>${posCell('products',i)}</td>
   <td>${p.status==='inactive'?'<span class="pill red">inactive</span>':'<span class="pill green">active</span>'}</td>
   <td><input type="checkbox" data-feat="${i}" ${isFeatured(p)?'checked':''}></td>
   <td style="white-space:nowrap"><button class="btn alt small" data-edit="${i}">Edit</button> <button class="btn danger small" data-del="${i}">Delete</button></td></tr>`).join('')}
@@ -1808,9 +1927,9 @@ function viewSlider(v){
   v.innerHTML=`<div class="page-head"><h2>Slider</h2><button class="btn" id="add-slide">+ New Slide</button></div>
   <p class="sub">Homepage hero slider slides. These are the same banners managed in Homepage; saving here publishes to the live homepage.</p>
   <div class="panel"><table><tr><th>Image</th><th>Title</th><th>Link</th><th>CTA</th><th>Position</th><th>Active</th><th>Actions</th></tr>
-  ${home.banners.map((b,n)=>`<tr><td>${b.image?`<img class="logo" style="width:110px;height:62px;object-fit:cover" src="${esc(b.image)}" alt="" onerror="this.style.display='none'">`:''}</td>
+  ${home.banners.map((b,n)=>({b,n})).sort((a,b)=>((a.b.position??9999)-(b.b.position??9999))||(a.n-b.n)).map(({b,n})=>`<tr data-drag-row="slider|${n}"><td>${b.image?`<img class="logo" style="width:110px;height:62px;object-fit:cover" src="${esc(b.image)}" alt="" onerror="this.style.display='none'">`:''}</td>
   <td><b>${esc(b.headline||b.title||'')}</b><br><small>${esc(b.sub||'')} ${esc(b.tag||'')}</small></td>
-  <td>${esc(b.link||'')}</td><td>${esc(b.cta||'Shop Deals')}</td><td>${posArrows('slider',n,b.position??(n+1))}</td>
+  <td>${esc(b.link||'')}</td><td>${esc(b.cta||'Shop Deals')}</td><td>${posCell('slider',n)}</td>
   <td><input type="checkbox" data-slide-active="${n}" ${b.active!==false?'checked':''}></td>
   <td style="white-space:nowrap"><button class="btn alt small" data-slide-edit="${n}">Edit</button>
   <button class="btn danger small" data-slide-del="${n}">Delete</button></td></tr>`).join('')||'<tr><td colspan="7">No slides yet.</td></tr>'}
@@ -2319,7 +2438,7 @@ async function viewUsers(v){
 const VIEWS={dash:viewDash,stores:viewStores,offers:viewOffers,cats:viewCats,types:viewTypes,
   blog:viewBlog,products:viewProducts,slider:viewSlider,homepage:viewHomepage,networks:viewNetworks,
   redirects:viewRedirects,activity:viewActivity,backup:viewBackup,settings:viewSettings,users:viewUsers};
-function render(){(VIEWS[view]||viewDash)($('#view'))}
+function render(){reorderRefresh=null;(VIEWS[view]||viewDash)($('#view'))}
 async function start(){
   try{ME=await api({action:'whoami'})}
   catch(e){
