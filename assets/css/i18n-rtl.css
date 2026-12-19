@@ -42,10 +42,7 @@ html[dir="rtl"] pre {
   unicode-bidi: isolate;
 }
 
-/* Isolate currency/prices, ratings, URLs, and emails so symbols never scramble */
-html[dir="rtl"] .discount-hero,
-html[dir="rtl"] .discount-pill,
-html[dir="rtl"] .home-deal-discount-tag,
+/* Isolate pure numeric ratings, prices, and LTR tokens so symbols never scramble */
 html[dir="rtl"] .store-card-rating,
 html[dir="rtl"] .rating-text,
 html[dir="rtl"] .rating-score,
@@ -55,6 +52,14 @@ html[dir="rtl"] .pna-ltr-iso {
   direction: ltr;
   unicode-bidi: isolate;
   display: inline-block;
+}
+
+/* Arabic discount badges & pills should flow naturally RTL ("خصم 30%") */
+html[dir="rtl"] .discount-hero,
+html[dir="rtl"] .discount-pill,
+html[dir="rtl"] .home-deal-discount-tag {
+  direction: rtl;
+  unicode-bidi: isolate;
 }
 
 /* --- Language Switcher Control (العربية | English) --- */

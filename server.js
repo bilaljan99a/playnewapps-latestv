@@ -24,6 +24,27 @@ const {
   extractAsin
 } = require('./services/amazon-scraper');
 const { handleChat } = require('./services/chat-assistant');
+const { translateBatch } = require('./services/translator');
+
+// Site-wide i18n Arabic translation endpoint (disk-cached, batched, zero API key)
+app.post('/api/translate', async (req, res) => {
+  try {
+    const { texts, target } = req.body || {};
+    if (!Array.isArray(texts) || texts.length === 0) {
+      return res.status(400).json({ success: false, error: 'texts array is required.' });
+    }
+    if (texts.length > 80) {
+      return res.status(400).json({ success: false, error: 'Maximum 80 strings per batch.' });
+    }
+    const clean = texts.map((t) => (typeof t === 'string' ? t.slice(0, 2500) : ''));
+    const safeTarget = target === 'en' ? 'en' : 'ar';
+    const translations = await translateBatch(clean, safeTarget);
+    res.json({ success: true, translations });
+  } catch (err) {
+    console.error('[API /api/translate] Error:', err);
+    res.status(500).json({ success: false, error: 'Translation request failed.' });
+  }
+});
 
 // Gemini Shopping Assistant & Customer Support API Endpoints
 app.get('/api/chat/status', (req, res) => {

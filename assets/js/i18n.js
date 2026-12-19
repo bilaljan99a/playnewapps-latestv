@@ -1,14 +1,23 @@
-/* PlayNewApps Site-Wide Language Switcher & RTL/LTR Engine
+/* PlayNewApps Site-Wide A-to-Z Arabic (RTL) / English (LTR) Engine
  * Default language: Arabic ('ar', dir='rtl')
  * Supported languages: 'ar' (العربية) | 'en' (English)
- * Preference persisted in localStorage['pna_lang'], overridable via ?lang=ar|en.
- * Zero external API calls — instant, lossless client-side translation & restoration.
+ * - Instant 0ms curated dictionary for UI chrome, nav, badges, buttons, and footer.
+ * - Full A-to-Z Arabic translation for ALL page content (titles, subtitles, coupon cards,
+ *   editorial guides, FAQs, tables, sidebars, reviews, dynamic cards) via batched, cached
+ *   POST /api/translate + localStorage cache.
+ * - Lossless restoration of exact original English copy when switching to English.
+ * - Strictly preserves promo codes (••••, data-code), Show Code reveal hooks, URLs, and icons.
  */
 (function () {
   'use strict';
 
   var STORAGE_KEY = 'pna_lang';
+  var CACHE_KEY = 'pna_ar_cache_v1';
   var DEFAULT_LANG = 'ar';
+  var MAX_LOCAL_CACHE = 2500;
+  var BATCH_SIZE = 40;
+  var BATCH_MAX_CHARS = 2800;
+  var MAX_CONCURRENT = 3;
 
   function getInitialLang() {
     try {
@@ -38,14 +47,59 @@
     }
   }
 
-  // Apply immediately before first paint to prevent FOUC
   var currentLang = getInitialLang();
   applyDocDir(currentLang);
 
-  // Exact-match dictionary (English trimmed text -> Arabic)
+  // --- Browser Translation Cache (localStorage + in-memory) ---
+  var arCache = new Map();
+  var cacheSaveTimer = null;
+
+  (function loadLocalCache() {
+    try {
+      var raw = localStorage.getItem(CACHE_KEY);
+      if (!raw) return;
+      var parsed = JSON.parse(raw);
+      if (parsed && typeof parsed === 'object') {
+        var keys = Object.keys(parsed);
+        for (var i = 0; i < keys.length; i++) {
+          var k = keys[i];
+          var v = parsed[k];
+          if (typeof v === 'string' && v.trim()) arCache.set(k, v);
+        }
+      }
+    } catch (e) {}
+  })();
+
+  function scheduleLocalCacheSave() {
+    if (cacheSaveTimer) return;
+    cacheSaveTimer = setTimeout(function () {
+      cacheSaveTimer = null;
+      try {
+        // Trim oldest entries if cache grows too large
+        if (arCache.size > MAX_LOCAL_CACHE) {
+          var excess = arCache.size - MAX_LOCAL_CACHE;
+          var it = arCache.keys();
+          for (var i = 0; i < excess; i++) {
+            var next = it.next();
+            if (next.done) break;
+            arCache.delete(next.value);
+          }
+        }
+        var obj = {};
+        arCache.forEach(function (v, k) {
+          obj[k] = v;
+        });
+        localStorage.setItem(CACHE_KEY, JSON.stringify(obj));
+      } catch (e) {
+        // Ignore quota errors cleanly
+      }
+    }, 800);
+  }
+
+  // --- Curated Instant Dictionary (0ms zero-flicker for core UI) ---
   var EXACT_MAP = {
-    // Brand / Navigation
     'Home': 'الرئيسية',
+    'home Home': 'الرئيسية',
     'Stores': 'المتاجر',
     'All Stores': 'جميع المتاجر',
     'View All Stores →': 'عرض جميع المتاجر ←',
@@ -152,6 +206,12 @@
     'NO CODE NEEDED': 'بدون كود',
     'No Code Needed': 'بدون كود',
     'No Code Required': 'لا يحتاج كود',
+    'PROMO CODE': 'كود خصم',
+    'Promo Code': 'كود خصم',
+    'COUPON CODE': 'كود كوبون',
+    'Coupon Code': 'كود كوبون',
+    'DISCOUNT CODE': 'كود خصم',
+    'Discount Code': 'كود خصم',
     'CODE': 'كود',
     'Code': 'كود',
     'PROMO': 'خصم',
@@ -238,8 +298,6 @@
     'Payment Methods': 'طرق الدفع',
     'Student Discount': 'خصم الطلاب',
     'Money-Back Guarantee': 'ضمان استرداد الأموال',
-    'Encryption Model': 'نظام التشفير',
-    'Next-Gen Tech': 'التقنية الحديثة',
     'None': 'لا يوجد',
     'Yes': 'نعم',
     'No': 'لا',
@@ -328,10 +386,10 @@
     'Verified Offers': 'عروض موثّقة',
     'Full (Desktop & Mobile)': 'كامل (سطح المكتب والجوال)',
     'or': 'أو',
-    'and': 'و'
+    'and': 'و',
+    'Need a product or deal? Ask AI': 'تحتاج منتجاً أو عرضاً؟ اسأل المساعد'
   };
 
-  // Placeholders & ARIA labels dictionary
   var ATTR_MAP = {
     'Search': 'بحث',
     'Search stores, coupons, deals...': 'ابحث عن المتاجر والكوبونات والعروض...',
@@ -358,7 +416,7 @@
     'Your coupon code': 'كود الخصم الخاص بك'
   };
 
-  // Regex pattern translators for dynamic store/deal/review phrases
+  // Append LRM (\u200E) after percentages/prices so RTL renders "خصم 30%" cleanly
   var PATTERN_MAP = [
     [/^(.+?)\s+Coupon Codes?\s*(?:&|and)\s*(?:Discount Offers|Promo Codes|Verified Deals|Deals)\s*\((\d{4})\)$/i, 'أكواد خصم وعروض $1 ($2)'],
     [/^(.+?)\s+Promo Codes?\s*(?:&|and)\s*(?:Deals|Coupons|Discounts)\s*\((\d{4})\)$/i, 'أكواد خصم وكوبونات $1 ($2)'],
@@ -367,48 +425,69 @@
     [/^(.+?)\s+Quick Facts$/i, 'معلومات سريعة عن $1'],
     [/^Visit Official\s+(.+?)\s+Store$/i, 'زيارة متجر $1 الرسمي'],
     [/^View Verified\s+(.+?)\s+Coupons$/i, 'عرض كوبونات $1 الموثّقة'],
-    [/^Start\s+(.+?)\s+(\d+)-Day Free Trial$/i, 'ابدأ تجربة $1 المجانية لمدة $2 يوماً'],
     [/^(\d+)\s+Verified Offers? Available Today$/i, '$1 عروض موثّقة متاحة اليوم'],
-    [/^(\d+)\s+Active Coupons?$/i, '$1 كوبونات نشطة'],
-    [/^(\d+)\s+Deals?$/i, '$1 عروض'],
-    [/^UP TO\s+(\d+%?)\s+OFF$/i, 'خصم حتى $1'],
-    [/^Up to\s+(\d+%?)\s+Off$/i, 'خصم حتى $1'],
-    [/^Up to\s+(\d+%?)\s+Off\s+Deals$/i, 'عروض بخصم حتى $1'],
-    [/^(\d+%)\s+OFF$/i, 'خصم $1'],
-    [/^\$(\d+(?:\.\d+)?)\s+OFF$/i, 'خصم $$1'],
-    [/^€(\d+(?:\.\d+)?)\s+OFF$/i, 'خصم €$1'],
-    [/^£(\d+(?:\.\d+)?)\s+OFF$/i, 'خصم £$1'],
+    [/^UP TO\s+(\d+%?)\s+OFF$/i, 'خصم حتى $1\u200E'],
+    [/^Up to\s+(\d+%?)\s+Off$/i, 'خصم حتى $1\u200E'],
+    [/^(\d+%)\s+OFF$/i, 'خصم $1\u200E'],
+    [/^\$(\d+(?:\.\d+)?)\s+OFF$/i, 'خصم $$1\u200E'],
+    [/^€(\d+(?:\.\d+)?)\s+OFF$/i, 'خصم €$1\u200E'],
+    [/^£(\d+(?:\.\d+)?)\s+OFF$/i, 'خصم £$1\u200E'],
     [/^(\d+)\s+DAYS?\s+FREE$/i, '$1 يوم مجاني'],
     [/^(\d+)\s+MONTHS?\s+FREE$/i, '$1 أشهر مجانية'],
     [/^\+(\d+)\s+MO\s+FREE$/i, '+$1 أشهر مجانية'],
-    [/^FREE\s+(\d+)\s+DAYS?$/i, '$1 يوم مجاني'],
-    [/^Orders\s+(\$\d+\+?)\s*\(All Users\)$/i, 'للطلبات $1 (لجميع المستخدمين)'],
-    [/^Orders\s+(\$\d+\+?)$/i, 'للطلبات $1'],
-    [/^Orders Over\s+(\$\d+)$/i, 'للطلبات فوق $1'],
-    [/^(\d+)\s+Days?\s*\(Hassle-Free\)$/i, '$1 يوماً (إرجاع سهل)'],
-    [/^(\d+)\s+Days?$/i, '$1 يوماً'],
-    [/^(\d+(?:,\d+)*\+?)\s+Worldwide$/i, '$1 حول العالم'],
-    [/^Expires\s+(.+)$/i, 'ينتهي في $1'],
-    [/^Exp:\s*(.+)$/i, 'ينتهي: $1'],
-    [/^Updated:\s*(.+)$/i, 'آخر تحديث: $1'],
-    [/^Updated\s+(.+)$/i, 'محدّث $1'],
-    [/^By\s+(.+)$/i, 'بواسطة $1'],
-    [/^from\s+(.+)$/i, 'من $1'],
-    [/^Check Price on\s+(.+)$/i, 'تحقق من السعر في $1'],
-    [/^(.+?)\s+Review\s+(\d{4})$/i, 'مراجعة $1 ($2)'],
-    [/^(.+?)\s+Review\s*\((\d{4})\):\s*(.+)$/i, 'مراجعة $1 ($2): $3'],
-    [/^(\d+\s*[-–]\s*\d+\s*%\s*OFF)$/i, 'خصم $1'],
     [/^Show Details\s*\($/i, 'عرض التفاصيل ('],
     [/^Hide Details\s*\($/i, 'إخفاء التفاصيل ('],
     [/^©\s*(\d{4})\s*PlayNewApps\.\s*All rights reserved\.$/i, '© $1 PlayNewApps. جميع الحقوق محفوظة.'],
-    [/^PlayNewApps\s*©\s*(\d{4})\.\s*All rights reserved\.$/i, 'PlayNewApps © $1. جميع الحقوق محفوظة.'],
-    [/^Verified\s+(\d{4})$/i, 'موثّق $1']
+    [/^PlayNewApps\s*©\s*(\d{4})\.\s*All rights reserved\.$/i, 'PlayNewApps © $1. جميع الحقوق محفوظة.']
   ];
 
-  // Store original English values losslessly
+  // Brand names / acronyms that should stay untouched on their own
+  var SKIP_EXACT = {
+    'PlayNewApps': 1,
+    'PlayNewApps.store': 1,
+    'AdGuard': 1,
+    'Walmart': 1,
+    'Amazon': 1,
+    'AliExpress': 1,
+    'Alibaba': 1,
+    'Lenovo': 1,
+    'NordVPN': 1,
+    'NordPass': 1,
+    '1Password': 1,
+    'ExpressVPN': 1,
+    'ProtonVPN': 1,
+    'Surfshark': 1,
+    'Canva': 1,
+    'Adobe': 1,
+    'Fiverr': 1,
+    'Hostinger': 1,
+    'Grammarly': 1,
+    'Wondershare': 1,
+    'ElevenLabs': 1,
+    'Notion': 1,
+    'Midjourney': 1,
+    'Perplexity': 1,
+    'Cursor': 1,
+    'iOS': 1,
+    'macOS': 1,
+    'Windows': 1,
+    'Android': 1,
+    'VPN': 1,
+    'DNS': 1,
+    'AI': 1,
+    'PC': 1,
+    'PDF': 1,
+    'USB': 1,
+    'HTTPS': 1,
+    'USD': 1,
+    'FAQ': 0,
+    'Q:': 1,
+    'A:': 1
+  };
+
   var origTextMap = new WeakMap();
-  var origTitle = document.title;
   var origAttrMap = new WeakMap();
+  var origTitle = document.title;
 
   var SKIP_TAGS = {
     SCRIPT: 1,
@@ -419,7 +498,7 @@
     PRE: 1,
     SVG: 1,
     PATH: 1,
-    OPTION: 0
+    IFRAME: 1
   };
 
   var ICON_CLASSES_REGEX = /\b(material-icons-round|material-icons|material-symbols-outlined)\b/;
@@ -441,28 +520,42 @@
     return typeof cls === 'string' && ICON_CLASSES_REGEX.test(cls);
   }
 
-  function translateString(raw) {
+  function needsTranslation(raw) {
+    if (!raw) return false;
+    var t = raw.replace(/\s+/g, ' ').trim();
+    if (!t || t.length < 2) return false;
+    // Skip if no Latin letters
+    if (!/[A-Za-z]/.test(t)) return false;
+    // Skip if already mostly Arabic (keep embedded brand names like "خصم 30% على AdGuard")
+    var arCount = (t.match(/[\u0600-\u06FF]/g) || []).length;
+    var enCount = (t.match(/[A-Za-z]/g) || []).length;
+    if (arCount > 0 && arCount >= enCount * 0.6) return false;
+    // Skip pure symbols/numbers/emails/URLs/masked codes
+    if (/^https?:\/\//i.test(t)) return false;
+    if (/^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$/i.test(t)) return false;
+    if (/^[•*·.\-\s\d$€£%+:,/()]+$/.test(t)) return false;
+    if (SKIP_EXACT[t] === 1) return false;
+    // Skip likely promo codes (all caps + digits, no spaces, 5-20 chars)
+    if (/^[A-Z0-9_-]{5,24}$/.test(t) && /\d/.test(t)) return false;
+    return true;
+  }
+
+  function lookupInstant(raw) {
     if (!raw) return null;
     var trimmed = raw.replace(/\s+/g, ' ').trim();
     if (!trimmed || trimmed.length < 2) return null;
-
-    // Never translate masked dots, pure numbers, emails, URLs
-    if (/^[•*·.\-\s\d$€£%+:,/()]+$/.test(trimmed)) return null;
-    if (/^https?:\/\//i.test(trimmed)) return null;
-
-    // Check exact map first
     if (Object.prototype.hasOwnProperty.call(EXACT_MAP, trimmed)) {
       return EXACT_MAP[trimmed];
     }
-
-    // Check pattern map
+    if (arCache.has(trimmed)) {
+      return arCache.get(trimmed);
+    }
     for (var i = 0; i < PATTERN_MAP.length; i++) {
       var rule = PATTERN_MAP[i];
       if (rule[0].test(trimmed)) {
         return trimmed.replace(rule[0], rule[1]);
       }
     }
-
     return null;
   }
 
@@ -470,17 +563,6 @@
     var lead = (original.match(/^\s*/) || [''])[0];
     var trail = (original.match(/\s*$/) || [''])[0];
     return lead + translated + trail;
-  }
-
-  function isShowCodeText(txt) {
-    var low = (txt || '').replace(/\s+/g, ' ').trim().toLowerCase();
-    return (
-      low === 'show code' ||
-      low === 'get code' ||
-      low === 'إظهار الكود' ||
-      low === 'احصل على الكود' ||
-      low === 'عرض الكود'
-    );
   }
 
   function tagShowCodeButtons(root) {
@@ -508,11 +590,205 @@
     }
   }
 
-  function translateTextNode(node, lang) {
+  // --- Queued Async Full-Page Translator ---
+  var pendingNodes = new Map(); // normalized English text -> Array<{ type: 'text', node } | { type: 'attr', el, attr } | { type: 'title' }>
+  var inflightKeys = new Set();
+  var queueOrder = [];
+  var activeWorkers = 0;
+  var flushTimer = null;
+
+  function enqueueTarget(key, targetObj, priority) {
+    if (!key || arCache.has(key)) {
+      if (arCache.has(key)) applyTarget(targetObj, arCache.get(key));
+      return;
+    }
+    var list = pendingNodes.get(key);
+    if (!list) {
+      list = [];
+      pendingNodes.set(key, list);
+      if (!inflightKeys.has(key)) {
+        if (priority) queueOrder.unshift(key);
+        else queueOrder.push(key);
+      }
+    }
+    list.push(targetObj);
+    scheduleFlush();
+  }
+
+  function applyTarget(targetObj, translated) {
+    if (currentLang !== 'ar' || !translated) return;
+    translating = true;
+    try {
+      if (targetObj.type === 'text') {
+        var node = targetObj.node;
+        if (!node || !node.parentNode) return;
+        var orig = origTextMap.get(node);
+        if (orig === undefined) return;
+        var nextVal = preserveWhitespace(orig, translated);
+        if (node.nodeValue !== nextVal) node.nodeValue = nextVal;
+      } else if (targetObj.type === 'attr') {
+        var el = targetObj.el;
+        if (!el || !el.setAttribute) return;
+        if (el.getAttribute(targetObj.attr) !== translated) {
+          el.setAttribute(targetObj.attr, translated);
+        }
+      } else if (targetObj.type === 'title') {
+        document.title = translated;
+      }
+    } finally {
+      translating = false;
+    }
+  }
+
+  function scheduleFlush() {
+    if (flushTimer) return;
+    flushTimer = setTimeout(function () {
+      flushTimer = null;
+      pumpQueue();
+    }, 35);
+  }
+
+  function takeNextBatch() {
+    var batch = [];
+    var totalChars = 0;
+    while (queueOrder.length > 0 && batch.length < BATCH_SIZE) {
+      var key = queueOrder[0];
+      var len = key.length + 10;
+      if (batch.length > 0 && totalChars + len > BATCH_MAX_CHARS) break;
+      queueOrder.shift();
+      if (arCache.has(key) || inflightKeys.has(key)) continue;
+      inflightKeys.add(key);
+      batch.push(key);
+      totalChars += len;
+    }
+    return batch;
+  }
+
+  function pumpQueue() {
+    if (currentLang !== 'ar') return;
+    while (activeWorkers < MAX_CONCURRENT && queueOrder.length > 0) {
+      var batch = takeNextBatch();
+      if (batch.length === 0) break;
+      runBatch(batch);
+    }
+  }
+
+  function hasArabic(str) {
+    return typeof str === 'string' && /[\u0600-\u06FF]/.test(str);
+  }
+
+  function applyTranslatedPair(key, tr) {
+    if (!hasArabic(tr)) return false;
+    var clean = tr.replace(/US\s*\$/gi, '$').replace(/USD\s*\$/gi, '$').replace(/(\d+%)(?!\u200E)/g, '$1\u200E');
+    arCache.set(key, clean);
+    var targets = pendingNodes.get(key) || [];
+    pendingNodes.delete(key);
+    if (currentLang === 'ar') {
+      for (var j = 0; j < targets.length; j++) {
+        applyTarget(targets[j], clean);
+      }
+    }
+    return true;
+  }
+
+  function browserFallbackTranslate(items) {
+    var joined = items.join('\n');
+    var url =
+      'https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=ar&dt=t&q=' +
+      encodeURIComponent(joined);
+    return fetch(url)
+      .then(function (r) {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.json();
+      })
+      .then(function (data) {
+        if (!Array.isArray(data) || !Array.isArray(data[0])) return false;
+        var out = data[0].map(function (p) { return p && p[0] ? p[0] : ''; }).join('');
+        var parts = out.split(/\r?\n/);
+        if (parts.length !== items.length) return false;
+        var anyUpdated = false;
+        for (var i = 0; i < items.length; i++) {
+          if (applyTranslatedPair(items[i], parts[i])) anyUpdated = true;
+        }
+        return anyUpdated;
+      })
+      .catch(function () {
+        return false;
+      });
+  }
+
+  function runBatch(batch) {
+    activeWorkers++;
+    fetch('/api/translate', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ texts: batch, target: 'ar' })
+    })
+      .then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        var missing = [];
+        var updated = false;
+        if (data && data.success && Array.isArray(data.translations)) {
+          for (var i = 0; i < batch.length; i++) {
+            var key = batch[i];
+            var tr = data.translations[i];
+            if (applyTranslatedPair(key, tr)) {
+              updated = true;
+            } else {
+              missing.push(key);
+            }
+          }
+        } else {
+          missing = batch.slice();
+        }
+        if (updated) scheduleLocalCacheSave();
+        if (missing.length > 0 && currentLang === 'ar') {
+          return browserFallbackTranslate(missing).then(function (fbUpdated) {
+            if (fbUpdated) scheduleLocalCacheSave();
+          });
+        }
+      })
+      .catch(function () {
+        if (currentLang === 'ar') {
+          return browserFallbackTranslate(batch).then(function (fbUpdated) {
+            if (fbUpdated) scheduleLocalCacheSave();
+          });
+        }
+      })
+      .finally(function () {
+        for (var i = 0; i < batch.length; i++) {
+          inflightKeys.delete(batch[i]);
+          pendingNodes.delete(batch[i]);
+        }
+        activeWorkers--;
+        if (currentLang === 'ar' && queueOrder.length > 0) {
+          pumpQueue();
+        }
+      });
+  }
+
+  function isAboveFold(el) {
+    try {
+      var rect = el.getBoundingClientRect();
+      return rect.top < (window.innerHeight || 900) * 1.4 && rect.bottom >= -100;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function processTextNode(node, lang) {
     var parent = node.parentNode;
     if (!parent || parent.nodeType !== 1) return;
     if (SKIP_TAGS[parent.tagName]) return;
-    if (parent.closest && parent.closest('.pna-lang-switcher, #pna-modal-code, .modal-code-text, .hidden-code-mask')) return;
+    if (
+      parent.closest &&
+      parent.closest('.pna-lang-switcher, #pna-modal-code, .modal-code-text, .hidden-code-mask, [data-pna-no-translate]')
+    ) {
+      return;
+    }
     if (isIconElement(parent)) return;
 
     var isAr = lang === 'ar';
@@ -521,23 +797,30 @@
     if (isAr) {
       var src = stored !== undefined ? stored : node.nodeValue;
       if (!src || !src.trim()) return;
-      var translated = translateString(src);
-      if (translated && translated !== src.trim()) {
+      var trimmed = src.replace(/\s+/g, ' ').trim();
+
+      var instant = lookupInstant(src);
+      if (instant) {
         if (stored === undefined) origTextMap.set(node, src);
-        var nextVal = preserveWhitespace(src, translated);
+        var nextVal = preserveWhitespace(src, instant);
         if (node.nodeValue !== nextVal) node.nodeValue = nextVal;
+        return;
+      }
+
+      if (needsTranslation(src)) {
+        if (stored === undefined) origTextMap.set(node, src);
+        enqueueTarget(trimmed, { type: 'text', node: node }, isAboveFold(parent));
       }
     } else if (stored !== undefined) {
       if (node.nodeValue !== stored) node.nodeValue = stored;
     }
   }
 
-  function translateAttributes(root, lang) {
+  function processAttributes(root, lang) {
     if (!root || !root.querySelectorAll) return;
     var isAr = lang === 'ar';
     var attrs = ['placeholder', 'aria-label', 'title'];
-    var selector = '[placeholder], [aria-label], [title]';
-    var els = root.querySelectorAll(selector);
+    var els = root.querySelectorAll('[placeholder], [aria-label], [title]');
     for (var i = 0; i < els.length; i++) {
       var el = els[i];
       if (el.closest && el.closest('.pna-lang-switcher')) continue;
@@ -552,10 +835,14 @@
         if (isAr) {
           var origVal = map[attr] !== undefined ? map[attr] : el.getAttribute(attr);
           if (!origVal) continue;
-          var tr = ATTR_MAP[origVal.trim()] || translateString(origVal);
+          var key = origVal.replace(/\s+/g, ' ').trim();
+          var tr = ATTR_MAP[key] || lookupInstant(origVal);
           if (tr) {
             if (map[attr] === undefined) map[attr] = origVal;
             if (el.getAttribute(attr) !== tr) el.setAttribute(attr, tr);
+          } else if (needsTranslation(origVal)) {
+            if (map[attr] === undefined) map[attr] = origVal;
+            enqueueTarget(key, { type: 'attr', el: el, attr: attr }, isAboveFold(el));
           }
         } else if (map[attr] !== undefined) {
           if (el.getAttribute(attr) !== map[attr]) el.setAttribute(attr, map[attr]);
@@ -564,13 +851,16 @@
     }
   }
 
-  function translateTitle(lang) {
+  function processTitle(lang) {
     if (lang === 'ar') {
       if (!origTitle) origTitle = document.title;
-      var cleaned = origTitle.replace(/\s*\|\s*PlayNewApps.*$/i, '').trim();
-      var tr = translateString(cleaned);
-      if (tr) {
-        document.title = origTitle.indexOf('|') !== -1 ? tr + ' | PlayNewApps' : tr;
+      var key = origTitle.replace(/\s+/g, ' ').trim();
+      if (!key) return;
+      var instant = lookupInstant(key);
+      if (instant) {
+        document.title = instant;
+      } else if (needsTranslation(key)) {
+        enqueueTarget(key, { type: 'title' }, true);
       }
     } else if (origTitle) {
       document.title = origTitle;
@@ -584,22 +874,22 @@
     if (!root || translating) return;
     translating = true;
     try {
-      // Tag buttons BEFORE replacing text so coupon-reveal.js always works
+      // Always tag Show Code buttons BEFORE replacing text so coupon-reveal.js works seamlessly
       tagShowCodeButtons(root);
       tagDirectionalIcons(root, lang === 'ar');
 
       var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
       var node;
       while ((node = walker.nextNode())) {
-        translateTextNode(node, lang);
+        processTextNode(node, lang);
       }
 
-      translateAttributes(root, lang);
+      processAttributes(root, lang);
       if (root === document.body) {
-        translateTitle(lang);
+        processTitle(lang);
       }
     } catch (e) {
-      // Silently ignore any DOM edge cases
+      // Silently ignore DOM edge cases
     } finally {
       translating = false;
     }
@@ -655,7 +945,7 @@
       return;
     }
 
-    // 2. Tailwind CDN coupon / review header (right-side action div)
+    // 2. Tailwind CDN coupon / review header (action div)
     var twHeader = document.querySelector('header');
     if (twHeader) {
       var row = twHeader.querySelector('.flex.items-center.justify-between') || twHeader;
@@ -676,7 +966,7 @@
     // 3. Fallback floating toggle for headerless pages (404 / 410)
     switcher.style.position = 'fixed';
     switcher.style.top = '16px';
-    switcher.style.right = '16px';
+    switcher.style.left = '16px';
     switcher.style.zIndex = '9999';
     document.body.appendChild(switcher);
     syncSwitcherButtons(currentLang);
@@ -718,16 +1008,24 @@
     } catch (e) {}
   }
 
-  // Expose public API
   window.PNA_LANG = {
     get: function () { return currentLang; },
     set: setLanguage,
     isArabic: function () { return currentLang === 'ar'; },
     translate: function (str) {
       if (currentLang !== 'ar') return str;
-      return translateString(str) || str;
+      return lookupInstant(str) || str;
     },
-    isShowCodeText: isShowCodeText
+    isShowCodeText: function (txt) {
+      var low = (txt || '').replace(/\s+/g, ' ').trim().toLowerCase();
+      return (
+        low === 'show code' ||
+        low === 'get code' ||
+        low === 'إظهار الكود' ||
+        low === 'احصل على الكود' ||
+        low === 'عرض الكود'
+      );
+    }
   };
   window.setPlayNewAppsLang = setLanguage;
 
