@@ -5288,7 +5288,8 @@
     "affiliateUrl": "https://naiawork.com/g/wqjhitsyjqb68b264a765ea594bb46/",
     "affiliateLink": "https://naiawork.com/g/wqjhitsyjqb68b264a765ea594bb46/",
     "badge": "FEATURED DEAL",
-    "expiry": "2026-12-31"
+    "expiry": "2026-12-31",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "discovercars-full-coverage",
@@ -5302,7 +5303,8 @@
     "affiliateUrl": "https://naiawork.com/g/wqjhitsyjqb68b264a765ea594bb46/",
     "affiliateLink": "https://naiawork.com/g/wqjhitsyjqb68b264a765ea594bb46/",
     "badge": "FULL COVERAGE",
-    "expiry": "2026-12-31"
+    "expiry": "2026-12-31",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "discovercars-free-cancellation",
@@ -5316,7 +5318,8 @@
     "affiliateUrl": "https://naiawork.com/g/wqjhitsyjqb68b264a765ea594bb46/",
     "affiliateLink": "https://naiawork.com/g/wqjhitsyjqb68b264a765ea594bb46/",
     "badge": "FLEXIBLE BOOKING",
-    "expiry": "2026-12-31"
+    "expiry": "2026-12-31",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "discovercars-all-inclusive-rates",
@@ -5330,7 +5333,8 @@
     "affiliateUrl": "https://naiawork.com/g/wqjhitsyjqb68b264a765ea594bb46/",
     "affiliateLink": "https://naiawork.com/g/wqjhitsyjqb68b264a765ea594bb46/",
     "badge": "ALL TAXES INCLUDED",
-    "expiry": "2026-12-31"
+    "expiry": "2026-12-31",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "discovercars-unlimited-mileage",
@@ -5344,7 +5348,8 @@
     "affiliateUrl": "https://naiawork.com/g/wqjhitsyjqb68b264a765ea594bb46/",
     "affiliateLink": "https://naiawork.com/g/wqjhitsyjqb68b264a765ea594bb46/",
     "badge": "ROAD TRIP READY",
-    "expiry": "2026-12-31"
+    "expiry": "2026-12-31",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "discovercars-free-additional-driver",
@@ -5358,7 +5363,8 @@
     "affiliateUrl": "https://naiawork.com/g/wqjhitsyjqb68b264a765ea594bb46/",
     "affiliateLink": "https://naiawork.com/g/wqjhitsyjqb68b264a765ea594bb46/",
     "badge": "SPECIAL OFFER",
-    "expiry": "2026-12-31"
+    "expiry": "2026-12-31",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "keycense-autodesk-bts20",
@@ -7210,7 +7216,8 @@
     "verified": true,
     "affiliateUrl": "https://cafxq.com/g/913bhutj0zb68b264a76a8b9cbb737/",
     "affiliateLink": "https://cafxq.com/g/913bhutj0zb68b264a76a8b9cbb737/",
-    "expiry": "2026-12-31"
+    "expiry": "2026-12-31",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "italki-trial-50",
@@ -7535,7 +7542,8 @@
     "expiry": "Dec 31, 2026",
     "affiliateLink": "https://xcdus.com/g/0xtgjon8aeb68b264a76a2e4f55a9f/",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "flyfi-dubai-uae",
@@ -7555,7 +7563,8 @@
     "expiry": "Dec 31, 2026",
     "affiliateLink": "https://xcdus.com/g/0xtgjon8aeb68b264a76a2e4f55a9f/",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "flyfi-bitcoin-travel",
@@ -7576,7 +7585,8 @@
     "expiry": "Dec 31, 2026",
     "affiliateLink": "https://xcdus.com/g/0xtgjon8aeb68b264a76a2e4f55a9f/",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "flyfi-ethereum-payments",
@@ -7596,7 +7606,8 @@
     "expiry": "Dec 31, 2026",
     "affiliateLink": "https://xcdus.com/g/0xtgjon8aeb68b264a76a2e4f55a9f/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "flyfi-zero-account",
@@ -7616,7 +7627,8 @@
     "expiry": "Dec 31, 2026",
     "affiliateLink": "https://xcdus.com/g/0xtgjon8aeb68b264a76a2e4f55a9f/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "flyfi-stablecoin-rates",
@@ -7636,7 +7648,8 @@
     "expiry": "Dec 31, 2026",
     "affiliateLink": "https://xcdus.com/g/0xtgjon8aeb68b264a76a2e4f55a9f/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "flyfi-conference-packages",
@@ -7656,7 +7669,8 @@
     "expiry": "Dec 31, 2026",
     "affiliateLink": "https://xcdus.com/g/0xtgjon8aeb68b264a76a2e4f55a9f/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "flyfi-luxury-collection",
@@ -7676,7 +7690,8 @@
     "expiry": "Dec 31, 2026",
     "affiliateLink": "https://xcdus.com/g/0xtgjon8aeb68b264a76a2e4f55a9f/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "flyfi-best-price",
@@ -7696,7 +7711,8 @@
     "expiry": "Dec 31, 2026",
     "affiliateLink": "https://xcdus.com/g/0xtgjon8aeb68b264a76a2e4f55a9f/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "flyfi-instant-voucher",
@@ -7716,7 +7732,8 @@
     "expiry": "Dec 31, 2026",
     "affiliateLink": "https://xcdus.com/g/0xtgjon8aeb68b264a76a2e4f55a9f/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "war-thunder-bonus",
@@ -7737,7 +7754,8 @@
     "expiry": "Dec 31, 2026",
     "affiliateLink": "https://naiawork.com/g/3oqdtx0q5jb68b264a761715a9e553/",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "war-thunder-mmo",
@@ -7757,7 +7775,8 @@
     "expiry": "Dec 31, 2026",
     "affiliateLink": "https://naiawork.com/g/3oqdtx0q5jb68b264a761715a9e553/",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "war-thunder-premium",
@@ -7778,7 +7797,8 @@
     "expiry": "Dec 31, 2026",
     "affiliateLink": "https://naiawork.com/g/3oqdtx0q5jb68b264a761715a9e553/",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "war-thunder-eagles",
@@ -7798,7 +7818,8 @@
     "expiry": "Dec 31, 2026",
     "affiliateLink": "https://naiawork.com/g/3oqdtx0q5jb68b264a761715a9e553/",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "war-thunder-vehicle-packs",
@@ -7818,7 +7839,8 @@
     "expiry": "Dec 31, 2026",
     "affiliateLink": "https://naiawork.com/g/3oqdtx0q5jb68b264a761715a9e553/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "war-thunder-starter",
@@ -7838,7 +7860,8 @@
     "expiry": "Dec 31, 2026",
     "affiliateLink": "https://naiawork.com/g/3oqdtx0q5jb68b264a761715a9e553/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "war-thunder-vehicles",
@@ -7858,7 +7881,8 @@
     "expiry": "Dec 31, 2026",
     "affiliateLink": "https://naiawork.com/g/3oqdtx0q5jb68b264a761715a9e553/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "war-thunder-events",
@@ -7878,7 +7902,8 @@
     "expiry": "Dec 31, 2026",
     "affiliateLink": "https://naiawork.com/g/3oqdtx0q5jb68b264a761715a9e553/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "war-thunder-battle-pass",
@@ -7898,7 +7923,8 @@
     "expiry": "Dec 31, 2026",
     "affiliateLink": "https://naiawork.com/g/3oqdtx0q5jb68b264a761715a9e553/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "war-thunder-gaijin-store",
@@ -7918,7 +7944,8 @@
     "expiry": "Dec 31, 2026",
     "affiliateLink": "https://naiawork.com/g/3oqdtx0q5jb68b264a761715a9e553/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "aliexpress-afa2",
@@ -7938,7 +7965,8 @@
     "expiry": "Aug 7, 2026",
     "affiliateLink": "https://rzekl.com/g/9y2j6lirzeb68b264a7616525dc3e8/?i=3",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-08-07"
   },
   {
     "id": "aliexpress-afa9",
@@ -7958,7 +7986,8 @@
     "expiry": "Aug 7, 2026",
     "affiliateLink": "https://rzekl.com/g/9y2j6lirzeb68b264a7616525dc3e8/?i=3",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-08-07"
   },
   {
     "id": "aliexpress-afa55",
@@ -7978,7 +8007,8 @@
     "expiry": "Aug 7, 2026",
     "affiliateLink": "https://rzekl.com/g/9y2j6lirzeb68b264a7616525dc3e8/?i=3",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-08-07"
   },
   {
     "id": "aliexpress-sitewide-summer",
@@ -7998,7 +8028,8 @@
     "expiry": "Aug 7, 2026",
     "affiliateLink": "https://rzekl.com/g/1e8d114494b68b264a7616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fssr%2F300002660%2FDeals-HomePage%3F",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-08-07"
   },
   {
     "id": "aliexpress-choice-day",
@@ -8115,7 +8146,8 @@
     "expiry": "Dec 31, 2026",
     "affiliateLink": "https://dorinebeaumont.com/g/84e1j7pvh1b68b264a76f271888eea/",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "hacoo-top20",
@@ -8135,7 +8167,8 @@
     "expiry": "Dec 31, 2026",
     "affiliateLink": "https://dorinebeaumont.com/g/84e1j7pvh1b68b264a76f271888eea/",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "hacoo-ol39",
@@ -8155,7 +8188,8 @@
     "expiry": "Dec 31, 2026",
     "affiliateLink": "https://dorinebeaumont.com/g/84e1j7pvh1b68b264a76f271888eea/",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "hacoo-sauk11",
@@ -8175,7 +8209,8 @@
     "expiry": "Dec 31, 2026",
     "affiliateLink": "https://dorinebeaumont.com/g/84e1j7pvh1b68b264a76f271888eea/",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "hacoo-up-to-80-off",
@@ -8195,7 +8230,8 @@
     "expiry": "Dec 31, 2026",
     "affiliateLink": "https://dorinebeaumont.com/g/84e1j7pvh1b68b264a76f271888eea/",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "hacoo-fashion-shoes-accessories",
@@ -8215,7 +8251,8 @@
     "expiry": "Dec 31, 2026",
     "affiliateLink": "https://dorinebeaumont.com/g/84e1j7pvh1b68b264a76f271888eea/",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "hacoo-trending-best-sellers",
@@ -8235,7 +8272,8 @@
     "expiry": "Dec 31, 2026",
     "affiliateLink": "https://dorinebeaumont.com/g/84e1j7pvh1b68b264a76f271888eea/",
     "isTop": true,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "hacoo-new-arrivals",
@@ -8255,7 +8293,8 @@
     "expiry": "Dec 31, 2026",
     "affiliateLink": "https://dorinebeaumont.com/g/84e1j7pvh1b68b264a76f271888eea/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "hacoo-daily-flash-deals",
@@ -8275,7 +8314,8 @@
     "expiry": "Dec 31, 2026",
     "affiliateLink": "https://dorinebeaumont.com/g/84e1j7pvh1b68b264a76f271888eea/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "hacoo-seasonal-clearance-sale",
@@ -8295,7 +8335,8 @@
     "expiry": "Dec 31, 2026",
     "affiliateLink": "https://dorinebeaumont.com/g/84e1j7pvh1b68b264a76f271888eea/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "hacoo-shipping-from-5",
@@ -8315,7 +8356,8 @@
     "expiry": "Dec 31, 2026",
     "affiliateLink": "https://dorinebeaumont.com/g/84e1j7pvh1b68b264a76f271888eea/",
     "isTop": false,
-    "status": "active"
+    "status": "active",
+    "expiryDate": "2026-12-31"
   },
   {
     "id": "adobe-student-discount",
@@ -15706,6 +15748,75 @@
     "link": "https://ficca2021.com/g/c03arsuvrub68b264a76f3199c6ed1/?ulp=https://www.reebok.sa/ar",
     "affiliateUrl": "https://ficca2021.com/g/c03arsuvrub68b264a76f3199c6ed1/?ulp=https://www.reebok.sa/ar",
     "url": "https://ficca2021.com/g/c03arsuvrub68b264a76f3199c6ed1/?ulp=https://www.reebok.sa/ar",
+    "expiryDate": "",
+    "status": "active",
+    "position": 3,
+    "terms": "Prices and offers change on the store site. Check the final total at checkout."
+  },
+  {
+    "id": "aliexpress-sa-1",
+    "store": {
+      "id": "aliexpress",
+      "name": "AliExpress",
+      "logo": "/assets/images/brands/aliexpress.svg"
+    },
+    "storeId": "aliexpress",
+    "title": "AliExpress Arabic store: Choice deals and daily sale prices",
+    "description": "Shop the Arabic AliExpress store through our affiliate link. Choice items, bundle deals and coin rewards change daily.",
+    "code": "",
+    "discount": "",
+    "type": "deal",
+    "category": "Shopping",
+    "featured": true,
+    "link": "https://rzekl.com/g/1e8d114494b68b264a7616525dc3e8/?ulp=https://ar.aliexpress.com/",
+    "affiliateUrl": "https://rzekl.com/g/1e8d114494b68b264a7616525dc3e8/?ulp=https://ar.aliexpress.com/",
+    "url": "https://rzekl.com/g/1e8d114494b68b264a7616525dc3e8/?ulp=https://ar.aliexpress.com/",
+    "expiryDate": "",
+    "status": "active",
+    "position": 1,
+    "terms": "Prices and offers change on the store site. Check the final total at checkout."
+  },
+  {
+    "id": "aliexpress-sa-2",
+    "store": {
+      "id": "aliexpress",
+      "name": "AliExpress",
+      "logo": "/assets/images/brands/aliexpress.svg"
+    },
+    "storeId": "aliexpress",
+    "title": "AliExpress Choice Day and bundle deals",
+    "description": "Look for Choice items and bundle deals where buying several items can reduce delivery cost. Check the final total at checkout.",
+    "code": "",
+    "discount": "",
+    "type": "deal",
+    "category": "Shopping",
+    "featured": false,
+    "link": "https://rzekl.com/g/1e8d114494b68b264a7616525dc3e8/?ulp=https://ar.aliexpress.com/",
+    "affiliateUrl": "https://rzekl.com/g/1e8d114494b68b264a7616525dc3e8/?ulp=https://ar.aliexpress.com/",
+    "url": "https://rzekl.com/g/1e8d114494b68b264a7616525dc3e8/?ulp=https://ar.aliexpress.com/",
+    "expiryDate": "",
+    "status": "active",
+    "position": 2,
+    "terms": "Prices and offers change on the store site. Check the final total at checkout."
+  },
+  {
+    "id": "aliexpress-sa-3",
+    "store": {
+      "id": "aliexpress",
+      "name": "AliExpress",
+      "logo": "/assets/images/brands/aliexpress.svg"
+    },
+    "storeId": "aliexpress",
+    "title": "AliExpress new user and app offers",
+    "description": "New-user and app offers appear in the AliExpress app and Arabic store. Confirm the offer on the product page before you pay.",
+    "code": "",
+    "discount": "",
+    "type": "deal",
+    "category": "Shopping",
+    "featured": false,
+    "link": "https://rzekl.com/g/1e8d114494b68b264a7616525dc3e8/?ulp=https://ar.aliexpress.com/",
+    "affiliateUrl": "https://rzekl.com/g/1e8d114494b68b264a7616525dc3e8/?ulp=https://ar.aliexpress.com/",
+    "url": "https://rzekl.com/g/1e8d114494b68b264a7616525dc3e8/?ulp=https://ar.aliexpress.com/",
     "expiryDate": "",
     "status": "active",
     "position": 3,
