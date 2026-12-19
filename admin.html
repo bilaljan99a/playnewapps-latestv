@@ -227,6 +227,40 @@ function wireCategoryPicker(id,selected){
   drawChips();
   return {get:()=>[...chosen],getNew:()=>[...newNames]};
 }
+function storePickerHTML(id,selectedId){
+  const sel=DB.stores.find(x=>x.id===selectedId);
+  return `<label>Store — ye offer kis store ka hai?</label>
+  <small class="help">Store ka naam type karen, matching stores show honge, click karke select karen. Example: “edraw” type karen to Edrawsoft aayega.</small>
+  <input type="hidden" name="storeId" id="f-storeId" value="${esc(selectedId||'')}">
+  <input type="text" id="${id}-search" value="${esc(sel?sel.name:'')}" placeholder="Store search karen — example: edraw, noon, metro" autocomplete="off">
+  <div class="cat-suggest" id="${id}-suggest" style="display:none"></div>`;
+}
+function wireStorePicker(id){
+  const search=document.getElementById(id+'-search'),suggest=document.getElementById(id+'-suggest'),hidden=document.getElementById('f-storeId');
+  const draw=()=>{
+    const q=search.value.trim().toLowerCase();
+    if(q.length<1){suggest.style.display='none';return}
+    const matches=DB.stores.filter(st=>st.name.toLowerCase().includes(q)||st.id.includes(q)).slice(0,20);
+    suggest.style.display='block';
+    suggest.innerHTML=matches.length?matches.map(st=>`<button type="button" data-store="${esc(st.id)}">${st.logo?`<img class="logo" style="width:26px;height:26px;vertical-align:middle;margin-right:8px" src="${esc(st.logo)}" alt="" onerror="this.style.display='none'">`:''}<b>${esc(st.name)}</b> <small>${esc(st.id)}${st.region==='Saudi Arabia'?' · Saudi Arabia':''}</small></button>`).join('')
+      :'<div class="none">Koi store nahi mila. Naam check karen, ya pehle Stores section se store add karen.</div>';
+    suggest.querySelectorAll('[data-store]').forEach(b=>b.onclick=()=>{
+      const st=DB.stores.find(x=>x.id===b.dataset.store);
+      hidden.value=st.id;search.value=st.name;suggest.style.display='none';
+    });
+  };
+  search.addEventListener('input',()=>{hidden.value='';draw()});
+  search.addEventListener('focus',draw);
+  return ()=>hidden.value;
+}
+function storeSearchInputHTML(id,placeholder){
+  return `<input id="${id}" list="${id}-list" placeholder="${esc(placeholder)}" autocomplete="off" style="width:auto;margin:0;min-width:220px">
+  <datalist id="${id}-list">${DB.stores.map(st=>`<option value="${esc(st.name)}"></option>`).join('')}</datalist>`;
+}
+function storeIdFromName(name){
+  const st=DB.stores.find(x=>x.name.toLowerCase()===String(name||'').trim().toLowerCase()||x.id===String(name||'').trim());
+  return st?st.id:'';
+}
 async function saveNewCategories(names){
   const fresh=(names||[]).filter(n=>!DB.categories.some(c=>c.name.toLowerCase()===n.toLowerCase()));
   if(!fresh.length)return;
@@ -782,7 +816,7 @@ function viewStores(v){syncListRoute();
     <option value="Saudi Arabia" ${storeRegion==='Saudi Arabia'?'selected':''}>🇸🇦 Saudi Arabia</option>
     <option value="__global" ${storeRegion==='__global'?'selected':''}>🌍 Global / English</option>
     ${regions.filter(r=>r!=='Saudi Arabia').map(r=>`<option value="${esc(r)}" ${storeRegion===r?'selected':''}>${esc(r)}</option>`).join('')}</select>
-   <select id="fcat"><option value="">All categories</option>${allCategoryNames().map(c=>`<option ${storeCat===c?'selected':''}>${esc(c)}</option>`).join('')}</select>
+   <input id="fcat-search" list="fcat-list" placeholder="Category filter — naam type karen" value="${esc(storeCat)}" autocomplete="off" style="width:auto;margin:0;min-width:200px"><datalist id="fcat-list">${allCategoryNames().map(c=>`<option value="${esc(c)}"></option>`).join('')}</datalist>
    <select id="fstorefilter"><option value="">All stores</option>
     <option value="featured" ${storeFilter==='featured'?'selected':''}>Featured only</option>
     <option value="no-offers" ${storeFilter==='no-offers'?'selected':''}>Without offers only</option>
@@ -813,7 +847,7 @@ function viewStores(v){syncListRoute();
   <span class="spacer"></span><button class="btn" id="save-feat">Save featured changes</button></div></div>`;
   $('#q').oninput=e=>{storeQ=e.target.value.toLowerCase();storePage=0;render();const q=$('#q');q.focus();q.setSelectionRange(q.value.length,q.value.length)};
   $('#fregion').onchange=e=>{storeRegion=e.target.value;storePage=0;render()};
-  $('#fcat').onchange=e=>{storeCat=e.target.value;storePage=0;render()};
+  $('#fcat-search').onchange=e=>{storeCat=allCategoryNames().includes(e.target.value.trim())?e.target.value.trim():'';storePage=0;render()};
   $('#fstorefilter').onchange=e=>{storeFilter=e.target.value;storePage=0;render()};
   $('#fnetwork').onchange=e=>{storeNetwork=e.target.value;storePage=0;render()};
   $('#fstatus').onchange=e=>{storeStatus=e.target.value;storePage=0;render()};
@@ -1161,7 +1195,7 @@ function viewOffers(v){syncListRoute();
   v.innerHTML=`<h2>Offers &amp; Coupons</h2><p class="sub">${rows.length} of ${DB.coupons.length} offers shown${offerFilterLabel?' · '+offerFilterLabel:''}. Only add codes, discounts and expiry dates you have actually checked.</p>
   <div class="panel"><div class="toolbar">
    <input id="q" placeholder="Search offers..." value="${esc(offerQ)}">
-   <select id="fstore"><option value="">All stores</option>${DB.stores.map(s=>`<option value="${esc(s.id)}" ${offerStore===s.id?'selected':''}>${esc(s.name)}</option>`).join('')}</select>
+   ${storeSearchInputHTML('fstore-search','Store filter — naam type karen')}
    <select id="ftype"><option value="">All types</option>${types.map(t=>`<option value="${esc(t)}" ${offerType===t?'selected':''}>${esc(typeRecord(t).label)}</option>`).join('')}</select>
    <select id="ffilter"><option value="">All offers</option>
     <option value="expired" ${offerFilter==='expired'?'selected':''}>Expired only</option>
@@ -1191,7 +1225,7 @@ function viewOffers(v){syncListRoute();
   <button class="btn alt small" id="next" ${offerPage>=pages-1?'disabled':''}>Next →</button>
   <span class="spacer"></span><button class="btn" id="save-feat">Save featured changes</button></div></div>`;
   $('#q').oninput=e=>{offerQ=e.target.value.toLowerCase();offerPage=0;render();const q=$('#q');q.focus();q.setSelectionRange(q.value.length,q.value.length)};
-  $('#fstore').onchange=e=>{offerStore=e.target.value;offerPage=0;render()};
+  {const inp=$('#fstore-search');inp.value=offerStore?storeName(offerStore):'';inp.onchange=()=>{offerStore=storeIdFromName(inp.value);offerPage=0;render()}}
   $('#ftype').onchange=e=>{offerType=e.target.value;offerPage=0;render()};
   $('#ffilter').onchange=e=>{offerFilter=e.target.value;offerPage=0;render()};
   $('#prev').onclick=()=>{offerPage--;render()};$('#next').onclick=()=>{offerPage++;render()};
@@ -1233,7 +1267,7 @@ function offerForm(idx,presetStore,after){
   const types=enabledTypes(c.type);
   openModal(idx==null?'Add offer':'Edit offer',`
    <div class="grid2">
-    <div>${field('storeId','Store',sid,{type:'select',options:DB.stores.map(s=>({value:s.id,label:s.name}))})}</div>
+    <div>${storePickerHTML('offer-store',sid)}</div>
     <div>${field('type','Coupon type',typeKey(c.type||'sale'),{type:'select',options:types.map(t=>({value:t.key,label:t.label}))})}</div>
    </div>
    ${field('title','Title',c.title||'',{required:true})}
@@ -1255,6 +1289,7 @@ function offerForm(idx,presetStore,after){
    <p><small>Offer image/logo is taken from the store logo automatically.</small></p>`,
   async fd=>{
     const get=n=>String(fd.get(n)||'').trim();
+    if(!get('storeId'))throw new Error('Store select karen — naam type karke matching store par click karen.');
     const st=DB.stores.find(s=>s.id===get('storeId'))||{};
     const rec=idx==null?{id:get('storeId')+'-'+Date.now()}:DB.coupons[idx];
     Object.assign(rec,{storeId:get('storeId'),
@@ -1270,13 +1305,14 @@ function offerForm(idx,presetStore,after){
     await save('coupons',idx==null?'Offer added':'Offer updated');
     renderNav();if(after)after();else render();
   },idx==null?'Add offer & save':'Save offer',true);
+  wireStorePicker('offer-store');
   wireImageField('offer-img','banners',()=>slugify($('#f-title').value||'offer'));
 }
 function multipleCouponsForm(presetStore){openRoute('offers',{add:'multiple',...(presetStore?{store:presetStore}:{})});
   const sid=presetStore||(DB.stores[0]&&DB.stores[0].id)||'';
   openModal('Add multiple coupons',`
    <div class="grid2">
-    <div>${field('storeId','Store',sid,{type:'select',options:DB.stores.map(s=>({value:s.id,label:s.name}))})}</div>
+    <div>${storePickerHTML('offer-store',sid)}</div>
     <div>${field('type','Coupon type','sale',{type:'select',options:enabledTypes().map(t=>({value:t.key,label:t.label}))})}</div>
     <div>${field('status','Status','active',{type:'select',options:[{value:'active',label:'Active'},{value:'inactive',label:'Inactive'}]})}</div>
     <div>${field('expiryDate','Default expiry date (only if real)','',{type:'date'})}</div>
@@ -1287,6 +1323,7 @@ function multipleCouponsForm(presetStore){openRoute('offers',{add:'multiple',...
    <textarea id="multi-lines" rows="10" placeholder="20% off sitewide | SAVE20 | 20% OFF | 2026-12-31 | https://..."></textarea>`,
   async fd=>{
     const get=n=>String(fd.get(n)||'').trim();
+    if(!get('storeId'))throw new Error('Store select karen — naam type karke matching store par click karen.');
     const st=DB.stores.find(s=>s.id===get('storeId'))||{};
     const lines=$('#multi-lines').value.split('\n').map(x=>x.trim()).filter(Boolean);
     if(!lines.length)throw new Error('Add at least one coupon line.');
@@ -1305,6 +1342,7 @@ function multipleCouponsForm(presetStore){openRoute('offers',{add:'multiple',...
     await save('coupons',recs.length+' coupons added');
     renderNav();render();
   },'Add all coupons',true);
+  wireStorePicker('offer-store');
 }
 
 /* ---------- Categories ---------- */
@@ -1786,12 +1824,12 @@ function viewHomepage(v){
 
   <div class="panel"><h3>Saudi Arabia stores (${home.saudiStoreIds.length})</h3><p><small>Ye stores homepage ke Saudi Arabia section mein isi order mein dikhte hain. Store add karte waqt Region Saudi Arabia select karne se store yahan khud aa jata hai.</small></p>
   <table><tr><th>#</th><th>Store</th><th>Order</th></tr>${listHTML(home.saudiStoreIds,'saudiStoreIds')}</table>
-  <div class="row" style="margin-top:10px"><select id="add-saudi" style="width:auto;margin:0">${storeOptions()}</select>
+  <div class="row" style="margin-top:10px">${storeSearchInputHTML('add-saudi','Saudi store search karen')}
   <button class="btn alt small" id="add-saudi-btn">Add to Saudi section</button></div></div>
 
   <div class="panel"><h3>Featured Partner Stores (${home.featuredStoreIds.length})</h3><p><small>Homepage par khaas tor par dikhaye janay walay stores, isi order mein.</small></p>
   <table><tr><th>#</th><th>Store</th><th>Order</th></tr>${listHTML(home.featuredStoreIds,'featuredStoreIds')}</table>
-  <div class="row" style="margin-top:10px"><select id="add-feat" style="width:auto;margin:0">${storeOptions()}</select>
+  <div class="row" style="margin-top:10px">${storeSearchInputHTML('add-feat','Featured store search karen')}
   <button class="btn alt small" id="add-feat-btn">Add to Featured</button></div></div>
 
   <div class="panel"><h3>Most Popular offers — one per store (${home.mostPopularOfferIds.length})</h3><p><small>Homepage ki Most Popular list. Har store ka sirf ek offer rakha jata hai taake list mein variety rahe.</small></p>
@@ -1802,10 +1840,10 @@ function viewHomepage(v){
   <button class="btn alt small" data-move="mostPopularOfferIds:${n}:1" ${n===home.mostPopularOfferIds.length-1?'disabled':''}>↓</button>
   <button class="btn alt small" data-remove="mostPopularOfferIds:${n}">Remove</button></td></tr>`}).join('')||'<tr><td colspan="4">None selected.</td></tr>'}
   </table>
-  <div class="row" style="margin-top:10px"><select id="add-pop" style="width:auto;margin:0;max-width:520px">
-  ${DB.coupons.filter(c=>isFeatured(c)).slice(0,200).map(c=>`<option value="${esc(c.id)}">${esc(storeName(c.storeId||(c.store&&c.store.id)))} — ${esc((c.title||'').slice(0,70))}</option>`).join('')}
-  </select><button class="btn alt small" id="add-pop-btn">Add offer</button></div>
-  <p><small>Only featured offers are listed. Tick Featured in Offers &amp; Coupons first if an offer is missing.</small></p></div>
+  <div class="row" style="margin-top:10px"><input id="add-pop" list="add-pop-list" placeholder="Featured offer search karen — store ya offer naam type karen" autocomplete="off" style="width:auto;margin:0;min-width:340px">
+  <datalist id="add-pop-list">${DB.coupons.filter(c=>isFeatured(c)).map(c=>`<option value="${esc(storeName(c.storeId||(c.store&&c.store.id))+' — '+(c.title||''))}"></option>`).join('')}</datalist>
+  <button class="btn alt small" id="add-pop-btn">Add offer</button></div>
+  <p><small>Sirf featured offers search mein aayenge. Offer na mile to pehle Offers &amp; Coupons mein usay Featured tick karen.</small></p></div>
 
   <div class="panel"><h3>Popular Categories (${home.popularCategories.length})</h3>
   <table><tr><th>#</th><th>Category</th><th>Order</th></tr>
@@ -1855,10 +1893,13 @@ function viewHomepage(v){
     if(j<0||j>=home.banners.length)return;
     [home.banners[i],home.banners[j]]=[home.banners[j],home.banners[i]];render();
   });
-  $('#add-saudi-btn').onclick=()=>{const id=$('#add-saudi').value;if(!home.saudiStoreIds.includes(id))home.saudiStoreIds.push(id);render()};
-  $('#add-feat-btn').onclick=()=>{const id=$('#add-feat').value;if(!home.featuredStoreIds.includes(id))home.featuredStoreIds.push(id);render()};
+  $('#add-saudi-btn').onclick=()=>{const id=storeIdFromName($('#add-saudi').value);if(!id){msg('Store list mein se select karen — naam type karke matching store par click karen.','warn');return}if(!home.saudiStoreIds.includes(id))home.saudiStoreIds.push(id);render()};
+  $('#add-feat-btn').onclick=()=>{const id=storeIdFromName($('#add-feat').value);if(!id){msg('Store list mein se select karen — naam type karke matching store par click karen.','warn');return}if(!home.featuredStoreIds.includes(id))home.featuredStoreIds.push(id);render()};
   $('#add-pop-btn').onclick=()=>{
-    const id=$('#add-pop').value;const c=DB.coupons.find(x=>x.id===id);
+    const label=$('#add-pop').value.trim();
+    const c=DB.coupons.find(x=>isFeatured(x)&&(storeName(x.storeId||(x.store&&x.store.id))+' — '+(x.title||''))===label);
+    if(!c){msg('Featured offer list mein se select karen — naam type karke matching offer par click karen.','warn');return}
+    const id=c.id;
     const sid=c?(c.storeId||(c.store&&c.store.id)):'';
     const clash=home.mostPopularOfferIds.some(oid=>{const o=DB.coupons.find(x=>x.id===oid);return o&&(o.storeId||(o.store&&o.store.id))===sid});
     if(clash){msg('Most Popular allows one offer per store. Remove the existing '+storeName(sid)+' offer first.','warn');return}
