@@ -215,11 +215,14 @@
     cards.forEach(function (el) { el.remove(); });
   }
   function removeStatusBar() {
-    document.querySelectorAll('span,div').forEach(function (el) {
-      if (el.children.length === 0 && el.textContent.trim() === 'Offers Available Today') {
+    // Bilal rule: no strip under the store title, ever. Title, then tabs, then offers.
+    document.querySelectorAll('.store-live-status-bar').forEach(function (el) { el.remove(); });
+    document.querySelectorAll('span,div,h2').forEach(function (el) {
+      var txt = el.textContent.trim();
+      if (txt === 'Offers Available Today' || txt.indexOf('Store guide, current offers') === 0) {
         var node = el;
-        while (node.parentElement && node.parentElement.textContent.length < 240 && !node.parentElement.querySelector('article')) node = node.parentElement;
-        if (/Updated regularly|Working|2026/.test(node.textContent)) node.remove();
+        while (node.parentElement && node.parentElement.textContent.length < 300 && !node.parentElement.querySelector('article') && !node.parentElement.querySelector('h1')) node = node.parentElement;
+        node.remove();
       }
     });
   }

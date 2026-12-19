@@ -14577,8 +14577,8 @@
       "logo": "/assets/stores/temu/logo.svg"
     },
     "storeId": "temu",
-    "title": "$100 Coupon Bundle for New App Downloaders & Registered Shoppers",
-    "description": "Download the official Temu app and register an account to receive a verified $100 multi-voucher discount bundle on electronics, home goods, and apparel.",
+    "title": "Check Current Offers and Sale Prices on Temu for Saudi Arabia",
+    "description": "See live flash deals, bundle offers and app promotions on Temu. Headline bundle values usually come as smaller vouchers with conditions, so judge the order by the final checkout total.",
     "code": "",
     "discount": "",
     "type": "deal",
@@ -14600,8 +14600,8 @@
       "logo": "/assets/stores/temu/logo.svg"
     },
     "storeId": "temu",
-    "title": "30% Off Your Entire First Order with Zero Minimum Spend",
-    "description": "Save an additional 30% across flash sale gadgets, kitchen accessories, pet supplies, and trending tech accessories.",
+    "title": "Temu Ramadan, Saudi National Day and White Friday Sales",
+    "description": "Plan bigger orders around Saudi sale windows, check product dimensions and customer photos, and compare the final total including delivery.",
     "code": "",
     "discount": "",
     "type": "deal",
@@ -14623,8 +14623,8 @@
       "logo": "/assets/stores/temu/logo.svg"
     },
     "storeId": "temu",
-    "title": "Free Standard Shipping on All Orders + 90-Day Free Returns",
-    "description": "Enjoy door-to-door tracking and free shipping with no minimum spend threshold on eligible marketplace merchandise.",
+    "title": "Temu App Promotions and Bank Card Offers",
+    "description": "App-only prices and bank-card promotions appear on Temu from time to time. Check the product page and checkout for offers that apply to your cart.",
     "code": "",
     "discount": "",
     "type": "deal",
@@ -15398,6 +15398,29 @@
     "source": "page-migration-2026-12-19"
   },
   {
+    "id": "noon-official-offer-20261219",
+    "store": {
+      "id": "noon",
+      "name": "noon",
+      "logo": "/assets/stores/noon/logo.svg"
+    },
+    "storeId": "noon",
+    "title": "noon One Free Trial: Free Delivery on Eligible Express Orders",
+    "description": "noon's own membership offer for new members. Check the current trial length, monthly price and free-delivery threshold inside your noon account before joining.",
+    "code": "",
+    "discount": "",
+    "type": "deal",
+    "category": "Shopping",
+    "featured": true,
+    "link": "https://www.noon.com/saudi-ar/",
+    "affiliateUrl": "https://www.noon.com/saudi-ar/",
+    "url": "https://www.noon.com/saudi-ar/",
+    "expiryDate": "",
+    "status": "active",
+    "position": 0,
+    "terms": "Prices and offers change on the store site. Check the final total at checkout."
+  },
+  {
     "id": "noon-sa-1",
     "store": {
       "id": "noon",
@@ -15464,6 +15487,29 @@
     "expiryDate": "",
     "status": "active",
     "position": 3,
+    "terms": "Prices and offers change on the store site. Check the final total at checkout."
+  },
+  {
+    "id": "namshi-official-offer-20261219",
+    "store": {
+      "id": "namshi",
+      "name": "Namshi",
+      "logo": "/assets/stores/namshi/logo.svg"
+    },
+    "storeId": "namshi",
+    "title": "Namshi First App Order Offer and Free Delivery Threshold",
+    "description": "Namshi runs its own first-order app offer and free delivery above a threshold shown at checkout. Confirm the discount and threshold in the Saudi app on the day you order.",
+    "code": "",
+    "discount": "",
+    "type": "deal",
+    "category": "Fashion",
+    "featured": true,
+    "link": "https://www.namshi.com/saudi-ar/",
+    "affiliateUrl": "https://www.namshi.com/saudi-ar/",
+    "url": "https://www.namshi.com/saudi-ar/",
+    "expiryDate": "",
+    "status": "active",
+    "position": 0,
     "terms": "Prices and offers change on the store site. Check the final total at checkout."
   },
   {
@@ -15950,6 +15996,29 @@
     "terms": "Prices and offers change on the store site. Check the final total at checkout."
   },
   {
+    "id": "eyewa-official-offer-20261219",
+    "store": {
+      "id": "eyewa",
+      "name": "Eyewa",
+      "logo": "/assets/stores/eyewa/logo.svg"
+    },
+    "storeId": "eyewa",
+    "title": "Eyewa Free Delivery Threshold and Free In-Store Eye Test",
+    "description": "Eyewa Saudi offers free delivery above the threshold on its shipping page and free eye tests at branches. Check the current threshold and book the eye test before ordering prescription lenses.",
+    "code": "",
+    "discount": "",
+    "type": "deal",
+    "category": "Beauty & Personal Care",
+    "featured": true,
+    "link": "https://dorinebeaumont.com/g/5brfq9vg0ib68b264a76b7da7466f8/?ulp=https://www.eyewa.com/sa-ar/",
+    "affiliateUrl": "https://dorinebeaumont.com/g/5brfq9vg0ib68b264a76b7da7466f8/?ulp=https://www.eyewa.com/sa-ar/",
+    "url": "https://dorinebeaumont.com/g/5brfq9vg0ib68b264a76b7da7466f8/?ulp=https://www.eyewa.com/sa-ar/",
+    "expiryDate": "",
+    "status": "active",
+    "position": 0,
+    "terms": "Prices and offers change on the store site. Check the final total at checkout."
+  },
+  {
     "id": "eyewa-sa-1",
     "store": {
       "id": "eyewa",
@@ -16154,6 +16223,29 @@
     "expiryDate": "",
     "status": "active",
     "position": 3,
+    "terms": "Prices and offers change on the store site. Check the final total at checkout."
+  },
+  {
+    "id": "reebok-official-offer-20261219",
+    "store": {
+      "id": "reebok",
+      "name": "Reebok",
+      "logo": "/assets/stores/reebok/logo.svg"
+    },
+    "storeId": "reebok",
+    "title": "Reebok Saudi Sale Collections and Bundle Offers",
+    "description": "Reduced prices and bundle offers are shown on reebok.sa collection pages. Judge the deal by the final cart total for your size, as popular sizes sell out first.",
+    "code": "",
+    "discount": "",
+    "type": "deal",
+    "category": "Sports & Fitness",
+    "featured": true,
+    "link": "https://ficca2021.com/g/c03arsuvrub68b264a76f3199c6ed1/?ulp=https://www.reebok.sa/ar",
+    "affiliateUrl": "https://ficca2021.com/g/c03arsuvrub68b264a76f3199c6ed1/?ulp=https://www.reebok.sa/ar",
+    "url": "https://ficca2021.com/g/c03arsuvrub68b264a76f3199c6ed1/?ulp=https://www.reebok.sa/ar",
+    "expiryDate": "",
+    "status": "active",
+    "position": 0,
     "terms": "Prices and offers change on the store site. Check the final total at checkout."
   },
   {

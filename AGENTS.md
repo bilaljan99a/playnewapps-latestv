@@ -13,7 +13,7 @@ When adding or generating a new Store / Coupon page (e.g. `[brand]-coupons.html`
   - Brand Logo box (`w-40 sm:w-52 h-16 sm:h-20` clean rounded border container) + Store H1 Title (e.g. `[Brand Name] Coupon Codes & Discount Offers (2026)`).
   - **STRICT RULE - No extra text, badges, rating pills, or subtitle paragraphs:** Do NOT add description paragraphs, subtitles, promotional badges (e.g. "VERIFIED OFFICIAL PARTNER", "30-DAY MONEY BACK"), or star rating blocks inside the top header card. The top card MUST contain ONLY the brand logo box and the H1 title.
   - **Top Coupons & Offers (Immediate Above-The-Fold Visibility):**
-    - `[X] Verified Offers Available Today` + `Updated Today` live status bar.
+    - **NO status strip under the title (Bilal, 19 Dec 2026, firm):** no 'Offers Available Today / Updated regularly / active codes / store guide' bar or any similar strip between the title card and the offers. Title, then All/Coupons/Offers tabs, then offers. Nothing in its place.
     - All verified coupon cards and promo deals must appear immediately right below the header card before any editorial body content.
   - **Standardized RetailMeNot Coupon Card Components:**
     - Top header bar: `Verified` pill + `CODE` / `SALE` type badge + `[X]% OFF` discount pill.
@@ -22,7 +22,7 @@ When adding or generating a new Store / Coupon page (e.g. `[brand]-coupons.html`
     - Action box: Fully hidden code mask (`••••••••`) with purple `Show Code` copy button OR direct blue `Get Deal` affiliate button.
     - Footer accordion: `Show Details (+)` expandable toggle with info icon and clear offer description. Hidden by default.
 - **Main Body (Below Coupons):**
-  - **3,000+ Words of Comprehensive Content:** Deep, authoritative, human-crafted guide matching the standard of flagship pages (like AliExpress, Lenovo, AdGuard, Crossout).
+  - **Minimum 1,000+ words on every store page (Bilal, 19 Dec 2026); flagship/Saudi pages much bigger:** Deep, authoritative, human-crafted guide matching the standard of flagship pages (like AliExpress, Lenovo, AdGuard, Crossout).
   - **Zero AI-Slop / Boilerplate:** Authentic, natural, conversational yet expert tone. Real insights, practical shopping advice, step-by-step instructions.
   - **Sections Required:**
     1. Introduction to the brand, ecosystem, and core offerings.
@@ -42,7 +42,7 @@ When adding or generating a new Store / Coupon page (e.g. `[brand]-coupons.html`
 - **Canonical & Meta Tags:** Explicit canonical URL, OpenGraph tags, Twitter Card tags, and meta descriptions.
 
 ### C. Visuals & Media
-- **Official Assets Only:** Use verified official logos, official platform screenshots, product line diagrams, or high-definition SVG infographics.
+- **Official Assets Only:** Use verified official logos, official platform screenshots and real product/store photos. **No AI-generated or abstract filler images and no generated SVG infographic banners** (Bilal, 19 Dec 2026) - if no real authentic image is available, use no image. Every content page carries a real reference image (official logo/product/store photo) and, where useful, an official YouTube video embed from the brand's own channel.
 - **Official Video Resources:** Embed or link official tutorials, product overviews, or video guides where available.
 
 ### D. Automatic Sitemap Inclusion
