@@ -1,5 +1,5 @@
 /* PlayNewApps unified coupon theme — linked from every *-coupons page.
-   Standard (repo AGENTS.md): Show Code = purple, Get Deal = blue.
+   Standard (repo AGENTS.md): Show Code = green, Get Deal = blue (Bilal 19 Dec).
    This file only sets theme variables + fallback classes; Tailwind pages get their
    utility classes swapped by normalize-theme.py, shared-CSS pages get pna-* classes. */
 :root {
@@ -7,18 +7,18 @@
   --primary-hover: #C2410C;
 }
 .pna-show-code {
-  background-color: #EA580C !important;
+  background-color: #16A34A !important;
   color: #fff !important;
 }
 .pna-show-code:hover {
-  background-color: #C2410C !important;
+  background-color: #15803D !important;
 }
 .pna-get-deal {
-  background-color: #14213D !important;
+  background-color: #1D4ED8 !important;
   color: #fff !important;
 }
 .pna-get-deal:hover {
-  background-color: #1E3358 !important;
+  background-color: #1E40AF !important;
 }
 
 /* Standard reveal modal (coupon-reveal.js) — one look on every coupon page. */
@@ -75,3 +75,9 @@ body:has(> script[data-store]) article:not(.pna-admin-offer) {
   animation: pnaStaticReveal 0.01s ease 2.6s forwards;
 }
 @keyframes pnaStaticReveal { to { opacity: 1; } }
+
+/* Mobile: no horizontal overflow / half-cut page. */
+@media (max-width: 640px) {
+  html, body { overflow-x: hidden; }
+  img, table, iframe { max-width: 100%; }
+}

@@ -55,14 +55,19 @@
       '.pna-offer-desc{font-size:14px;color:#64748b;margin:0;line-height:1.55}' +
       '.pna-offer-action{flex-shrink:0;display:flex;align-items:stretch}' +
       '.pna-offer-action .code-reveal-wrapper{display:flex;align-items:stretch}' +
-      '.pna-offer-action .hidden-code-mask{border:2px dashed rgba(20,33,61,.35);background:#fbf9f5;color:#14213d;font-family:ui-monospace,monospace;font-weight:700;padding:12px 14px;border-radius:8px 0 0 8px;display:flex;align-items:center;justify-content:center;font-size:14px;letter-spacing:2px}' +
-      '.pna-offer-action .pna-show-code{background:#ea580c;color:#fff;border:0;padding:13px 22px;border-radius:0 8px 8px 0;font-weight:700;cursor:pointer;white-space:nowrap;font-size:15px}' +
-      '.pna-offer-action .pna-get-deal{background:#ea580c;color:#fff;font-weight:700;padding:13px 26px;border-radius:8px;text-align:center;text-decoration:none;white-space:nowrap;display:inline-flex;align-items:center;font-size:15px}' +
+      '.pna-offer-action .hidden-code-mask{border:2px dashed rgba(22,163,74,.45);background:#f0fdf4;color:#14532d;font-family:ui-monospace,monospace;font-weight:700;padding:12px 14px;border-radius:8px 0 0 8px;display:flex;align-items:center;justify-content:center;font-size:14px;letter-spacing:2px}' +
+      '.pna-offer-action .pna-show-code{background:#16a34a!important;color:#fff;border:0;padding:13px 22px;border-radius:0 8px 8px 0;font-weight:700;cursor:pointer;white-space:nowrap;font-size:15px}' +
+      '.pna-offer-action .pna-get-deal{background:#1d4ed8!important;color:#fff;font-weight:700;padding:13px 26px;border-radius:8px;text-align:center;text-decoration:none;white-space:nowrap;display:inline-flex;align-items:center;font-size:15px}' +
       '.pna-offer-tabs{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 16px}' +
       '.pna-offer-tab{border:1px solid #e2e8f0;background:#fff;color:#334155;border-radius:8px;padding:8px 14px;font-weight:600;cursor:pointer;font-size:14px}' +
       '.pna-offer-tab.active{background:#14213d;color:#fff;border-color:#14213d}' +
       '.pna-offer-tab .n{background:#ea580c;color:#fff;border-radius:999px;padding:0 7px;font-size:12px;margin-inline-start:6px}' +
       '.pna-offer-sort{margin-inline-start:auto;border:1px solid #e2e8f0;border-radius:8px;padding:8px 10px;font-size:14px;background:#fff;color:#334155}' +
+      '.pna-offer-details{display:none;margin-top:10px;border-top:1px solid #f1f5f9;padding-top:10px}' +
+      '.pna-offer-details.open{display:block}' +
+      '.pna-see-details{background:none;border:0;color:#1d4ed8;font-weight:600;font-size:13px;cursor:pointer;padding:6px 0 0;display:inline-flex;align-items:center;gap:4px}' +
+      '.pna-offer{box-sizing:border-box;max-width:100%}.pna-offer-title{overflow-wrap:break-word}' +
+      '@media(max-width:640px){html,body{overflow-x:hidden}img,table{max-width:100%}.pna-offer-main{gap:12px}.pna-offer-title{font-size:16px}}' +
       '.pna-expired-head{font-size:20px;font-weight:600;color:#4b5565;margin:32px 0 16px}' +
       '.pna-expired{opacity:.55;filter:grayscale(.4)}' +
       '@media(max-width:640px){.pna-offer{padding:16px}.pna-offer-main{flex-wrap:wrap}.pna-offer-logo{width:96px;min-height:60px}.pna-offer-tile{width:84px;min-height:64px}' +
@@ -92,8 +97,13 @@
         '<div class="pna-offer-body">' +
           '<h2 class="pna-offer-title"><a href="' + esc(link) + '" target="_blank" rel="noopener noreferrer nofollow sponsored">' + esc(c.title || '') + '</a></h2>' +
           (expiry ? '<p class="pna-offer-meta"><span>' + esc(expiry) + '</span></p>' : '') +
-          (c.description ? '<p class="pna-offer-desc">' + esc(c.description) + '</p>' : '') +
-          (c.terms ? '<p class="pna-offer-desc" style="font-size:12px;color:#94a3b8;margin-top:6px">' + esc(c.terms) + '</p>' : '') +
+          ((c.description || c.terms)
+            ? '<button type="button" class="pna-see-details" aria-expanded="false">See Details <span aria-hidden="true">+</span></button>' +
+              '<div class="pna-offer-details">' +
+              (c.description ? '<p class="pna-offer-desc">' + esc(c.description) + '</p>' : '') +
+              (c.terms ? '<p class="pna-offer-desc" style="font-size:12px;color:#94a3b8;margin-top:6px">' + esc(c.terms) + '</p>' : '') +
+              '</div>'
+            : '') +
         '</div>' +
         '<div class="pna-offer-action">' + action + '</div>' +
       '</div></article>';
@@ -124,12 +134,6 @@
       });
       cards = seen;
     }
-    cards = cards.filter(function (el) {
-      var t = el.textContent || '';
-      return t.indexOf('Show Code') !== -1 || t.indexOf('Get Deal') !== -1 || t.indexOf('Get Free') !== -1 ||
-        t.indexOf('احصل على العرض') !== -1 || t.indexOf('إظهار الكود') !== -1 ||
-        el.querySelector('[data-code], .pna-show-code, .show-code-btn, .btn-show-code, [onclick*="Modal"], [onclick*="ShowCode"], [onclick*="CouponClick"]');
-    });
     if (!cards.length) return;
     injectCSS();
     var today = new Date(); today.setHours(0, 0, 0, 0);
@@ -172,6 +176,13 @@
           : '');
       Array.prototype.forEach.call(container.querySelectorAll('.pna-offer-tab'), function (b) {
         b.addEventListener('click', function () { state.filter = b.getAttribute('data-filter'); draw(); });
+      });
+      Array.prototype.forEach.call(container.querySelectorAll('.pna-see-details'), function (b) {
+        b.addEventListener('click', function () {
+          var d = b.nextElementSibling; var open = d.classList.toggle('open');
+          b.setAttribute('aria-expanded', open ? 'true' : 'false');
+          b.innerHTML = open ? 'Hide Details <span aria-hidden="true">−</span>' : 'See Details <span aria-hidden="true">+</span>';
+        });
       });
       var sel = container.querySelector('.pna-offer-sort');
       if (sel) sel.addEventListener('change', function () { state.sort = sel.value; draw(); });
