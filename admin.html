@@ -5,10 +5,10 @@
 *{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#f0f0f1;color:#1d2327;font-size:14px}
 a{color:#1d4ed8;text-decoration:none}a:hover{text-decoration:underline}
 .layout{display:flex;min-height:100vh}
-.side{width:228px;background:linear-gradient(180deg,#0f2440 0%,#122f52 55%,#0c1e36 100%);color:#c7d6ea;flex-shrink:0;display:flex;flex-direction:column;position:sticky;top:0;height:100vh;overflow:auto}
+.side{width:232px;background:linear-gradient(180deg,#0f2440 0%,#122f52 55%,#0c1e36 100%);color:#c7d6ea;flex-shrink:0;display:flex;flex-direction:column;position:sticky;top:0;height:100vh;overflow:auto}
 .side .brand{padding:18px 16px 12px;border-bottom:1px solid rgba(255,255,255,.12)}
 .side .brand h1{color:#fff;font-size:17px;margin:0}.side .brand p{margin:3px 0 0;font-size:12px;color:#f59e0b;font-weight:700;letter-spacing:.4px}
-.side .who{padding:10px 16px;font-size:12px;color:#9db4d0;border-bottom:1px solid rgba(255,255,255,.12)}
+.side .who{padding:10px 16px;font-size:12px;color:#9db4d0;border-bottom:1px solid rgba(255,255,255,.12);word-break:break-all}
 .side .who b{color:#fff}
 .nav{padding:8px 0;flex:1}
 .nav button{display:flex;align-items:center;gap:9px;width:100%;text-align:left;background:none;border:0;color:#c7d6ea;padding:9px 16px;font-size:14px;cursor:pointer;border-left:3px solid transparent}
@@ -17,19 +17,20 @@ a{color:#1d4ed8;text-decoration:none}a:hover{text-decoration:underline}
 .nav .ico{width:18px;text-align:center;font-size:15px}
 .nav .badge{margin-left:auto;background:rgba(255,255,255,.14);color:#dbe7f5;border-radius:9px;padding:0 7px;font-size:11px;line-height:18px}
 .nav button.active .badge{background:rgba(255,255,255,.25);color:#fff}
-.main{flex:1;padding:22px 26px;min-width:0;max-width:1280px}
+.main{flex:1;padding:22px 26px;min-width:0;max-width:1320px}
 .main h2{font-size:23px;font-weight:600;margin:0 0 4px}
 .sub{color:#646970;margin:0 0 18px}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:14px;margin-bottom:18px}
 .card{background:#fff;border:1px solid #dcdcde;border-radius:6px;padding:16px;box-shadow:0 1px 1px rgba(0,0,0,.04)}
 .card b{font-size:28px;display:block;line-height:1.1}.card span{color:#646970;font-size:13px}
+.card.warn b{color:#b45309}.card.bad b{color:#b91c1c}
 .panel{background:#fff;border:1px solid #dcdcde;border-radius:6px;padding:16px 18px;margin-bottom:18px;box-shadow:0 1px 1px rgba(0,0,0,.04)}
 .panel h3{margin:0 0 12px;font-size:16px}
 table{width:100%;border-collapse:collapse;font-size:13px}
-th{text-align:left;padding:9px 8px;border-bottom:1px solid #dcdcde;color:#1d2327;font-weight:600;white-space:nowrap}
+th{text-align:left;padding:9px 8px;border-bottom:1px solid #dcdcde;font-weight:600;white-space:nowrap}
 td{padding:8px;border-bottom:1px solid #f0f0f1;vertical-align:middle}
 tr:hover td{background:#f6f7f7}
-.logo{width:38px;height:38px;object-fit:contain;background:#fff;border:1px solid #dcdcde;border-radius:6px;padding:3px;vertical-align:middle}
+.logo{width:44px;height:44px;object-fit:contain;background:#fff;border:1px solid #dcdcde;border-radius:6px;padding:3px;vertical-align:middle}
 .pill{display:inline-block;padding:1px 8px;border-radius:9px;font-size:11px;font-weight:700;background:#e5e5e5;color:#50575e}
 .pill.green{background:#d7f0dd;color:#116329}.pill.blue{background:#dbeafe;color:#1e40af}.pill.amber{background:#fef3c7;color:#92400e}.pill.red{background:#fee2e2;color:#991b1b}
 .btn{background:#f97316;color:#fff;border:1px solid #ea580c;padding:7px 14px;border-radius:4px;font-weight:600;cursor:pointer;font-size:13px}
@@ -37,22 +38,40 @@ tr:hover td{background:#f6f7f7}
 .btn.danger{background:#d63638;border-color:#d63638}.btn.small{padding:3px 9px;font-size:12px}
 .btn:disabled{opacity:.55;cursor:default}
 input,select,textarea{width:100%;padding:7px 9px;border:1px solid #8c8f94;border-radius:4px;margin:3px 0 11px;font:inherit;font-size:14px;background:#fff}
-input[type=checkbox]{width:auto;margin:0}
-label{font-size:13px;font-weight:600;color:#1d2327}
+input[type=checkbox],input[type=file]{width:auto;margin:0}
+label{font-size:13px;font-weight:600}
 .toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
-.toolbar input,.toolbar select{width:auto;margin:0;min-width:180px}
-.toolbar .spacer{flex:1}
+.toolbar input,.toolbar select{width:auto;margin:0;min-width:170px}
+.toolbar .spacer,.spacer{flex:1}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
 .msg{padding:11px 14px;border-radius:4px;margin-bottom:16px;font-size:14px;border-left:4px solid #122f52;background:#fff}
 .msg.ok{border-left-color:#00a32a}.msg.err{border-left-color:#d63638}.msg.warn{border-left-color:#dba617}
 code{background:#f0f0f1;padding:1px 5px;border-radius:3px;font-size:12px}
-ol li{margin-bottom:8px;line-height:1.55}
+small{color:#646970}.count{float:right;font-weight:400;color:#646970;font-size:12px}
+.count.over{color:#b91c1c;font-weight:700}
 .modal-bg{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:flex-start;justify-content:center;z-index:50;padding:4vh 14px;overflow:auto}
-.modal{background:#fff;border-radius:8px;max-width:640px;width:100%;padding:22px;box-shadow:0 12px 40px rgba(0,0,0,.3)}
+.modal{background:#fff;border-radius:8px;max-width:680px;width:100%;padding:22px;box-shadow:0 12px 40px rgba(0,0,0,.3)}
+.modal.wide{max-width:980px}
 .modal h3{margin:0 0 16px;font-size:18px}
-.pager{display:flex;gap:8px;align-items:center;margin-top:12px;color:#646970;font-size:13px}
-small{color:#646970}
+.pager{display:flex;gap:8px;align-items:center;margin-top:12px;color:#646970;font-size:13px;flex-wrap:wrap}
+.tabs{display:flex;gap:4px;border-bottom:2px solid #dcdcde;margin-bottom:16px;flex-wrap:wrap}
+.tabs button{background:none;border:0;border-bottom:3px solid transparent;padding:9px 14px;font-size:14px;font-weight:600;color:#50575e;cursor:pointer;margin-bottom:-2px}
+.tabs button.active{color:#ea580c;border-bottom-color:#f97316}
+.imgfield{display:flex;gap:14px;align-items:flex-start;margin:4px 0 14px}
+.imgfield .prev{width:110px;height:110px;object-fit:contain;background:#fff;border:1px solid #dcdcde;border-radius:8px;padding:6px}
+.imgfield .prev.wide{width:220px;height:124px;object-fit:cover;padding:0}
+.imgfield .ctl{flex:1;min-width:220px}
+.checkgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:6px 14px;margin:6px 0 14px}
+.checkgrid label{font-weight:400;display:flex;gap:7px;align-items:center}
+.editor{border:1px solid #8c8f94;border-radius:6px;background:#fff;margin:4px 0 14px}
+.editor .bar{display:flex;gap:4px;flex-wrap:wrap;padding:7px;border-bottom:1px solid #dcdcde;background:#f6f7f7;border-radius:6px 6px 0 0}
+.editor .bar button{background:#fff;border:1px solid #c3c4c7;border-radius:4px;padding:4px 10px;cursor:pointer;font-size:13px;font-weight:600}
+.editor .bar button:hover{background:#f0f0f1}
+.editor .body{min-height:340px;max-height:62vh;overflow:auto;padding:16px 18px;line-height:1.6;outline:none}
+.editor .body img{max-width:100%;height:auto}
+.editor textarea.html{border:0;margin:0;border-radius:0 0 6px 6px;font-family:ui-monospace,monospace;font-size:12px;min-height:340px}
+.faqitem{border:1px solid #dcdcde;border-radius:6px;padding:12px 14px;margin-bottom:10px;background:#fcfcfc}
 @media(max-width:820px){.side{width:58px}.side .brand h1,.side .brand p,.side .who,.nav button span.lbl,.nav .badge{display:none}.nav button{justify-content:center;padding:11px 0}.main{padding:16px 12px}.grid2{grid-template-columns:1fr}}
 </style></head><body>
 
@@ -88,7 +107,7 @@ small{color:#646970}
 <script>
 let token=sessionStorage.getItem('pna_admin_token')||'';
 let ME=null, view='dash';
-let DB={stores:[],coupons:[],categories:[],blogs:[],products:[]}, SHA={};
+let DB={stores:[],coupons:[],categories:[],blogs:[],products:[],homepage:{},settings:{},networks:[]}, SHA={};
 let USERS=null, ACTIVITY=null, REDIRECTS=null;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -99,7 +118,7 @@ async function api(body){
   if(!r.ok)throw new Error(d.error||('Request failed '+r.status));
   return d;
 }
-const FILES={stores:'data/stores.json',coupons:'data/coupons.json',categories:'data/categories.json',blogs:'data/blogs.json',products:'data/products.json'};
+const FILES={stores:'data/stores.json',coupons:'data/coupons.json',categories:'data/categories.json',blogs:'data/blogs.json',products:'data/products.json',homepage:'data/homepage.json',settings:'data/settings.json',networks:'data/networks.json'};
 async function loadFile(k){
   const d=await api({action:'get',path:FILES[k]});
   SHA[k]=d.sha; DB[k]=JSON.parse(d.content);
@@ -116,31 +135,192 @@ function couponCount(storeId){return DB.coupons.filter(c=>(c.storeId||(c.store&&
 function isFeatured(x){return !!(x.featured||x.isFeatured)}
 function setFeatured(x,v){x.featured=v;x.isFeatured=v}
 function slugify(s){return String(s||'').toLowerCase().trim().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
+function isExpired(c){const e=c.expiryDate||c.expiry;return e&&new Date(e)<new Date(new Date().toDateString())}
+function pageFileFor(url,id){let u=String(url||('/'+id+'-coupons')).replace(/^\//,'').replace(/\.html$/,'');return u+'.html'}
 
-/* ---------- modal form builder ---------- */
-function openModal(title,fields,values,onSubmit,submitLabel){
+/* ---------- image upload ---------- */
+async function uploadImage(file,folder,baseName){
+  if(file.size>2000000)throw new Error('Image too large (max 2 MB). Compress it first.');
+  const ext=(file.name.split('.').pop()||'png').toLowerCase().replace('jpeg','jpg');
+  if(!['png','jpg','webp','svg','gif','ico'].includes(ext))throw new Error('Only png, jpg, webp, svg, gif or ico images.');
+  const name=slugify(baseName||file.name.replace(/\.[^.]+$/,''))||'image';
+  const path='assets/images/'+folder+'/'+name+'.'+ext;
+  const buf=await file.arrayBuffer();
+  let bin='';const bytes=new Uint8Array(buf);
+  for(let i=0;i<bytes.length;i+=32768)bin+=String.fromCharCode.apply(null,bytes.subarray(i,i+32768));
+  const d=await api({action:'upload',path,contentBase64:btoa(bin)});
+  return d.path;
+}
+function imageFieldHTML(id,label,value,wide){
+  return `<label>${esc(label)}</label><div class="imgfield">
+   <img class="prev ${wide?'wide':''}" id="${id}-prev" src="${esc(value||'/assets/images/brands/default-store.svg')}" alt="" onerror="this.src='/assets/images/brands/default-store.svg'">
+   <div class="ctl">
+    <div class="row"><input type="file" id="${id}-file" accept="image/png,image/jpeg,image/webp,image/svg+xml,image/gif,image/x-icon">
+    <button class="btn alt small" type="button" id="${id}-upload">Upload image</button></div>
+    <small>Upload commits the image to the site (GitHub assets) and fills the path below. Or paste an image URL/path.</small>
+    <input type="text" id="${id}" value="${esc(value||'')}" placeholder="/assets/images/brands/name.svg or https://...">
+   </div></div>`;
+}
+function wireImageField(id,folder,baseNameFn){
+  const input=document.getElementById(id),prev=document.getElementById(id+'-prev');
+  input.oninput=()=>{prev.src=input.value||'/assets/images/brands/default-store.svg'};
+  document.getElementById(id+'-upload').onclick=async()=>{
+    const f=document.getElementById(id+'-file').files[0];
+    if(!f){msg('Choose an image file first, then click Upload image.','warn');return}
+    try{
+      msg('Uploading image to the site...','warn');
+      const path=await uploadImage(f,folder,baseNameFn?baseNameFn():'');
+      input.value=path;prev.src=path+'?t='+Date.now();
+      msg('Image uploaded: '+path+'. Now Save to apply it.');
+    }catch(e){msg(e.message,'err')}
+  };
+}
+
+/* ---------- rich text editor with image insert ---------- */
+function editorHTML(id,html){
+  return `<div class="editor" id="${id}-wrap">
+   <div class="bar">
+    <button type="button" data-cmd="bold"><b>B</b></button>
+    <button type="button" data-cmd="italic"><i>I</i></button>
+    <button type="button" data-block="h2">H2</button>
+    <button type="button" data-block="h3">H3</button>
+    <button type="button" data-block="p">Paragraph</button>
+    <button type="button" data-cmd="insertUnorderedList">• List</button>
+    <button type="button" data-cmd="insertOrderedList">1. List</button>
+    <button type="button" id="${id}-link">Link</button>
+    <button type="button" id="${id}-imgup">🖼 Upload image</button>
+    <button type="button" id="${id}-imgurl">Image by URL</button>
+    <button type="button" id="${id}-faq">+ FAQ block</button>
+    <span class="spacer"></span>
+    <button type="button" id="${id}-toggle">HTML</button>
+   </div>
+   <div class="body" id="${id}" contenteditable="true">${html||''}</div>
+   <textarea class="html" id="${id}-html" style="display:none"></textarea>
+   <input type="file" id="${id}-file" accept="image/png,image/jpeg,image/webp,image/svg+xml,image/gif" style="display:none">
+  </div>`;
+}
+function wireEditor(id,folder,baseNameFn){
+  const body=document.getElementById(id),ta=document.getElementById(id+'-html');
+  const wrap=document.getElementById(id+'-wrap');
+  wrap.querySelectorAll('[data-cmd]').forEach(b=>b.onclick=()=>{body.focus();document.execCommand(b.dataset.cmd,false,null)});
+  wrap.querySelectorAll('[data-block]').forEach(b=>b.onclick=()=>{body.focus();document.execCommand('formatBlock',false,b.dataset.block)});
+  document.getElementById(id+'-link').onclick=()=>{
+    const url=prompt('Link URL (https://... or /page):');if(!url)return;
+    body.focus();document.execCommand('createLink',false,url);
+  };
+  const insertImg=(src,alt)=>{
+    body.focus();
+    document.execCommand('insertHTML',false,'<figure style="margin:18px 0;text-align:center"><img src="'+esc(src)+'" alt="'+esc(alt||'')+'" loading="lazy" style="max-width:100%;height:auto;border-radius:10px"></figure><p><br></p>');
+  };
+  const file=document.getElementById(id+'-file');
+  document.getElementById(id+'-imgup').onclick=()=>file.click();
+  file.onchange=async()=>{
+    const f=file.files[0];if(!f)return;
+    const alt=prompt('Alt text for this image (describe it):','')||'';
+    try{
+      msg('Uploading image to the site...','warn');
+      const path=await uploadImage(f,folder,(baseNameFn?baseNameFn():'content')+'-'+Date.now());
+      insertImg(path,alt);
+      msg('Image uploaded and inserted. Save the page to publish.');
+    }catch(e){msg(e.message,'err')}
+    file.value='';
+  };
+  document.getElementById(id+'-imgurl').onclick=()=>{
+    const url=prompt('Image URL:');if(!url)return;
+    const alt=prompt('Alt text for this image:','')||'';
+    insertImg(url,alt);
+  };
+  document.getElementById(id+'-faq').onclick=()=>{
+    const q=prompt('FAQ question:');if(!q)return;
+    const a=prompt('FAQ answer:');if(!a)return;
+    body.focus();
+    document.execCommand('insertHTML',false,'<div class="faq-item"><h3>'+esc(q)+'</h3><p>'+esc(a)+'</p></div><p><br></p>');
+  };
+  let htmlMode=false;
+  document.getElementById(id+'-toggle').onclick=e=>{
+    htmlMode=!htmlMode;
+    if(htmlMode){ta.value=body.innerHTML;ta.style.display='block';body.style.display='none';e.target.textContent='Visual'}
+    else{body.innerHTML=ta.value;ta.style.display='none';body.style.display='block';e.target.textContent='HTML'}
+  };
+  return ()=>htmlMode?ta.value:body.innerHTML;
+}
+function charCount(inputId,limit){
+  const el=document.getElementById(inputId);if(!el)return;
+  const out=document.getElementById(inputId+'-count');if(!out)return;
+  const upd=()=>{out.textContent=el.value.length+' / '+limit+' characters';out.className='count'+(el.value.length>limit?' over':'')};
+  el.addEventListener('input',upd);upd();
+}
+
+/* ---------- FAQ builder ---------- */
+function faqBuilderHTML(id,faqs){
+  return `<div id="${id}">${(faqs||[]).map((f,i)=>faqItemHTML(id,f,i)).join('')}</div>
+  <button class="btn alt small" type="button" id="${id}-add">+ Add FAQ</button>`;
+}
+function faqItemHTML(id,f,i){
+  return `<div class="faqitem" data-faq>
+   <label>Question</label><input type="text" data-q value="${esc(f.question||'')}">
+   <label>Answer</label><textarea data-a rows="3">${esc(f.answer||'')}</textarea>
+   <div class="row"><button class="btn alt small" type="button" data-up>↑ Up</button>
+   <button class="btn alt small" type="button" data-down>↓ Down</button>
+   <button class="btn danger small" type="button" data-del>Delete FAQ</button></div></div>`;
+}
+function wireFaqBuilder(id){
+  const box=document.getElementById(id);
+  const wire=()=>{
+    box.querySelectorAll('[data-faq]').forEach(item=>{
+      item.querySelector('[data-del]').onclick=()=>item.remove();
+      item.querySelector('[data-up]').onclick=()=>{const p=item.previousElementSibling;if(p)box.insertBefore(item,p)};
+      item.querySelector('[data-down]').onclick=()=>{const n=item.nextElementSibling;if(n)box.insertBefore(n,item)};
+    });
+  };
+  document.getElementById(id+'-add').onclick=()=>{
+    box.insertAdjacentHTML('beforeend',faqItemHTML(id,{},0));wire();
+  };
+  wire();
+  return ()=>[...box.querySelectorAll('[data-faq]')].map(item=>({
+    question:item.querySelector('[data-q]').value.trim(),
+    answer:item.querySelector('[data-a]').value.trim()
+  })).filter(f=>f.question&&f.answer);
+}
+function faqSectionHTML(faqs,storeName){
+  if(!faqs.length)return '';
+  return '<section id="faq-section" style="margin-bottom:2.5rem"><h2>Frequently Asked Questions'+(storeName?' about '+esc(storeName):'')+'</h2>'+
+    faqs.map(f=>'<div class="faq-item"><h3>'+esc(f.question)+'</h3><p>'+esc(f.answer)+'</p></div>').join('')+'</section>';
+}
+function spliceFaq(mainHtml,faqs,storeName){
+  const section=faqSectionHTML(faqs,storeName);
+  if(/<section id="faq-section"[\s\S]*?<\/section>/i.test(mainHtml)){
+    return mainHtml.replace(/<section id="faq-section"[\s\S]*?<\/section>/i,section);
+  }
+  return mainHtml+'\n'+section;
+}
+
+/* ---------- modal ---------- */
+function openModal(title,html,onSubmit,submitLabel,wide){
   const m=$('#modal');
-  m.innerHTML=`<h3>${esc(title)}</h3><form id="modal-form">${fields.map(f=>{
-    const v=values[f.name]??'';
-    if(f.type==='checkbox')return `<p><label><input type="checkbox" name="${f.name}" ${v?'checked':''}> ${esc(f.label)}</label></p>`;
-    if(f.type==='select')return `<label>${esc(f.label)}</label><select name="${f.name}">${f.options.map(o=>`<option value="${esc(o.value)}" ${String(o.value)===String(v)?'selected':''}>${esc(o.label)}</option>`).join('')}</select>`;
-    if(f.type==='textarea')return `<label>${esc(f.label)}</label><textarea name="${f.name}" rows="${f.rows||3}" ${f.required?'required':''} placeholder="${esc(f.placeholder||'')}">${esc(v)}</textarea>`;
-    return `<label>${esc(f.label)}</label><input type="${f.type||'text'}" name="${f.name}" value="${esc(v)}" ${f.required?'required':''} ${f.pattern?`pattern="${f.pattern}"`:''} placeholder="${esc(f.placeholder||'')}">`;
-  }).join('')}
-  <div class="row" style="margin-top:8px"><button class="btn" type="submit">${esc(submitLabel||'Save')}</button>
+  m.className='modal'+(wide?' wide':'');
+  m.innerHTML=`<h3>${esc(title)}</h3><form id="modal-form">${html}
+  <div class="row" style="margin-top:10px"><button class="btn" type="submit">${esc(submitLabel||'Save')}</button>
   <button class="btn alt" type="button" id="modal-cancel">Cancel</button></div></form>`;
   $('#modal-bg').style.display='flex';
   $('#modal-cancel').onclick=closeModal;
   $('#modal-form').onsubmit=async e=>{
     e.preventDefault();
-    const fd=new FormData(e.target), out={};
-    fields.forEach(f=>{out[f.name]=f.type==='checkbox'?!!fd.get(f.name):String(fd.get(f.name)||'').trim()});
-    try{await onSubmit(out);closeModal()}catch(err){msg(err.message,'err')}
+    try{await onSubmit(new FormData(e.target));closeModal()}catch(err){msg(err.message,'err')}
   };
 }
 function closeModal(){$('#modal-bg').style.display='none';$('#modal').innerHTML=''}
 $('#modal-bg').addEventListener('click',e=>{if(e.target.id==='modal-bg')closeModal()});
-
+function field(name,label,value,opts={}){
+  const count=opts.limit?`<span class="count" id="f-${name}-count"></span>`:'';
+  if(opts.type==='textarea')return `<label>${esc(label)}${count}</label><textarea name="${name}" id="f-${name}" rows="${opts.rows||3}" ${opts.required?'required':''} placeholder="${esc(opts.placeholder||'')}">${esc(value??'')}</textarea>`;
+  if(opts.type==='select')return `<label>${esc(label)}</label><select name="${name}" id="f-${name}">${opts.options.map(o=>`<option value="${esc(o.value)}" ${String(o.value)===String(value)?'selected':''}>${esc(o.label)}</option>`).join('')}</select>`;
+  if(opts.type==='checkbox')return `<p><label><input type="checkbox" name="${name}" id="f-${name}" ${value?'checked':''}> ${esc(label)}</label></p>`;
+  return `<label>${esc(label)}${count}</label><input type="${opts.type||'text'}" name="${name}" id="f-${name}" value="${esc(value??'')}" ${opts.required?'required':''} ${opts.pattern?`pattern="${opts.pattern}"`:''} placeholder="${esc(opts.placeholder||'')}">`;
+}
+function wireCounts(pairs){pairs.forEach(([name,limit])=>charCount('f-'+name,limit))}
+</script>
+<script>
 /* ---------- navigation ---------- */
 const NAV=[
  ['dash','▦','Dashboard'],['stores','🏪','Stores'],['offers','🎟️','Offers & Coupons'],
@@ -158,24 +338,32 @@ function renderNav(){
   $('#logout').onclick=()=>{sessionStorage.removeItem('pna_admin_token');location.reload()};
   $('#who').innerHTML=ME?`Signed in as <b>${esc(ME.username)}</b><br>Role: ${esc(ME.role)}${ME.mainAdmin?' (main admin)':''}`:'';
 }
+function go(v){view=v;msg('');renderNav();render()}
+
 /* ---------- Dashboard ---------- */
 async function viewDash(v){
   const sa=DB.stores.filter(s=>s.region==='Saudi Arabia').length;
-  const featS=DB.stores.filter(isFeatured).length, featC=DB.coupons.filter(isFeatured).length;
-  const codes=DB.coupons.filter(c=>String(c.type||'').toUpperCase()==='CODE').length;
+  const featS=DB.stores.filter(isFeatured).length;
+  const expired=DB.coupons.filter(isExpired).length;
+  const noCoupons=DB.stores.filter(s=>couponCount(s.id)===0);
+  const inactive=DB.stores.filter(s=>s.status==='inactive').length;
   v.innerHTML=`<h2>Dashboard</h2><p class="sub">PlayNewApps store, offers and content at a glance. Every save is a GitHub commit, so anything can be rolled back.</p>
   <div class="cards">
    <div class="card"><b>${DB.stores.length}</b><span>Stores</span></div>
    <div class="card"><b>${sa}</b><span>Saudi Arabia stores</span></div>
    <div class="card"><b>${DB.coupons.length}</b><span>Offers &amp; coupons</span></div>
-   <div class="card"><b>${codes}</b><span>Code offers</span></div>
    <div class="card"><b>${DB.categories.length}</b><span>Categories</span></div>
    <div class="card"><b>${featS}</b><span>Featured stores</span></div>
-   <div class="card"><b>${featC}</b><span>Featured offers</span></div>
    <div class="card"><b>${DB.products.length}</b><span>Products</span></div>
+   <div class="card ${expired?'warn':''}"><b>${expired}</b><span>Expired offers</span></div>
+   <div class="card ${noCoupons.length?'warn':''}"><b>${noCoupons.length}</b><span>Stores without offers</span></div>
+   <div class="card"><b>${inactive}</b><span>Inactive stores</span></div>
   </div>
+  ${expired?`<div class="panel"><h3>⚠ Expired offers (${expired})</h3><p>These offers passed their expiry date. Update or delete them in Offers &amp; Coupons.</p><button class="btn alt small" id="dash-expired">Show expired offers</button></div>`:''}
+  ${noCoupons.length?`<div class="panel"><h3>Stores without offers (${noCoupons.length})</h3><p>${noCoupons.slice(0,15).map(s=>esc(s.name)).join(', ')}${noCoupons.length>15?' …':''}</p></div>`:''}
   <div class="panel"><h3>Recent activity</h3><div id="dash-activity">Loading...</div></div>
   <div class="panel"><h3>Truth rule</h3><p>Only add coupon codes, discounts and expiry dates you have actually checked. No invented codes, success percentages, ratings or "verified/tested" claims. Gambling, loan/credit, dating, adult and insurance offers are never published.</p></div>`;
+  const b=$('#dash-expired');if(b)b.onclick=()=>{offerFilter='expired';go('offers')};
   try{
     if(!ACTIVITY)ACTIVITY=(await api({action:'activity'})).commits;
     $('#dash-activity').innerHTML=activityTable(ACTIVITY.slice(0,8));
@@ -186,36 +374,62 @@ function activityTable(commits){
   return `<table><tr><th>Commit</th><th>Change</th><th>By</th><th>When</th></tr>${commits.map(c=>`<tr><td><code>${esc(c.sha)}</code></td><td>${esc(c.message)}</td><td>${esc(c.author)}</td><td>${esc(c.date?new Date(c.date).toLocaleString():'')}</td></tr>`).join('')}</table>`;
 }
 
-/* ---------- Stores ---------- */
-let storeQ='',storePage=0;
+/* ---------- Stores list ---------- */
+let storeQ='',storePage=0,storeRegion='',storeCat='';
+function allCategoryNames(){
+  const set=new Set(DB.categories.map(c=>c.name));
+  DB.stores.forEach(s=>(s.categories||[]).forEach(c=>set.add(c)));
+  return [...set].sort();
+}
 function viewStores(v){
   const per=25;
-  const rows=DB.stores.map((s,i)=>({s,i})).filter(({s})=>!storeQ||(s.name+' '+s.id+' '+(s.region||'')).toLowerCase().includes(storeQ));
-  const pages=Math.max(1,Math.ceil(rows.length/per)); if(storePage>=pages)storePage=pages-1;
+  const rows=DB.stores.map((s,i)=>({s,i})).filter(({s})=>{
+    if(storeRegion&&s.region!==storeRegion)return false;
+    if(storeCat&&!(s.categories||[]).includes(storeCat))return false;
+    if(storeQ&&!(s.name+' '+s.id+' '+(s.region||'')).toLowerCase().includes(storeQ))return false;
+    return true;
+  }).sort((a,b)=>(a.s.position??9999)-(b.s.position??9999));
+  const pages=Math.max(1,Math.ceil(rows.length/per));if(storePage>=pages)storePage=pages-1;
   const page=rows.slice(storePage*per,storePage*per+per);
-  v.innerHTML=`<h2>Stores</h2><p class="sub">${DB.stores.length} stores in the directory. Featured stores and order are managed in Homepage.</p>
+  const regions=[...new Set(DB.stores.map(s=>s.region).filter(Boolean))];
+  v.innerHTML=`<h2>Stores</h2><p class="sub">${DB.stores.length} stores. Edit opens the full store editor: logo upload, page content with images, SEO, FAQs and offers.</p>
   <div class="panel"><div class="toolbar">
    <input id="q" placeholder="Search stores..." value="${esc(storeQ)}">
-   <span class="spacer"></span><button class="btn" id="add-store">+ Add store</button></div>
-  <div style="overflow:auto"><table><tr><th>Logo</th><th>Store</th><th>Coupons</th><th>Categories</th><th>Region</th><th>Featured</th><th>Actions</th></tr>
+   <select id="fregion"><option value="">All regions</option>${regions.map(r=>`<option ${storeRegion===r?'selected':''}>${esc(r)}</option>`).join('')}</select>
+   <select id="fcat"><option value="">All categories</option>${allCategoryNames().map(c=>`<option ${storeCat===c?'selected':''}>${esc(c)}</option>`).join('')}</select>
+   <span class="spacer"></span>
+   <button class="btn alt" id="bulk-feat">Feature selected</button>
+   <button class="btn" id="add-store">+ Add store</button></div>
+  <div style="overflow:auto"><table><tr><th></th><th>Logo</th><th>Store</th><th>Offers</th><th>Categories</th><th>Region</th><th>Pos</th><th>Status</th><th>Featured</th><th>Actions</th></tr>
   ${page.map(({s,i})=>`<tr>
+   <td><input type="checkbox" data-sel="${i}"></td>
    <td>${s.logo?`<img class="logo" src="${esc(s.logo)}" alt="" onerror="this.style.display='none'">`:''}</td>
    <td><b>${esc(s.name)}</b><br><small><a href="${esc(s.storeUrl||('/'+s.id+'-coupons'))}" target="_blank">${esc(s.storeUrl||('/'+s.id+'-coupons'))}</a> · ${esc(s.id)}</small></td>
    <td>${couponCount(s.id)}</td>
-   <td>${esc(Array.isArray(s.categories)?s.categories.join(', '):s.categories||'')}</td>
+   <td>${esc((s.categories||[]).slice(0,3).join(', '))}</td>
    <td>${s.region?`<span class="pill green">${esc(s.region)}</span>`:''}</td>
+   <td>${esc(s.position??'')}</td>
+   <td>${s.status==='inactive'?'<span class="pill red">inactive</span>':'<span class="pill green">active</span>'}</td>
    <td><input type="checkbox" data-feat="${i}" ${isFeatured(s)?'checked':''}></td>
-   <td style="white-space:nowrap"><button class="btn alt small" data-edit="${i}">Edit</button> <button class="btn danger small" data-del="${i}">Delete</button></td></tr>`).join('')}
+   <td style="white-space:nowrap"><button class="btn small" data-edit="${i}">Edit</button> <button class="btn danger small" data-del="${i}">Delete</button></td></tr>`).join('')}
   </table></div>
   <div class="pager"><button class="btn alt small" id="prev" ${storePage===0?'disabled':''}>← Prev</button>
   <span>Page ${storePage+1} of ${pages} · ${rows.length} stores</span>
   <button class="btn alt small" id="next" ${storePage>=pages-1?'disabled':''}>Next →</button>
-  <span class="spacer" style="flex:1"></span><button class="btn" id="save-feat">Save featured changes</button></div></div>`;
+  <span class="spacer"></span><button class="btn" id="save-feat">Save featured changes</button></div></div>`;
   $('#q').oninput=e=>{storeQ=e.target.value.toLowerCase();storePage=0;render();const q=$('#q');q.focus();q.setSelectionRange(q.value.length,q.value.length)};
-  $('#prev').onclick=()=>{storePage--;render()}; $('#next').onclick=()=>{storePage++;render()};
-  $('#save-feat').onclick=async()=>{v.querySelectorAll('[data-feat]').forEach(c=>setFeatured(DB.stores[+c.dataset.feat],c.checked));try{await save('stores','Featured stores')}catch(e){msg(e.message,'err')}};
-  $('#add-store').onclick=()=>storeForm(null);
-  v.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>storeForm(+b.dataset.edit));
+  $('#fregion').onchange=e=>{storeRegion=e.target.value;storePage=0;render()};
+  $('#fcat').onchange=e=>{storeCat=e.target.value;storePage=0;render()};
+  $('#prev').onclick=()=>{storePage--;render()};$('#next').onclick=()=>{storePage++;render()};
+  $('#save-feat').onclick=async()=>{v.querySelectorAll('[data-feat]').forEach(c=>setFeatured(DB.stores[+c.dataset.feat],c.checked));try{await save('stores','Featured stores');render()}catch(e){msg(e.message,'err')}};
+  $('#bulk-feat').onclick=async()=>{
+    const sel=[...v.querySelectorAll('[data-sel]:checked')];
+    if(!sel.length){msg('Select stores with the left checkbox first.','warn');return}
+    sel.forEach(c=>setFeatured(DB.stores[+c.dataset.sel],true));
+    try{await save('stores',sel.length+' stores featured');render()}catch(e){msg(e.message,'err')}
+  };
+  $('#add-store').onclick=()=>storeEditor(null);
+  v.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>storeEditor(+b.dataset.edit));
   v.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{
     const s=DB.stores[+b.dataset.del];
     if(!confirm('Delete store "'+s.name+'" from the directory? Its page file and offers stay.'))return;
@@ -223,184 +437,497 @@ function viewStores(v){
     try{await save('stores','Store deleted');renderNav();render()}catch(e){msg(e.message,'err')}
   });
 }
-function storeForm(idx){
-  const s=idx==null?{}:DB.stores[idx];
-  openModal(idx==null?'Add store':'Edit store: '+s.name,[
-    {name:'name',label:'Store name',required:true,placeholder:'e.g. noon'},
-    {name:'id',label:'Store id (URL slug)',required:true,pattern:'[a-z0-9-]+',placeholder:'e.g. noon'},
-    {name:'website',label:'Store website',type:'url',placeholder:'https://...'},
-    {name:'storeUrl',label:'Page on this site',placeholder:'/noon-coupons'},
-    {name:'logo',label:'Logo path',placeholder:'/assets/images/brands/noon.svg'},
-    {name:'affiliateLink',label:'Affiliate link',type:'url',placeholder:'https://...'},
-    {name:'categories',label:'Categories (comma separated)',placeholder:'Shopping, Saudi Arabia'},
-    {name:'region',label:'Region',placeholder:'Saudi Arabia (leave empty if global)'},
-    {name:'featured',label:'Featured store',type:'checkbox'}
-  ],{...s,categories:Array.isArray(s.categories)?s.categories.join(', '):s.categories||'',featured:isFeatured(s)},async out=>{
-    if(DB.stores.some((x,i)=>x.id===out.id&&i!==idx))throw new Error('Store id already exists');
-    const rec=idx==null?{icon:'storefront',coupons:[],faqs:[]}:DB.stores[idx];
-    Object.assign(rec,{id:out.id,name:out.name,website:out.website,storeUrl:out.storeUrl||('/'+out.id+'-coupons'),
-      logo:out.logo||('/assets/images/brands/'+out.id+'.svg'),
-      affiliateLink:out.affiliateLink||out.website,affiliateUrl:out.affiliateLink||out.website,
-      categories:out.categories.split(',').map(x=>x.trim()).filter(Boolean),region:out.region||undefined});
-    if(!rec.region)delete rec.region;
-    setFeatured(rec,out.featured);
-    if(idx==null)DB.stores.push(rec);
-    await save('stores',idx==null?'Store added':'Store updated');renderNav();render();
-  },idx==null?'Add store & save':'Save store');
+
+/* ---------- Store editor (tabs) ---------- */
+let storeTab='general';
+async function storeEditor(idx){
+  const v=$('#view');
+  const isNew=idx==null;
+  const s=isNew?{categories:[],faqs:[]}:DB.stores[idx];
+  storeTab='general';
+  v.innerHTML=`<div class="row"><button class="btn alt small" id="back">← Stores</button>
+   <h2 style="margin:0">${isNew?'Add store':'Edit store: '+esc(s.name)}</h2>
+   ${isNew?'':`<a href="${esc(s.storeUrl||('/'+s.id+'-coupons'))}" target="_blank">View live page ↗</a>`}</div>
+  <p class="sub" style="margin-top:8px">General, logo, page content (with images), SEO, FAQs and this store's offers. Content and SEO save to the actual live page file.</p>
+  <div class="tabs" id="stabs">${[['general','General'],['logo','Logo'],['content','Page Content'],['seo','SEO'],['faq','FAQs'],['offers','Offers']]
+    .map(([t,l])=>`<button data-tab="${t}" class="${storeTab===t?'active':''}">${l}</button>`).join('')}</div>
+  <div id="stab-body">Loading...</div>`;
+  $('#back').onclick=()=>go('stores');
+  v.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{storeTab=b.dataset.tab;
+    v.querySelectorAll('[data-tab]').forEach(x=>x.classList.toggle('active',x===b));drawTab()});
+  let pageCache=null;
+  async function loadPage(){
+    if(pageCache)return pageCache;
+    const file=pageFileFor(s.storeUrl,s.id);
+    pageCache=await api({action:'page_get',path:file});
+    pageCache.file=file;
+    return pageCache;
+  }
+  function drawTab(){
+    const body=$('#stab-body');
+    if(storeTab==='general'){
+      const cats=allCategoryNames();
+      body.innerHTML=`<div class="panel">
+      <div class="grid2">
+       <div>${field('name','Store name',s.name,{required:true,placeholder:'e.g. noon'})}</div>
+       <div>${field('id','Store id (URL slug)',s.id,{required:true,pattern:'[a-z0-9-]+',placeholder:'e.g. noon'})}</div>
+       <div>${field('website','Store website',s.website,{type:'url',placeholder:'https://...'})}</div>
+       <div>${field('storeUrl','Page on this site',s.storeUrl||(s.id?'/'+s.id+'-coupons':''),{placeholder:'/noon-coupons'})}</div>
+       <div>${field('affiliateLink','Affiliate link / deeplink base',s.affiliateLink||s.affiliateUrl,{type:'url',placeholder:'https://.../?ulp='})}</div>
+       <div>${field('region','Region',s.region||'',{placeholder:'Saudi Arabia (leave empty if global)'})}</div>
+       <div>${field('position','Position (order, lower first)',s.position??'',{type:'number'})}</div>
+       <div>${field('status','Status',s.status||'active',{type:'select',options:[{value:'active',label:'Active'},{value:'inactive',label:'Inactive'}]})}</div>
+      </div>
+      <label>Categories</label><div class="checkgrid">
+       ${cats.map(c=>`<label><input type="checkbox" data-cat value="${esc(c)}" ${(s.categories||[]).includes(c)?'checked':''}> ${esc(c)}</label>`).join('')}
+      </div>
+      ${field('newcat','Add new category (optional)', '',{placeholder:'Type a new category name'})}
+      ${field('about','About / intro text (directory data)',s.about||'',{type:'textarea',rows:4})}
+      ${field('featured','Featured store',isFeatured(s),{type:'checkbox'})}
+      <div class="row"><button class="btn" id="save-general">${isNew?'Add store & save':'Save general'}</button></div></div>`;
+      $('#save-general').onclick=async()=>{
+        try{
+          const name=$('#f-name').value.trim(),id=$('#f-id').value.trim().toLowerCase();
+          if(!name||!/^[a-z0-9-]+$/.test(id))throw new Error('Name and a valid slug (a-z, 0-9, -) are required.');
+          if(DB.stores.some((x,i)=>x.id===id&&i!==idx))throw new Error('Store id already exists.');
+          const chosen=[...body.querySelectorAll('[data-cat]:checked')].map(c=>c.value);
+          const nc=$('#f-newcat').value.trim();if(nc&&!chosen.includes(nc))chosen.push(nc);
+          const rec=isNew?{icon:'storefront',coupons:[],faqs:[],logo:'/assets/images/brands/'+id+'.svg'}:s;
+          Object.assign(rec,{id,name,website:$('#f-website').value.trim(),
+            storeUrl:$('#f-storeUrl').value.trim()||('/'+id+'-coupons'),
+            affiliateLink:$('#f-affiliateLink').value.trim(),affiliateUrl:$('#f-affiliateLink').value.trim(),
+            categories:chosen,about:$('#f-about').value.trim(),status:$('#f-status').value});
+          const region=$('#f-region').value.trim();if(region)rec.region=region;else delete rec.region;
+          const pos=$('#f-position').value;if(pos!=='')rec.position=Number(pos);else delete rec.position;
+          setFeatured(rec,$('#f-featured').checked);
+          if(isNew){DB.stores.push(rec);idx=DB.stores.length-1}
+          await save('stores',isNew?'Store added':'Store general saved');
+          renderNav();storeEditor(idx);
+        }catch(e){msg(e.message,'err')}
+      };
+    }
+    else if(storeTab==='logo'){
+      body.innerHTML=`<div class="panel"><h3>Store logo</h3>
+      <p class="sub">Upload a new logo (PNG, JPG, WebP or SVG, transparent or white background) or paste a logo URL. Upload commits the image to the site; then click Save logo.</p>
+      ${imageFieldHTML('logo','Logo image',s.logo||'')}
+      <div class="row"><button class="btn" id="save-logo">Save logo</button></div></div>`;
+      wireImageField('logo','brands',()=>s.id||slugify(s.name));
+      $('#save-logo').onclick=async()=>{
+        if(isNew){msg('Save the store in General first, then set the logo.','warn');return}
+        s.logo=$('#logo').value.trim();
+        DB.coupons.forEach(c=>{if((c.storeId||(c.store&&c.store.id))===s.id&&c.store)c.store.logo=s.logo});
+        try{await save('stores','Logo saved');await save('coupons','Offer logos updated');storeEditor(idx)}catch(e){msg(e.message,'err')}
+      };
+    }
+    else if(storeTab==='content'||storeTab==='seo'){
+      if(isNew){body.innerHTML='<div class="panel"><p>Save the store in General first. Then create/edit its page content here.</p></div>';return}
+      body.innerHTML='<div class="panel">Loading live page content...</div>';
+      loadPage().then(p=>{
+        if(storeTab==='seo'){
+          body.innerHTML=`<div class="panel"><h3>SEO — ${esc(p.file)}</h3>
+          ${field('title','Meta title',p.title,{limit:60,required:true})}
+          ${field('meta','Meta description',p.metaDescription,{type:'textarea',rows:3,limit:160})}
+          <p><small>Page heading (H1) on the live page: <b>${esc(p.h1||'(none)')}</b> — change it in Page Content.</small></p>
+          <div class="row"><button class="btn" id="save-seo">Save SEO to live page</button></div></div>`;
+          wireCounts([['title',60],['meta',160]]);
+          $('#save-seo').onclick=async()=>{
+            try{
+              const d=await api({action:'page_put',path:p.file,sha:p.sha,title:$('#f-title').value,metaDescription:$('#f-meta').value,message:'Admin: SEO '+p.file});
+              pageCache=null;msg('SEO saved to live page. Commit '+d.commit.slice(0,7)+'. Live after deploy.');
+            }catch(e){msg(e.message,'err')}
+          };
+        }else{
+          if(p.mainHtml==null){body.innerHTML='<div class="panel"><p>This page has no &lt;main&gt; section, so content cannot be edited safely here.</p></div>';return}
+          body.innerHTML=`<div class="panel"><h3>Page content — ${esc(p.file)}</h3>
+          <p class="sub">This is the actual live page content. Use the toolbar for headings, bold, lists and links. <b>Upload image</b> adds an image with alt text into the content. Be careful not to delete coupon cards unless you mean to.</p>
+          ${editorHTML('page-editor',p.mainHtml)}
+          <div class="row"><button class="btn" id="save-content">Save content to live page</button></div></div>`;
+          const getHtml=wireEditor('page-editor','brands',()=>s.id+'-content');
+          $('#save-content').onclick=async()=>{
+            try{
+              const d=await api({action:'page_put',path:p.file,sha:p.sha,mainHtml:getHtml(),message:'Admin: edit content '+p.file});
+              pageCache=null;msg('Content saved to live page. Commit '+d.commit.slice(0,7)+'. Live after deploy.');
+            }catch(e){msg(e.message,'err')}
+          };
+        }
+      }).catch(e=>{
+        body.innerHTML=`<div class="panel"><p>Live page file not found (${esc(pageFileFor(s.storeUrl,s.id))}).</p>
+        <p class="sub">Create the page from here with starter content, then edit it in this tab.</p>
+        <button class="btn" id="create-page">Create store page</button></div>`;
+        const b=$('#create-page');if(b)b.onclick=async()=>{
+          try{
+            const file=pageFileFor(s.storeUrl,s.id);
+            await api({action:'page_create',path:file,title:s.name+' Coupon Codes & Discount Offers (2026)',
+              metaDescription:'',mainHtml:'<h1>'+esc(s.name)+' Coupon Codes &amp; Discount Offers</h1><p>Shopping guide, current offers and money-saving tips for '+esc(s.name)+'.</p>'});
+            pageCache=null;msg('Page created: '+file+'. Now edit its content.');drawTab();
+          }catch(err){msg(err.message,'err')}
+        };
+      });
+    }
+    else if(storeTab==='faq'){
+      body.innerHTML=`<div class="panel"><h3>FAQs</h3>
+      <p class="sub">Question/answer pairs. Save writes them to the store data and publishes the FAQ section on the live page.</p>
+      ${faqBuilderHTML('store-faqs',s.faqs||[])}
+      <div class="row" style="margin-top:12px"><button class="btn" id="save-faqs">Save FAQs & publish to page</button></div></div>`;
+      const getFaqs=wireFaqBuilder('store-faqs');
+      $('#save-faqs').onclick=async()=>{
+        if(isNew){msg('Save the store in General first.','warn');return}
+        try{
+          s.faqs=getFaqs();
+          await save('stores','FAQs saved');
+          const p=await loadPage();
+          if(p.mainHtml!=null){
+            const d=await api({action:'page_put',path:p.file,sha:p.sha,mainHtml:spliceFaq(p.mainHtml,s.faqs,s.name),message:'Admin: FAQs '+p.file});
+            pageCache=null;msg('FAQs published to live page. Commit '+d.commit.slice(0,7)+'. Live after deploy.');
+          }
+        }catch(e){msg('FAQs saved to data, page publish: '+e.message,'warn')}
+      };
+    }
+    else if(storeTab==='offers'){
+      const mine=DB.coupons.map((c,i)=>({c,i})).filter(({c})=>(c.storeId||(c.store&&c.store.id))===s.id);
+      body.innerHTML=`<div class="panel"><div class="toolbar"><h3 style="margin:0">Offers for ${esc(s.name)} (${mine.length})</h3>
+      <span class="spacer"></span><button class="btn" id="add-offer">+ Add offer</button></div>
+      <table><tr><th>Title</th><th>Code</th><th>Discount</th><th>Type</th><th>Expiry</th><th>Featured</th><th>Actions</th></tr>
+      ${mine.map(({c,i})=>`<tr><td>${esc(c.title||'')}</td><td>${c.code?`<code>${esc(c.code)}</code>`:'—'}</td><td>${esc(c.discount||'')}</td>
+      <td>${esc(c.type||'')}</td><td>${esc(c.expiryDate||'')}${isExpired(c)?' <span class="pill red">expired</span>':''}</td>
+      <td>${isFeatured(c)?'★':''}</td>
+      <td style="white-space:nowrap"><button class="btn alt small" data-edit="${i}">Edit</button> <button class="btn danger small" data-del="${i}">Delete</button></td></tr>`).join('')||'<tr><td colspan="7">No offers yet for this store.</td></tr>'}
+      </table></div>`;
+      $('#add-offer').onclick=()=>offerForm(null,s.id,()=>storeEditor(idx));
+      body.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>offerForm(+b.dataset.edit,s.id,()=>storeEditor(idx)));
+      body.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{
+        if(!confirm('Delete this offer?'))return;
+        DB.coupons.splice(+b.dataset.del,1);
+        try{await save('coupons','Offer deleted');renderNav();storeEditor(idx)}catch(e){msg(e.message,'err')}
+      });
+    }
+  }
+  drawTab();
 }
 
 /* ---------- Offers & Coupons ---------- */
-let offerQ='',offerStore='',offerPage=0;
+let offerQ='',offerStore='',offerPage=0,offerFilter='',offerType='';
 function viewOffers(v){
   const per=25;
   const rows=DB.coupons.map((c,i)=>({c,i})).filter(({c})=>{
     const sid=c.storeId||(c.store&&c.store.id)||'';
     if(offerStore&&sid!==offerStore)return false;
+    if(offerType&&String(c.type||'').toLowerCase()!==offerType)return false;
+    if(offerFilter==='expired'&&!isExpired(c))return false;
+    if(offerFilter==='featured'&&!isFeatured(c))return false;
+    if(offerFilter==='inactive'&&c.status!=='inactive')return false;
     if(offerQ&&!(sid+' '+(c.title||'')+' '+(c.code||'')).toLowerCase().includes(offerQ))return false;
     return true;
-  });
-  const pages=Math.max(1,Math.ceil(rows.length/per)); if(offerPage>=pages)offerPage=pages-1;
+  }).sort((a,b)=>(a.c.position??9999)-(b.c.position??9999));
+  const pages=Math.max(1,Math.ceil(rows.length/per));if(offerPage>=pages)offerPage=pages-1;
   const page=rows.slice(offerPage*per,offerPage*per+per);
-  v.innerHTML=`<h2>Offers &amp; Coupons</h2><p class="sub">${DB.coupons.length} offers. Only add codes and discounts you have actually checked.</p>
+  const types=[...new Set(DB.coupons.map(c=>String(c.type||'').toLowerCase()).filter(Boolean))].sort();
+  v.innerHTML=`<h2>Offers &amp; Coupons</h2><p class="sub">${DB.coupons.length} offers. Only add codes, discounts and expiry dates you have actually checked.</p>
   <div class="panel"><div class="toolbar">
    <input id="q" placeholder="Search offers..." value="${esc(offerQ)}">
    <select id="fstore"><option value="">All stores</option>${DB.stores.map(s=>`<option value="${esc(s.id)}" ${offerStore===s.id?'selected':''}>${esc(s.name)}</option>`).join('')}</select>
+   <select id="ftype"><option value="">All types</option>${types.map(t=>`<option value="${esc(t)}" ${offerType===t?'selected':''}>${esc(t)}</option>`).join('')}</select>
+   <select id="ffilter"><option value="">All offers</option>
+    <option value="expired" ${offerFilter==='expired'?'selected':''}>Expired only</option>
+    <option value="featured" ${offerFilter==='featured'?'selected':''}>Featured only</option>
+    <option value="inactive" ${offerFilter==='inactive'?'selected':''}>Inactive only</option></select>
    <span class="spacer"></span><button class="btn" id="add-offer">+ Add offer</button></div>
-  <div style="overflow:auto"><table><tr><th>Store</th><th>Title</th><th>Code</th><th>Discount</th><th>Type</th><th>Expiry</th><th>Featured</th><th>Actions</th></tr>
-  ${page.map(({c,i})=>{const sid=c.storeId||(c.store&&c.store.id)||'';return `<tr>
-   <td><b>${esc(storeName(sid)||sid)}</b></td>
+  <div style="overflow:auto"><table><tr><th>Store</th><th>Title</th><th>Code</th><th>Discount</th><th>Type</th><th>Expiry</th><th>Status</th><th>Featured</th><th>Actions</th></tr>
+  ${page.map(({c,i})=>{const sid=c.storeId||(c.store&&c.store.id)||'';const st=DB.stores.find(x=>x.id===sid);return `<tr>
+   <td>${st&&st.logo?`<img class="logo" src="${esc(st.logo)}" alt="" onerror="this.style.display='none'"> `:''}<b>${esc(storeName(sid)||sid)}</b></td>
    <td>${esc(c.title||'')}<br><small>${esc(c.category||'')}</small></td>
    <td>${c.code?`<code>${esc(c.code)}</code>`:'—'}</td>
    <td>${esc(c.discount||'')}</td>
-   <td><span class="pill ${String(c.type||'').toUpperCase()==='CODE'?'blue':'amber'}">${esc(c.type||'SALE')}</span></td>
-   <td>${esc(c.expiryDate||c.expiry||'')}</td>
+   <td><span class="pill blue">${esc(c.type||'SALE')}</span></td>
+   <td>${esc(c.expiryDate||'')}${isExpired(c)?' <span class="pill red">expired</span>':''}</td>
+   <td>${c.status==='inactive'?'<span class="pill red">inactive</span>':'<span class="pill green">active</span>'}</td>
    <td><input type="checkbox" data-feat="${i}" ${isFeatured(c)?'checked':''}></td>
-   <td style="white-space:nowrap"><button class="btn alt small" data-edit="${i}">Edit</button> <button class="btn danger small" data-del="${i}">Delete</button></td></tr>`}).join('')}
+   <td style="white-space:nowrap"><button class="btn alt small" data-edit="${i}">Edit</button>
+   <button class="btn alt small" data-dup="${i}">Duplicate</button>
+   <button class="btn danger small" data-del="${i}">Delete</button></td></tr>`}).join('')}
   </table></div>
   <div class="pager"><button class="btn alt small" id="prev" ${offerPage===0?'disabled':''}>← Prev</button>
   <span>Page ${offerPage+1} of ${pages} · ${rows.length} offers</span>
   <button class="btn alt small" id="next" ${offerPage>=pages-1?'disabled':''}>Next →</button>
-  <span style="flex:1"></span><button class="btn" id="save-feat">Save featured changes</button></div></div>`;
+  <span class="spacer"></span><button class="btn" id="save-feat">Save featured changes</button></div></div>`;
   $('#q').oninput=e=>{offerQ=e.target.value.toLowerCase();offerPage=0;render();const q=$('#q');q.focus();q.setSelectionRange(q.value.length,q.value.length)};
   $('#fstore').onchange=e=>{offerStore=e.target.value;offerPage=0;render()};
-  $('#prev').onclick=()=>{offerPage--;render()}; $('#next').onclick=()=>{offerPage++;render()};
-  $('#save-feat').onclick=async()=>{v.querySelectorAll('[data-feat]').forEach(c=>setFeatured(DB.coupons[+c.dataset.feat],c.checked));try{await save('coupons','Featured offers')}catch(e){msg(e.message,'err')}};
-  $('#add-offer').onclick=()=>offerForm(null);
+  $('#ftype').onchange=e=>{offerType=e.target.value;offerPage=0;render()};
+  $('#ffilter').onchange=e=>{offerFilter=e.target.value;offerPage=0;render()};
+  $('#prev').onclick=()=>{offerPage--;render()};$('#next').onclick=()=>{offerPage++;render()};
+  $('#save-feat').onclick=async()=>{v.querySelectorAll('[data-feat]').forEach(c=>setFeatured(DB.coupons[+c.dataset.feat],c.checked));try{await save('coupons','Featured offers');render()}catch(e){msg(e.message,'err')}};
+  $('#add-offer').onclick=()=>offerForm(null,offerStore||undefined);
   v.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>offerForm(+b.dataset.edit));
+  v.querySelectorAll('[data-dup]').forEach(b=>b.onclick=async()=>{
+    const copy=JSON.parse(JSON.stringify(DB.coupons[+b.dataset.dup]));
+    copy.id=(copy.storeId||'offer')+'-'+Date.now();copy.title=(copy.title||'')+' (copy)';setFeatured(copy,false);
+    DB.coupons.unshift(copy);
+    try{await save('coupons','Offer duplicated');renderNav();render()}catch(e){msg(e.message,'err')}
+  });
   v.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{
     if(!confirm('Delete this offer?'))return;
     DB.coupons.splice(+b.dataset.del,1);
     try{await save('coupons','Offer deleted');renderNav();render()}catch(e){msg(e.message,'err')}
   });
 }
-function offerForm(idx){
+function offerForm(idx,presetStore,after){
   const c=idx==null?{}:DB.coupons[idx];
-  const sid=c.storeId||(c.store&&c.store.id)||(DB.stores[0]&&DB.stores[0].id)||'';
-  openModal(idx==null?'Add offer':'Edit offer',[
-    {name:'storeId',label:'Store',type:'select',options:DB.stores.map(s=>({value:s.id,label:s.name}))},
-    {name:'type',label:'Type',type:'select',options:[{value:'CODE',label:'CODE'},{value:'SALE',label:'SALE'}]},
-    {name:'title',label:'Title',required:true},
-    {name:'code',label:'Code (only if real and checked)'},
-    {name:'discount',label:'Discount label (only if real)',placeholder:'e.g. 20% OFF'},
-    {name:'link',label:'Link (affiliate deeplink)',type:'url',required:true,placeholder:'https://...'},
-    {name:'expiryDate',label:'Expiry date (only if real)',type:'date'},
-    {name:'category',label:'Category'},
-    {name:'description',label:'Description',type:'textarea',rows:3},
-    {name:'featured',label:'Featured offer',type:'checkbox'}
-  ],{storeId:sid,type:String(c.type||'SALE').toUpperCase()==='CODE'?'CODE':'SALE',title:c.title||'',code:c.code||'',
-     discount:c.discount||'',link:c.link||c.affiliateUrl||c.url||'',expiryDate:(c.expiryDate||'').slice(0,10),
-     category:c.category||'',description:c.description||'',featured:isFeatured(c)},async out=>{
-    const st=DB.stores.find(s=>s.id===out.storeId)||{};
-    const rec=idx==null?{id:out.storeId+'-'+Date.now()}:DB.coupons[idx];
-    Object.assign(rec,{storeId:out.storeId,store:{id:out.storeId,name:st.name||out.storeId,logo:st.logo||'/assets/images/brands/default-store.svg'},
-      type:out.type,title:out.title,code:out.code,discount:out.discount,
-      link:out.link,affiliateUrl:out.link,url:out.link,category:out.category||'Shopping',description:out.description});
-    if(out.expiryDate)rec.expiryDate=out.expiryDate; else delete rec.expiryDate;
-    setFeatured(rec,out.featured);
+  const sid=c.storeId||(c.store&&c.store.id)||presetStore||(DB.stores[0]&&DB.stores[0].id)||'';
+  const types=[...new Set(['CODE','SALE',...DB.coupons.map(x=>String(x.type||'').toUpperCase()).filter(Boolean)])];
+  openModal(idx==null?'Add offer':'Edit offer',`
+   <div class="grid2">
+    <div>${field('storeId','Store',sid,{type:'select',options:DB.stores.map(s=>({value:s.id,label:s.name}))})}</div>
+    <div>${field('type','Coupon type',String(c.type||'SALE').toUpperCase(),{type:'select',options:types.map(t=>({value:t,label:t}))})}</div>
+   </div>
+   ${field('title','Title',c.title||'',{required:true})}
+   ${field('description','Description',c.description||'',{type:'textarea',rows:3})}
+   <div class="grid2">
+    <div>${field('code','Code (only if real and checked)',c.code||'')}</div>
+    <div>${field('discount','Discount label (only if real)',c.discount||'',{placeholder:'e.g. 20% OFF'})}</div>
+    <div>${field('discountType','Discount type',c.discountType||'percent',{type:'select',options:[{value:'percent',label:'Percent %'},{value:'amount',label:'Amount $'},{value:'free',label:'Free / gift'},{value:'other',label:'Other'}]})}</div>
+    <div>${field('discountValue','Discount value',c.discountValue??'',{placeholder:'e.g. 20'})}</div>
+    <div>${field('expiryDate','Expiry date (only if real)',(c.expiryDate||'').slice(0,10),{type:'date'})}</div>
+    <div>${field('category','Category',c.category||'')}</div>
+    <div>${field('position','Position (order)',c.position??'',{type:'number'})}</div>
+    <div>${field('status','Status',c.status==='inactive'?'inactive':'active',{type:'select',options:[{value:'active',label:'Active'},{value:'inactive',label:'Inactive'}]})}</div>
+   </div>
+   ${field('link','Affiliate link / deeplink',c.link||c.affiliateUrl||c.url||'',{type:'url',required:true,placeholder:'https://.../?ulp=https://store...'})}
+   ${field('terms','Terms (optional)',c.terms||'',{type:'textarea',rows:2})}
+   ${field('featured','Featured offer',isFeatured(c),{type:'checkbox'})}
+   <p><small>Offer image/logo is taken from the store logo automatically.</small></p>`,
+  async fd=>{
+    const get=n=>String(fd.get(n)||'').trim();
+    const st=DB.stores.find(s=>s.id===get('storeId'))||{};
+    const rec=idx==null?{id:get('storeId')+'-'+Date.now()}:DB.coupons[idx];
+    Object.assign(rec,{storeId:get('storeId'),
+      store:{id:get('storeId'),name:st.name||get('storeId'),logo:st.logo||'/assets/images/brands/default-store.svg'},
+      type:get('type'),title:get('title'),description:get('description'),code:get('code'),
+      discount:get('discount'),discountType:get('discountType'),discountValue:get('discountValue'),
+      link:get('link'),affiliateUrl:get('link'),url:get('link'),category:get('category')||'Shopping',
+      terms:get('terms'),status:get('status')});
+    if(get('expiryDate'))rec.expiryDate=get('expiryDate');else delete rec.expiryDate;
+    if(get('position')!=='')rec.position=Number(get('position'));else delete rec.position;
+    setFeatured(rec,!!fd.get('featured'));
     if(idx==null)DB.coupons.unshift(rec);
-    await save('coupons',idx==null?'Offer added':'Offer updated');renderNav();render();
-  },idx==null?'Add offer & save':'Save offer');
+    await save('coupons',idx==null?'Offer added':'Offer updated');
+    renderNav();if(after)after();else render();
+  },idx==null?'Add offer & save':'Save offer',true);
 }
 
 /* ---------- Categories ---------- */
 function viewCats(v){
-  v.innerHTML=`<h2>Categories</h2><p class="sub">${DB.categories.length} categories.</p>
+  const counts={};
+  DB.stores.forEach(s=>(s.categories||[]).forEach(c=>counts[c]=(counts[c]||0)+1));
+  const names=allCategoryNames();
+  v.innerHTML=`<h2>Categories</h2><p class="sub">${names.length} categories used by stores. Category page content is editable below the table.</p>
   <div class="panel"><div class="toolbar"><span class="spacer"></span><button class="btn" id="add-cat">+ Add category</button></div>
-  <table><tr><th>Name</th><th>Id</th><th>Icon</th><th>Count</th><th>Actions</th></tr>
-  ${DB.categories.map((c,i)=>`<tr><td><b>${esc(c.name)}</b></td><td>${esc(c.id)}</td><td>${esc(c.icon||'')}</td><td>${esc(c.count??'')}</td>
-  <td style="white-space:nowrap"><button class="btn alt small" data-edit="${i}">Edit</button> <button class="btn danger small" data-del="${i}">Delete</button></td></tr>`).join('')}
-  </table></div>`;
+  <table><tr><th>Image/Icon</th><th>Name</th><th>Stores</th><th>Position</th><th>Actions</th></tr>
+  ${names.map(name=>{
+    const rec=DB.categories.find(c=>c.name===name)||{};
+    const i=DB.categories.indexOf(rec);
+    return `<tr><td>${rec.image?`<img class="logo" src="${esc(rec.image)}" alt="" onerror="this.style.display='none'">`:esc(rec.icon||'category')}</td>
+    <td><b>${esc(name)}</b><br><small>${esc(rec.description||'')}</small></td>
+    <td>${counts[name]||0}</td><td>${esc(rec.position??'')}</td>
+    <td style="white-space:nowrap"><button class="btn alt small" data-edit="${esc(name)}">Edit</button>
+    ${i>-1?`<button class="btn danger small" data-del="${i}">Delete</button>`:''}</td></tr>`}).join('')}
+  </table></div>
+  <div class="panel"><h3>Category page content</h3>
+  <p class="sub">Edit the live /category page: content with images, meta title/description.</p>
+  <button class="btn" id="edit-cat-page">Edit category page content & SEO</button></div>`;
   $('#add-cat').onclick=()=>catForm(null);
-  v.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>catForm(+b.dataset.edit));
+  v.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>catForm(b.dataset.edit));
   v.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{
-    if(!confirm('Delete this category?'))return;
+    if(!confirm('Delete this category record? Stores keep their category label.'))return;
     DB.categories.splice(+b.dataset.del,1);
     try{await save('categories','Category deleted');renderNav();render()}catch(e){msg(e.message,'err')}
   });
+  $('#edit-cat-page').onclick=()=>pageEditor('category.html','Category page',()=>go('cats'));
 }
-function catForm(idx){
-  const c=idx==null?{}:DB.categories[idx];
-  openModal(idx==null?'Add category':'Edit category',[
-    {name:'name',label:'Category name',required:true},
-    {name:'icon',label:'Material icon name',placeholder:'e.g. shopping_bag'},
-    {name:'count',label:'Count shown on site',type:'number'}
-  ],{name:c.name||'',icon:c.icon||'',count:c.count??0},async out=>{
-    const rec=idx==null?{id:slugify(out.name)}:DB.categories[idx];
-    if(idx==null&&DB.categories.some(x=>x.id===rec.id))throw new Error('Category already exists');
-    Object.assign(rec,{name:out.name,icon:out.icon||'category',count:Number(out.count)||0});
-    if(idx==null)DB.categories.push(rec);
-    await save('categories',idx==null?'Category added':'Category updated');renderNav();render();
-  },idx==null?'Add & save':'Save category');
+function catForm(name){
+  const rec=name?DB.categories.find(c=>c.name===name):null;
+  const c=rec||{name:name||''};
+  openModal(name?'Edit category':'Add category',`
+   ${field('name','Category name',c.name||'',{required:true})}
+   ${field('description','Description',c.description||'',{type:'textarea',rows:3})}
+   <div class="grid2"><div>${field('icon','Material icon name',c.icon||'',{placeholder:'e.g. shopping_bag'})}</div>
+   <div>${field('position','Position',c.position??'',{type:'number'})}</div></div>
+   ${imageFieldHTML('cat-img','Category image',c.image||'')}`,
+  async fd=>{
+    const newName=String(fd.get('name')||'').trim();
+    if(!newName)throw new Error('Category name required.');
+    let r=rec;
+    if(!r){r={id:slugify(newName)};DB.categories.push(r)}
+    if(name&&newName!==name){
+      DB.stores.forEach(s=>{s.categories=(s.categories||[]).map(x=>x===name?newName:x)});
+    }
+    Object.assign(r,{name:newName,description:String(fd.get('description')||'').trim(),
+      icon:String(fd.get('icon')||'').trim()||'category',image:$('#cat-img').value.trim()});
+    const pos=String(fd.get('position')||'');if(pos!=='')r.position=Number(pos);else delete r.position;
+    r.count=DB.stores.filter(s=>(s.categories||[]).includes(newName)).length;
+    await save('categories','Category saved');
+    if(name&&newName!==name)await save('stores','Store categories renamed');
+    renderNav();render();
+  },'Save category');
+  wireImageField('cat-img','categories',()=>slugify($('#f-name').value));
 }
 
 /* ---------- Coupon Types ---------- */
 function viewTypes(v){
   const counts={};
   DB.coupons.forEach(c=>{const t=String(c.type||'(none)');counts[t]=(counts[t]||0)+1});
-  v.innerHTML=`<h2>Coupon Types</h2><p class="sub">Types used by offers. Renaming a type updates every offer with that type.</p>
-  <div class="panel"><table><tr><th>Type</th><th>Offers</th><th>Actions</th></tr>
+  v.innerHTML=`<h2>Coupon Types</h2><p class="sub">Types used by offers. Add a type by using it on an offer, rename updates every offer, delete moves offers to SALE.</p>
+  <div class="panel"><div class="toolbar"><span class="spacer"></span><button class="btn" id="add-type">+ Add type</button></div>
+  <table><tr><th>Type</th><th>Offers</th><th>Actions</th></tr>
   ${Object.entries(counts).sort((a,b)=>b[1]-a[1]).map(([t,n])=>`<tr><td><span class="pill blue">${esc(t)}</span></td><td>${n}</td>
-  <td>${t==='(none)'?'':`<button class="btn alt small" data-rename="${esc(t)}">Rename</button>`}</td></tr>`).join('')}
-  </table><p><small>Standard types are CODE and SALE. Keep new offers to those two.</small></p></div>`;
+  <td style="white-space:nowrap">${t==='(none)'?'':`<button class="btn alt small" data-rename="${esc(t)}">Rename</button>
+  <button class="btn danger small" data-del="${esc(t)}">Delete</button>`}</td></tr>`).join('')}
+  </table><p><small>Standard types are CODE and SALE.</small></p></div>`;
+  $('#add-type').onclick=()=>openModal('Add coupon type',field('type','Type name','',{required:true,placeholder:'e.g. APP DEAL'}),
+    async fd=>{
+      const t=String(fd.get('type')||'').trim().toUpperCase();
+      if(!t)throw new Error('Type name required.');
+      msg('Type "'+t+'" is ready. Choose it in the offer editor Type dropdown when adding/editing an offer.','warn');
+    },'Add type');
   v.querySelectorAll('[data-rename]').forEach(b=>b.onclick=()=>{
     const old=b.dataset.rename;
-    openModal('Rename type: '+old,[{name:'type',label:'New type name',required:true}],{type:old},async out=>{
-      let n=0;DB.coupons.forEach(c=>{if(String(c.type||'')===old){c.type=out.type;n++}});
+    openModal('Rename type: '+old,field('type','New type name',old,{required:true}),async fd=>{
+      const t=String(fd.get('type')||'').trim();let n=0;
+      DB.coupons.forEach(c=>{if(String(c.type||'')===old){c.type=t;n++}});
       await save('coupons',n+' offers updated');render();
     },'Rename & save');
   });
+  v.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{
+    const old=b.dataset.del;
+    if(!confirm('Delete type "'+old+'"? Its offers become SALE.'))return;
+    let n=0;DB.coupons.forEach(c=>{if(String(c.type||'')===old){c.type='SALE';n++}});
+    try{await save('coupons',n+' offers moved to SALE');render()}catch(e){msg(e.message,'err')}
+  });
+}
+
+/* ---------- Generic live page editor (content + SEO + FAQ) ---------- */
+async function pageEditor(file,label,backFn,opts={}){
+  const v=$('#view');
+  v.innerHTML=`<div class="row"><button class="btn alt small" id="back">← Back</button><h2 style="margin:0">${esc(label)}</h2>
+  <a href="/${esc(file.replace(/\.html$/,''))}" target="_blank">View live page ↗</a></div>
+  <p class="sub" style="margin-top:8px">Content with images, FAQs and SEO — saved to the actual live page file <code>${esc(file)}</code>.</p>
+  <div id="page-body">Loading live page...</div>`;
+  $('#back').onclick=backFn;
+  let p;
+  try{p=await api({action:'page_get',path:file})}
+  catch(e){
+    $('#page-body').innerHTML=`<div class="panel"><p>Page file not found (${esc(file)}).</p>
+    <button class="btn" id="create-page">Create this page</button></div>`;
+    $('#create-page').onclick=async()=>{
+      try{
+        await api({action:'page_create',path:file,title:opts.title||label,metaDescription:opts.meta||'',
+          mainHtml:opts.mainHtml||('<h1>'+esc(opts.title||label)+'</h1><p>Write content here.</p>')});
+        msg('Page created: '+file);pageEditor(file,label,backFn,opts);
+      }catch(err){msg(err.message,'err')}
+    };
+    return;
+  }
+  $('#page-body').innerHTML=`
+   <div class="panel"><h3>SEO</h3>
+    ${field('title','Meta title',p.title,{limit:60,required:true})}
+    ${field('meta','Meta description',p.metaDescription,{type:'textarea',rows:3,limit:160})}
+    <p><small>Slug / file: <code>${esc(file)}</code> · H1 on page: <b>${esc(p.h1||'(none)')}</b></small></p>
+   </div>
+   <div class="panel"><h3>Content</h3>
+    <p class="sub">Rich text with headings, lists, links and images. <b>Upload image</b> inserts an image with alt text into the content.</p>
+    ${p.mainHtml==null?'<p>This page has no &lt;main&gt; section.</p>':editorHTML('page-editor',p.mainHtml)}
+   </div>
+   <div class="panel"><h3>FAQs</h3>
+    <p class="sub">Add question/answer pairs; they are published as the FAQ section at the end of the page content.</p>
+    ${faqBuilderHTML('page-faqs',opts.faqs||[])}
+   </div>
+   <div class="row"><button class="btn" id="save-page">Save content, FAQs & SEO to live page</button></div>`;
+  wireCounts([['title',60],['meta',160]]);
+  const getHtml=p.mainHtml==null?()=>null:wireEditor('page-editor',opts.folder||'blog',()=>file.replace(/\.html$/,''));
+  const getFaqs=wireFaqBuilder('page-faqs');
+  $('#save-page').onclick=async()=>{
+    try{
+      let mainHtml=getHtml();
+      const faqs=getFaqs();
+      if(mainHtml!=null&&faqs.length)mainHtml=spliceFaq(mainHtml,faqs,opts.faqName||'');
+      const d=await api({action:'page_put',path:file,sha:p.sha,title:$('#f-title').value,
+        metaDescription:$('#f-meta').value,mainHtml,message:'Admin: edit page '+file});
+      msg('Saved to live page. Commit '+d.commit.slice(0,7)+'. Live after deploy.');
+      if(opts.onSave)await opts.onSave(faqs);
+      pageEditor(file,label,backFn,{...opts,faqs});
+    }catch(e){msg(e.message,'err')}
+  };
 }
 
 /* ---------- Blog ---------- */
 function viewBlog(v){
-  v.innerHTML=`<h2>Blog</h2><p class="sub">${DB.blogs.length} blog entries in data/blogs.json. Full article pages are separate HTML files; here you edit the listing entry.</p>
-  <div class="panel"><div class="toolbar"><span class="spacer"></span><button class="btn" id="add-blog">+ Add blog entry</button></div>
-  <table><tr><th>Title</th><th>Category</th><th>Date</th><th>Actions</th></tr>
-  ${DB.blogs.map((b,i)=>`<tr><td><b>${esc(b.title||'')}</b><br><small>${esc(b.url||b.slug||'')}</small></td><td>${esc(b.category||'')}</td><td>${esc(b.date||'')}</td>
-  <td style="white-space:nowrap"><button class="btn alt small" data-edit="${i}">Edit</button> <button class="btn danger small" data-del="${i}">Delete</button></td></tr>`).join('')}
+  v.innerHTML=`<h2>Blog</h2><p class="sub">${DB.blogs.length} blog posts. Edit opens the full post editor: content with images, featured image, FAQs, SEO, slug, tags, publish status.</p>
+  <div class="panel"><div class="toolbar"><span class="spacer"></span><button class="btn" id="add-blog">+ New blog post</button></div>
+  <table><tr><th>Image</th><th>Title</th><th>Category</th><th>Date</th><th>Status</th><th>Actions</th></tr>
+  ${DB.blogs.map((b,i)=>`<tr><td>${b.image?`<img class="logo" src="${esc(b.image)}" alt="" onerror="this.style.display='none'">`:''}</td>
+  <td><b>${esc(b.title||'')}</b><br><small>${esc(b.url||b.slug||'')}</small></td><td>${esc(b.category||'')}</td><td>${esc(b.date||'')}</td>
+  <td>${b.status==='draft'?'<span class="pill amber">draft</span>':'<span class="pill green">published</span>'}</td>
+  <td style="white-space:nowrap"><button class="btn small" data-edit="${i}">Edit post</button>
+  <button class="btn danger small" data-del="${i}">Delete</button></td></tr>`).join('')}
   </table></div>`;
-  $('#add-blog').onclick=()=>blogForm(null);
-  v.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>blogForm(+b.dataset.edit));
+  $('#add-blog').onclick=()=>blogEditor(null);
+  v.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>blogEditor(+b.dataset.edit));
   v.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{
-    if(!confirm('Delete this blog entry from the listing?'))return;
+    if(!confirm('Delete this blog post from the listing? The page file stays.'))return;
     DB.blogs.splice(+b.dataset.del,1);
-    try{await save('blogs','Blog entry deleted');renderNav();render()}catch(e){msg(e.message,'err')}
+    try{await save('blogs','Blog post deleted');renderNav();render()}catch(e){msg(e.message,'err')}
   });
 }
-function blogForm(idx){
-  const b=idx==null?{}:DB.blogs[idx];
-  openModal(idx==null?'Add blog entry':'Edit blog entry',[
-    {name:'title',label:'Title',required:true},
-    {name:'url',label:'URL / slug',placeholder:'my-guide.html'},
-    {name:'category',label:'Category'},
-    {name:'description',label:'Description',type:'textarea',rows:3},
-    {name:'date',label:'Date label',placeholder:'December 2026'}
-  ],{title:b.title||'',url:b.url||b.slug||'',category:b.category||'',description:b.description||'',date:b.date||''},async out=>{
-    const rec=idx==null?{id:slugify(out.title),author:'PlayNewApps Editorial Team'}:DB.blogs[idx];
-    Object.assign(rec,{title:out.title,url:out.url,slug:out.url,category:out.category,description:out.description,date:out.date});
-    if(idx==null)DB.blogs.unshift(rec);
-    await save('blogs',idx==null?'Blog entry added':'Blog entry updated');renderNav();render();
-  },idx==null?'Add & save':'Save entry');
+function blogEditor(idx){
+  const v=$('#view');
+  const isNew=idx==null;
+  const b=isNew?{tags:[]}:DB.blogs[idx];
+  v.innerHTML=`<div class="row"><button class="btn alt small" id="back">← Blog</button>
+   <h2 style="margin:0">${isNew?'New blog post':'Edit post'}</h2></div>
+  <p class="sub" style="margin-top:8px">Listing details and featured image here; full article content, images, FAQs and SEO in the content editor.</p>
+  <div class="panel">
+   ${field('title','Post title',b.title||'',{required:true,limit:70})}
+   <div class="grid2">
+    <div>${field('slug','Slug (page file, without .html)',(b.slug||b.url||'').replace(/\.html$/,''),{required:true,pattern:'[a-z0-9-]+',placeholder:'e.g. noon-ramadan-sale-guide'})}</div>
+    <div>${field('category','Category',b.category||'')}</div>
+    <div>${field('tags','Tags (comma separated)',(b.tags||[]).join(', '))}</div>
+    <div>${field('date','Date label',b.date||'',{placeholder:'December 2026'})}</div>
+    <div>${field('author','Author',b.author||'PlayNewApps Editorial Team')}</div>
+    <div>${field('status','Publish status',b.status||'published',{type:'select',options:[{value:'published',label:'Published'},{value:'draft',label:'Draft (hidden from listing data)'}]})}</div>
+   </div>
+   ${field('description','Excerpt / meta description',b.description||'',{type:'textarea',rows:3,limit:160})}
+   ${imageFieldHTML('blog-img','Featured image',b.image||'',true)}
+   <div class="row"><button class="btn" id="save-blog">${isNew?'Create post':'Save post details'}</button>
+   ${isNew?'':'<button class="btn alt" id="edit-content">Edit article content, images, FAQs & SEO</button>'}</div>
+  </div>`;
+  $('#back').onclick=()=>go('blog');
+  wireCounts([['title',70],['description',160]]);
+  wireImageField('blog-img','blog',()=>slugify($('#f-slug').value||$('#f-title').value));
+  $('#save-blog').onclick=async()=>{
+    try{
+      const title=$('#f-title').value.trim(),slug=$('#f-slug').value.trim().toLowerCase();
+      if(!title||!/^[a-z0-9-]+$/.test(slug))throw new Error('Title and a valid slug are required.');
+      const rec=isNew?{id:slug}:b;
+      Object.assign(rec,{title,slug:slug+'.html',url:slug+'.html',category:$('#f-category').value.trim(),
+        categorySlug:slugify($('#f-category').value),tags:$('#f-tags').value.split(',').map(x=>x.trim()).filter(Boolean),
+        date:$('#f-date').value.trim(),author:$('#f-author').value.trim(),status:$('#f-status').value,
+        description:$('#f-description').value.trim(),image:$('#blog-img').value.trim(),
+        canonical:'https://www.playnewapps.store/'+slug});
+      if(isNew){
+        await api({action:'page_create',path:slug+'.html',title:title+' | PlayNewApps',
+          metaDescription:rec.description,
+          mainHtml:'<h1>'+esc(title)+'</h1>'+(rec.image?'<figure style="margin:18px 0;text-align:center"><img src="'+esc(rec.image)+'" alt="'+esc(title)+'" style="max-width:100%;height:auto;border-radius:10px"></figure>':'')+'<p>Write the article here.</p>'});
+        DB.blogs.unshift(rec);idx=0;
+      }
+      await save('blogs',isNew?'Blog post created':'Blog post saved');
+      renderNav();blogEditor(idx);
+    }catch(e){msg(e.message,'err')}
+  };
+  const ec=$('#edit-content');
+  if(ec)ec.onclick=()=>{
+    const file=(b.slug||b.url||'').replace(/^\//,'');
+    pageEditor(file.endsWith('.html')?file:file+'.html','Article: '+(b.title||''),()=>blogEditor(idx),
+      {folder:'blog',faqs:b.faqs||[],onSave:async faqs=>{b.faqs=faqs;await save('blogs','Blog FAQs saved')}});
+  };
 }
 
 /* ---------- Products ---------- */
@@ -408,21 +935,26 @@ let prodQ='',prodPage=0;
 function viewProducts(v){
   const per=25;
   const rows=DB.products.map((p,i)=>({p,i})).filter(({p})=>!prodQ||((p.title||'')+' '+(p.category||'')+' '+(p.store||'')).toLowerCase().includes(prodQ));
-  const pages=Math.max(1,Math.ceil(rows.length/per)); if(prodPage>=pages)prodPage=pages-1;
+  const pages=Math.max(1,Math.ceil(rows.length/per));if(prodPage>=pages)prodPage=pages-1;
   const page=rows.slice(prodPage*per,prodPage*per+per);
-  v.innerHTML=`<h2>Products</h2><p class="sub">${DB.products.length} products in data/products.json.</p>
+  v.innerHTML=`<h2>Products</h2><p class="sub">${DB.products.length} products. Only real prices — never invent a price, rating or review count.</p>
   <div class="panel"><div class="toolbar"><input id="q" placeholder="Search products..." value="${esc(prodQ)}">
   <span class="spacer"></span><button class="btn" id="add-prod">+ Add product</button></div>
-  <div style="overflow:auto"><table><tr><th>Product</th><th>Category</th><th>Store</th><th>Price</th><th>Actions</th></tr>
-  ${page.map(({p,i})=>`<tr><td><b>${esc(p.title||'')}</b><br><small>${esc(p.id||'')}</small></td><td>${esc(p.category||'')}</td><td>${esc(p.merchantName||p.store||'')}</td>
+  <div style="overflow:auto"><table><tr><th>Image</th><th>Product</th><th>Category</th><th>Store</th><th>Price</th><th>Status</th><th>Featured</th><th>Actions</th></tr>
+  ${page.map(({p,i})=>`<tr><td>${p.image?`<img class="logo" src="${esc(p.image)}" alt="" onerror="this.style.display='none'">`:''}</td>
+  <td><b>${esc(p.title||'')}</b><br><small>${esc(p.id||'')}</small></td><td>${esc(p.category||'')}</td><td>${esc(p.merchantName||p.store||'')}</td>
   <td>${esc(p.salePrice||'')}${p.originalPrice?` <small><s>${esc(p.originalPrice)}</s></small>`:''}</td>
+  <td>${p.status==='inactive'?'<span class="pill red">inactive</span>':'<span class="pill green">active</span>'}</td>
+  <td><input type="checkbox" data-feat="${i}" ${isFeatured(p)?'checked':''}></td>
   <td style="white-space:nowrap"><button class="btn alt small" data-edit="${i}">Edit</button> <button class="btn danger small" data-del="${i}">Delete</button></td></tr>`).join('')}
   </table></div>
   <div class="pager"><button class="btn alt small" id="prev" ${prodPage===0?'disabled':''}>← Prev</button>
   <span>Page ${prodPage+1} of ${pages} · ${rows.length} products</span>
-  <button class="btn alt small" id="next" ${prodPage>=pages-1?'disabled':''}>Next →</button></div></div>`;
+  <button class="btn alt small" id="next" ${prodPage>=pages-1?'disabled':''}>Next →</button>
+  <span class="spacer"></span><button class="btn" id="save-feat">Save featured changes</button></div></div>`;
   $('#q').oninput=e=>{prodQ=e.target.value.toLowerCase();prodPage=0;render();const q=$('#q');q.focus();q.setSelectionRange(q.value.length,q.value.length)};
-  $('#prev').onclick=()=>{prodPage--;render()}; $('#next').onclick=()=>{prodPage++;render()};
+  $('#prev').onclick=()=>{prodPage--;render()};$('#next').onclick=()=>{prodPage++;render()};
+  $('#save-feat').onclick=async()=>{v.querySelectorAll('[data-feat]').forEach(c=>setFeatured(DB.products[+c.dataset.feat],c.checked));try{await save('products','Featured products');render()}catch(e){msg(e.message,'err')}};
   $('#add-prod').onclick=()=>prodForm(null);
   v.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>prodForm(+b.dataset.edit));
   v.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{
@@ -433,101 +965,225 @@ function viewProducts(v){
 }
 function prodForm(idx){
   const p=idx==null?{}:DB.products[idx];
-  openModal(idx==null?'Add product':'Edit product',[
-    {name:'title',label:'Title',required:true},
-    {name:'category',label:'Category'},
-    {name:'store',label:'Store / merchant'},
-    {name:'salePrice',label:'Sale price (as shown, e.g. $49.99)'},
-    {name:'originalPrice',label:'Original price (only if real)'},
-    {name:'image',label:'Image path or URL'},
-    {name:'affiliateUrl',label:'Affiliate link',type:'url'}
-  ],{title:p.title||'',category:p.category||'',store:p.merchantName||p.store||'',salePrice:p.salePrice||'',
-     originalPrice:p.originalPrice||'',image:p.image||'',affiliateUrl:p.affiliateUrl||p.productUrl||''},async out=>{
-    const rec=idx==null?{id:slugify(out.title)+'-'+Date.now()}:DB.products[idx];
-    Object.assign(rec,{title:out.title,category:out.category,store:out.store,merchantName:out.store,
-      salePrice:out.salePrice,originalPrice:out.originalPrice,image:out.image,affiliateUrl:out.affiliateUrl});
+  openModal(idx==null?'Add product':'Edit product',`
+   ${field('title','Title',p.title||'',{required:true})}
+   ${field('description','Description',p.description||'',{type:'textarea',rows:3})}
+   <div class="grid2">
+    <div>${field('category','Category',p.category||'')}</div>
+    <div>${field('store','Store / merchant',p.merchantName||p.store||'')}</div>
+    <div>${field('salePrice','Sale price (as shown, e.g. $49.99)',p.salePrice||'')}</div>
+    <div>${field('originalPrice','Original price (only if real)',p.originalPrice||'')}</div>
+    <div>${field('status','Status',p.status==='inactive'?'inactive':'active',{type:'select',options:[{value:'active',label:'Active'},{value:'inactive',label:'Inactive'}]})}</div>
+    <div>${field('position','Position',p.position??'',{type:'number'})}</div>
+   </div>
+   ${imageFieldHTML('prod-img','Product image',p.image||'',true)}
+   ${field('affiliateUrl','Affiliate link',p.affiliateUrl||p.productUrl||'',{type:'url'})}
+   ${field('featured','Featured product',isFeatured(p),{type:'checkbox'})}`,
+  async fd=>{
+    const get=n=>String(fd.get(n)||'').trim();
+    const rec=idx==null?{id:slugify(get('title'))+'-'+Date.now()}:DB.products[idx];
+    Object.assign(rec,{title:get('title'),description:get('description'),category:get('category'),
+      categorySlug:slugify(get('category')),store:get('store'),merchantName:get('store'),
+      salePrice:get('salePrice'),originalPrice:get('originalPrice'),image:$('#prod-img').value.trim(),
+      affiliateUrl:get('affiliateUrl'),status:get('status')});
+    if(get('position')!=='')rec.position=Number(get('position'));else delete rec.position;
+    setFeatured(rec,!!fd.get('featured'));
     if(idx==null)DB.products.unshift(rec);
-    await save('products',idx==null?'Product added':'Product updated');renderNav();render();
-  },idx==null?'Add & save':'Save product');
+    await save('products',idx==null?'Product added':'Product updated');
+    renderNav();render();
+  },idx==null?'Add & save':'Save product',true);
+  wireImageField('prod-img','products',()=>slugify($('#f-title').value));
 }
 
-/* ---------- Homepage (featured + ordering) ---------- */
+/* ---------- Homepage ---------- */
 function viewHomepage(v){
-  const featStores=DB.stores.map((s,i)=>({s,i})).filter(({s})=>isFeatured(s))
-    .sort((a,b)=>(a.s.position??999)-(b.s.position??999));
-  const featOffers=DB.coupons.map((c,i)=>({c,i})).filter(({c})=>isFeatured(c));
-  const seen=new Set(), mostPopular=[];
-  featOffers.forEach(({c,i})=>{const sid=c.storeId||(c.store&&c.store.id)||'';if(!seen.has(sid)){seen.add(sid);mostPopular.push({c,i,sid})}});
-  v.innerHTML=`<h2>Homepage</h2><p class="sub">Featured stores order and Most Popular offers (one offer per store). Note: the homepage Saudi section and partner grid are static HTML; these flags control directory/search data and this ordering.</p>
-  <div class="panel"><h3>Featured stores (${featStores.length})</h3>
-  <table><tr><th>#</th><th>Store</th><th>Region</th><th>Order</th><th></th></tr>
-  ${featStores.map(({s,i},n)=>`<tr><td>${n+1}</td><td>${s.logo?`<img class="logo" src="${esc(s.logo)}" alt="" onerror="this.style.display='none'"> `:''}<b>${esc(s.name)}</b></td>
-  <td>${esc(s.region||'')}</td>
-  <td style="white-space:nowrap"><button class="btn alt small" data-up="${i}" ${n===0?'disabled':''}>↑</button> <button class="btn alt small" data-down="${i}" ${n===featStores.length-1?'disabled':''}>↓</button></td>
-  <td><button class="btn alt small" data-unfeat="${i}">Remove</button></td></tr>`).join('')||'<tr><td colspan="5">No featured stores. Tick Featured in Stores.</td></tr>'}
+  const home=DB.homepage||{};
+  home.banners=home.banners||[];home.saudiStoreIds=home.saudiStoreIds||[];
+  home.featuredStoreIds=home.featuredStoreIds||[];home.mostPopularOfferIds=home.mostPopularOfferIds||[];
+  DB.homepage=home;
+  const storeOptions=sel=>DB.stores.map(s=>`<option value="${esc(s.id)}" ${sel===s.id?'selected':''}>${esc(s.name)}</option>`).join('');
+  const listHTML=(ids,kind)=>ids.map((id,n)=>{
+    const s=DB.stores.find(x=>x.id===id);
+    return `<tr><td>${n+1}</td><td>${s&&s.logo?`<img class="logo" src="${esc(s.logo)}" alt="" onerror="this.style.display='none'"> `:''}<b>${esc(s?s.name:id)}</b></td>
+    <td style="white-space:nowrap"><button class="btn alt small" data-move="${kind}:${n}:-1" ${n===0?'disabled':''}>↑</button>
+    <button class="btn alt small" data-move="${kind}:${n}:1" ${n===ids.length-1?'disabled':''}>↓</button>
+    <button class="btn alt small" data-remove="${kind}:${n}">Remove</button></td></tr>`}).join('')
+    ||'<tr><td colspan="3">None selected.</td></tr>';
+  v.innerHTML=`<h2>Homepage</h2><p class="sub">These control the live homepage: hero banners, Saudi Arabia stores, Featured Partner Stores and Most Popular offers. Save publishes to the homepage data file.</p>
+
+  <div class="panel"><div class="toolbar"><h3 style="margin:0">Hero banners / slider (${home.banners.length})</h3>
+  <span class="spacer"></span><button class="btn" id="add-banner">+ Add banner</button></div>
+  <table><tr><th>Image</th><th>Headline</th><th>Link</th><th>Active</th><th>Order</th><th>Actions</th></tr>
+  ${home.banners.map((b,n)=>`<tr><td>${b.image?`<img class="logo" style="width:96px;height:54px;object-fit:cover" src="${esc(b.image)}" alt="" onerror="this.style.display='none'">`:''}</td>
+  <td><b>${esc(b.headline||'')}</b><br><small>${esc(b.sub||'')} · ${esc(b.tag||'')}</small></td><td>${esc(b.link||'')}</td>
+  <td>${b.active===false?'<span class="pill red">off</span>':'<span class="pill green">on</span>'}</td>
+  <td style="white-space:nowrap"><button class="btn alt small" data-bmove="${n}:-1" ${n===0?'disabled':''}>↑</button>
+  <button class="btn alt small" data-bmove="${n}:1" ${n===home.banners.length-1?'disabled':''}>↓</button></td>
+  <td style="white-space:nowrap"><button class="btn alt small" data-bedit="${n}">Edit</button>
+  <button class="btn danger small" data-bdel="${n}">Delete</button></td></tr>`).join('')||'<tr><td colspan="6">No banners.</td></tr>'}
   </table></div>
-  <div class="panel"><h3>Most Popular offers — one per store (${mostPopular.length} of ${featOffers.length} featured)</h3>
-  <table><tr><th>Store</th><th>Offer</th><th>Discount</th><th></th></tr>
-  ${mostPopular.map(({c,i,sid})=>`<tr><td><b>${esc(storeName(sid)||sid)}</b></td><td>${esc(c.title||'')}</td><td>${esc(c.discount||'')}</td>
-  <td><button class="btn alt small" data-unfeat-offer="${i}">Remove</button></td></tr>`).join('')||'<tr><td colspan="4">No featured offers. Tick Featured in Offers &amp; Coupons.</td></tr>'}
-  </table></div>`;
-  const reorder=async(idx,dir)=>{
-    const order=featStores.map(x=>x.i);const pos=order.indexOf(idx);const swap=pos+dir;
-    if(swap<0||swap>=order.length)return;
-    [order[pos],order[swap]]=[order[swap],order[pos]];
-    order.forEach((storeIdx,n)=>{DB.stores[storeIdx].position=n+1});
-    try{await save('stores','Featured order');render()}catch(e){msg(e.message,'err')}
+
+  <div class="panel"><h3>Saudi Arabia stores (${home.saudiStoreIds.length})</h3>
+  <table><tr><th>#</th><th>Store</th><th>Order</th></tr>${listHTML(home.saudiStoreIds,'saudiStoreIds')}</table>
+  <div class="row" style="margin-top:10px"><select id="add-saudi" style="width:auto;margin:0">${storeOptions()}</select>
+  <button class="btn alt small" id="add-saudi-btn">Add to Saudi section</button></div></div>
+
+  <div class="panel"><h3>Featured Partner Stores (${home.featuredStoreIds.length})</h3>
+  <table><tr><th>#</th><th>Store</th><th>Order</th></tr>${listHTML(home.featuredStoreIds,'featuredStoreIds')}</table>
+  <div class="row" style="margin-top:10px"><select id="add-feat" style="width:auto;margin:0">${storeOptions()}</select>
+  <button class="btn alt small" id="add-feat-btn">Add to Featured</button></div></div>
+
+  <div class="panel"><h3>Most Popular offers — one per store (${home.mostPopularOfferIds.length})</h3>
+  <table><tr><th>#</th><th>Offer</th><th>Store</th><th>Order</th></tr>
+  ${home.mostPopularOfferIds.map((id,n)=>{const c=DB.coupons.find(x=>x.id===id);const sid=c?(c.storeId||(c.store&&c.store.id)):'';return `<tr><td>${n+1}</td>
+  <td>${esc(c?c.title:id)}</td><td>${esc(storeName(sid)||sid)}</td>
+  <td style="white-space:nowrap"><button class="btn alt small" data-move="mostPopularOfferIds:${n}:-1" ${n===0?'disabled':''}>↑</button>
+  <button class="btn alt small" data-move="mostPopularOfferIds:${n}:1" ${n===home.mostPopularOfferIds.length-1?'disabled':''}>↓</button>
+  <button class="btn alt small" data-remove="mostPopularOfferIds:${n}">Remove</button></td></tr>`}).join('')||'<tr><td colspan="4">None selected.</td></tr>'}
+  </table>
+  <div class="row" style="margin-top:10px"><select id="add-pop" style="width:auto;margin:0;max-width:520px">
+  ${DB.coupons.filter(c=>isFeatured(c)).slice(0,200).map(c=>`<option value="${esc(c.id)}">${esc(storeName(c.storeId||(c.store&&c.store.id)))} — ${esc((c.title||'').slice(0,70))}</option>`).join('')}
+  </select><button class="btn alt small" id="add-pop-btn">Add offer</button></div>
+  <p><small>Only featured offers are listed. Tick Featured in Offers &amp; Coupons first if an offer is missing.</small></p></div>
+
+  <div class="row"><button class="btn" id="save-home">Save homepage</button></div>`;
+  const saveHome=async()=>{try{await save('homepage','Homepage saved');render()}catch(e){msg(e.message,'err')}};
+  $('#save-home').onclick=saveHome;
+  v.querySelectorAll('[data-move]').forEach(b=>b.onclick=()=>{
+    const [kind,n,dir]=b.dataset.move.split(':');const arr=home[kind];const i=+n,j=i+ +dir;
+    if(j<0||j>=arr.length)return;[arr[i],arr[j]]=[arr[j],arr[i]];render();
+  });
+  v.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{
+    const [kind,n]=b.dataset.remove.split(':');home[kind].splice(+n,1);render();
+  });
+  v.querySelectorAll('[data-bmove]').forEach(b=>b.onclick=()=>{
+    const [n,dir]=b.dataset.bmove.split(':');const i=+n,j=i+ +dir;
+    if(j<0||j>=home.banners.length)return;
+    [home.banners[i],home.banners[j]]=[home.banners[j],home.banners[i]];render();
+  });
+  $('#add-saudi-btn').onclick=()=>{const id=$('#add-saudi').value;if(!home.saudiStoreIds.includes(id))home.saudiStoreIds.push(id);render()};
+  $('#add-feat-btn').onclick=()=>{const id=$('#add-feat').value;if(!home.featuredStoreIds.includes(id))home.featuredStoreIds.push(id);render()};
+  $('#add-pop-btn').onclick=()=>{
+    const id=$('#add-pop').value;const c=DB.coupons.find(x=>x.id===id);
+    const sid=c?(c.storeId||(c.store&&c.store.id)):'';
+    const clash=home.mostPopularOfferIds.some(oid=>{const o=DB.coupons.find(x=>x.id===oid);return o&&(o.storeId||(o.store&&o.store.id))===sid});
+    if(clash){msg('Most Popular allows one offer per store. Remove the existing '+storeName(sid)+' offer first.','warn');return}
+    if(!home.mostPopularOfferIds.includes(id))home.mostPopularOfferIds.push(id);
+    render();
   };
-  v.querySelectorAll('[data-up]').forEach(b=>b.onclick=()=>reorder(+b.dataset.up,-1));
-  v.querySelectorAll('[data-down]').forEach(b=>b.onclick=()=>reorder(+b.dataset.down,1));
-  v.querySelectorAll('[data-unfeat]').forEach(b=>b.onclick=async()=>{setFeatured(DB.stores[+b.dataset.unfeat],false);try{await save('stores','Featured stores');render()}catch(e){msg(e.message,'err')}});
-  v.querySelectorAll('[data-unfeat-offer]').forEach(b=>b.onclick=async()=>{setFeatured(DB.coupons[+b.dataset.unfeatOffer],false);try{await save('coupons','Featured offers');render()}catch(e){msg(e.message,'err')}});
+  $('#add-banner').onclick=()=>bannerForm(null);
+  v.querySelectorAll('[data-bedit]').forEach(b=>b.onclick=()=>bannerForm(+b.dataset.bedit));
+  v.querySelectorAll('[data-bdel]').forEach(b=>b.onclick=()=>{
+    if(!confirm('Delete this banner?'))return;
+    home.banners.splice(+b.dataset.bdel,1);render();
+  });
+  function bannerForm(n){
+    const b=n==null?{active:true}:home.banners[n];
+    openModal(n==null?'Add banner':'Edit banner',`
+     ${imageFieldHTML('banner-img','Banner image',b.image||'',true)}
+     ${imageFieldHTML('banner-logo','Logo pill image',b.logo||'')}
+     ${field('headline','Headline',b.headline||'',{placeholder:'e.g. UP TO 60% OFF — only if real'})}
+     ${field('sub','Sub text',b.sub||'')}
+     <div class="grid2"><div>${field('tag','Tag',b.tag||'',{placeholder:'e.g. Ramadan Sale'})}</div>
+     <div>${field('cta','Button text',b.cta||'Shop Deals')}</div></div>
+     ${field('link','Link',b.link||'',{placeholder:'/noon-coupons'})}
+     ${field('active','Active on homepage',b.active!==false,{type:'checkbox'})}`,
+    async fd=>{
+      const get=k=>String(fd.get(k)||'').trim();
+      const rec={image:$('#banner-img').value.trim(),logo:$('#banner-logo').value.trim(),
+        headline:get('headline'),sub:get('sub'),tag:get('tag'),cta:get('cta')||'Shop Deals',
+        link:get('link'),active:!!fd.get('active')};
+      if(n==null)home.banners.push(rec);else home.banners[n]=rec;
+      await save('homepage','Banner saved');render();
+    },'Save banner',true);
+    wireImageField('banner-img','banners',()=>slugify($('#f-headline').value||'banner')+'-'+Date.now());
+    wireImageField('banner-logo','brands',()=>'banner-logo');
+  }
 }
 
-/* ---------- Networks (derived from offer links) ---------- */
+/* ---------- Networks ---------- */
 function viewNetworks(v){
   const counts={};
   const add=url=>{try{const h=new URL(url).hostname.replace(/^www\./,'');counts[h]=(counts[h]||0)+1}catch{}};
   DB.coupons.forEach(c=>add(c.link||c.affiliateUrl||c.url||''));
   DB.stores.forEach(s=>add(s.affiliateLink||s.affiliateUrl||''));
-  const rows=Object.entries(counts).sort((a,b)=>b[1]-a[1]);
-  v.innerHTML=`<h2>Networks</h2><p class="sub">Affiliate link domains actually used by stores and offers, counted from live data. Edit a link in Stores or Offers to change these.</p>
-  <div class="panel"><table><tr><th>Link domain</th><th>Links</th></tr>
-  ${rows.map(([h,n])=>`<tr><td><b>${esc(h)}</b></td><td>${n}</td></tr>`).join('')||'<tr><td colspan="2">No affiliate links found.</td></tr>'}
+  const saved={};(DB.networks||[]).forEach(n=>saved[n.domain]=n);
+  const domains=[...new Set([...Object.keys(counts),...Object.keys(saved)])].sort((a,b)=>(counts[b]||0)-(counts[a]||0));
+  v.innerHTML=`<h2>Networks</h2><p class="sub">Affiliate link domains used by stores and offers, counted from live data. Name and notes are editable and saved.</p>
+  <div class="panel"><table><tr><th>Link domain</th><th>Network name</th><th>Links</th><th>Notes / link format</th><th>Actions</th></tr>
+  ${domains.map(d=>{const n=saved[d]||{};return `<tr><td><b>${esc(d)}</b></td><td>${esc(n.name||'')}</td><td>${counts[d]||0}</td>
+  <td>${esc(n.notes||'')}</td>
+  <td><button class="btn alt small" data-edit="${esc(d)}">Edit</button></td></tr>`}).join('')||'<tr><td colspan="5">No affiliate links found.</td></tr>'}
   </table></div>`;
+  v.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>{
+    const d=b.dataset.edit;const n=saved[d]||{domain:d};
+    openModal('Network: '+d,`
+     ${field('name','Network name',n.name||'',{placeholder:'e.g. Admitad'})}
+     ${field('notes','Notes / link format',n.notes||'',{type:'textarea',rows:3,placeholder:'e.g. Deeplink: base + ?ulp= + plain target URL, no encoding'})}`,
+    async fd=>{
+      DB.networks=DB.networks||[];
+      let rec=DB.networks.find(x=>x.domain===d);
+      if(!rec){rec={domain:d};DB.networks.push(rec)}
+      rec.name=String(fd.get('name')||'').trim();
+      rec.notes=String(fd.get('notes')||'').trim();
+      rec.links=counts[d]||0;
+      await save('networks','Network saved');render();
+    },'Save network');
+  });
 }
 
-/* ---------- Redirects ---------- */
+/* ---------- Redirects (table editor) ---------- */
 async function viewRedirects(v){
   v.innerHTML=`<h2>Redirects</h2><p class="sub">Loading _redirects from GitHub...</p>`;
   try{
     if(!REDIRECTS){const d=await api({action:'get',path:'_redirects'});REDIRECTS={sha:d.sha,text:d.content}}
   }catch(e){v.innerHTML=`<h2>Redirects</h2><div class="msg err">${esc(e.message)}</div>`;return}
-  const lines=REDIRECTS.text.split('\n').filter(l=>l.trim()&&!l.trim().startsWith('#')).length;
-  v.innerHTML=`<h2>Redirects</h2><p class="sub">${lines} redirect rules in the site _redirects file. One rule per line: <code>/old-path /new-path 301</code>. Never put query strings in these rules.</p>
-  <div class="panel"><textarea id="redir" rows="24" style="font-family:ui-monospace,monospace;font-size:12px">${esc(REDIRECTS.text)}</textarea>
-  <div class="row"><button class="btn" id="save-redir">Save redirects</button>
-  <button class="btn alt" id="add-redir">+ Add redirect</button></div></div>`;
-  $('#add-redir').onclick=()=>openModal('Add redirect',[
-    {name:'from',label:'From path',required:true,placeholder:'/old-page'},
-    {name:'to',label:'To path',required:true,placeholder:'/new-page'},
-    {name:'code',label:'Type',type:'select',options:[{value:'301',label:'301 permanent'},{value:'302',label:'302 temporary'}]}
-  ],{code:'301'},async out=>{
-    const ta=$('#redir');ta.value=ta.value.replace(/\n*$/,'\n')+out.from+' '+out.to+' '+out.code+'\n';
-    msg('Redirect added to the list. Click Save redirects to publish.','warn');
-  },'Add to list');
-  $('#save-redir').onclick=async()=>{
-    try{
-      const d=await api({action:'put',path:'_redirects',sha:REDIRECTS.sha,content:$('#redir').value,message:'Admin: update redirects'});
-      REDIRECTS={sha:d.sha,text:$('#redir').value};
-      msg('Redirects saved. Commit '+d.commit.slice(0,7)+'. Live after Cloudflare deploys.');
-    }catch(e){msg(e.message,'err')}
+  const parse=text=>text.split('\n').map(l=>l.trim()).filter(l=>l&&!l.startsWith('#'))
+    .map(l=>{const p=l.split(/\s+/);return{from:p[0]||'',to:p[1]||'',code:p[2]||'301'}});
+  let rows=parse(REDIRECTS.text);
+  const draw=()=>{
+    v.innerHTML=`<h2>Redirects</h2><p class="sub">${rows.length} redirect rules. Never put query strings in these rules — they break pages on Cloudflare.</p>
+    <div class="panel"><div class="toolbar"><span class="spacer"></span>
+    <button class="btn alt" id="add-redir">+ Add redirect</button>
+    <button class="btn" id="save-redir">Save redirects</button></div>
+    <table><tr><th>From</th><th>To</th><th>Type</th><th>Actions</th></tr>
+    ${rows.map((r,i)=>`<tr><td><code>${esc(r.from)}</code></td><td><code>${esc(r.to)}</code></td><td>${esc(r.code)}</td>
+    <td style="white-space:nowrap"><button class="btn alt small" data-edit="${i}">Edit</button>
+    <button class="btn danger small" data-del="${i}">Delete</button></td></tr>`).join('')}
+    </table></div>`;
+    const form=(idx)=>{
+      const r=idx==null?{code:'301'}:rows[idx];
+      openModal(idx==null?'Add redirect':'Edit redirect',`
+       ${field('from','From path',r.from||'',{required:true,placeholder:'/old-page'})}
+       ${field('to','To path or URL',r.to||'',{required:true,placeholder:'/new-page'})}
+       ${field('code','Type',r.code||'301',{type:'select',options:[{value:'301',label:'301 permanent'},{value:'302',label:'302 temporary'},{value:'307',label:'307'},{value:'308',label:'308'}]})}`,
+      async fd=>{
+        const from=String(fd.get('from')||'').trim(),to=String(fd.get('to')||'').trim();
+        if(!from.startsWith('/')||from.includes('?')||to.includes('?'))throw new Error('Paths must start with / and contain no query string (?).');
+        if(!(to.startsWith('/')||/^https?:\/\//.test(to)))throw new Error('To must be a /path or full https:// URL.');
+        const rec={from,to,code:String(fd.get('code')||'301')};
+        if(idx==null)rows.push(rec);else rows[idx]=rec;
+        draw();msg('Redirect ready in the list. Click Save redirects to publish.','warn');
+      },idx==null?'Add to list':'Update list');
+    };
+    $('#add-redir').onclick=()=>form(null);
+    v.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>form(+b.dataset.edit));
+    v.querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{rows.splice(+b.dataset.del,1);draw()});
+    $('#save-redir').onclick=async()=>{
+      try{
+        const text=rows.map(r=>r.from+' '+r.to+' '+r.code).join('\n')+'\n';
+        const d=await api({action:'put',path:'_redirects',sha:REDIRECTS.sha,content:text,message:'Admin: update redirects'});
+        REDIRECTS={sha:d.sha,text};
+        msg('Redirects saved. Commit '+d.commit.slice(0,7)+'. Live after Cloudflare deploys.');
+      }catch(e){msg(e.message,'err')}
+    };
   };
+  draw();
 }
 
 /* ---------- Activity Log ---------- */
 async function viewActivity(v){
-  v.innerHTML=`<h2>Activity Log</h2><p class="sub">Latest changes to the site repository. Every panel save appears here as a commit.</p>
+  v.innerHTML=`<h2>Activity Log</h2><p class="sub">Latest changes to the site repository. Every panel save appears here with who made it.</p>
   <div class="panel" id="act">Loading...</div>`;
   try{
     ACTIVITY=(await api({action:'activity'})).commits;
@@ -535,14 +1191,18 @@ async function viewActivity(v){
   }catch(e){$('#act').innerHTML=`<div class="msg err">${esc(e.message)}</div>`}
 }
 
-/* ---------- Backup ---------- */
+/* ---------- Backup & Restore ---------- */
 function viewBackup(v){
   const files=Object.keys(FILES);
-  v.innerHTML=`<h2>Backup</h2><p class="sub">Download the current data files. The full history is also in GitHub — every save is a commit and can be rolled back there.</p>
+  v.innerHTML=`<h2>Backup</h2><p class="sub">Download data files, or restore from a backup JSON. Full history is also in GitHub — every save is a commit.</p>
   <div class="panel"><table><tr><th>File</th><th>Records</th><th></th></tr>
-  ${files.map(k=>`<tr><td><code>${FILES[k]}</code></td><td>${DB[k].length}</td>
+  ${files.map(k=>`<tr><td><code>${FILES[k]}</code></td><td>${Array.isArray(DB[k])?DB[k].length:'—'}</td>
   <td><button class="btn alt small" data-dl="${k}">Download JSON</button></td></tr>`).join('')}
-  </table><p class="row" style="margin-top:14px"><button class="btn" id="dl-all">Download all in one file</button></p></div>`;
+  </table><p class="row" style="margin-top:14px"><button class="btn" id="dl-all">Download all in one file</button></p></div>
+  <div class="panel"><h3>Restore from backup</h3>
+  <p class="sub">Choose a backup file made by "Download all". It replaces the data files in it, after confirmation. Page HTML files are not in the backup.</p>
+  <div class="row"><input type="file" id="restore-file" accept="application/json">
+  <button class="btn danger" id="restore-btn">Restore backup</button></div></div>`;
   const download=(name,text)=>{
     const a=document.createElement('a');
     a.href=URL.createObjectURL(new Blob([text],{type:'application/json'}));
@@ -551,29 +1211,68 @@ function viewBackup(v){
   v.querySelectorAll('[data-dl]').forEach(b=>b.onclick=()=>download(b.dataset.dl+'.json',JSON.stringify(DB[b.dataset.dl],null,2)));
   $('#dl-all').onclick=()=>download('playnewapps-backup-'+new Date().toISOString().slice(0,10)+'.json',
     JSON.stringify(Object.fromEntries(files.map(k=>[k,DB[k]])),null,2));
+  $('#restore-btn').onclick=async()=>{
+    const f=$('#restore-file').files[0];
+    if(!f){msg('Choose a backup JSON file first.','warn');return}
+    try{
+      const data=JSON.parse(await f.text());
+      const keys=files.filter(k=>k in data);
+      if(!keys.length)throw new Error('No known data sections in this backup file.');
+      if(!confirm('Restore these sections? '+keys.join(', ')+'\nThis replaces current data and saves to GitHub.'))return;
+      for(const k of keys){DB[k]=data[k];await save(k,'Restored '+k)}
+      renderNav();render();
+      msg('Backup restored: '+keys.join(', ')+'. Live after deploy.');
+    }catch(e){msg('Restore failed: '+e.message,'err')}
+  };
 }
 
 /* ---------- Settings ---------- */
 function viewSettings(v){
-  v.innerHTML=`<h2>Settings</h2><p class="sub">Panel and account settings.</p>
+  const s=DB.settings||{};
+  v.innerHTML=`<h2>Settings</h2><p class="sub">Site settings apply on the homepage and main hub pages (stores, deals, blog, category, contact, about, affiliate). Store/review pages keep their own static header/footer.</p>
+  <div class="panel"><h3>Site</h3>
+   <div class="grid2">
+    <div>${field('siteTitle','Site title',s.siteTitle||'PlayNewApps')}</div>
+    <div>${field('tagline','Tagline',s.tagline||'')}</div>
+    <div>${field('contactEmail','Contact email',s.contactEmail||'',{type:'email'})}</div>
+   </div>
+   ${imageFieldHTML('set-logo','Site logo',s.logo||'')}
+   ${imageFieldHTML('set-favicon','Favicon',s.favicon||'')}
+   <div class="grid2">
+    <div>${field('facebook','Facebook URL',s.facebook||'')}</div>
+    <div>${field('twitter','Twitter / X URL',s.twitter||'')}</div>
+    <div>${field('instagram','Instagram URL',s.instagram||'')}</div>
+    <div>${field('youtube','YouTube URL',s.youtube||'')}</div>
+   </div>
+   ${field('disclosure','Affiliate disclosure text',s.disclosure||'',{type:'textarea',rows:3})}
+   <div class="row"><button class="btn" id="save-settings">Save settings</button></div>
+  </div>
   <div class="panel"><h3>Your account</h3>
   <table><tr><th style="width:220px">Username</th><td><b>${esc(ME.username)}</b></td></tr>
-  <tr><th>Role</th><td>${esc(ME.role)}${ME.mainAdmin?' (main admin)':''}</td></tr>
-  <tr><th>Site</th><td><a href="https://www.playnewapps.store" target="_blank">www.playnewapps.store</a></td></tr>
-  <tr><th>Data</th><td>GitHub repo bilaljan99a/playnewapps-latestv, data/*.json files. Saves go live after the Cloudflare deploy.</td></tr></table>
+  <tr><th>Role</th><td>${esc(ME.role)}${ME.mainAdmin?' (main admin)':''}</td></tr></table>
   ${ME.mainAdmin
     ?`<p style="margin-top:14px">Main admin password is set in Cloudflare Pages environment variables (<code>ADMIN_PASSWORD_SHA256</code>). To change it, update that hash in Cloudflare and redeploy. Main admin username is set server-side; set <code>ADMIN_USERNAME</code> in Cloudflare to change it. This env login always works, even if the users list is empty.</p>`
     :`<p class="row" style="margin-top:14px"><button class="btn" id="own-pw">Change my password</button></p>`}
   </div>
   <div class="panel"><h3>Panel rules</h3>
   <p>Only real, checked coupon codes, discounts and expiry dates. No invented success percentages, ratings or verified/tested claims. Gambling, loan/credit, dating, adult and insurance offers are never published. Added users can manage stores, offers, categories, blog, products and homepage; only admins can manage users and redirects.</p></div>`;
+  wireImageField('set-logo','site',()=>'logo');
+  wireImageField('set-favicon','site',()=>'favicon');
+  $('#save-settings').onclick=async()=>{
+    DB.settings={siteTitle:$('#f-siteTitle').value.trim(),tagline:$('#f-tagline').value.trim(),
+      contactEmail:$('#f-contactEmail').value.trim(),logo:$('#set-logo').value.trim(),
+      favicon:$('#set-favicon').value.trim(),facebook:$('#f-facebook').value.trim(),
+      twitter:$('#f-twitter').value.trim(),instagram:$('#f-instagram').value.trim(),
+      youtube:$('#f-youtube').value.trim(),disclosure:$('#f-disclosure').value.trim()};
+    try{await save('settings','Settings saved');render()}catch(e){msg(e.message,'err')}
+  };
   const b=$('#own-pw');
-  if(b)b.onclick=()=>openModal('Change my password',[
-    {name:'password',label:'New password (at least 6 characters)',type:'password',required:true}
-  ],{},async out=>{
-    await api({action:'users_set_password',username:ME.username,password:out.password});
-    msg('Password changed. Use the new password next time you sign in.');
-  },'Change password');
+  if(b)b.onclick=()=>openModal('Change my password',
+    field('password','New password (at least 6 characters)','',{type:'password',required:true}),
+    async fd=>{
+      await api({action:'users_set_password',username:ME.username,password:String(fd.get('password')||'')});
+      msg('Password changed. Use the new password next time you sign in.');
+    },'Change password');
 }
 
 /* ---------- Users & Access ---------- */
@@ -595,13 +1294,13 @@ async function viewUsers(v){
    <button class="btn alt small" data-pw="${esc(u.username)}">Reset password</button>
    <button class="btn danger small" data-del="${esc(u.username)}">Delete</button></td></tr>`).join('')}
   </table></div>`;
-  $('#add-user').onclick=()=>openModal('Add user',[
-    {name:'username',label:'Username',required:true,pattern:'[a-zA-Z0-9._@-]{3,64}',placeholder:'e.g. ali or ali@gmail.com'},
-    {name:'password',label:'Password (at least 6 characters)',type:'password',required:true},
-    {name:'role',label:'Role',type:'select',options:[{value:'user',label:'User — manage content'},{value:'admin',label:'Admin — everything'}]}
-  ],{role:'user'},async out=>{
-    await api({action:'users_add',username:out.username,password:out.password,role:out.role});
-    msg('User "'+out.username.toLowerCase()+'" added. They sign in at /admin with this username and password.');
+  $('#add-user').onclick=()=>openModal('Add user',`
+   ${field('username','Username','',{required:true,pattern:'[a-zA-Z0-9._@-]{3,64}',placeholder:'e.g. ali or ali@gmail.com'})}
+   ${field('password','Password (at least 6 characters)','',{type:'password',required:true})}
+   ${field('role','Role','user',{type:'select',options:[{value:'user',label:'User — manage content'},{value:'admin',label:'Admin — everything'}]})}`,
+  async fd=>{
+    await api({action:'users_add',username:String(fd.get('username')||''),password:String(fd.get('password')||''),role:String(fd.get('role')||'user')});
+    msg('User added. They sign in at /admin with this username and password.');
     render();
   },'Add user');
   v.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{
@@ -611,12 +1310,12 @@ async function viewUsers(v){
   v.querySelectorAll('[data-role]').forEach(b=>b.onclick=async()=>{
     try{await api({action:'users_set_role',username:b.dataset.role,role:b.dataset.to});msg('Role updated.');render()}catch(e){msg(e.message,'err')}
   });
-  v.querySelectorAll('[data-pw]').forEach(b=>b.onclick=()=>openModal('Reset password: '+b.dataset.pw,[
-    {name:'password',label:'New password (at least 6 characters)',type:'password',required:true}
-  ],{},async out=>{
-    await api({action:'users_set_password',username:b.dataset.pw,password:out.password});
-    msg('Password reset for "'+b.dataset.pw+'".');
-  },'Reset password'));
+  v.querySelectorAll('[data-pw]').forEach(b=>b.onclick=()=>openModal('Reset password: '+b.dataset.pw,
+    field('password','New password (at least 6 characters)','',{type:'password',required:true}),
+    async fd=>{
+      await api({action:'users_set_password',username:b.dataset.pw,password:String(fd.get('password')||'')});
+      msg('Password reset for "'+b.dataset.pw+'".');
+    },'Reset password'));
 }
 
 /* ---------- render + init ---------- */
@@ -625,9 +1324,8 @@ const VIEWS={dash:viewDash,stores:viewStores,offers:viewOffers,cats:viewCats,typ
   redirects:viewRedirects,activity:viewActivity,backup:viewBackup,settings:viewSettings,users:viewUsers};
 function render(){(VIEWS[view]||viewDash)($('#view'))}
 async function start(){
-  try{
-    ME=await api({action:'whoami'});
-  }catch(e){
+  try{ME=await api({action:'whoami'})}
+  catch(e){
     sessionStorage.removeItem('pna_admin_token');token='';
     $('#login').style.display='block';$('#app').style.display='none';
     return;
@@ -659,6 +1357,5 @@ $('#login-form').onsubmit=async e=>{
 };
 checkSetup();
 if(token)start();
-
 </script>
 </body></html>

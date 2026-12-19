@@ -16,8 +16,11 @@
 
 const DATA_FILES = new Set([
   'data/stores.json', 'data/coupons.json', 'data/categories.json',
-  'data/blogs.json', 'data/products.json'
+  'data/blogs.json', 'data/products.json', 'data/homepage.json',
+  'data/settings.json', 'data/networks.json'
 ]);
+const UPLOAD_RE = /^assets\/images\/(brands|blog|products|categories|banners|site)\/[a-z0-9][a-z0-9._-]*\.(png|jpg|jpeg|webp|svg|gif|ico)$/;
+const PAGE_RE = /^(blog\/)?[a-z0-9][a-z0-9-]*\.html$/;
 const USERS_PATH = 'data/users.json';
 const SESSION_DAYS = 7;
 
@@ -111,6 +114,47 @@ async function ghPutFile(env, path, text, sha, message) {
   return { sha: data.content.sha, commit: data.commit.sha };
 }
 
+async function ghPutBinary(env, path, base64, sha, message) {
+  const r = await gh(env, path, {
+    method: 'PUT',
+    body: JSON.stringify({
+      message: message || ('Admin upload ' + path),
+      content: base64,
+      ...(sha ? { sha } : {}),
+      branch: env.GITHUB_BRANCH || 'main'
+    })
+  });
+  if (!r.ok) throw new Error('GitHub upload failed: ' + r.status + ' ' + (await r.text()).slice(0, 200));
+  const data = await r.json();
+  return { sha: data.content.sha, commit: data.commit.sha };
+}
+function parsePage(html) {
+  const title = (html.match(/<title>([\s\S]*?)<\/title>/i) || [])[1] || '';
+  const meta = (html.match(/<meta\s+name="description"\s+content="([^"]*)"/i) || [])[1] || '';
+  const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i);
+  const h1 = (html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i) || [])[1] || '';
+  return { title: title.trim(), metaDescription: meta, h1: h1.replace(/<[^>]+>/g, '').trim(), mainHtml: main ? main[1] : null };
+}
+function splicePage(html, fields) {
+  let out = html;
+  if (typeof fields.title === 'string' && fields.title.trim()) {
+    const escT = fields.title.trim().replace(/&/g, '&amp;').replace(/</g, '&lt;');
+    out = out.replace(/<title>[\s\S]*?<\/title>/i, '<title>' + escT + '</title>');
+    out = out.replace(/(<meta\s+property="og:title"\s+content=")[^"]*(")/i, '$1' + escT.replace(/"/g, '&quot;') + '$2');
+  }
+  if (typeof fields.metaDescription === 'string') {
+    const escM = fields.metaDescription.trim().replace(/&/g, '&amp;').replace(/"/g, '&quot;');
+    if (/<meta\s+name="description"/i.test(out)) {
+      out = out.replace(/(<meta\s+name="description"\s+content=")[^"]*(")/i, '$1' + escM + '$2');
+    }
+    out = out.replace(/(<meta\s+property="og:description"\s+content=")[^"]*(")/i, '$1' + escM + '$2');
+  }
+  if (typeof fields.mainHtml === 'string') {
+    if (!/<main\b[^>]*>[\s\S]*?<\/main>/i.test(out)) throw new Error('Page has no <main> section to edit');
+    out = out.replace(/(<main\b[^>]*>)[\s\S]*?(<\/main>)/i, (m, open, close) => open + fields.mainHtml + close);
+  }
+  return out;
+}
 async function loadUsers(env) {
   try {
     const f = await ghGetFile(env, USERS_PATH);
@@ -193,13 +237,71 @@ export async function onRequestPost(context) {
           return t && !t.startsWith('#') && !/^\/\S+\s+\/\S*\s+(301|302|307|308)$/.test(t) && !/^\/\S+\s+https?:\/\/\S+\s+(301|302|307|308)$/.test(t);
         });
         if (bad) return json({ ok: false, error: 'Bad redirect line: ' + bad.slice(0, 80) }, 400);
-        const res = await ghPutFile(env, '_redirects', text, body.sha, body.message || 'Admin: update redirects');
+        const res = await ghPutFile(env, '_redirects', text, body.sha, (body.message || 'Admin: update redirects') + ' (by ' + me.username + ')');
         return json({ ok: true, ...res });
       }
       if (!DATA_FILES.has(body.path)) return json({ ok: false, error: 'File not allowed' }, 400);
       try { JSON.parse(body.content); } catch { return json({ ok: false, error: 'Content is not valid JSON' }, 400); }
-      const res = await ghPutFile(env, body.path, body.content, body.sha, body.message);
+      const res = await ghPutFile(env, body.path, body.content, body.sha, (body.message || 'Admin: update ' + body.path) + ' (by ' + me.username + ')');
       return json({ ok: true, ...res });
+    }
+
+    if (body.action === 'upload') {
+      const path = String(body.path || '').toLowerCase();
+      if (!UPLOAD_RE.test(path)) return json({ ok: false, error: 'Upload path not allowed. Use assets/images/brands|blog|products|categories|banners|site/name.png' }, 400);
+      const b64 = String(body.contentBase64 || '');
+      if (!b64 || b64.length > 2800000) return json({ ok: false, error: 'Image missing or too large (max about 2 MB)' }, 400);
+      if (!/^[A-Za-z0-9+/=\s]+$/.test(b64)) return json({ ok: false, error: 'Image data is not valid base64' }, 400);
+      const existing = await ghGetFile(env, path).catch(() => null);
+      const res = await ghPutBinary(env, path, b64.replace(/\s/g, ''), existing ? existing.sha : null,
+        'Admin: upload ' + path + ' (by ' + me.username + ')');
+      return json({ ok: true, path: '/' + path, ...res });
+    }
+
+    if (body.action === 'page_get') {
+      const path = String(body.path || '');
+      if (!PAGE_RE.test(path)) return json({ ok: false, error: 'Page path not allowed' }, 400);
+      const f = await ghGetFile(env, path);
+      if (!f) return json({ ok: false, error: 'Page not found: ' + path }, 404);
+      return json({ ok: true, path, sha: f.sha, ...parsePage(f.text) });
+    }
+
+    if (body.action === 'page_put') {
+      const path = String(body.path || '');
+      if (!PAGE_RE.test(path)) return json({ ok: false, error: 'Page path not allowed' }, 400);
+      if (path === 'admin.html') return json({ ok: false, error: 'Admin page cannot be edited from the panel' }, 400);
+      const f = await ghGetFile(env, path);
+      if (!f) return json({ ok: false, error: 'Page not found: ' + path }, 404);
+      if (body.sha && body.sha !== f.sha) return json({ ok: false, error: 'Page changed since you opened it. Reload the editor and try again.' }, 409);
+      const html = splicePage(f.text, body);
+      if (html.length > 900000) return json({ ok: false, error: 'Page too large after edit' }, 400);
+      const res = await ghPutFile(env, path, html, f.sha,
+        (body.message || 'Admin: edit page ' + path) + ' (by ' + me.username + ')');
+      return json({ ok: true, path, ...res });
+    }
+
+    if (body.action === 'page_create') {
+      const path = String(body.path || '');
+      if (!PAGE_RE.test(path) || path === 'admin.html') return json({ ok: false, error: 'Page path not allowed' }, 400);
+      const existing = await ghGetFile(env, path).catch(() => null);
+      if (existing) return json({ ok: false, error: 'Page already exists: ' + path }, 409);
+      const title = String(body.title || 'New Page').trim();
+      const escT = title.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+      const meta = String(body.metaDescription || '').trim().replace(/&/g, '&amp;').replace(/"/g, '&quot;');
+      const slug = path.replace(/\.html$/, '');
+      const html = '<!DOCTYPE html>\n<html lang="ar" dir="rtl">\n<head>\n<meta charset="UTF-8">\n' +
+        '<meta name="viewport" content="width=device-width, initial-scale=1.0">\n' +
+        '<title>' + escT + '</title>\n<meta name="description" content="' + meta + '">\n' +
+        '<link rel="canonical" href="https://www.playnewapps.store/' + slug + '">\n' +
+        '<link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">\n' +
+        '<link rel="stylesheet" href="/assets/css/style.css">\n</head>\n<body>\n' +
+        '<header class="bg-white border-b border-slate-200 sticky top-0 z-50"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex items-center justify-between h-16"><a href="/" class="flex items-center gap-3"><img src="/assets/images/logo.svg" alt="PlayNewApps Logo" class="h-9 w-auto"><span class="font-extrabold text-xl text-slate-900">PlayNewApps</span></a><nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-slate-700"><a href="/">Home</a><a href="/stores">Stores</a><a href="/blog">Guides</a></nav></div></div></header>\n' +
+        '<main class="main-content" id="main-content">\n' + String(body.mainHtml || '<h1>' + escT + '</h1>') + '\n</main>\n' +
+        '<footer class="bg-slate-900 text-slate-400 py-12 border-t border-slate-800"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><p class="text-xs text-slate-500 text-center">&copy; 2026 PlayNewApps. All rights reserved.</p></div></footer>\n' +
+        '<script src="/assets/js/i18n.js?v=20261219-3"></script>\n<script src="/assets/js/site-settings.js?v=20261219-5" defer></script>\n</body>\n</html>\n';
+      const res = await ghPutFile(env, path, html, null,
+        (body.message || 'Admin: create page ' + path) + ' (by ' + me.username + ')');
+      return json({ ok: true, path, ...res });
     }
 
     if (body.action === 'activity') {

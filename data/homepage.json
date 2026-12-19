@@ -1,0 +1,73 @@
+{
+  "banners": [
+    {
+      "link": "/aliexpress-coupons",
+      "image": "/assets/images/banners/aliexpress-real-promo.svg",
+      "logo": "/assets/images/brands/aliexpress.svg",
+      "tag": "Choice Day Sale",
+      "headline": "UP TO 80% OFF",
+      "sub": "Smart Tech, Drones & Wireless Audio",
+      "cta": "Shop Deals",
+      "active": true
+    },
+    {
+      "link": "/wondershare-filmora-coupons",
+      "image": "/assets/images/banners/wondershare-real-promo.svg",
+      "logo": "/assets/images/brands/wondershare.svg",
+      "tag": "Official Partner",
+      "headline": "SAVE UP TO 60%",
+      "sub": "Filmora 15, PDFelement & Recoverit",
+      "cta": "Get Discounts",
+      "active": true
+    },
+    {
+      "link": "/lenovo-coupons",
+      "image": "/assets/images/banners/lenovo-hero-banner.jpg",
+      "logo": "/assets/images/brands/lenovo.svg",
+      "tag": "Exclusive Deals",
+      "headline": "UP TO 60% OFF",
+      "sub": "ThinkPad X1, Legion AI & Yoga PCs",
+      "cta": "Explore Deals",
+      "active": true
+    }
+  ],
+  "saudiStoreIds": [
+    "noon",
+    "namshi",
+    "trendyol",
+    "shein",
+    "temu",
+    "iherb",
+    "nice-one",
+    "ounass",
+    "amazon-sa"
+  ],
+  "featuredStoreIds": [
+    "nordvpn",
+    "canva",
+    "wondershare",
+    "wps-office",
+    "retouch4me",
+    "box",
+    "aliexpress",
+    "elevenlabs",
+    "hostinger",
+    "lenovo",
+    "purevpn",
+    "temu"
+  ],
+  "mostPopularOfferIds": [
+    "nordpass-2yr-premium-56",
+    "tlc-new10-first-purchase",
+    "kkday-admitadnew10-sitewide",
+    "woodestic-wood10-sitewide",
+    "gamivo-basket-smart-60",
+    "casetify-impact-10",
+    "mytriv-aman-tokyo-35",
+    "myheritage-dna-traits-75",
+    "elevenlabs-starter-80",
+    "1password-individual-annual-25-off",
+    "expressvpn-12month-discount-3mo-free",
+    "protonvpn-2year-plus-discount"
+  ]
+}
