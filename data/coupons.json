@@ -12,7 +12,7 @@
     "code": "SAVE56PRO",
     "discount": "56% OFF + 3 MO FREE",
     "type": "code",
-    "category": "Password Managers",
+    "category": "VPN & Security",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -36,7 +36,7 @@
     "code": "FAMILY53",
     "discount": "53% OFF",
     "type": "code",
-    "category": "Password Managers",
+    "category": "VPN & Security",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -60,7 +60,7 @@
     "code": "ANNUAL40",
     "discount": "40% OFF",
     "type": "code",
-    "category": "Password Managers",
+    "category": "VPN & Security",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -84,7 +84,7 @@
     "code": "STUDENT15",
     "discount": "EXTRA 15% OFF",
     "type": "code",
-    "category": "Student Discount",
+    "category": "Education",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -108,7 +108,7 @@
     "code": "BIZ30",
     "discount": "30% OFF",
     "type": "code",
-    "category": "Business & Teams",
+    "category": "Office & Business",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -132,7 +132,7 @@
     "code": "NO CODE NEEDED",
     "discount": "100% FREE TRIAL",
     "type": "deal",
-    "category": "Free Trial",
+    "category": "Shopping",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -152,7 +152,7 @@
     "code": "NEW10",
     "discount": "10% OFF",
     "type": "code",
-    "category": "First Order",
+    "category": "Shopping",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -172,7 +172,7 @@
     "code": "AU10",
     "discount": "10% OFF",
     "type": "code",
-    "category": "Regional Deals",
+    "category": "Shopping",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -192,7 +192,7 @@
     "code": "HANDBAGS80",
     "discount": "80% OFF",
     "type": "code",
-    "category": "Handbags",
+    "category": "Fashion",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -212,7 +212,7 @@
     "code": "WATCHES70",
     "discount": "70% OFF",
     "type": "code",
-    "category": "Watches",
+    "category": "Jewelry & Watches",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -232,7 +232,7 @@
     "code": "JEWELRY75",
     "discount": "75% OFF",
     "type": "code",
-    "category": "Fine Jewelry",
+    "category": "Jewelry & Watches",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -252,7 +252,7 @@
     "code": "SHOES85",
     "discount": "85% OFF",
     "type": "code",
-    "category": "Shoes & Apparel",
+    "category": "Fashion",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -272,7 +272,7 @@
     "code": "FREESHIP1000",
     "discount": "FREE SHIPPING",
     "type": "code",
-    "category": "Shipping",
+    "category": "Shopping",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -292,7 +292,7 @@
     "code": "SELLTLC85",
     "discount": "SELL & EARN",
     "type": "code",
-    "category": "Consignment",
+    "category": "Shopping",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -312,7 +312,7 @@
     "code": "ADMITADNEW10",
     "discount": "10% OFF",
     "type": "code",
-    "category": "Sitewide",
+    "category": "Shopping",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -332,7 +332,7 @@
     "code": "",
     "discount": "Up to 50% OFF",
     "type": "deal",
-    "category": "Tours & Sightseeing",
+    "category": "Travel",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -352,7 +352,7 @@
     "code": "",
     "discount": "From .99",
     "type": "deal",
-    "category": "Connectivity & SIM",
+    "category": "Travel",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -372,7 +372,7 @@
     "code": "",
     "discount": "Official E-Tickets",
     "type": "deal",
-    "category": "Attractions & Parks",
+    "category": "Travel",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -392,7 +392,7 @@
     "code": "",
     "discount": " OFF",
     "type": "deal",
-    "category": "App Exclusive",
+    "category": "Software & Apps",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -412,7 +412,7 @@
     "code": "",
     "discount": "Loyalty Cash",
     "type": "deal",
-    "category": "Member Rewards",
+    "category": "Shopping",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -432,7 +432,7 @@
     "code": "WOOD10",
     "discount": "10% OFF",
     "type": "code",
-    "category": "Sitewide",
+    "category": "Shopping",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -452,7 +452,7 @@
     "code": "CROKINOLE50",
     "discount": "0 OFF",
     "type": "code",
-    "category": "Crokinole",
+    "category": "Sports & Fitness",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -472,7 +472,7 @@
     "code": "CARROM40",
     "discount": "0 OFF",
     "type": "code",
-    "category": "Carrom",
+    "category": "Sports & Fitness",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -492,7 +492,7 @@
     "code": "FREEGLISS",
     "discount": "FREE GIFT",
     "type": "code",
-    "category": "Accessories",
+    "category": "Fashion",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -512,7 +512,7 @@
     "code": "SHUFFLE70",
     "discount": "0 OFF",
     "type": "code",
-    "category": "Shuffleboard",
+    "category": "Sports & Fitness",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -532,7 +532,7 @@
     "code": "TRAVEL15",
     "discount": "15% OFF",
     "type": "code",
-    "category": "Crokinole",
+    "category": "Sports & Fitness",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -552,7 +552,7 @@
     "code": "WELCOME5",
     "discount": "5% OFF",
     "type": "code",
-    "category": "Newsletter",
+    "category": "Shopping",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -572,7 +572,7 @@
     "code": "",
     "discount": "GUARANTEE",
     "type": "deal",
-    "category": "Guarantee",
+    "category": "Sports & Fitness",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -592,7 +592,7 @@
     "code": "BASKET-SMART",
     "discount": "UP TO 60% OFF",
     "type": "code",
-    "category": "GAMIVO SMART",
+    "category": "Gaming",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -612,7 +612,7 @@
     "code": "ONCLOUD9",
     "discount": "9% OFF",
     "type": "code",
-    "category": "Sitewide",
+    "category": "Shopping",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -632,7 +632,7 @@
     "code": "",
     "discount": "UP TO 20% OFF",
     "type": "deal",
-    "category": "GAMIVO SMART",
+    "category": "Gaming",
     "verified": true,
     "featured": true,
     "isTop": false,
@@ -652,7 +652,7 @@
     "code": "",
     "discount": "UP TO 85% OFF",
     "type": "deal",
-    "category": "PC Games",
+    "category": "Gaming",
     "verified": true,
     "featured": true,
     "isTop": false,
@@ -672,7 +672,7 @@
     "code": "",
     "discount": "UP TO 90% OFF",
     "type": "deal",
-    "category": "Software",
+    "category": "Software & Apps",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -692,7 +692,7 @@
     "code": "",
     "discount": "UP TO 15% OFF",
     "type": "deal",
-    "category": "Console",
+    "category": "Gaming",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -712,7 +712,7 @@
     "code": "",
     "discount": "SPECIAL DEAL",
     "type": "deal",
-    "category": "Deals",
+    "category": "Shopping",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -732,7 +732,7 @@
     "code": "",
     "discount": "FREE PERK",
     "type": "deal",
-    "category": "Perks",
+    "category": "Gaming",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -752,7 +752,7 @@
     "code": "IMPACT2026",
     "discount": "10% OFF",
     "type": "code",
-    "category": "Phone Cases",
+    "category": "Mobile Phones & Accessories",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -772,7 +772,7 @@
     "code": "BTS22",
     "discount": "20% OFF",
     "type": "code",
-    "category": "Bundles",
+    "category": "Shopping",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -792,7 +792,7 @@
     "code": "",
     "discount": "FREE SHIPPING",
     "type": "deal",
-    "category": "Shipping",
+    "category": "Shopping",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -812,7 +812,7 @@
     "code": "",
     "discount": "15% OFF",
     "type": "deal",
-    "category": "Membership",
+    "category": "Shopping",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -832,7 +832,7 @@
     "code": "BOUNCE25",
     "discount": "25% OFF",
     "type": "code",
-    "category": "Phone Cases",
+    "category": "Mobile Phones & Accessories",
     "verified": true,
     "featured": true,
     "isTop": false,
@@ -852,7 +852,7 @@
     "code": "",
     "discount": "15% OFF",
     "type": "deal",
-    "category": "Student",
+    "category": "Education",
     "verified": true,
     "featured": true,
     "isTop": false,
@@ -872,7 +872,7 @@
     "code": "",
     "discount": "15% OFF",
     "type": "deal",
-    "category": "Sustainability",
+    "category": "Shopping",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -892,7 +892,7 @@
     "code": "SNAPPY15",
     "discount": "15% OFF",
     "type": "code",
-    "category": "Accessories",
+    "category": "Fashion",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -912,7 +912,7 @@
     "code": "",
     "discount": "SPECIAL DROP",
     "type": "deal",
-    "category": "Co-Lab",
+    "category": "Shopping",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -932,7 +932,7 @@
     "code": "WATCH10",
     "discount": "10% OFF",
     "type": "code",
-    "category": "Watches & Laptops",
+    "category": "Electronics",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -952,7 +952,7 @@
     "code": "TOKYO35",
     "discount": "35% OFF",
     "type": "code",
-    "category": "Hotels",
+    "category": "Travel",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -972,7 +972,7 @@
     "code": "KEMPINSKI40",
     "discount": "40% OFF",
     "type": "code",
-    "category": "Hotels",
+    "category": "Travel",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -992,7 +992,7 @@
     "code": "STUDIO20",
     "discount": "20% OFF",
     "type": "code",
-    "category": "Travel Merch",
+    "category": "Travel",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -1012,7 +1012,7 @@
     "code": "PHUKET30",
     "discount": "30% OFF",
     "type": "code",
-    "category": "Hotels",
+    "category": "Travel",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -1032,7 +1032,7 @@
     "code": "TRIVSHOP15",
     "discount": "15% OFF",
     "type": "code",
-    "category": "Luggage & Bags",
+    "category": "Travel",
     "verified": true,
     "featured": true,
     "isTop": false,
@@ -1052,7 +1052,7 @@
     "code": "MAPDEAL",
     "discount": "50% OFF",
     "type": "code",
-    "category": "Interactive Map",
+    "category": "Travel",
     "verified": true,
     "featured": true,
     "isTop": false,
@@ -1072,7 +1072,7 @@
     "code": "FLIGHTS65",
     "discount": "$65 OFF",
     "type": "code",
-    "category": "Flights",
+    "category": "Travel",
     "verified": true,
     "featured": true,
     "isTop": false,
@@ -1092,7 +1092,7 @@
     "code": "LONDON30",
     "discount": "30% OFF",
     "type": "code",
-    "category": "Hotels",
+    "category": "Travel",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -1112,7 +1112,7 @@
     "code": "MYTRIV10",
     "discount": "10% OFF",
     "type": "code",
-    "category": "Travel Merch",
+    "category": "Travel",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -1132,7 +1132,7 @@
     "code": "AIFREE",
     "discount": "FREE ACCESS",
     "type": "code",
-    "category": "AI Travel Tools",
+    "category": "AI Tools",
     "verified": true,
     "featured": true,
     "isTop": false,
@@ -1152,7 +1152,7 @@
     "code": "TRAITS75",
     "discount": "75% OFF",
     "type": "code",
-    "category": "DNA Traits",
+    "category": "Health & Wellness",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -1172,7 +1172,7 @@
     "code": "DNAEXTRA10",
     "discount": "€29 + 10% OFF",
     "type": "code",
-    "category": "DNA Kits",
+    "category": "Health & Wellness",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -1192,7 +1192,7 @@
     "code": "HERITAGE60",
     "discount": "$60 OFF",
     "type": "code",
-    "category": "DNA Kits",
+    "category": "Health & Wellness",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -1212,7 +1212,7 @@
     "code": "MEMBERSHIP50",
     "discount": "50% OFF",
     "type": "code",
-    "category": "Membership",
+    "category": "Shopping",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -1232,7 +1232,7 @@
     "code": "DEEPNOSTALGIA",
     "discount": "FREE TRIAL",
     "type": "code",
-    "category": "AI Photo Tools",
+    "category": "AI Tools",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -1252,7 +1252,7 @@
     "code": "LIVEMEMORY",
     "discount": "FREE TRIAL",
     "type": "code",
-    "category": "AI Photo Tools",
+    "category": "AI Tools",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -1272,7 +1272,7 @@
     "code": "RESTOREFREE",
     "discount": "FREE TOOL",
     "type": "code",
-    "category": "AI Photo Tools",
+    "category": "AI Tools",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -1292,7 +1292,7 @@
     "code": "FREEUPLOAD",
     "discount": "FREE ACCESS",
     "type": "code",
-    "category": "DNA Matching",
+    "category": "Health & Wellness",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -1312,7 +1312,7 @@
     "code": "INCOLORFREE",
     "discount": "FREE ACCESS",
     "type": "code",
-    "category": "AI Photo Tools",
+    "category": "AI Tools",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -1332,7 +1332,7 @@
     "code": "REPAIRPHOTO",
     "discount": "FREE TOOL",
     "type": "code",
-    "category": "AI Photo Tools",
+    "category": "AI Tools",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -1352,7 +1352,7 @@
     "code": "FAMILYBUNDLE",
     "discount": "$30 OFF",
     "type": "code",
-    "category": "DNA Kits",
+    "category": "Health & Wellness",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -1372,7 +1372,7 @@
     "code": "PREMPLUS60",
     "discount": "60% OFF",
     "type": "code",
-    "category": "Membership",
+    "category": "Shopping",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -1392,7 +1392,7 @@
     "code": "FTBFREE",
     "discount": "FREE DOWNLOAD",
     "type": "code",
-    "category": "Software",
+    "category": "Software & Apps",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -1412,7 +1412,7 @@
     "code": "DATATRIAL",
     "discount": "FREE TRIAL",
     "type": "code",
-    "category": "Historical Records",
+    "category": "Health & Wellness",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -1432,7 +1432,7 @@
     "code": "GIFT30",
     "discount": "30% OFF",
     "type": "code",
-    "category": "Gifts",
+    "category": "Shopping",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -1452,7 +1452,7 @@
     "code": "SMARTMATCH",
     "discount": "FREE FEATURE",
     "type": "code",
-    "category": "Genealogy",
+    "category": "Health & Wellness",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -1472,7 +1472,7 @@
     "code": "APPFREE",
     "discount": "FREE APP",
     "type": "code",
-    "category": "Mobile App",
+    "category": "Software & Apps",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -1492,7 +1492,7 @@
     "code": "ANCESTRY20",
     "discount": "20% OFF",
     "type": "code",
-    "category": "Membership",
+    "category": "Shopping",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -1512,7 +1512,7 @@
     "code": "START1",
     "discount": "80% OFF",
     "type": "code",
-    "category": "AI Voice & Audio",
+    "category": "AI Tools",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -1532,7 +1532,7 @@
     "code": "CREATOR50",
     "discount": "50% OFF",
     "type": "code",
-    "category": "AI Voice & Audio",
+    "category": "AI Tools",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -1552,7 +1552,7 @@
     "code": "FREEVOICE",
     "discount": "FREE TIER",
     "type": "code",
-    "category": "AI Voice & Audio",
+    "category": "AI Tools",
     "verified": true,
     "featured": true,
     "isTop": false,
@@ -1572,7 +1572,7 @@
     "code": "DEVSCALE20",
     "discount": "20% OFF",
     "type": "code",
-    "category": "AI Voice & Audio",
+    "category": "AI Tools",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -1592,7 +1592,7 @@
     "code": "READERAPP",
     "discount": "100% FREE",
     "type": "code",
-    "category": "AI Voice & Audio",
+    "category": "AI Tools",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -1612,7 +1612,7 @@
     "code": "GRANT11K",
     "discount": "$11,000 VALUE",
     "type": "code",
-    "category": "AI Voice & Audio",
+    "category": "AI Tools",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -1631,7 +1631,7 @@
     "code": "SAVE25ANNUAL",
     "discount": "25% OFF",
     "type": "code",
-    "category": "Password Managers",
+    "category": "VPN & Security",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -1655,7 +1655,7 @@
     "code": "FAMILIES2026",
     "discount": "65% OFF",
     "type": "code",
-    "category": "Password Managers",
+    "category": "VPN & Security",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -1679,7 +1679,7 @@
     "code": "",
     "discount": "14-DAY TRIAL",
     "type": "deal",
-    "category": "Password Managers",
+    "category": "VPN & Security",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -1703,7 +1703,7 @@
     "code": "",
     "discount": "FREE FAMILY PERK",
     "type": "deal",
-    "category": "Password Managers",
+    "category": "VPN & Security",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -1727,7 +1727,7 @@
     "code": "",
     "discount": "FLAT RATE DEAL",
     "type": "deal",
-    "category": "Password Managers",
+    "category": "VPN & Security",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -1751,7 +1751,7 @@
     "code": "",
     "discount": "100% FREE DEV TOOLS",
     "type": "deal",
-    "category": "Developer Tools",
+    "category": "Software & Apps",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -1775,7 +1775,7 @@
     "code": "",
     "discount": "FREE SECURITY SUITE",
     "type": "deal",
-    "category": "Password Managers",
+    "category": "VPN & Security",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -1799,7 +1799,7 @@
     "code": "",
     "discount": "SPECIAL DISCOUNTS",
     "type": "deal",
-    "category": "Password Managers",
+    "category": "VPN & Security",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -2212,7 +2212,7 @@
     "isExclusive": true,
     "terms": "Valid across all full-priced Sitpack chairs, stools, and accessories. Enter code at checkout.",
     "affiliateUrl": "https://ujhjj.com/g/nljx8wkictb68b264a76ef57333d53/",
-    "category": "Sitewide"
+    "category": "Shopping"
   },
   {
     "id": "sitpack-welcome-20-off",
@@ -2227,7 +2227,7 @@
     "isExclusive": true,
     "terms": "Applicable for new customer accounts on their first order. Enter code during checkout.",
     "affiliateUrl": "https://ujhjj.com/g/nljx8wkictb68b264a76ef57333d53/",
-    "category": "New Customers"
+    "category": "Shopping"
   },
   {
     "id": "sitpack-outdoor-20-off-code",
@@ -2242,7 +2242,7 @@
     "isExclusive": true,
     "terms": "Requires a minimum order of $100. Enter promo code at checkout.",
     "affiliateUrl": "https://ujhjj.com/g/nljx8wkictb68b264a76ef57333d53/",
-    "category": "Outdoor"
+    "category": "Sports & Fitness"
   },
   {
     "id": "sitpack-compact-10-off-code",
@@ -2257,7 +2257,7 @@
     "isExclusive": false,
     "terms": "No minimum order requirement. Apply coupon code at checkout.",
     "affiliateUrl": "https://ujhjj.com/g/nljx8wkictb68b264a76ef57333d53/",
-    "category": "Compact Seating"
+    "category": "Home & Kitchen"
   },
   {
     "id": "sitpack-zen-15-off-code",
@@ -2272,7 +2272,7 @@
     "isExclusive": true,
     "terms": "Valid on Sitpack ZEN X aluminum and carbon models. Apply code at checkout.",
     "affiliateUrl": "https://ujhjj.com/g/nljx8wkictb68b264a76ef57333d53/",
-    "category": "Ergonomics"
+    "category": "Home & Kitchen"
   },
   {
     "id": "sitpack-zen-carbon-clearance",
@@ -2286,7 +2286,7 @@
     "isExclusive": true,
     "terms": "Limited clearance stock. Discount applied automatically at checkout while supplies last.",
     "affiliateUrl": "https://ujhjj.com/g/nljx8wkictb68b264a76ef57333d53/",
-    "category": "Clearance"
+    "category": "Shopping"
   },
   {
     "id": "sitpack-campster-20-code",
@@ -2301,7 +2301,7 @@
     "isExclusive": true,
     "terms": "Valid on single and multi-pack Campster II chairs. Enter code at checkout.",
     "affiliateUrl": "https://ujhjj.com/g/nljx8wkictb68b264a76ef57333d53/",
-    "category": "Campster"
+    "category": "Travel"
   },
   {
     "id": "sitpack-ground-sheet-40-off",
@@ -2315,7 +2315,7 @@
     "isExclusive": false,
     "terms": "Price marked down to approximately $26.28. No code needed.",
     "affiliateUrl": "https://ujhjj.com/g/nljx8wkictb68b264a76ef57333d53/",
-    "category": "Accessories"
+    "category": "Fashion"
   },
   {
     "id": "sitpack-free-towel-code",
@@ -2330,7 +2330,7 @@
     "isExclusive": true,
     "terms": "Add both Campster II and Microfiber Towel to cart, then apply promo code.",
     "affiliateUrl": "https://ujhjj.com/g/nljx8wkictb68b264a76ef57333d53/",
-    "category": "Free Gift"
+    "category": "Shopping"
   },
   {
     "id": "sitpack-bogo50-code",
@@ -2345,7 +2345,7 @@
     "isExclusive": true,
     "terms": "Discount applies to the item of equal or lesser value. Enter code at checkout.",
     "affiliateUrl": "https://ujhjj.com/g/nljx8wkictb68b264a76ef57333d53/",
-    "category": "Multi-Buy"
+    "category": "Sports & Fitness"
   },
   {
     "id": "sitpack-campster-from-99",
@@ -2359,7 +2359,7 @@
     "isExclusive": false,
     "terms": "Official direct sale pricing. Includes carrying bag and shoulder strap.",
     "affiliateUrl": "https://ujhjj.com/g/nljx8wkictb68b264a76ef57333d53/",
-    "category": "Campster"
+    "category": "Travel"
   },
   {
     "id": "sitpack-campster-bundle-30-off",
@@ -2373,7 +2373,7 @@
     "isExclusive": true,
     "terms": "Discount automatically applied to bundle packs at checkout.",
     "affiliateUrl": "https://ujhjj.com/g/nljx8wkictb68b264a76ef57333d53/",
-    "category": "Bundles"
+    "category": "Shopping"
   },
   {
     "id": "sitpack-newsletter-15-off",
@@ -2387,7 +2387,7 @@
     "isExclusive": false,
     "terms": "Sign up via the Sitpack footer form. Unique discount code delivered to inbox.",
     "affiliateUrl": "https://ujhjj.com/g/nljx8wkictb68b264a76ef57333d53/",
-    "category": "Newsletter"
+    "category": "Shopping"
   },
   {
     "id": "sitpack-refurbished-from-49",
@@ -2401,7 +2401,7 @@
     "isExclusive": false,
     "terms": "Certified refurbished units covered by standard 1-year warranty. Limited quantity.",
     "affiliateUrl": "https://ujhjj.com/g/nljx8wkictb68b264a76ef57333d53/",
-    "category": "Refurbished"
+    "category": "Shopping"
   },
   {
     "id": "sitpack-2-0-value-pack-25-off",
@@ -2415,7 +2415,7 @@
     "isExclusive": false,
     "terms": "Multi-pack savings applied automatically in cart for Sitpack 2.0 editions.",
     "affiliateUrl": "https://ujhjj.com/g/nljx8wkictb68b264a76ef57333d53/",
-    "category": "Pocket Stools"
+    "category": "Home & Kitchen"
   },
   {
     "id": "sitpack-office-active-10-code",
@@ -2430,7 +2430,7 @@
     "isExclusive": true,
     "terms": "Valid on all office ergonomics and active standing stools. Enter code at checkout.",
     "affiliateUrl": "https://ujhjj.com/g/nljx8wkictb68b264a76ef57333d53/",
-    "category": "Office & Ergonomics"
+    "category": "Home & Kitchen"
   },
   {
     "id": "sitpack-free-shipping-qualifying",
@@ -2444,7 +2444,7 @@
     "isExclusive": false,
     "terms": "Applies automatically at checkout for orders meeting regional minimum spend thresholds.",
     "affiliateUrl": "https://ujhjj.com/g/nljx8wkictb68b264a76ef57333d53/",
-    "category": "Shipping"
+    "category": "Shopping"
   },
   {
     "id": "sitpack-aluminum-table-20-off",
@@ -2458,7 +2458,7 @@
     "isExclusive": false,
     "terms": "Automatic markdown on official Sitpack camp table accessories.",
     "affiliateUrl": "https://ujhjj.com/g/nljx8wkictb68b264a76ef57333d53/",
-    "category": "Accessories"
+    "category": "Fashion"
   },
   {
     "id": "sitpack-seat-warmer-15-code",
@@ -2473,7 +2473,7 @@
     "isExclusive": true,
     "terms": "Valid on quilted memory foam seat warmer attachments. Enter coupon code at checkout.",
     "affiliateUrl": "https://ujhjj.com/g/nljx8wkictb68b264a76ef57333d53/",
-    "category": "Accessories"
+    "category": "Fashion"
   },
   {
     "id": "sitpack-zen-covers-from-19",
@@ -2487,7 +2487,7 @@
     "isExclusive": false,
     "terms": "Official replacement parts and colorway upgrades. No promo code needed.",
     "affiliateUrl": "https://ujhjj.com/g/nljx8wkictb68b264a76ef57333d53/",
-    "category": "Accessories"
+    "category": "Fashion"
   },
   {
     "id": "sitpack-carabiner-straps-10-off",
@@ -2501,7 +2501,7 @@
     "isExclusive": false,
     "terms": "Direct discount on carry accessories and clips.",
     "affiliateUrl": "https://ujhjj.com/g/nljx8wkictb68b264a76ef57333d53/",
-    "category": "Accessories"
+    "category": "Fashion"
   },
   {
     "id": "sitpack-festival-tailgate-35-off",
@@ -2515,7 +2515,7 @@
     "isExclusive": false,
     "terms": "Seasonal festival markdown promotion. Discount reflected in catalog pricing.",
     "affiliateUrl": "https://ujhjj.com/g/nljx8wkictb68b264a76ef57333d53/",
-    "category": "Events & Festivals"
+    "category": "Shopping"
   },
   {
     "id": "sitpack-commuter-bundle-save-35",
@@ -2529,7 +2529,7 @@
     "isExclusive": true,
     "terms": "Special commuter travel bundle pricing automatically applied at checkout.",
     "affiliateUrl": "https://ujhjj.com/g/nljx8wkictb68b264a76ef57333d53/",
-    "category": "Bundles"
+    "category": "Shopping"
   },
   {
     "id": "sitpack-hero-student-military-15",
@@ -2544,7 +2544,7 @@
     "isExclusive": true,
     "terms": "Enter coupon code during checkout. Verification may be requested.",
     "affiliateUrl": "https://ujhjj.com/g/nljx8wkictb68b264a76ef57333d53/",
-    "category": "Special Discount"
+    "category": "Shopping"
   },
   {
     "id": "sitpack-lifetime-guarantee",
@@ -2558,7 +2558,7 @@
     "isExclusive": false,
     "terms": "Covers mechanical defects and frame hardware for lifetime of product under standard use.",
     "affiliateUrl": "https://ujhjj.com/g/nljx8wkictb68b264a76ef57333d53/",
-    "category": "Warranty"
+    "category": "Shopping"
   },
   {
     "id": "sitpack-eu-duty-free-dispatch",
@@ -2572,7 +2572,7 @@
     "isExclusive": false,
     "terms": "Applies automatically for all deliveries within EU member countries.",
     "affiliateUrl": "https://ujhjj.com/g/nljx8wkictb68b264a76ef57333d53/",
-    "category": "EU Orders"
+    "category": "Shopping"
   },
   {
     "id": "sitpack-photo-10-code",
@@ -2587,7 +2587,7 @@
     "isExclusive": true,
     "terms": "Enter code at checkout for discount across all telescopic seating gear.",
     "affiliateUrl": "https://ujhjj.com/g/nljx8wkictb68b264a76ef57333d53/",
-    "category": "Photography"
+    "category": "Design & Creative"
   },
   {
     "id": "sitpack-bottle-holder-from-14",
@@ -2601,7 +2601,7 @@
     "isExclusive": false,
     "terms": "Attaches directly to Campster II frame poles. No code required.",
     "affiliateUrl": "https://ujhjj.com/g/nljx8wkictb68b264a76ef57333d53/",
-    "category": "Accessories"
+    "category": "Fashion"
   },
   {
     "id": "sitpack-corporate-bulk-20-code",
@@ -2616,7 +2616,7 @@
     "isExclusive": true,
     "terms": "Applies to corporate and team orders of 5+ units. Enter code at checkout.",
     "affiliateUrl": "https://ujhjj.com/g/nljx8wkictb68b264a76ef57333d53/",
-    "category": "Corporate"
+    "category": "Office & Business"
   },
   {
     "id": "sitpack-referral-15-bonus",
@@ -2630,7 +2630,7 @@
     "isExclusive": false,
     "terms": "Invite friends via your Sitpack account dashboard. Credits redeemable on future orders.",
     "affiliateUrl": "https://ujhjj.com/g/nljx8wkictb68b264a76ef57333d53/",
-    "category": "Referral"
+    "category": "Shopping"
   },
   {
     "id": "sitpack-tpe-feet-10-off",
@@ -2644,7 +2644,7 @@
     "isExclusive": false,
     "terms": "Set of 4 molded TPE non-marking rubber feet. Direct discount.",
     "affiliateUrl": "https://ujhjj.com/g/nljx8wkictb68b264a76ef57333d53/",
-    "category": "Spare Parts"
+    "category": "Shopping"
   },
   {
     "id": "sitpack-zen-posture-code",
@@ -2659,7 +2659,7 @@
     "isExclusive": true,
     "terms": "Enter coupon code at checkout. Includes memory foam seat pad and carry strap.",
     "affiliateUrl": "https://ujhjj.com/g/nljx8wkictb68b264a76ef57333d53/",
-    "category": "Ergonomics"
+    "category": "Home & Kitchen"
   },
   {
     "id": "chicme-back-to-school-10-off",
@@ -2689,7 +2689,7 @@
     "isExclusive": true,
     "terms": "Requires a minimum order subtotal of $98. Enter coupon code at checkout.",
     "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
-    "category": "Sitewide"
+    "category": "Shopping"
   },
   {
     "id": "chicme-first-order-welcome-discount",
@@ -2704,7 +2704,7 @@
     "isExclusive": false,
     "terms": "Valid for first-time shoppers on their initial order upon registering an account.",
     "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
-    "category": "New Customer"
+    "category": "Shopping"
   },
   {
     "id": "chicme-app-exclusive-15-off",
@@ -2719,7 +2719,7 @@
     "isExclusive": false,
     "terms": "App-exclusive promo code. Valid on your first purchase placed through the ChicMe mobile app.",
     "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
-    "category": "App Exclusive"
+    "category": "Software & Apps"
   },
   {
     "id": "chicme-orders-over-69-8-off",
@@ -2734,7 +2734,7 @@
     "isExclusive": false,
     "terms": "Minimum cart value of $69 required before taxes and shipping fees.",
     "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
-    "category": "Sitewide"
+    "category": "Shopping"
   },
   {
     "id": "chicme-orders-over-129-20-off",
@@ -2749,7 +2749,7 @@
     "isExclusive": false,
     "terms": "Minimum cart value of $129 required before taxes and shipping fees.",
     "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
-    "category": "Sitewide"
+    "category": "Shopping"
   },
   {
     "id": "chicme-free-standard-shipping-deal",
@@ -2764,7 +2764,7 @@
     "isExclusive": false,
     "terms": "Free standard shipping automatically applies at checkout when order subtotal reaches $59+ after discounts.",
     "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
-    "category": "Shipping"
+    "category": "Shopping"
   },
   {
     "id": "chicme-flash-sale-clearance-deal",
@@ -2779,7 +2779,7 @@
     "isExclusive": false,
     "terms": "Limited time flash sales updated daily. Prices as marked on sale items.",
     "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
-    "category": "Clearance"
+    "category": "Shopping"
   },
   {
     "id": "chicme-dresses-collection-deal",
@@ -2794,7 +2794,7 @@
     "isExclusive": false,
     "terms": "Valid on selected dress styles across the catalog. No promo code needed.",
     "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
-    "category": "Dresses"
+    "category": "Fashion"
   },
   {
     "id": "chicme-two-piece-sets-jumpsuits-deal",
@@ -2809,7 +2809,7 @@
     "isExclusive": false,
     "terms": "Promotional prices as marked on participating 2-piece sets and jumpsuits.",
     "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
-    "category": "Sets"
+    "category": "Fashion"
   },
   {
     "id": "chicme-plus-size-curve-deal",
@@ -2824,7 +2824,7 @@
     "isExclusive": false,
     "terms": "Valid on Curve & Plus-Size collection styles while inventory lasts.",
     "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
-    "category": "Plus Size"
+    "category": "Fashion"
   },
   {
     "id": "chicme-swimwear-beachwear-deal",
@@ -2839,7 +2839,7 @@
     "isExclusive": false,
     "terms": "Select swimwear styles as marked. Available while supplies last.",
     "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
-    "category": "Swimwear"
+    "category": "Fashion"
   },
   {
     "id": "chicme-tops-blouses-deal",
@@ -2854,7 +2854,7 @@
     "isExclusive": false,
     "terms": "Prices as marked on participating tops, camis, and blouses.",
     "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
-    "category": "Tops"
+    "category": "Fashion"
   },
   {
     "id": "chicme-bottoms-denim-deal",
@@ -2869,7 +2869,7 @@
     "isExclusive": false,
     "terms": "Discount reflected in product sale price across bottoms categories.",
     "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
-    "category": "Bottoms"
+    "category": "Fashion"
   },
   {
     "id": "chicme-shoes-footwear-deal",
@@ -2884,7 +2884,7 @@
     "isExclusive": false,
     "terms": "Select footwear styles and sizes as marked online.",
     "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
-    "category": "Footwear"
+    "category": "Fashion"
   },
   {
     "id": "chicme-accessories-jewelry-deal",
@@ -2899,7 +2899,7 @@
     "isExclusive": false,
     "terms": "Valid on participating jewelry, bags, and accessory items.",
     "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
-    "category": "Accessories"
+    "category": "Fashion"
   },
   {
     "id": "chicme-buy-2-get-1-50-off-deal",
@@ -2914,7 +2914,7 @@
     "isExclusive": false,
     "terms": "Discount applied to the lowest priced qualifying item in cart.",
     "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
-    "category": "Bundle"
+    "category": "Shopping"
   },
   {
     "id": "chicme-vip-points-rewards-deal",
@@ -2929,7 +2929,7 @@
     "isExclusive": false,
     "terms": "Free account membership required. Points subject to ChicMe loyalty program terms.",
     "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
-    "category": "Rewards"
+    "category": "Shopping"
   },
   {
     "id": "chicme-homewear-loungewear-deal",
@@ -2944,7 +2944,7 @@
     "isExclusive": false,
     "terms": "Valid on homewear and nightwear collection items as marked.",
     "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
-    "category": "Loungewear"
+    "category": "Fashion"
   },
   {
     "id": "chicme-lingerie-intimates-deal",
@@ -2959,7 +2959,7 @@
     "isExclusive": false,
     "terms": "Select intimate apparel styles as marked online.",
     "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
-    "category": "Intimates"
+    "category": "Fashion"
   },
   {
     "id": "chicme-student-discount-15-off",
@@ -2974,7 +2974,7 @@
     "isExclusive": false,
     "terms": "Requires student verification via ChicMe student portal. Usable on full-price items.",
     "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
-    "category": "Student"
+    "category": "Education"
   },
   {
     "id": "chicme-free-express-shipping-deal",
@@ -2989,7 +2989,7 @@
     "isExclusive": false,
     "terms": "Automatically applied when qualifying cart subtotal reaches $129+ after discounts.",
     "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
-    "category": "Shipping"
+    "category": "Shopping"
   },
   {
     "id": "chicme-outerwear-jackets-deal",
@@ -3004,7 +3004,7 @@
     "isExclusive": false,
     "terms": "Outerwear prices as marked. Valid while promotional stock lasts.",
     "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
-    "category": "Outerwear"
+    "category": "Fashion"
   },
   {
     "id": "chicme-party-night-out-deal",
@@ -3019,7 +3019,7 @@
     "isExclusive": false,
     "terms": "Prices as marked on participating partywear collection items.",
     "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
-    "category": "Party"
+    "category": "Fashion"
   },
   {
     "id": "chicme-30-day-returns-guarantee",
@@ -3034,7 +3034,7 @@
     "isExclusive": false,
     "terms": "Returns accepted within 30 days of delivery. Items must be in original condition with tags.",
     "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
-    "category": "Guarantee"
+    "category": "Fashion"
   },
   {
     "id": "chicme-clearance-under-10-deal",
@@ -3049,7 +3049,7 @@
     "isExclusive": false,
     "terms": "Final clearance markdowns. All items under $9.99 while supplies last.",
     "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
-    "category": "Clearance"
+    "category": "Shopping"
   },
   {
     "id": "chicme-buy-3-get-1-free-tops",
@@ -3064,7 +3064,7 @@
     "isExclusive": false,
     "terms": "Add 4 qualifying tops to your cart; the lowest-priced item is automatically discounted to $0.",
     "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
-    "category": "Bundle"
+    "category": "Shopping"
   },
   {
     "id": "chicme-birthday-discount-perk",
@@ -3079,7 +3079,7 @@
     "isExclusive": false,
     "terms": "Must enter date of birth in your ChicMe member profile at least 30 days prior to birthday month.",
     "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
-    "category": "Rewards"
+    "category": "Shopping"
   },
   {
     "id": "chicme-buy-more-save-more-tiered",
@@ -3094,7 +3094,7 @@
     "isExclusive": false,
     "terms": "Tiered savings automatically apply or can be combined with applicable threshold promo codes.",
     "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
-    "category": "Special"
+    "category": "Shopping"
   },
   {
     "id": "chicme-newsletter-email-signup-deal",
@@ -3109,7 +3109,7 @@
     "isExclusive": false,
     "terms": "Single-use promo voucher delivered via email upon initial newsletter subscription.",
     "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
-    "category": "Newsletter"
+    "category": "Shopping"
   },
   {
     "id": "chicme-daily-app-checkin-bonus",
@@ -3124,7 +3124,7 @@
     "isExclusive": false,
     "terms": "Daily app check-in points accumulate in user wallet and can offset up to 70% of order totals.",
     "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
-    "category": "App"
+    "category": "Software & Apps"
   },
   {
     "id": "tiqets-promo-code-10-off-sitewide",
@@ -3134,7 +3134,7 @@
     "code": "TIQETS10",
     "discount": "10% OFF",
     "type": "code",
-    "category": "Attractions",
+    "category": "Travel",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -3158,7 +3158,7 @@
     "code": "TIQETSAPP15",
     "discount": "15% OFF",
     "type": "code",
-    "category": "Attractions",
+    "category": "Travel",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -3182,7 +3182,7 @@
     "code": "",
     "discount": "UP TO 20% OFF",
     "type": "deal",
-    "category": "Attractions",
+    "category": "Travel",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -3206,7 +3206,7 @@
     "code": "",
     "discount": "FAST TRACK",
     "type": "deal",
-    "category": "Attractions",
+    "category": "Travel",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -3230,7 +3230,7 @@
     "code": "",
     "discount": "FREE REFUND",
     "type": "deal",
-    "category": "Attractions",
+    "category": "Travel",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -3254,7 +3254,7 @@
     "code": "ADT40",
     "discount": "$40 OFF",
     "type": "code",
-    "category": "Flights",
+    "category": "Travel",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -3278,7 +3278,7 @@
     "code": "",
     "discount": "UP TO $150 OFF",
     "type": "deal",
-    "category": "Flights",
+    "category": "Travel",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -3302,7 +3302,7 @@
     "code": "",
     "discount": "UP TO $100 OFF",
     "type": "deal",
-    "category": "Flights",
+    "category": "Travel",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -3326,7 +3326,7 @@
     "code": "",
     "discount": "UP TO $65 OFF",
     "type": "deal",
-    "category": "Flights",
+    "category": "Travel",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -3374,7 +3374,7 @@
     "code": "KISSFLYPAM",
     "discount": "3% OFF",
     "type": "code",
-    "category": "Flights",
+    "category": "Travel",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -3398,7 +3398,7 @@
     "code": "",
     "discount": "$45 OFF",
     "type": "deal",
-    "category": "Flights",
+    "category": "Travel",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -3422,7 +3422,7 @@
     "code": "",
     "discount": "30% OFF",
     "type": "deal",
-    "category": "Hotel Booking",
+    "category": "Travel",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -3446,7 +3446,7 @@
     "code": "",
     "discount": "$25 OFF",
     "type": "deal",
-    "category": "Flights",
+    "category": "Travel",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -3494,7 +3494,7 @@
     "code": "GOMMIX55",
     "discount": "55% OFF",
     "type": "code",
-    "category": "Video Editing",
+    "category": "Design & Creative",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -3518,7 +3518,7 @@
     "code": "GOMPLAYER50",
     "discount": "50% OFF",
     "type": "code",
-    "category": "Media Players",
+    "category": "Software & Apps",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -3542,7 +3542,7 @@
     "code": "GOMCAM45",
     "discount": "45% OFF",
     "type": "code",
-    "category": "Screen Recording",
+    "category": "Software & Apps",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -3566,7 +3566,7 @@
     "code": "GOMAUDIO30",
     "discount": "30% OFF",
     "type": "code",
-    "category": "Multimedia Software",
+    "category": "Software & Apps",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -3590,7 +3590,7 @@
     "code": "GOMPACKAGE65",
     "discount": "65% OFF",
     "type": "code",
-    "category": "Video Editing",
+    "category": "Design & Creative",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -3614,7 +3614,7 @@
     "code": "FREEVERSION",
     "discount": "FREE DOWNLOAD",
     "type": "code",
-    "category": "Multimedia Software",
+    "category": "Software & Apps",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -3638,7 +3638,7 @@
     "code": "FREETRIAL",
     "discount": "FREE TRIAL",
     "type": "code",
-    "category": "Cybersecurity",
+    "category": "VPN & Security",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -3662,7 +3662,7 @@
     "code": "KEEPER50",
     "discount": "50% OFF",
     "type": "code",
-    "category": "Cybersecurity",
+    "category": "VPN & Security",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -3686,7 +3686,7 @@
     "code": "STUDENT50",
     "discount": "50% OFF",
     "type": "code",
-    "category": "Cybersecurity",
+    "category": "VPN & Security",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -3710,7 +3710,7 @@
     "code": "HERO30",
     "discount": "30% OFF",
     "type": "code",
-    "category": "Cybersecurity",
+    "category": "VPN & Security",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -3734,7 +3734,7 @@
     "code": "BIZTRIAL",
     "discount": "FREE TRIAL",
     "type": "code",
-    "category": "Business & Enterprise",
+    "category": "Office & Business",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -3758,7 +3758,7 @@
     "code": "FAMILY50",
     "discount": "50% OFF",
     "type": "code",
-    "category": "Cybersecurity",
+    "category": "VPN & Security",
     "verified": true,
     "featured": true,
     "isTop": false,
@@ -3782,7 +3782,7 @@
     "code": "BREACHWATCH20",
     "discount": "20% OFF",
     "type": "code",
-    "category": "Cybersecurity",
+    "category": "VPN & Security",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -3806,7 +3806,7 @@
     "code": "CHAT30",
     "discount": "30% OFF",
     "type": "code",
-    "category": "Privacy & Security",
+    "category": "VPN & Security",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -3830,7 +3830,7 @@
     "code": "KSMFREE",
     "discount": "FREE TIER",
     "type": "code",
-    "category": "Developer Tools",
+    "category": "Software & Apps",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -3854,7 +3854,7 @@
     "code": "TRIPLE20",
     "discount": "$20 OFF",
     "type": "code",
-    "category": "Groceries & Household",
+    "category": "Grocery & Food",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -3878,7 +3878,7 @@
     "code": "TECHROLL60",
     "discount": "UP TO 60% OFF",
     "type": "code",
-    "category": "Electronics & Tech",
+    "category": "Electronics",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -3902,7 +3902,7 @@
     "code": "WMTPLUSFREE",
     "discount": "30 DAYS FREE",
     "type": "code",
-    "category": "Department Store",
+    "category": "Shopping",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -3950,7 +3950,7 @@
     "code": "AUTOTIRE100",
     "discount": "UP TO $100 OFF",
     "type": "code",
-    "category": "Automotive & Tires",
+    "category": "Automotive",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -3974,7 +3974,7 @@
     "code": "TOYSAVE40",
     "discount": "UP TO 40% OFF",
     "type": "code",
-    "category": "Toys & Video Games",
+    "category": "Gaming",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -3998,7 +3998,7 @@
     "code": "FASHION65",
     "discount": "UP TO 65% OFF",
     "type": "code",
-    "category": "Fashion & Apparel",
+    "category": "Fashion",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -4022,7 +4022,7 @@
     "code": "RESTORED60",
     "discount": "UP TO 60% OFF",
     "type": "code",
-    "category": "Electronics & Tech",
+    "category": "Electronics",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -4839,7 +4839,7 @@
     "code": "AFFRM710",
     "discount": "$10 OFF",
     "type": "code",
-    "category": "Smartphones",
+    "category": "Mobile Phones & Accessories",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -4864,7 +4864,7 @@
     "code": "",
     "discount": "$40 OFF",
     "type": "deal",
-    "category": "PC Peripherals",
+    "category": "Computers & Technology",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -4889,7 +4889,7 @@
     "code": "",
     "discount": "40% OFF",
     "type": "deal",
-    "category": "PC Peripherals",
+    "category": "Computers & Technology",
     "verified": true,
     "featured": true,
     "isTop": false,
@@ -4914,7 +4914,7 @@
     "code": "",
     "discount": "30% OFF",
     "type": "deal",
-    "category": "PC Peripherals",
+    "category": "Computers & Technology",
     "verified": true,
     "featured": true,
     "isTop": false,
@@ -4939,7 +4939,7 @@
     "code": "",
     "discount": "20% OFF",
     "type": "deal",
-    "category": "PC Peripherals",
+    "category": "Computers & Technology",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -4964,7 +4964,7 @@
     "code": "",
     "discount": "$5 OFF",
     "type": "deal",
-    "category": "Mobile Accessories",
+    "category": "Mobile Phones & Accessories",
     "verified": true,
     "featured": true,
     "isTop": false,
@@ -4989,7 +4989,7 @@
     "code": "",
     "discount": "$10 OFF",
     "type": "deal",
-    "category": "Gaming Hardware",
+    "category": "Gaming",
     "verified": true,
     "featured": true,
     "isTop": false,
@@ -5014,7 +5014,7 @@
     "code": "",
     "discount": "$5 OFF",
     "type": "deal",
-    "category": "Gaming Hardware",
+    "category": "Gaming",
     "verified": true,
     "featured": true,
     "isTop": false,
@@ -5039,7 +5039,7 @@
     "code": "",
     "discount": "$5 OFF",
     "type": "deal",
-    "category": "Gaming Hardware",
+    "category": "Gaming",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -5064,7 +5064,7 @@
     "code": "",
     "discount": "$5 OFF",
     "type": "deal",
-    "category": "Mobile Accessories",
+    "category": "Mobile Phones & Accessories",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -5089,7 +5089,7 @@
     "code": "",
     "discount": "$5 OFF",
     "type": "deal",
-    "category": "Mobile Accessories",
+    "category": "Mobile Phones & Accessories",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -5114,7 +5114,7 @@
     "code": "",
     "discount": "FLAGSHIP LAUNCH",
     "type": "deal",
-    "category": "Gaming Tablets",
+    "category": "Gaming",
     "verified": true,
     "featured": true,
     "isTop": false,
@@ -5139,7 +5139,7 @@
     "code": "",
     "discount": "FREE SHIPPING",
     "type": "deal",
-    "category": "Shipping Offer",
+    "category": "Shopping",
     "verified": true,
     "featured": true,
     "isTop": false,
@@ -5289,7 +5289,8 @@
     "affiliateLink": "https://naiawork.com/g/wqjhitsyjqb68b264a765ea594bb46/",
     "badge": "FEATURED DEAL",
     "expiry": "2026-12-31",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "category": "Travel"
   },
   {
     "id": "discovercars-full-coverage",
@@ -5304,7 +5305,8 @@
     "affiliateLink": "https://naiawork.com/g/wqjhitsyjqb68b264a765ea594bb46/",
     "badge": "FULL COVERAGE",
     "expiry": "2026-12-31",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "category": "Travel"
   },
   {
     "id": "discovercars-free-cancellation",
@@ -5319,7 +5321,8 @@
     "affiliateLink": "https://naiawork.com/g/wqjhitsyjqb68b264a765ea594bb46/",
     "badge": "FLEXIBLE BOOKING",
     "expiry": "2026-12-31",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "category": "Travel"
   },
   {
     "id": "discovercars-all-inclusive-rates",
@@ -5334,7 +5337,8 @@
     "affiliateLink": "https://naiawork.com/g/wqjhitsyjqb68b264a765ea594bb46/",
     "badge": "ALL TAXES INCLUDED",
     "expiry": "2026-12-31",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "category": "Travel"
   },
   {
     "id": "discovercars-unlimited-mileage",
@@ -5349,7 +5353,8 @@
     "affiliateLink": "https://naiawork.com/g/wqjhitsyjqb68b264a765ea594bb46/",
     "badge": "ROAD TRIP READY",
     "expiry": "2026-12-31",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "category": "Travel"
   },
   {
     "id": "discovercars-free-additional-driver",
@@ -5364,7 +5369,8 @@
     "affiliateLink": "https://naiawork.com/g/wqjhitsyjqb68b264a765ea594bb46/",
     "badge": "SPECIAL OFFER",
     "expiry": "2026-12-31",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "category": "Travel"
   },
   {
     "id": "keycense-autodesk-bts20",
@@ -5384,7 +5390,8 @@
       "id": "keycense",
       "name": "Keycense",
       "logo": "/assets/images/brands/keycense.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "keycense-office2021-bts15",
@@ -5404,7 +5411,8 @@
       "id": "keycense",
       "name": "Keycense",
       "logo": "/assets/images/brands/keycense.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "keycense-anyviewer-bts10",
@@ -5424,7 +5432,8 @@
       "id": "keycense",
       "name": "Keycense",
       "logo": "/assets/images/brands/keycense.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "keycense-giftcards-25",
@@ -5444,7 +5453,8 @@
       "id": "keycense",
       "name": "Keycense",
       "logo": "/assets/images/brands/keycense.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "keycense-win11-pro-deal",
@@ -5464,7 +5474,8 @@
       "id": "keycense",
       "name": "Keycense",
       "logo": "/assets/images/brands/keycense.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "crsed-free-to-play",
@@ -5484,7 +5495,8 @@
       "id": "crsed",
       "name": "CRSED: F.O.A.D.",
       "logo": "/assets/images/brands/crsed.svg"
-    }
+    },
+    "category": "Gaming"
   },
   {
     "id": "crsed-starter-champions",
@@ -5504,7 +5516,8 @@
       "id": "crsed",
       "name": "CRSED: F.O.A.D.",
       "logo": "/assets/images/brands/crsed.svg"
-    }
+    },
+    "category": "Gaming"
   },
   {
     "id": "crsed-battle-pass-rewards",
@@ -5524,7 +5537,8 @@
       "id": "crsed",
       "name": "CRSED: F.O.A.D.",
       "logo": "/assets/images/brands/crsed.svg"
-    }
+    },
+    "category": "Gaming"
   },
   {
     "id": "crsed-twitch-drops",
@@ -5544,7 +5558,8 @@
       "id": "crsed",
       "name": "CRSED: F.O.A.D.",
       "logo": "/assets/images/brands/crsed.svg"
-    }
+    },
+    "category": "Gaming"
   },
   {
     "id": "crsed-store-bundles",
@@ -5564,7 +5579,8 @@
       "id": "crsed",
       "name": "CRSED: F.O.A.D.",
       "logo": "/assets/images/brands/crsed.svg"
-    }
+    },
+    "category": "Gaming"
   },
   {
     "id": "crsed-crossplay-matchmaking",
@@ -5584,7 +5600,8 @@
       "id": "crsed",
       "name": "CRSED: F.O.A.D.",
       "logo": "/assets/images/brands/crsed.svg"
-    }
+    },
+    "category": "Gaming"
   },
   {
     "id": "crsed-dagor-rtx",
@@ -5604,7 +5621,8 @@
       "id": "crsed",
       "name": "CRSED: F.O.A.D.",
       "logo": "/assets/images/brands/crsed.svg"
-    }
+    },
+    "category": "Gaming"
   },
   {
     "id": "crsed-2fa-bonus",
@@ -5624,7 +5642,8 @@
       "id": "crsed",
       "name": "CRSED: F.O.A.D.",
       "logo": "/assets/images/brands/crsed.svg"
-    }
+    },
+    "category": "Gaming"
   },
   {
     "id": "placeit-15-first-payment",
@@ -5644,7 +5663,8 @@
       "id": "placeit",
       "name": "Placeit by Envato",
       "logo": "/assets/images/brands/placeit.svg"
-    }
+    },
+    "category": "Design & Creative"
   },
   {
     "id": "placeit-annual-50-off",
@@ -5664,7 +5684,8 @@
       "id": "placeit",
       "name": "Placeit by Envato",
       "logo": "/assets/images/brands/placeit.svg"
-    }
+    },
+    "category": "Design & Creative"
   },
   {
     "id": "placeit-free-assets",
@@ -5684,7 +5705,8 @@
       "id": "placeit",
       "name": "Placeit by Envato",
       "logo": "/assets/images/brands/placeit.svg"
-    }
+    },
+    "category": "Design & Creative"
   },
   {
     "id": "placeit-monthly-plan",
@@ -5704,7 +5726,8 @@
       "id": "placeit",
       "name": "Placeit by Envato",
       "logo": "/assets/images/brands/placeit.svg"
-    }
+    },
+    "category": "Design & Creative"
   },
   {
     "id": "placeit-pod-mockups",
@@ -5724,7 +5747,8 @@
       "id": "placeit",
       "name": "Placeit by Envato",
       "logo": "/assets/images/brands/placeit.svg"
-    }
+    },
+    "category": "Design & Creative"
   },
   {
     "id": "placeit-gaming-streamer",
@@ -5744,7 +5768,8 @@
       "id": "placeit",
       "name": "Placeit by Envato",
       "logo": "/assets/images/brands/placeit.svg"
-    }
+    },
+    "category": "Design & Creative"
   },
   {
     "id": "placeit-single-purchase",
@@ -5764,7 +5789,8 @@
       "id": "placeit",
       "name": "Placeit by Envato",
       "logo": "/assets/images/brands/placeit.svg"
-    }
+    },
+    "category": "Design & Creative"
   },
   {
     "id": "placeit-commercial-license",
@@ -5784,7 +5810,8 @@
       "id": "placeit",
       "name": "Placeit by Envato",
       "logo": "/assets/images/brands/placeit.svg"
-    }
+    },
+    "category": "Design & Creative"
   },
   {
     "id": "f-secure-total-50-off",
@@ -5804,7 +5831,8 @@
       "id": "f-secure",
       "name": "F-Secure",
       "logo": "/assets/images/brands/f-secure.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "f-secure-20-code",
@@ -5824,7 +5852,8 @@
       "id": "f-secure",
       "name": "F-Secure",
       "logo": "/assets/images/brands/f-secure.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "f-secure-free-trial",
@@ -5844,7 +5873,8 @@
       "id": "f-secure",
       "name": "F-Secure",
       "logo": "/assets/images/brands/f-secure.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "lenovo-legion20-discount",
@@ -5864,7 +5894,8 @@
       "id": "lenovo",
       "name": "Lenovo",
       "logo": "/assets/images/brands/lenovo.svg"
-    }
+    },
+    "category": "Computers & Technology"
   },
   {
     "id": "lenovo-legiongo5-discount",
@@ -5884,7 +5915,8 @@
       "id": "lenovo",
       "name": "Lenovo",
       "logo": "/assets/images/brands/lenovo.svg"
-    }
+    },
+    "category": "Computers & Technology"
   },
   {
     "id": "lenovo-tier-300-off",
@@ -5904,7 +5936,8 @@
       "id": "lenovo",
       "name": "Lenovo",
       "logo": "/assets/images/brands/lenovo.svg"
-    }
+    },
+    "category": "Computers & Technology"
   },
   {
     "id": "lenovo-tier-200-off",
@@ -5924,7 +5957,8 @@
       "id": "lenovo",
       "name": "Lenovo",
       "logo": "/assets/images/brands/lenovo.svg"
-    }
+    },
+    "category": "Computers & Technology"
   },
   {
     "id": "lenovo-tier-100-off",
@@ -5944,7 +5978,8 @@
       "id": "lenovo",
       "name": "Lenovo",
       "logo": "/assets/images/brands/lenovo.svg"
-    }
+    },
+    "category": "Computers & Technology"
   },
   {
     "id": "lenovo-lnvcarrito-10",
@@ -5964,7 +5999,8 @@
       "id": "lenovo",
       "name": "Lenovo",
       "logo": "/assets/images/brands/lenovo.svg"
-    }
+    },
+    "category": "Computers & Technology"
   },
   {
     "id": "lenovo-lnvcarrito-40k",
@@ -5984,7 +6020,8 @@
       "id": "lenovo",
       "name": "Lenovo",
       "logo": "/assets/images/brands/lenovo.svg"
-    }
+    },
+    "category": "Computers & Technology"
   },
   {
     "id": "lenovo-lnvcarrito-5",
@@ -6004,7 +6041,8 @@
       "id": "lenovo",
       "name": "Lenovo",
       "logo": "/assets/images/brands/lenovo.svg"
-    }
+    },
+    "category": "Computers & Technology"
   },
   {
     "id": "lenovo-lnvcarrito-3",
@@ -6024,7 +6062,8 @@
       "id": "lenovo",
       "name": "Lenovo",
       "logo": "/assets/images/brands/lenovo.svg"
-    }
+    },
+    "category": "Computers & Technology"
   },
   {
     "id": "lenovo-thinkbook-14x-student-usd",
@@ -6044,7 +6083,8 @@
       "id": "lenovo",
       "name": "Lenovo",
       "logo": "/assets/images/brands/lenovo.svg"
-    }
+    },
+    "category": "Computers & Technology"
   },
   {
     "id": "lenovo-thinkbook-14x-student-uk",
@@ -6064,7 +6104,8 @@
       "id": "lenovo",
       "name": "Lenovo",
       "logo": "/assets/images/brands/lenovo.svg"
-    }
+    },
+    "category": "Computers & Technology"
   },
   {
     "id": "lenovo-yoga-slim-7x-oled",
@@ -6084,7 +6125,8 @@
       "id": "lenovo",
       "name": "Lenovo",
       "logo": "/assets/images/brands/lenovo.svg"
-    }
+    },
+    "category": "Computers & Technology"
   },
   {
     "id": "lenovo-thinkpad-e16-gen3",
@@ -6104,7 +6146,8 @@
       "id": "lenovo",
       "name": "Lenovo",
       "logo": "/assets/images/brands/lenovo.svg"
-    }
+    },
+    "category": "Computers & Technology"
   },
   {
     "id": "lenovo-thinkpad-p14s-workstation",
@@ -6124,7 +6167,8 @@
       "id": "lenovo",
       "name": "Lenovo",
       "logo": "/assets/images/brands/lenovo.svg"
-    }
+    },
+    "category": "Computers & Technology"
   },
   {
     "id": "lenovo-legion-7-oled-gaming",
@@ -6144,7 +6188,8 @@
       "id": "lenovo",
       "name": "Lenovo",
       "logo": "/assets/images/brands/lenovo.svg"
-    }
+    },
+    "category": "Computers & Technology"
   },
   {
     "id": "lenovo-ideapad-slim-discount",
@@ -6164,7 +6209,8 @@
       "id": "lenovo",
       "name": "Lenovo",
       "logo": "/assets/images/brands/lenovo.svg"
-    }
+    },
+    "category": "Computers & Technology"
   },
   {
     "id": "lenovo-student-idme-discount",
@@ -6184,7 +6230,8 @@
       "id": "lenovo",
       "name": "Lenovo",
       "logo": "/assets/images/brands/lenovo.svg"
-    }
+    },
+    "category": "Computers & Technology"
   },
   {
     "id": "lenovo-accessories-50-off",
@@ -6204,7 +6251,8 @@
       "id": "lenovo",
       "name": "Lenovo",
       "logo": "/assets/images/brands/lenovo.svg"
-    }
+    },
+    "category": "Computers & Technology"
   },
   {
     "id": "lenovo-monitors-45-off",
@@ -6224,7 +6272,8 @@
       "id": "lenovo",
       "name": "Lenovo",
       "logo": "/assets/images/brands/lenovo.svg"
-    }
+    },
+    "category": "Computers & Technology"
   },
   {
     "id": "lenovo-loq-gaming-laptop",
@@ -6244,7 +6293,8 @@
       "id": "lenovo",
       "name": "Lenovo",
       "logo": "/assets/images/brands/lenovo.svg"
-    }
+    },
+    "category": "Computers & Technology"
   },
   {
     "id": "lenovo-tab-android-tablets",
@@ -6264,7 +6314,8 @@
       "id": "lenovo",
       "name": "Lenovo",
       "logo": "/assets/images/brands/lenovo.svg"
-    }
+    },
+    "category": "Computers & Technology"
   },
   {
     "id": "lenovo-thinkcentre-tiny-desktops",
@@ -6284,7 +6335,8 @@
       "id": "lenovo",
       "name": "Lenovo",
       "logo": "/assets/images/brands/lenovo.svg"
-    }
+    },
+    "category": "Computers & Technology"
   },
   {
     "id": "lenovo-legion-tower-desktops",
@@ -6304,7 +6356,8 @@
       "id": "lenovo",
       "name": "Lenovo",
       "logo": "/assets/images/brands/lenovo.svg"
-    }
+    },
+    "category": "Computers & Technology"
   },
   {
     "id": "lenovo-thunderbolt-docks",
@@ -6324,7 +6377,8 @@
       "id": "lenovo",
       "name": "Lenovo",
       "logo": "/assets/images/brands/lenovo.svg"
-    }
+    },
+    "category": "Computers & Technology"
   },
   {
     "id": "lenovo-clearance-outlet-deals",
@@ -6344,7 +6398,8 @@
       "id": "lenovo",
       "name": "Lenovo",
       "logo": "/assets/images/brands/lenovo.svg"
-    }
+    },
+    "category": "Computers & Technology"
   },
   {
     "id": "lenovo-yoga-9i-convertible",
@@ -6364,7 +6419,8 @@
       "id": "lenovo",
       "name": "Lenovo",
       "logo": "/assets/images/brands/lenovo.svg"
-    }
+    },
+    "category": "Computers & Technology"
   },
   {
     "id": "lenovo-free-shipping",
@@ -6384,7 +6440,8 @@
       "id": "lenovo",
       "name": "Lenovo",
       "logo": "/assets/images/brands/lenovo.svg"
-    }
+    },
+    "category": "Computers & Technology"
   },
   {
     "id": "lenovo-rewards-cashback",
@@ -6404,7 +6461,8 @@
       "id": "lenovo",
       "name": "Lenovo",
       "logo": "/assets/images/brands/lenovo.svg"
-    }
+    },
+    "category": "Computers & Technology"
   },
   {
     "id": "lenovo-trade-in-credit",
@@ -6424,7 +6482,8 @@
       "id": "lenovo",
       "name": "Lenovo",
       "logo": "/assets/images/brands/lenovo.svg"
-    }
+    },
+    "category": "Computers & Technology"
   },
   {
     "id": "lenovo-hero-discount",
@@ -6444,7 +6503,8 @@
       "id": "lenovo",
       "name": "Lenovo",
       "logo": "/assets/images/brands/lenovo.svg"
-    }
+    },
+    "category": "Computers & Technology"
   },
   {
     "id": "forcedrop-40-deposit-bonus",
@@ -6464,7 +6524,8 @@
       "id": "forcedrop",
       "name": "ForceDrop",
       "logo": "/assets/images/brands/forcedrop.svg"
-    }
+    },
+    "category": "Gaming"
   },
   {
     "id": "forcedrop-30-bonus-wheel",
@@ -6484,7 +6545,8 @@
       "id": "forcedrop",
       "name": "ForceDrop",
       "logo": "/assets/images/brands/forcedrop.svg"
-    }
+    },
+    "category": "Gaming"
   },
   {
     "id": "forcedrop-daily-free-case",
@@ -6504,7 +6566,8 @@
       "id": "forcedrop",
       "name": "ForceDrop",
       "logo": "/assets/images/brands/forcedrop.svg"
-    }
+    },
+    "category": "Gaming"
   },
   {
     "id": "forcedrop-skin-upgrade-contract",
@@ -6524,7 +6587,8 @@
       "id": "forcedrop",
       "name": "ForceDrop",
       "logo": "/assets/images/brands/forcedrop.svg"
-    }
+    },
+    "category": "Gaming"
   },
   {
     "id": "forcedrop-instant-steam-withdrawal",
@@ -6544,7 +6608,8 @@
       "id": "forcedrop",
       "name": "ForceDrop",
       "logo": "/assets/images/brands/forcedrop.svg"
-    }
+    },
+    "category": "Gaming"
   },
   {
     "id": "godlike-40-off-12gb",
@@ -6564,7 +6629,8 @@
       "id": "godlike-host",
       "name": "GODLIKE.Host",
       "logo": "/assets/images/brands/godlike-host.svg"
-    }
+    },
+    "category": "Web Hosting"
   },
   {
     "id": "godlike-30-off-first-order",
@@ -6584,7 +6650,8 @@
       "id": "godlike-host",
       "name": "GODLIKE.Host",
       "logo": "/assets/images/brands/godlike-host.svg"
-    }
+    },
+    "category": "Web Hosting"
   },
   {
     "id": "godlike-50-off-ram-upgrade",
@@ -6604,7 +6671,8 @@
       "id": "godlike-host",
       "name": "GODLIKE.Host",
       "logo": "/assets/images/brands/godlike-host.svg"
-    }
+    },
+    "category": "Web Hosting"
   },
   {
     "id": "godlike-14-day-free-trial",
@@ -6624,7 +6692,8 @@
       "id": "godlike-host",
       "name": "GODLIKE.Host",
       "logo": "/assets/images/brands/godlike-host.svg"
-    }
+    },
+    "category": "Web Hosting"
   },
   {
     "id": "godlike-15-annual-discount",
@@ -6644,7 +6713,8 @@
       "id": "godlike-host",
       "name": "GODLIKE.Host",
       "logo": "/assets/images/brands/godlike-host.svg"
-    }
+    },
+    "category": "Web Hosting"
   },
   {
     "id": "godlike-vps-from-1-dollar",
@@ -6664,7 +6734,8 @@
       "id": "godlike-host",
       "name": "GODLIKE.Host",
       "logo": "/assets/images/brands/godlike-host.svg"
-    }
+    },
+    "category": "Web Hosting"
   },
   {
     "id": "godlike-3-day-money-back",
@@ -6684,7 +6755,8 @@
       "id": "godlike-host",
       "name": "GODLIKE.Host",
       "logo": "/assets/images/brands/godlike-host.svg"
-    }
+    },
+    "category": "Web Hosting"
   },
   {
     "id": "vectorstock-unlimited-subscription",
@@ -6704,7 +6776,8 @@
       "id": "vectorstock",
       "name": "VectorStock",
       "logo": "/assets/images/brands/vectorstock.svg"
-    }
+    },
+    "category": "Design & Creative"
   },
   {
     "id": "vectorstock-flexible-credits",
@@ -6724,7 +6797,8 @@
       "id": "vectorstock",
       "name": "VectorStock",
       "logo": "/assets/images/brands/vectorstock.svg"
-    }
+    },
+    "category": "Design & Creative"
   },
   {
     "id": "vectorstock-pay-per-image",
@@ -6744,7 +6818,8 @@
       "id": "vectorstock",
       "name": "VectorStock",
       "logo": "/assets/images/brands/vectorstock.svg"
-    }
+    },
+    "category": "Design & Creative"
   },
   {
     "id": "vectorstock-free-vectors",
@@ -6764,7 +6839,8 @@
       "id": "vectorstock",
       "name": "VectorStock",
       "logo": "/assets/images/brands/vectorstock.svg"
-    }
+    },
+    "category": "Design & Creative"
   },
   {
     "id": "vectorstock-expanded-license",
@@ -6784,7 +6860,8 @@
       "id": "vectorstock",
       "name": "VectorStock",
       "logo": "/assets/images/brands/vectorstock.svg"
-    }
+    },
+    "category": "Design & Creative"
   },
   {
     "id": "enlisted-play-free",
@@ -6804,7 +6881,8 @@
       "id": "enlisted",
       "name": "Enlisted",
       "logo": "/assets/images/brands/enlisted.svg"
-    }
+    },
+    "category": "Gaming"
   },
   {
     "id": "enlisted-starter-squad-pack",
@@ -6824,7 +6902,8 @@
       "id": "enlisted",
       "name": "Enlisted",
       "logo": "/assets/images/brands/enlisted.svg"
-    }
+    },
+    "category": "Gaming"
   },
   {
     "id": "enlisted-combined-arms-access",
@@ -6844,7 +6923,8 @@
       "id": "enlisted",
       "name": "Enlisted",
       "logo": "/assets/images/brands/enlisted.svg"
-    }
+    },
+    "category": "Gaming"
   },
   {
     "id": "enlisted-battle-pass-events",
@@ -6864,7 +6944,8 @@
       "id": "enlisted",
       "name": "Enlisted",
       "logo": "/assets/images/brands/enlisted.svg"
-    }
+    },
+    "category": "Gaming"
   },
   {
     "id": "crossout-play-free",
@@ -6884,7 +6965,8 @@
       "id": "crossout",
       "name": "Crossout",
       "logo": "/assets/images/brands/crossout.svg"
-    }
+    },
+    "category": "Gaming"
   },
   {
     "id": "crossout-starter-vehicle-pack",
@@ -6904,7 +6986,8 @@
       "id": "crossout",
       "name": "Crossout",
       "logo": "/assets/images/brands/crossout.svg"
-    }
+    },
+    "category": "Gaming"
   },
   {
     "id": "crossout-free-coins-market-bonus",
@@ -6924,7 +7007,8 @@
       "id": "crossout",
       "name": "Crossout",
       "logo": "/assets/images/brands/crossout.svg"
-    }
+    },
+    "category": "Gaming"
   },
   {
     "id": "crossout-coop-raids-unlocked",
@@ -6944,7 +7028,8 @@
       "id": "crossout",
       "name": "Crossout",
       "logo": "/assets/images/brands/crossout.svg"
-    }
+    },
+    "category": "Gaming"
   },
   {
     "id": "crossout-battle-pass-bonus",
@@ -6964,7 +7049,8 @@
       "id": "crossout",
       "name": "Crossout",
       "logo": "/assets/images/brands/crossout.svg"
-    }
+    },
+    "category": "Gaming"
   },
   {
     "id": "doctronic-free-ai-consult",
@@ -6984,7 +7070,8 @@
       "id": "doctronic-us",
       "name": "Doctronic US",
       "logo": "/assets/images/brands/doctronic.svg"
-    }
+    },
+    "category": "Beauty & Personal Care"
   },
   {
     "id": "doctronic-39-doctor-visit",
@@ -7004,7 +7091,8 @@
       "id": "doctronic-us",
       "name": "Doctronic US",
       "logo": "/assets/images/brands/doctronic.svg"
-    }
+    },
+    "category": "Beauty & Personal Care"
   },
   {
     "id": "doctronic-insurance-accepted",
@@ -7024,7 +7112,8 @@
       "id": "doctronic-us",
       "name": "Doctronic US",
       "logo": "/assets/images/brands/doctronic.svg"
-    }
+    },
+    "category": "Beauty & Personal Care"
   },
   {
     "id": "doctronic-247-virtual-care",
@@ -7044,7 +7133,8 @@
       "id": "doctronic-us",
       "name": "Doctronic US",
       "logo": "/assets/images/brands/doctronic.svg"
-    }
+    },
+    "category": "Beauty & Personal Care"
   },
   {
     "id": "doctronic-prescriptions-refills",
@@ -7064,7 +7154,8 @@
       "id": "doctronic-us",
       "name": "Doctronic US",
       "logo": "/assets/images/brands/doctronic.svg"
-    }
+    },
+    "category": "Beauty & Personal Care"
   },
   {
     "id": "doctronic-doctor-notes-treatment",
@@ -7084,7 +7175,8 @@
       "id": "doctronic-us",
       "name": "Doctronic US",
       "logo": "/assets/images/brands/doctronic.svg"
-    }
+    },
+    "category": "Beauty & Personal Care"
   },
   {
     "id": "movavi-suite-30-off",
@@ -7104,7 +7196,8 @@
       "id": "movavi",
       "name": "Movavi",
       "logo": "/assets/images/brands/movavi.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "movavi-free-trial",
@@ -7124,7 +7217,8 @@
       "id": "movavi",
       "name": "Movavi",
       "logo": "/assets/images/brands/movavi.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "movavi-unlimited-pass",
@@ -7144,7 +7238,8 @@
       "id": "movavi",
       "name": "Movavi",
       "logo": "/assets/images/brands/movavi.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "movavi-screen-recorder-deal",
@@ -7164,7 +7259,8 @@
       "id": "movavi",
       "name": "Movavi",
       "logo": "/assets/images/brands/movavi.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "movavi-photo-editor-deal",
@@ -7184,7 +7280,8 @@
       "id": "movavi",
       "name": "Movavi",
       "logo": "/assets/images/brands/movavi.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "movavi-academic-edu",
@@ -7204,7 +7301,8 @@
       "id": "movavi",
       "name": "Movavi",
       "logo": "/assets/images/brands/movavi.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "lennuabi-claim-check",
@@ -7217,7 +7315,8 @@
     "affiliateUrl": "https://cafxq.com/g/913bhutj0zb68b264a76a8b9cbb737/",
     "affiliateLink": "https://cafxq.com/g/913bhutj0zb68b264a76a8b9cbb737/",
     "expiry": "2026-12-31",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "category": "Travel"
   },
   {
     "id": "italki-trial-50",
@@ -7228,7 +7327,8 @@
     "code": "Automatically applied",
     "affiliateUrl": "https://flcoz.com/g/9ks8krpbbqb68b264a769911c0dd7a/",
     "verified": true,
-    "featured": true
+    "featured": true,
+    "category": "Education"
   },
   {
     "id": "italki-english",
@@ -7237,7 +7337,8 @@
     "description": "Prepare for IELTS, TOEFL, or Business English with certified Professional Teachers.",
     "type": "deal",
     "affiliateUrl": "https://flcoz.com/g/9ks8krpbbqb68b264a769911c0dd7a/",
-    "verified": true
+    "verified": true,
+    "category": "Education"
   },
   {
     "id": "italki-spanish",
@@ -7246,7 +7347,8 @@
     "description": "Connect with native Spanish speakers from Spain, Mexico, Colombia, and more. Conversational practice starting as low as $5 per hour.",
     "type": "deal",
     "affiliateUrl": "https://flcoz.com/g/9ks8krpbbqb68b264a769911c0dd7a/",
-    "verified": true
+    "verified": true,
+    "category": "Education"
   },
   {
     "id": "italki-10-bonus",
@@ -7257,7 +7359,8 @@
     "code": "No Promo Code Required",
     "affiliateUrl": "https://flcoz.com/g/9ks8krpbbqb68b264a769911c0dd7a/",
     "verified": true,
-    "featured": true
+    "featured": true,
+    "category": "Education"
   },
   {
     "id": "retouch4me-20-off-bonus",
@@ -7270,7 +7373,8 @@
     "affiliateUrl": "https://plrvq.com/g/gp8po8i1u7b68b264a7645d8e108c6/?ulp=https%3A%2F%2Fretouch4.me%2Fpricing",
     "url": "https://plrvq.com/g/gp8po8i1u7b68b264a7645d8e108c6/?ulp=https%3A%2F%2Fretouch4.me%2Fpricing",
     "isVerified": true,
-    "type": "code"
+    "type": "code",
+    "category": "Software & Apps"
   },
   {
     "id": "retouch4me-annual-31-off",
@@ -7283,7 +7387,8 @@
     "affiliateUrl": "https://plrvq.com/g/gp8po8i1u7b68b264a7645d8e108c6/?ulp=https%3A%2F%2Fretouch4.me%2Fpricing",
     "url": "https://plrvq.com/g/gp8po8i1u7b68b264a7645d8e108c6/?ulp=https%3A%2F%2Fretouch4.me%2Fpricing",
     "isVerified": true,
-    "type": "code"
+    "type": "code",
+    "category": "Software & Apps"
   },
   {
     "id": "retouch4me-payg-extended",
@@ -7296,7 +7401,8 @@
     "affiliateUrl": "https://plrvq.com/g/gp8po8i1u7b68b264a7645d8e108c6/?ulp=https%3A%2F%2Fretouch4.me%2Fpricing",
     "url": "https://plrvq.com/g/gp8po8i1u7b68b264a7645d8e108c6/?ulp=https%3A%2F%2Fretouch4.me%2Fpricing",
     "isVerified": true,
-    "type": "code"
+    "type": "code",
+    "category": "Software & Apps"
   },
   {
     "id": "retouch4me-monthly-pro",
@@ -7309,7 +7415,8 @@
     "affiliateUrl": "https://plrvq.com/g/gp8po8i1u7b68b264a7645d8e108c6/?ulp=https%3A%2F%2Fretouch4.me%2Fpricing",
     "url": "https://plrvq.com/g/gp8po8i1u7b68b264a7645d8e108c6/?ulp=https%3A%2F%2Fretouch4.me%2Fpricing",
     "isVerified": true,
-    "type": "code"
+    "type": "code",
+    "category": "Software & Apps"
   },
   {
     "id": "hidemyname-50-off-annual",
@@ -7322,7 +7429,8 @@
     "affiliateUrl": "https://codeaven.com/g/d6ig17yj38b68b264a76cfba9fca8a/?ulp=https%3A%2F%2Fhide.mn%2Fen%2Forder%2Fvpn%2F",
     "url": "https://codeaven.com/g/d6ig17yj38b68b264a76cfba9fca8a/?ulp=https%3A%2F%2Fhide.mn%2Fen%2Forder%2Fvpn%2F",
     "isVerified": true,
-    "type": "code"
+    "type": "code",
+    "category": "VPN & Security"
   },
   {
     "id": "hidemyname-38-off-6months",
@@ -7335,7 +7443,8 @@
     "affiliateUrl": "https://codeaven.com/g/d6ig17yj38b68b264a76cfba9fca8a/?ulp=https%3A%2F%2Fhide.mn%2Fen%2Forder%2Fvpn%2F",
     "url": "https://codeaven.com/g/d6ig17yj38b68b264a76cfba9fca8a/?ulp=https%3A%2F%2Fhide.mn%2Fen%2Forder%2Fvpn%2F",
     "isVerified": true,
-    "type": "code"
+    "type": "code",
+    "category": "VPN & Security"
   },
   {
     "id": "hidemyname-free-trial",
@@ -7348,7 +7457,8 @@
     "affiliateUrl": "https://codeaven.com/g/d6ig17yj38b68b264a76cfba9fca8a/?ulp=https%3A%2F%2Fhide.mn%2Fen%2Fdemo%2F",
     "url": "https://codeaven.com/g/d6ig17yj38b68b264a76cfba9fca8a/?ulp=https%3A%2F%2Fhide.mn%2Fen%2Fdemo%2F",
     "isVerified": true,
-    "type": "code"
+    "type": "code",
+    "category": "VPN & Security"
   },
   {
     "id": "hidemyname-2-year-deal",
@@ -7361,7 +7471,8 @@
     "affiliateUrl": "https://codeaven.com/g/d6ig17yj38b68b264a76cfba9fca8a/?ulp=https%3A%2F%2Fhide.mn%2Fen%2Forder%2Fvpn%2F",
     "url": "https://codeaven.com/g/d6ig17yj38b68b264a76cfba9fca8a/?ulp=https%3A%2F%2Fhide.mn%2Fen%2Forder%2Fvpn%2F",
     "isVerified": true,
-    "type": "code"
+    "type": "code",
+    "category": "VPN & Security"
   },
   {
     "id": "hidemyname-1month-deal",
@@ -7374,7 +7485,8 @@
     "affiliateUrl": "https://codeaven.com/g/d6ig17yj38b68b264a76cfba9fca8a/?ulp=https%3A%2F%2Fhide.mn%2Fen%2Forder%2Fvpn%2F",
     "url": "https://codeaven.com/g/d6ig17yj38b68b264a76cfba9fca8a/?ulp=https%3A%2F%2Fhide.mn%2Fen%2Forder%2Fvpn%2F",
     "isVerified": true,
-    "type": "code"
+    "type": "code",
+    "category": "VPN & Security"
   },
   {
     "id": "hidemyname-crypto-bonus",
@@ -7387,7 +7499,8 @@
     "affiliateUrl": "https://codeaven.com/g/d6ig17yj38b68b264a76cfba9fca8a/?ulp=https%3A%2F%2Fhide.mn%2Fen%2Forder%2Fvpn%2F",
     "url": "https://codeaven.com/g/d6ig17yj38b68b264a76cfba9fca8a/?ulp=https%3A%2F%2Fhide.mn%2Fen%2Forder%2Fvpn%2F",
     "isVerified": true,
-    "type": "code"
+    "type": "code",
+    "category": "VPN & Security"
   },
   {
     "id": "wondershare-drfone-business",
@@ -7401,7 +7514,8 @@
     "url": "https://kjuzv.com/g/8u3trxihmwb68b264a76ef655e4ac9/?ulp=https%3A%2F%2Fdrfone.wondershare.com%2Fstore%2Findex-lb.html%3Ffrom%3Dhomepage",
     "softwareId": "wondershare-drfone-review",
     "isVerified": true,
-    "type": "code"
+    "type": "code",
+    "category": "VPN & Security"
   },
   {
     "id": "wondershare-drfone-student-50",
@@ -7415,7 +7529,8 @@
     "url": "https://kjuzv.com/g/8u3trxihmwb68b264a76ef655e4ac9/?ulp=https%3A%2F%2Fdrfone.wondershare.com%2Fstore%2Findex-lb.html%3Ffrom%3Dhomepage",
     "softwareId": "wondershare-drfone-review",
     "isVerified": true,
-    "type": "code"
+    "type": "code",
+    "category": "VPN & Security"
   },
   {
     "id": "wondershare-drfone-deal-59",
@@ -7429,7 +7544,8 @@
     "url": "https://kjuzv.com/g/8u3trxihmwb68b264a76ef655e4ac9/?ulp=https%3A%2F%2Fdrfone.wondershare.com%2Fstore%2Findex-lb.html%3Ffrom%3Dhomepage",
     "softwareId": "wondershare-drfone-review",
     "isVerified": true,
-    "type": "code"
+    "type": "code",
+    "category": "VPN & Security"
   },
   {
     "id": "alibaba-20off-hh12",
@@ -7451,7 +7567,8 @@
     "affiliateLink": "https://rzekl.com/g/pm1aev55clb68b264a76219aa26f6f/?ulp=https%3A%2F%2Fwww.alibaba.com",
     "isTop": true,
     "status": "active",
-    "type": "code"
+    "type": "code",
+    "category": "Electronics"
   },
   {
     "id": "alibaba-saving-spotlight",
@@ -7473,7 +7590,8 @@
     "affiliateLink": "https://rzekl.com/g/pm1aev55clb68b264a76219aa26f6f/?ulp=https%3A%2F%2Fwww.alibaba.com",
     "isTop": true,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "Electronics"
   },
   {
     "id": "alibaba-trade-assurance-deal",
@@ -7495,7 +7613,8 @@
     "affiliateLink": "https://rzekl.com/g/pm1aev55clb68b264a76219aa26f6f/?ulp=https%3A%2F%2Fwww.alibaba.com",
     "isTop": true,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "Electronics"
   },
   {
     "id": "alibaba-sample-order-discount",
@@ -7517,7 +7636,8 @@
     "affiliateLink": "https://rzekl.com/g/pm1aev55clb68b264a76219aa26f6f/?ulp=https%3A%2F%2Fwww.alibaba.com",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "Electronics"
   },
   {
     "id": "wondershare-filmora-student-20off",
@@ -7539,7 +7659,8 @@
     "affiliateLink": "https://kjuzv.com/g/8u3trxihmwb68b264a76ef655e4ac9/?ulp=https://filmora.wondershare.com/store/buy-education.html?",
     "isTop": true,
     "status": "active",
-    "type": "code"
+    "type": "code",
+    "category": "VPN & Security"
   },
   {
     "id": "flyfi-hotels-crypto",
@@ -7562,7 +7683,8 @@
     "isTop": true,
     "status": "active",
     "expiryDate": "2026-12-31",
-    "type": "deal"
+    "type": "deal",
+    "category": "Travel"
   },
   {
     "id": "flyfi-dubai-uae",
@@ -7584,7 +7706,8 @@
     "isTop": true,
     "status": "active",
     "expiryDate": "2026-12-31",
-    "type": "deal"
+    "type": "deal",
+    "category": "Travel"
   },
   {
     "id": "flyfi-bitcoin-travel",
@@ -7607,7 +7730,8 @@
     "isTop": true,
     "status": "active",
     "expiryDate": "2026-12-31",
-    "type": "deal"
+    "type": "deal",
+    "category": "Travel"
   },
   {
     "id": "flyfi-ethereum-payments",
@@ -7629,7 +7753,8 @@
     "isTop": false,
     "status": "active",
     "expiryDate": "2026-12-31",
-    "type": "deal"
+    "type": "deal",
+    "category": "Travel"
   },
   {
     "id": "flyfi-zero-account",
@@ -7651,7 +7776,8 @@
     "isTop": false,
     "status": "active",
     "expiryDate": "2026-12-31",
-    "type": "deal"
+    "type": "deal",
+    "category": "Travel"
   },
   {
     "id": "flyfi-stablecoin-rates",
@@ -7673,7 +7799,8 @@
     "isTop": false,
     "status": "active",
     "expiryDate": "2026-12-31",
-    "type": "deal"
+    "type": "deal",
+    "category": "Travel"
   },
   {
     "id": "flyfi-conference-packages",
@@ -7695,7 +7822,8 @@
     "isTop": false,
     "status": "active",
     "expiryDate": "2026-12-31",
-    "type": "deal"
+    "type": "deal",
+    "category": "Travel"
   },
   {
     "id": "flyfi-luxury-collection",
@@ -7717,7 +7845,8 @@
     "isTop": false,
     "status": "active",
     "expiryDate": "2026-12-31",
-    "type": "deal"
+    "type": "deal",
+    "category": "Travel"
   },
   {
     "id": "flyfi-best-price",
@@ -7739,7 +7868,8 @@
     "isTop": false,
     "status": "active",
     "expiryDate": "2026-12-31",
-    "type": "deal"
+    "type": "deal",
+    "category": "Travel"
   },
   {
     "id": "flyfi-instant-voucher",
@@ -7761,7 +7891,8 @@
     "isTop": false,
     "status": "active",
     "expiryDate": "2026-12-31",
-    "type": "deal"
+    "type": "deal",
+    "category": "Travel"
   },
   {
     "id": "war-thunder-bonus",
@@ -7784,7 +7915,8 @@
     "isTop": true,
     "status": "active",
     "expiryDate": "2026-12-31",
-    "type": "deal"
+    "type": "deal",
+    "category": "Gaming"
   },
   {
     "id": "war-thunder-mmo",
@@ -7806,7 +7938,8 @@
     "isTop": true,
     "status": "active",
     "expiryDate": "2026-12-31",
-    "type": "deal"
+    "type": "deal",
+    "category": "Gaming"
   },
   {
     "id": "war-thunder-premium",
@@ -7829,7 +7962,8 @@
     "isTop": true,
     "status": "active",
     "expiryDate": "2026-12-31",
-    "type": "deal"
+    "type": "deal",
+    "category": "Gaming"
   },
   {
     "id": "war-thunder-eagles",
@@ -7851,7 +7985,8 @@
     "isTop": true,
     "status": "active",
     "expiryDate": "2026-12-31",
-    "type": "deal"
+    "type": "deal",
+    "category": "Gaming"
   },
   {
     "id": "war-thunder-vehicle-packs",
@@ -7873,7 +8008,8 @@
     "isTop": false,
     "status": "active",
     "expiryDate": "2026-12-31",
-    "type": "deal"
+    "type": "deal",
+    "category": "Gaming"
   },
   {
     "id": "war-thunder-starter",
@@ -7895,7 +8031,8 @@
     "isTop": false,
     "status": "active",
     "expiryDate": "2026-12-31",
-    "type": "deal"
+    "type": "deal",
+    "category": "Gaming"
   },
   {
     "id": "war-thunder-vehicles",
@@ -7917,7 +8054,8 @@
     "isTop": false,
     "status": "active",
     "expiryDate": "2026-12-31",
-    "type": "deal"
+    "type": "deal",
+    "category": "Gaming"
   },
   {
     "id": "war-thunder-events",
@@ -7939,7 +8077,8 @@
     "isTop": false,
     "status": "active",
     "expiryDate": "2026-12-31",
-    "type": "deal"
+    "type": "deal",
+    "category": "Gaming"
   },
   {
     "id": "war-thunder-battle-pass",
@@ -7961,7 +8100,8 @@
     "isTop": false,
     "status": "active",
     "expiryDate": "2026-12-31",
-    "type": "deal"
+    "type": "deal",
+    "category": "Gaming"
   },
   {
     "id": "war-thunder-gaijin-store",
@@ -7983,7 +8123,8 @@
     "isTop": false,
     "status": "active",
     "expiryDate": "2026-12-31",
-    "type": "deal"
+    "type": "deal",
+    "category": "Gaming"
   },
   {
     "id": "aliexpress-afa2",
@@ -8038,7 +8179,8 @@
     "isTop": true,
     "status": "active",
     "expiryDate": "2026-08-07",
-    "type": "code"
+    "type": "code",
+    "category": "Electronics"
   },
   {
     "id": "aliexpress-afa55",
@@ -8060,7 +8202,8 @@
     "isTop": true,
     "status": "active",
     "expiryDate": "2026-08-07",
-    "type": "code"
+    "type": "code",
+    "category": "Electronics"
   },
   {
     "id": "aliexpress-sitewide-summer",
@@ -8082,7 +8225,8 @@
     "isTop": true,
     "status": "active",
     "expiryDate": "2026-08-07",
-    "type": "deal"
+    "type": "deal",
+    "category": "Electronics"
   },
   {
     "id": "aliexpress-choice-day",
@@ -8103,7 +8247,8 @@
     "affiliateLink": "https://rzekl.com/g/1e8d114494b68b264a7616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fssr%2F300000556%2FzQFHEaEPNJ%3F",
     "isTop": true,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "Electronics"
   },
   {
     "id": "aliexpress-bundle-deals",
@@ -8124,7 +8269,8 @@
     "affiliateLink": "https://rzekl.com/g/1e8d114494b68b264a7616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2Fssr%2F300000512%2FBundleDeals2%3F",
     "isTop": true,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "Electronics"
   },
   {
     "id": "aliexpress-favorite-items",
@@ -8145,7 +8291,8 @@
     "affiliateLink": "https://rzekl.com/g/1e8d114494b68b264a7616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.com%2F",
     "isTop": true,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "Electronics"
   },
   {
     "id": "wps-office-70pro",
@@ -8164,7 +8311,8 @@
     "affiliateLink": "https://yynbx.com/g/nv5qc75bd9b68b264a760e10b6b7ca/?ulp=https%3A%2F%2Fwww.wps.com%2Fbuy%2F%3Fsource%3Dpromotion",
     "isTop": true,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "Office & Business"
   },
   {
     "id": "wps-office-free",
@@ -8183,7 +8331,8 @@
     "affiliateLink": "https://yynbx.com/g/nv5qc75bd9b68b264a760e10b6b7ca/",
     "isTop": true,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "Office & Business"
   },
   {
     "id": "hacoo-newuser14",
@@ -8206,7 +8355,8 @@
     "isTop": true,
     "status": "active",
     "expiryDate": "2026-12-31",
-    "type": "code"
+    "type": "code",
+    "category": "Fashion"
   },
   {
     "id": "hacoo-top20",
@@ -8228,7 +8378,8 @@
     "isTop": true,
     "status": "active",
     "expiryDate": "2026-12-31",
-    "type": "code"
+    "type": "code",
+    "category": "Fashion"
   },
   {
     "id": "hacoo-ol39",
@@ -8250,7 +8401,8 @@
     "isTop": true,
     "status": "active",
     "expiryDate": "2026-12-31",
-    "type": "code"
+    "type": "code",
+    "category": "Fashion"
   },
   {
     "id": "hacoo-sauk11",
@@ -8272,7 +8424,8 @@
     "isTop": true,
     "status": "active",
     "expiryDate": "2026-12-31",
-    "type": "code"
+    "type": "code",
+    "category": "Fashion"
   },
   {
     "id": "hacoo-up-to-80-off",
@@ -8294,7 +8447,8 @@
     "isTop": true,
     "status": "active",
     "expiryDate": "2026-12-31",
-    "type": "deal"
+    "type": "deal",
+    "category": "Fashion"
   },
   {
     "id": "hacoo-fashion-shoes-accessories",
@@ -8316,7 +8470,8 @@
     "isTop": true,
     "status": "active",
     "expiryDate": "2026-12-31",
-    "type": "deal"
+    "type": "deal",
+    "category": "Fashion"
   },
   {
     "id": "hacoo-trending-best-sellers",
@@ -8338,7 +8493,8 @@
     "isTop": true,
     "status": "active",
     "expiryDate": "2026-12-31",
-    "type": "deal"
+    "type": "deal",
+    "category": "Fashion"
   },
   {
     "id": "hacoo-new-arrivals",
@@ -8360,7 +8516,8 @@
     "isTop": false,
     "status": "active",
     "expiryDate": "2026-12-31",
-    "type": "deal"
+    "type": "deal",
+    "category": "Fashion"
   },
   {
     "id": "hacoo-daily-flash-deals",
@@ -8382,7 +8539,8 @@
     "isTop": false,
     "status": "active",
     "expiryDate": "2026-12-31",
-    "type": "deal"
+    "type": "deal",
+    "category": "Fashion"
   },
   {
     "id": "hacoo-seasonal-clearance-sale",
@@ -8404,7 +8562,8 @@
     "isTop": false,
     "status": "active",
     "expiryDate": "2026-12-31",
-    "type": "deal"
+    "type": "deal",
+    "category": "Fashion"
   },
   {
     "id": "hacoo-shipping-from-5",
@@ -8426,7 +8585,8 @@
     "isTop": false,
     "status": "active",
     "expiryDate": "2026-12-31",
-    "type": "deal"
+    "type": "deal",
+    "category": "Fashion"
   },
   {
     "id": "adobe-student-discount",
@@ -8447,7 +8607,8 @@
     "affiliateLink": "https://www.adobe.com/creativecloud/buy/students.html",
     "isTop": true,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "Design & Creative"
   },
   {
     "id": "adobe-free-trial",
@@ -8468,7 +8629,8 @@
     "affiliateLink": "https://www.adobe.com/creativecloud/plans.html",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "Design & Creative"
   },
   {
     "id": "adobe-photography-plan",
@@ -8489,7 +8651,8 @@
     "affiliateLink": "https://www.adobe.com/creativecloud/plans.html",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "Design & Creative"
   },
   {
     "id": "adobe-express-free",
@@ -8510,7 +8673,8 @@
     "affiliateLink": "https://www.adobe.com/express/",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "Design & Creative"
   },
   {
     "id": "adobe-teams-discount",
@@ -8531,7 +8695,8 @@
     "affiliateLink": "https://www.adobe.com/creativecloud/business/teams.html",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "Design & Creative"
   },
   {
     "id": "canva-pro-trial",
@@ -8552,7 +8717,8 @@
     "affiliateLink": "https://www.canva.com/pro/",
     "isTop": true,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "Software & Apps"
   },
   {
     "id": "canva-annual-savings",
@@ -8573,7 +8739,8 @@
     "affiliateLink": "https://www.canva.com/pro/",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "Software & Apps"
   },
   {
     "id": "canva-education-free",
@@ -8594,7 +8761,8 @@
     "affiliateLink": "https://www.canva.com/education/",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "Software & Apps"
   },
   {
     "id": "canva-nonprofits-free",
@@ -8615,7 +8783,8 @@
     "affiliateLink": "https://www.canva.com/canva-for-nonprofits/",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "Software & Apps"
   },
   {
     "id": "canva-teams-deal",
@@ -8636,7 +8805,8 @@
     "affiliateLink": "https://www.canva.com/for-teams/",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "Software & Apps"
   },
   {
     "id": "envato-annual-50",
@@ -8657,7 +8827,8 @@
     "affiliateLink": "https://elements.envato.com/pricing",
     "isTop": true,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "Software & Apps"
   },
   {
     "id": "envato-student-30",
@@ -8678,7 +8849,8 @@
     "affiliateLink": "https://elements.envato.com/subscribe/student",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "Software & Apps"
   },
   {
     "id": "envato-free-files",
@@ -8699,7 +8871,8 @@
     "affiliateLink": "https://elements.envato.com/",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "Software & Apps"
   },
   {
     "id": "envato-teams-pricing",
@@ -8720,7 +8893,8 @@
     "affiliateLink": "https://elements.envato.com/teams",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "Software & Apps"
   },
   {
     "id": "envato-themeforest-deals",
@@ -8741,7 +8915,8 @@
     "affiliateLink": "https://themeforest.net/",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "Software & Apps"
   },
   {
     "id": "grammarly-annual-60",
@@ -8762,7 +8937,8 @@
     "affiliateLink": "https://www.grammarly.com/premium",
     "isTop": true,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "AI Tools"
   },
   {
     "id": "grammarly-free-assistant",
@@ -8783,7 +8959,8 @@
     "affiliateLink": "https://www.grammarly.com/",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "AI Tools"
   },
   {
     "id": "grammarly-quarterly-33",
@@ -8804,7 +8981,8 @@
     "affiliateLink": "https://www.grammarly.com/premium",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "AI Tools"
   },
   {
     "id": "grammarly-business-plan",
@@ -8825,7 +9003,8 @@
     "affiliateLink": "https://www.grammarly.com/business",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "AI Tools"
   },
   {
     "id": "grammarly-ai-prompts",
@@ -8846,7 +9025,8 @@
     "affiliateLink": "https://www.grammarly.com/",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "AI Tools"
   },
   {
     "id": "hostinger-code-save10",
@@ -8867,7 +9047,8 @@
     "affiliateLink": "https://www.hostinger.com/web-hosting",
     "isTop": true,
     "status": "active",
-    "type": "code"
+    "type": "code",
+    "category": "Web Hosting"
   },
   {
     "id": "hostinger-free-domain",
@@ -8888,7 +9069,8 @@
     "affiliateLink": "https://www.hostinger.com/web-hosting",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "Web Hosting"
   },
   {
     "id": "hostinger-wordpress-70",
@@ -8909,7 +9091,8 @@
     "affiliateLink": "https://www.hostinger.com/wordpress-hosting",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "Web Hosting"
   },
   {
     "id": "hostinger-cloud-65",
@@ -8930,7 +9113,8 @@
     "affiliateLink": "https://www.hostinger.com/cloud-hosting",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "Web Hosting"
   },
   {
     "id": "hostinger-vps-60",
@@ -8951,7 +9135,8 @@
     "affiliateLink": "https://www.hostinger.com/vps-hosting",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "Web Hosting"
   },
   {
     "id": "notta-ai-30off-assistant",
@@ -8973,7 +9158,8 @@
     "affiliateLink": "https://ypetp.com/g/7gbdp8tygub68b264a76f50bb56640/",
     "isTop": true,
     "status": "active",
-    "type": "code"
+    "type": "code",
+    "category": "AI Tools"
   },
   {
     "id": "notta-ai-40off-annual",
@@ -8995,7 +9181,8 @@
     "affiliateLink": "https://ypetp.com/g/7gbdp8tygub68b264a76f50bb56640/",
     "isTop": true,
     "status": "active",
-    "type": "code"
+    "type": "code",
+    "category": "AI Tools"
   },
   {
     "id": "notta-ai-meeting-minutes",
@@ -9016,7 +9203,8 @@
     "affiliateLink": "https://ypetp.com/g/7gbdp8tygub68b264a76f50bb56640/",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "AI Tools"
   },
   {
     "id": "notta-ai-audio-transcription",
@@ -9037,7 +9225,8 @@
     "affiliateLink": "https://ypetp.com/g/7gbdp8tygub68b264a76f50bb56640/",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "AI Tools"
   },
   {
     "id": "notta-ai-auto-join",
@@ -9058,7 +9247,8 @@
     "affiliateLink": "https://ypetp.com/g/7gbdp8tygub68b264a76f50bb56640/",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "AI Tools"
   },
   {
     "id": "notta-ai-free-trial",
@@ -9079,7 +9269,8 @@
     "affiliateLink": "https://ypetp.com/g/7gbdp8tygub68b264a76f50bb56640/",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "AI Tools"
   },
   {
     "id": "notta-ai-multi-language",
@@ -9100,7 +9291,8 @@
     "affiliateLink": "https://ypetp.com/g/7gbdp8tygub68b264a76f50bb56640/",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "AI Tools"
   },
   {
     "id": "notta-ai-pro-plan",
@@ -9121,7 +9313,8 @@
     "affiliateLink": "https://ypetp.com/g/7gbdp8tygub68b264a76f50bb56640/",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "AI Tools"
   },
   {
     "id": "notta-ai-business-plan",
@@ -9142,7 +9335,8 @@
     "affiliateLink": "https://ypetp.com/g/7gbdp8tygub68b264a76f50bb56640/",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "AI Tools"
   },
   {
     "id": "nordvpn-75off-deal",
@@ -9164,7 +9358,8 @@
     "affiliateLink": "https://qwpeg.com/g/mai1uhgx16b68b264a76004ed038cb/",
     "isTop": true,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "VPN & Security"
   },
   {
     "id": "nordvpn-complete-72",
@@ -9186,7 +9381,8 @@
     "affiliateLink": "https://qwpeg.com/g/mai1uhgx16b68b264a76004ed038cb/",
     "isTop": true,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "VPN & Security"
   },
   {
     "id": "nordvpn-nordpass-70",
@@ -9207,7 +9403,8 @@
     "affiliateLink": "https://qwpeg.com/g/mai1uhgx16b68b264a76004ed038cb/",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "VPN & Security"
   },
   {
     "id": "nordvpn-nordlocker-deal",
@@ -9228,7 +9425,8 @@
     "affiliateLink": "https://qwpeg.com/g/mai1uhgx16b68b264a76004ed038cb/",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "VPN & Security"
   },
   {
     "id": "nordvpn-business-solutions",
@@ -9249,7 +9447,8 @@
     "affiliateLink": "https://qwpeg.com/g/mai1uhgx16b68b264a76004ed038cb/",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "VPN & Security"
   },
   {
     "id": "nordvpn-student-discount",
@@ -9270,7 +9469,8 @@
     "affiliateLink": "https://qwpeg.com/g/mai1uhgx16b68b264a76004ed038cb/",
     "isTop": false,
     "status": "active",
-    "type": "code"
+    "type": "code",
+    "category": "VPN & Security"
   },
   {
     "id": "nordvpn-2yr-max-savings",
@@ -9291,7 +9491,8 @@
     "affiliateLink": "https://qwpeg.com/g/mai1uhgx16b68b264a76004ed038cb/",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "VPN & Security"
   },
   {
     "id": "nordvpn-30day-guarantee",
@@ -9312,7 +9513,8 @@
     "affiliateLink": "https://qwpeg.com/g/mai1uhgx16b68b264a76004ed038cb/",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "VPN & Security"
   },
   {
     "id": "nordvpn-threat-protection-pro",
@@ -9333,7 +9535,8 @@
     "affiliateLink": "https://qwpeg.com/g/mai1uhgx16b68b264a76004ed038cb/",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "VPN & Security"
   },
   {
     "id": "nordvpn-10-devices-support",
@@ -9354,7 +9557,8 @@
     "affiliateLink": "https://qwpeg.com/g/mai1uhgx16b68b264a76004ed038cb/",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "VPN & Security"
   },
   {
     "id": "wondershare-filmora-20off",
@@ -9376,7 +9580,8 @@
     "affiliateLink": "https://kjuzv.com/g/8u3trxihmwb68b264a76ef655e4ac9/?ulp=https%3A%2F%2Ffilmora.wondershare.com%2Fshop%2Fbuy%2Fbuy-video-editor.html",
     "isTop": true,
     "status": "active",
-    "type": "code"
+    "type": "code",
+    "category": "VPN & Security"
   },
   {
     "id": "wondershare-pdfelement-15off",
@@ -9398,7 +9603,8 @@
     "affiliateLink": "https://kjuzv.com/g/8u3trxihmwb68b264a76ef655e4ac9/",
     "isTop": true,
     "status": "active",
-    "type": "code"
+    "type": "code",
+    "category": "VPN & Security"
   },
   {
     "id": "wondershare-60off-bundle",
@@ -9421,7 +9627,8 @@
     "isTop": true,
     "status": "active",
     "url": "https://kjuzv.com/g/8u3trxihmwb68b264a76ef655e4ac9/?ulp=https%3A%2F%2Fvideoconverter.wondershare.com%2Fstore%2Fbundles.html%3Fsysparam%3Dwin",
-    "type": "deal"
+    "type": "deal",
+    "category": "VPN & Security"
   },
   {
     "id": "wondershare-recoverit-deal",
@@ -9442,7 +9649,8 @@
     "affiliateLink": "https://kjuzv.com/g/8u3trxihmwb68b264a76ef655e4ac9/",
     "isTop": false,
     "status": "active",
-    "type": "code"
+    "type": "code",
+    "category": "VPN & Security"
   },
   {
     "id": "wondershare-drfone-unlock",
@@ -9463,7 +9671,8 @@
     "affiliateLink": "https://kjuzv.com/g/8u3trxihmwb68b264a76ef655e4ac9/",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "VPN & Security"
   },
   {
     "id": "wondershare-uniconverter-deal",
@@ -9485,7 +9694,8 @@
     "isTop": false,
     "status": "active",
     "url": "https://kjuzv.com/g/8u3trxihmwb68b264a76ef655e4ac9/?ulp=https%3A%2F%2Fvideoconverter.wondershare.com%2Fstore%2Fbundles.html%3Fsysparam%3Dwin",
-    "type": "deal"
+    "type": "deal",
+    "category": "VPN & Security"
   },
   {
     "id": "wondershare-student-discount",
@@ -9506,7 +9716,8 @@
     "affiliateLink": "https://kjuzv.com/g/8u3trxihmwb68b264a76ef655e4ac9/",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "VPN & Security"
   },
   {
     "id": "wondershare-free-trial",
@@ -9527,7 +9738,8 @@
     "affiliateLink": "https://kjuzv.com/g/8u3trxihmwb68b264a76ef655e4ac9/",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "VPN & Security"
   },
   {
     "id": "wondershare-30day-guarantee",
@@ -9548,7 +9760,8 @@
     "affiliateLink": "https://kjuzv.com/g/8u3trxihmwb68b264a76ef655e4ac9/",
     "isTop": false,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "VPN & Security"
   },
   {
     "id": "fiverr-referral-program",
@@ -9570,7 +9783,8 @@
     "affiliateLink": "https://twnfz.com/g/oqcmadzidpb68b264a76acbbb3152e/?ulp=https%3A%2F%2Fwww.fiverr.com%2Freferral_program%3Fsource%3Dfooter",
     "isTop": true,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "Software & Apps"
   },
   {
     "id": "fiverr-hire-freelancers",
@@ -9592,7 +9806,8 @@
     "affiliateLink": "https://twnfz.com/g/oqcmadzidpb68b264a76acbbb3152e/",
     "isTop": true,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "Software & Apps"
   },
   {
     "id": "fiverr-pro-talent",
@@ -9614,7 +9829,8 @@
     "affiliateLink": "https://twnfz.com/g/oqcmadzidpb68b264a76acbbb3152e/",
     "isTop": true,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "Software & Apps"
   },
   {
     "id": "way-referral-100",
@@ -9636,7 +9852,8 @@
     "affiliateLink": "https://yyczo.com/g/vln7ctwgqjb68b264a7612f7a14e01/",
     "isTop": true,
     "status": "active",
-    "type": "deal"
+    "type": "deal",
+    "category": "Travel"
   },
   {
     "id": "way-airport-12off",
@@ -9658,7 +9875,8 @@
     "affiliateLink": "https://yyczo.com/g/vln7ctwgqjb68b264a7612f7a14e01/",
     "isTop": true,
     "status": "active",
-    "type": "code"
+    "type": "code",
+    "category": "Travel"
   },
   {
     "id": "way-airport-8off",
@@ -9680,7 +9898,8 @@
     "affiliateLink": "https://yyczo.com/g/vln7ctwgqjb68b264a7612f7a14e01/",
     "isTop": true,
     "status": "active",
-    "type": "code"
+    "type": "code",
+    "category": "Travel"
   },
   {
     "id": "way-monthly-10off",
@@ -9702,7 +9921,8 @@
     "affiliateLink": "https://yyczo.com/g/vln7ctwgqjb68b264a7612f7a14e01/",
     "isTop": true,
     "status": "active",
-    "type": "code"
+    "type": "code",
+    "category": "Travel"
   },
   {
     "id": "way-monthly-30off",
@@ -9724,7 +9944,8 @@
     "affiliateLink": "https://yyczo.com/g/vln7ctwgqjb68b264a7612f7a14e01/",
     "isTop": true,
     "status": "active",
-    "type": "code"
+    "type": "code",
+    "category": "Travel"
   },
   {
     "id": "adheart-annual-pro-25off",
@@ -9746,7 +9967,8 @@
     "affiliateLink": "https://ypetp.com/g/cdd0bc5003b68b264a7635ff050c24/",
     "isTop": true,
     "status": "active",
-    "type": "code"
+    "type": "code",
+    "category": "Software & Apps"
   },
   {
     "id": "adheart-monthly-pro-10off",
@@ -9768,7 +9990,8 @@
     "affiliateLink": "https://ypetp.com/g/cdd0bc5003b68b264a7635ff050c24/",
     "isTop": true,
     "status": "active",
-    "type": "code"
+    "type": "code",
+    "category": "Software & Apps"
   },
   {
     "id": "adheart-starter-70mo",
@@ -9789,7 +10012,8 @@
     "affiliateLink": "https://ypetp.com/g/cdd0bc5003b68b264a7635ff050c24/",
     "isTop": false,
     "status": "active",
-    "type": "code"
+    "type": "code",
+    "category": "Software & Apps"
   },
   {
     "id": "jetpac-go-10off",
@@ -9810,7 +10034,8 @@
     "affiliateLink": "https://wbbsv.com/g/aoxs44cafqb68b264a7635ff050c24/",
     "isTop": true,
     "status": "active",
-    "type": "code"
+    "type": "code",
+    "category": "Travel"
   },
   {
     "id": "jetpac-voyage-10off",
@@ -9831,7 +10056,8 @@
     "affiliateLink": "https://wbbsv.com/g/aoxs44cafqb68b264a7635ff050c24/",
     "isTop": true,
     "status": "active",
-    "type": "code"
+    "type": "code",
+    "category": "Travel"
   },
   {
     "id": "jetpac-fly-10off",
@@ -9852,7 +10078,8 @@
     "affiliateLink": "https://wbbsv.com/g/aoxs44cafqb68b264a7635ff050c24/",
     "isTop": false,
     "status": "active",
-    "type": "code"
+    "type": "code",
+    "category": "Travel"
   },
   {
     "id": "jetpac-jetfly-10off",
@@ -9873,7 +10100,8 @@
     "affiliateLink": "https://wbbsv.com/g/aoxs44cafqb68b264a7635ff050c24/",
     "isTop": false,
     "status": "active",
-    "type": "code"
+    "type": "code",
+    "category": "Travel"
   },
   {
     "id": "jetpac-trip-10off",
@@ -9894,7 +10122,8 @@
     "affiliateLink": "https://wbbsv.com/g/aoxs44cafqb68b264a7635ff050c24/",
     "isTop": false,
     "status": "active",
-    "type": "code"
+    "type": "code",
+    "category": "Travel"
   },
   {
     "id": "box-annual-25",
@@ -9908,7 +10137,8 @@
     "affiliateUrl": "https://bjpql.com/g/r9oyizicg3b68b264a7687b97effec/?ulp=https%3A%2F%2Fwww.box.com%2Fen-gb%2Fpricing%3F",
     "verified": true,
     "expiryDate": "2026-12-31",
-    "url": "https://bjpql.com/g/r9oyizicg3b68b264a7687b97effec/?ulp=https%3A%2F%2Fwww.box.com%2Fen-gb%2Fpricing%3F"
+    "url": "https://bjpql.com/g/r9oyizicg3b68b264a7687b97effec/?ulp=https%3A%2F%2Fwww.box.com%2Fen-gb%2Fpricing%3F",
+    "category": "Software & Apps"
   },
   {
     "id": "box-pro-20",
@@ -9922,7 +10152,8 @@
     "affiliateUrl": "https://bjpql.com/g/r9oyizicg3b68b264a7687b97effec/?ulp=https%3A%2F%2Fwww.box.com%2Fen-gb%2Fpricing%3F",
     "verified": true,
     "expiryDate": "2026-12-31",
-    "url": "https://bjpql.com/g/r9oyizicg3b68b264a7687b97effec/?ulp=https%3A%2F%2Fwww.box.com%2Fen-gb%2Fpricing%3F"
+    "url": "https://bjpql.com/g/r9oyizicg3b68b264a7687b97effec/?ulp=https%3A%2F%2Fwww.box.com%2Fen-gb%2Fpricing%3F",
+    "category": "Software & Apps"
   },
   {
     "id": "box-free-10gb",
@@ -9936,7 +10167,8 @@
     "affiliateUrl": "https://bjpql.com/g/r9oyizicg3b68b264a7687b97effec/?ulp=https%3A%2F%2Fwww.box.com%2Fen-gb%2Fpricing%3F",
     "verified": true,
     "expiryDate": "2026-12-31",
-    "url": "https://bjpql.com/g/r9oyizicg3b68b264a7687b97effec/?ulp=https%3A%2F%2Fwww.box.com%2Fen-gb%2Fpricing%3F"
+    "url": "https://bjpql.com/g/r9oyizicg3b68b264a7687b97effec/?ulp=https%3A%2F%2Fwww.box.com%2Fen-gb%2Fpricing%3F",
+    "category": "Software & Apps"
   },
   {
     "id": "applicantally-astart30",
@@ -9949,7 +10181,8 @@
     "affiliateUrl": "https://xqjeo.com/g/p8sdxttwkob68b264a7630360631df/",
     "url": "https://xqjeo.com/g/p8sdxttwkob68b264a7630360631df/",
     "isVerified": true,
-    "type": "code"
+    "type": "code",
+    "category": "Education"
   },
   {
     "id": "applicantally-free-15-min-trial",
@@ -9962,7 +10195,8 @@
     "affiliateUrl": "https://xqjeo.com/g/p8sdxttwkob68b264a7630360631df/",
     "url": "https://xqjeo.com/g/p8sdxttwkob68b264a7630360631df/",
     "isVerified": true,
-    "type": "deal"
+    "type": "deal",
+    "category": "Education"
   },
   {
     "id": "applicantally-4-hours-pack",
@@ -9975,7 +10209,8 @@
     "affiliateUrl": "https://xqjeo.com/g/p8sdxttwkob68b264a7630360631df/",
     "url": "https://xqjeo.com/g/p8sdxttwkob68b264a7630360631df/",
     "isVerified": true,
-    "type": "code"
+    "type": "code",
+    "category": "Education"
   },
   {
     "id": "applicantally-8-hours-pack",
@@ -9988,7 +10223,8 @@
     "affiliateUrl": "https://xqjeo.com/g/p8sdxttwkob68b264a7630360631df/",
     "url": "https://xqjeo.com/g/p8sdxttwkob68b264a7630360631df/",
     "isVerified": true,
-    "type": "code"
+    "type": "code",
+    "category": "Education"
   },
   {
     "id": "applicantally-12-hours-pack",
@@ -10001,7 +10237,8 @@
     "affiliateUrl": "https://xqjeo.com/g/p8sdxttwkob68b264a7630360631df/",
     "url": "https://xqjeo.com/g/p8sdxttwkob68b264a7630360631df/",
     "isVerified": true,
-    "type": "code"
+    "type": "code",
+    "category": "Education"
   },
   {
     "id": "hide-expert-12-month",
@@ -10014,7 +10251,8 @@
     "affiliateUrl": "https://naiawork.com/g/mqr3z6v616b68b264a76d41095e078/",
     "url": "https://naiawork.com/g/mqr3z6v616b68b264a76d41095e078/",
     "isVerified": true,
-    "type": "code"
+    "type": "code",
+    "category": "Software & Apps"
   },
   {
     "id": "hide-expert-6-month",
@@ -10027,7 +10265,8 @@
     "affiliateUrl": "https://naiawork.com/g/mqr3z6v616b68b264a76d41095e078/",
     "url": "https://naiawork.com/g/mqr3z6v616b68b264a76d41095e078/",
     "isVerified": true,
-    "type": "code"
+    "type": "code",
+    "category": "Software & Apps"
   },
   {
     "id": "hide-expert-1-month",
@@ -10040,7 +10279,8 @@
     "affiliateUrl": "https://naiawork.com/g/mqr3z6v616b68b264a76d41095e078/",
     "url": "https://naiawork.com/g/mqr3z6v616b68b264a76d41095e078/",
     "isVerified": true,
-    "type": "code"
+    "type": "code",
+    "category": "Software & Apps"
   },
   {
     "id": "3dlabprint-hawker-tempest-value-pack",
@@ -10061,7 +10301,8 @@
       "id": "3dlabprint",
       "name": "3DLabPrint",
       "logo": "/assets/images/brands/3dlabprint.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "3dlabprint-hawker-tempest-mk2",
@@ -10082,7 +10323,8 @@
       "id": "3dlabprint",
       "name": "3DLabPrint",
       "logo": "/assets/images/brands/3dlabprint.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "3dlabprint-a7-corsair-2",
@@ -10103,7 +10345,8 @@
       "id": "3dlabprint",
       "name": "3DLabPrint",
       "logo": "/assets/images/brands/3dlabprint.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "3dlabprint-me-163b-komet",
@@ -10124,7 +10367,8 @@
       "id": "3dlabprint",
       "name": "3DLabPrint",
       "logo": "/assets/images/brands/3dlabprint.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "3dlabprint-shop-directory",
@@ -10145,7 +10389,8 @@
       "id": "3dlabprint",
       "name": "3DLabPrint",
       "logo": "/assets/images/brands/3dlabprint.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "3dlabprint-storewide-deal",
@@ -10166,7 +10411,8 @@
       "id": "3dlabprint",
       "name": "3DLabPrint",
       "logo": "/assets/images/brands/3dlabprint.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "presenti-ai-60-pro-plan",
@@ -10187,7 +10433,8 @@
       "id": "presenti-ai",
       "name": "Presenti.ai",
       "logo": "/assets/images/brands/presenti-ai.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "presenti-ai-40-yearly-plans",
@@ -10208,7 +10455,8 @@
       "id": "presenti-ai",
       "name": "Presenti.ai",
       "logo": "/assets/images/brands/presenti-ai.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "presenti-ai-free-trial",
@@ -10229,7 +10477,8 @@
       "id": "presenti-ai",
       "name": "Presenti.ai",
       "logo": "/assets/images/brands/presenti-ai.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "star-conflict-play-free",
@@ -10249,7 +10498,8 @@
       "id": "star-conflict",
       "name": "Star Conflict",
       "logo": "/assets/images/brands/star-conflict.svg"
-    }
+    },
+    "category": "Gaming"
   },
   {
     "id": "star-conflict-free-monetization",
@@ -10269,7 +10519,8 @@
       "id": "star-conflict",
       "name": "Star Conflict",
       "logo": "/assets/images/brands/star-conflict.svg"
-    }
+    },
+    "category": "Gaming"
   },
   {
     "id": "star-conflict-open-space",
@@ -10289,7 +10540,8 @@
       "id": "star-conflict",
       "name": "Star Conflict",
       "logo": "/assets/images/brands/star-conflict.svg"
-    }
+    },
+    "category": "Gaming"
   },
   {
     "id": "star-conflict-farewell-events",
@@ -10309,7 +10561,8 @@
       "id": "star-conflict",
       "name": "Star Conflict",
       "logo": "/assets/images/brands/star-conflict.svg"
-    }
+    },
+    "category": "Gaming"
   },
   {
     "id": "aomei-lifetime-25-off",
@@ -10329,7 +10582,8 @@
       "id": "aomei",
       "name": "AOMEI",
       "logo": "/assets/images/brands/aomei.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "aomei-yearly-10-off",
@@ -10349,7 +10603,8 @@
       "id": "aomei",
       "name": "AOMEI",
       "logo": "/assets/images/brands/aomei.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "aomei-bundles-80-off",
@@ -10369,7 +10624,8 @@
       "id": "aomei",
       "name": "AOMEI",
       "logo": "/assets/images/brands/aomei.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "aomei-backupper-pro-deal",
@@ -10389,7 +10645,8 @@
       "id": "aomei",
       "name": "AOMEI",
       "logo": "/assets/images/brands/aomei.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "aomei-partition-pro-deal",
@@ -10409,7 +10666,8 @@
       "id": "aomei",
       "name": "AOMEI",
       "logo": "/assets/images/brands/aomei.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "aomei-cyber-backup-deal",
@@ -10429,7 +10687,8 @@
       "id": "aomei",
       "name": "AOMEI",
       "logo": "/assets/images/brands/aomei.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "aomei-free-standard-editions",
@@ -10449,7 +10708,8 @@
       "id": "aomei",
       "name": "AOMEI",
       "logo": "/assets/images/brands/aomei.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "qustodio-12-off-annual",
@@ -10469,7 +10729,8 @@
       "id": "qustodio",
       "name": "Qustodio",
       "logo": "/assets/images/brands/qustodio.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "qustodio-10-off-sitewide",
@@ -10489,7 +10750,8 @@
       "id": "qustodio",
       "name": "Qustodio",
       "logo": "/assets/images/brands/qustodio.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "qustodio-complete-plan",
@@ -10509,7 +10771,8 @@
       "id": "qustodio",
       "name": "Qustodio",
       "logo": "/assets/images/brands/qustodio.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "qustodio-basic-plan",
@@ -10529,7 +10792,8 @@
       "id": "qustodio",
       "name": "Qustodio",
       "logo": "/assets/images/brands/qustodio.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "qustodio-30-day-money-back",
@@ -10549,7 +10813,8 @@
       "id": "qustodio",
       "name": "Qustodio",
       "logo": "/assets/images/brands/qustodio.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "qustodio-gps-tracking",
@@ -10569,7 +10834,8 @@
       "id": "qustodio",
       "name": "Qustodio",
       "logo": "/assets/images/brands/qustodio.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "qustodio-ai-alerts",
@@ -10589,7 +10855,8 @@
       "id": "qustodio",
       "name": "Qustodio",
       "logo": "/assets/images/brands/qustodio.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "qustodio-youtube-monitoring",
@@ -10609,7 +10876,8 @@
       "id": "qustodio",
       "name": "Qustodio",
       "logo": "/assets/images/brands/qustodio.svg"
-    }
+    },
+    "category": "Software & Apps"
   },
   {
     "id": "ufl-free-play",
@@ -10739,7 +11007,7 @@
     "description": "Enjoy an exclusive 15% discount across all WAU LED masks, microcurrent massagers, hair multistylers, and beauty care items.",
     "code": "WAU15",
     "discount": "15% OFF",
-    "category": "Health & Beauty",
+    "category": "Beauty & Personal Care",
     "affiliateUrl": "https://axavl.com/g/p5q0qhi27eb68b264a76d7a7e9fcda/",
     "isTop": true,
     "isExclusive": true,
@@ -10755,7 +11023,7 @@
     "description": "Save an extra 10% on your first order of clinic-grade LED masks, ultrasonic scrubbers, or hair care stylers.",
     "code": "WAU10",
     "discount": "10% OFF",
-    "category": "Health & Beauty",
+    "category": "Beauty & Personal Care",
     "affiliateUrl": "https://axavl.com/g/p5q0qhi27eb68b264a76d7a7e9fcda/",
     "isTop": true,
     "isExclusive": false,
@@ -10771,7 +11039,7 @@
     "description": "Get verified 30% savings on curated men's wellness, active recovery, and skincare kits.",
     "code": null,
     "discount": "30% OFF",
-    "category": "Health & Beauty",
+    "category": "Beauty & Personal Care",
     "affiliateUrl": "https://axavl.com/g/p5q0qhi27eb68b264a76d7a7e9fcda/",
     "isTop": true,
     "isExclusive": false,
@@ -10787,7 +11055,7 @@
     "description": "Save 24% ($31.00 OFF) on the ELAX 2.0 air compression and thermotherapy smart eye massager.",
     "code": null,
     "discount": "24% OFF",
-    "category": "Health & Beauty",
+    "category": "Beauty & Personal Care",
     "affiliateUrl": "https://axavl.com/g/p5q0qhi27eb68b264a76d7a7e9fcda/",
     "isTop": true,
     "isExclusive": false,
@@ -10803,7 +11071,7 @@
     "description": "Save 20% on the MIRA smart EMS and red-light facial toning device.",
     "code": null,
     "discount": "20% OFF",
-    "category": "Health & Beauty",
+    "category": "Beauty & Personal Care",
     "affiliateUrl": "https://axavl.com/g/p5q0qhi27eb68b264a76d7a7e9fcda/",
     "isTop": false,
     "isExclusive": false,
@@ -10819,7 +11087,7 @@
     "description": "Save 20% ($58.00 OFF) on the YUTO+ high-velocity ionic hair dryer with intelligent heat regulation.",
     "code": null,
     "discount": "20% OFF",
-    "category": "Health & Beauty",
+    "category": "Beauty & Personal Care",
     "affiliateUrl": "https://axavl.com/g/p5q0qhi27eb68b264a76d7a7e9fcda/",
     "isTop": false,
     "isExclusive": false,
@@ -10835,7 +11103,7 @@
     "description": "Save up to 25% on professional cordless oral irrigators and complete oral care kits.",
     "code": null,
     "discount": "25% OFF",
-    "category": "Health & Beauty",
+    "category": "Beauty & Personal Care",
     "affiliateUrl": "https://axavl.com/g/p5q0qhi27eb68b264a76d7a7e9fcda/",
     "isTop": false,
     "isExclusive": false,
@@ -10851,7 +11119,7 @@
     "description": "Save $78.00 (20% OFF) on the KIO deep-tissue body contouring and muscle stimulation device.",
     "code": null,
     "discount": "20% OFF",
-    "category": "Health & Beauty",
+    "category": "Beauty & Personal Care",
     "affiliateUrl": "https://axavl.com/g/p5q0qhi27eb68b264a76d7a7e9fcda/",
     "isTop": false,
     "isExclusive": false,
@@ -10868,7 +11136,8 @@
     "discount": "20% OFF",
     "code": "admitad20",
     "link": "https://plrvq.com/g/ayvzzawv40b68b264a76dd63dd688c/",
-    "type": "code"
+    "type": "code",
+    "category": "VPN & Security"
   },
   {
     "id": "purevpn-deal-2",
@@ -10879,7 +11148,8 @@
     "discount": "85% OFF",
     "code": "",
     "link": "https://plrvq.com/g/ayvzzawv40b68b264a76dd63dd688c/",
-    "type": "deal"
+    "type": "deal",
+    "category": "VPN & Security"
   },
   {
     "id": "purevpn-deal-3",
@@ -10890,7 +11160,8 @@
     "discount": "+3 MO FREE",
     "code": "",
     "link": "https://plrvq.com/g/ayvzzawv40b68b264a76dd63dd688c/",
-    "type": "deal"
+    "type": "deal",
+    "category": "VPN & Security"
   },
   {
     "id": "purevpn-deal-4",
@@ -10901,7 +11172,8 @@
     "discount": "65% OFF",
     "code": "",
     "link": "https://plrvq.com/g/ayvzzawv40b68b264a76dd63dd688c/",
-    "type": "deal"
+    "type": "deal",
+    "category": "VPN & Security"
   },
   {
     "id": "purevpn-deal-5",
@@ -10912,7 +11184,8 @@
     "discount": "DEDICATED IP",
     "code": "",
     "link": "https://plrvq.com/g/ayvzzawv40b68b264a76dd63dd688c/",
-    "type": "deal"
+    "type": "deal",
+    "category": "VPN & Security"
   },
   {
     "id": "purevpn-deal-6",
@@ -10923,7 +11196,8 @@
     "discount": "PORT FORWARD",
     "code": "",
     "link": "https://plrvq.com/g/ayvzzawv40b68b264a76dd63dd688c/",
-    "type": "deal"
+    "type": "deal",
+    "category": "VPN & Security"
   },
   {
     "id": "purevpn-deal-7",
@@ -10934,7 +11208,8 @@
     "discount": "30-DAY RISK-FREE",
     "code": "",
     "link": "https://plrvq.com/g/ayvzzawv40b68b264a76dd63dd688c/",
-    "type": "deal"
+    "type": "deal",
+    "category": "VPN & Security"
   },
   {
     "id": "vevor-hotsale-18",
@@ -10948,7 +11223,8 @@
     "verified": true,
     "isTop": true,
     "link": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/",
-    "affiliateUrl": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/"
+    "affiliateUrl": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/",
+    "category": "Home & Kitchen"
   },
   {
     "id": "vevor-sitewide-13",
@@ -10962,7 +11238,8 @@
     "verified": true,
     "isTop": true,
     "link": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/",
-    "affiliateUrl": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/"
+    "affiliateUrl": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/",
+    "category": "Home & Kitchen"
   },
   {
     "id": "vevor-extra-8-off",
@@ -10976,7 +11253,8 @@
     "verified": true,
     "isTop": true,
     "link": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/",
-    "affiliateUrl": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/"
+    "affiliateUrl": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/",
+    "category": "Home & Kitchen"
   },
   {
     "id": "vevor-new-arrivals-5",
@@ -10989,7 +11267,8 @@
     "type": "code",
     "verified": true,
     "link": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/",
-    "affiliateUrl": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/"
+    "affiliateUrl": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/",
+    "category": "Home & Kitchen"
   },
   {
     "id": "vevor-dollar-3-off",
@@ -11002,7 +11281,8 @@
     "type": "code",
     "verified": true,
     "link": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/",
-    "affiliateUrl": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/"
+    "affiliateUrl": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/",
+    "category": "Home & Kitchen"
   },
   {
     "id": "vevor-percent-3-off",
@@ -11015,7 +11295,8 @@
     "type": "code",
     "verified": true,
     "link": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/",
-    "affiliateUrl": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/"
+    "affiliateUrl": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/",
+    "category": "Home & Kitchen"
   },
   {
     "id": "vevor-clearance-55",
@@ -11028,7 +11309,8 @@
     "type": "deal",
     "verified": true,
     "link": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/",
-    "affiliateUrl": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/"
+    "affiliateUrl": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/",
+    "category": "Home & Kitchen"
   },
   {
     "id": "vevor-free-shipping",
@@ -11041,7 +11323,8 @@
     "type": "deal",
     "verified": true,
     "link": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/",
-    "affiliateUrl": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/"
+    "affiliateUrl": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/",
+    "category": "Home & Kitchen"
   },
   {
     "id": "vevor-pro-club-rewards",
@@ -11054,7 +11337,8 @@
     "type": "deal",
     "verified": true,
     "link": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/",
-    "affiliateUrl": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/"
+    "affiliateUrl": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/",
+    "category": "Home & Kitchen"
   },
   {
     "id": "vevor-restaurant-kitchen-40",
@@ -11067,7 +11351,8 @@
     "type": "deal",
     "verified": true,
     "link": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/",
-    "affiliateUrl": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/"
+    "affiliateUrl": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/",
+    "category": "Home & Kitchen"
   },
   {
     "id": "vevor-automotive-35",
@@ -11080,7 +11365,8 @@
     "type": "deal",
     "verified": true,
     "link": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/",
-    "affiliateUrl": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/"
+    "affiliateUrl": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/",
+    "category": "Home & Kitchen"
   },
   {
     "id": "vevor-welding-30",
@@ -11093,7 +11379,8 @@
     "type": "deal",
     "verified": true,
     "link": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/",
-    "affiliateUrl": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/"
+    "affiliateUrl": "https://rzekl.com/g/b9jm5dg8a8b68b264a76fcfaae913b/",
+    "category": "Home & Kitchen"
   },
   {
     "id": "xp-pen-admwlc5-5off",
@@ -11106,7 +11393,8 @@
     "type": "code",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
-    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
+    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
+    "category": "Design & Creative"
   },
   {
     "id": "xp-pen-admall5-5off",
@@ -11119,7 +11407,8 @@
     "type": "code",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
-    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
+    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
+    "category": "Design & Creative"
   },
   {
     "id": "xp-pen-flash-sales-45",
@@ -11132,7 +11421,8 @@
     "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
-    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
+    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
+    "category": "Design & Creative"
   },
   {
     "id": "xp-pen-artist-pro-300",
@@ -11145,7 +11435,8 @@
     "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
-    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
+    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
+    "category": "Design & Creative"
   },
   {
     "id": "xp-pen-artist-series-35",
@@ -11158,7 +11449,8 @@
     "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
-    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
+    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
+    "category": "Design & Creative"
   },
   {
     "id": "xp-pen-deco-pro-30",
@@ -11171,7 +11463,8 @@
     "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
-    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
+    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
+    "category": "Design & Creative"
   },
   {
     "id": "xp-pen-deco-series-40",
@@ -11184,7 +11477,8 @@
     "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
-    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
+    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
+    "category": "Design & Creative"
   },
   {
     "id": "xp-pen-magic-drawing-pad-25",
@@ -11197,7 +11491,8 @@
     "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
-    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
+    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
+    "category": "Design & Creative"
   },
   {
     "id": "xp-pen-deco-fun-30",
@@ -11210,7 +11505,8 @@
     "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
-    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
+    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
+    "category": "Design & Creative"
   },
   {
     "id": "xp-pen-innovator-100",
@@ -11223,7 +11519,8 @@
     "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
-    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
+    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
+    "category": "Design & Creative"
   },
   {
     "id": "xp-pen-free-software-bundle",
@@ -11236,7 +11533,8 @@
     "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
-    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
+    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
+    "category": "Design & Creative"
   },
   {
     "id": "xp-pen-student-discount",
@@ -11249,7 +11547,8 @@
     "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
-    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
+    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
+    "category": "Design & Creative"
   },
   {
     "id": "xp-pen-refurbished-50",
@@ -11262,7 +11561,8 @@
     "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
-    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
+    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
+    "category": "Design & Creative"
   },
   {
     "id": "xp-pen-free-shipping",
@@ -11275,7 +11575,8 @@
     "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
-    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
+    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
+    "category": "Design & Creative"
   },
   {
     "id": "xp-pen-accessories-35",
@@ -11288,7 +11589,8 @@
     "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
-    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
+    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
+    "category": "Design & Creative"
   },
   {
     "id": "xp-pen-rewards-xpoints",
@@ -11301,7 +11603,8 @@
     "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
-    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
+    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
+    "category": "Design & Creative"
   },
   {
     "id": "xp-pen-creator-bundles-35",
@@ -11314,7 +11617,8 @@
     "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
-    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
+    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
+    "category": "Design & Creative"
   },
   {
     "id": "xp-pen-star-series-25",
@@ -11327,7 +11631,8 @@
     "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
-    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
+    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
+    "category": "Design & Creative"
   },
   {
     "id": "xp-pen-extra-15-tier",
@@ -11340,7 +11645,8 @@
     "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
-    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
+    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
+    "category": "Design & Creative"
   },
   {
     "id": "xp-pen-extra-30-tier",
@@ -11353,7 +11659,8 @@
     "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
-    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
+    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
+    "category": "Design & Creative"
   },
   {
     "id": "xp-pen-note-plus-30",
@@ -11366,7 +11673,8 @@
     "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
-    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
+    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
+    "category": "Design & Creative"
   },
   {
     "id": "xp-pen-warranty-guarantee",
@@ -11379,7 +11687,8 @@
     "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
-    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
+    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
+    "category": "Design & Creative"
   },
   {
     "id": "xp-pen-g960s-plus-35",
@@ -11392,7 +11701,8 @@
     "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
-    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
+    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
+    "category": "Design & Creative"
   },
   {
     "id": "xp-pen-travel-sleeves-40",
@@ -11405,7 +11715,8 @@
     "type": "deal",
     "verified": true,
     "link": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
-    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/"
+    "affiliateUrl": "https://naiawork.com/g/yh6a95l4xfb68b264a76a4b51ee4f5/",
+    "category": "Design & Creative"
   },
   {
     "id": "openhagen-sitewide-15-off",
@@ -11420,7 +11731,7 @@
     "isExclusive": true,
     "terms": "Valid across all full-priced Openhagen products sitewide. Apply code at checkout.",
     "affiliateUrl": "https://plrvq.com/g/olc68kplo4b68b264a760ad4f263fe/",
-    "category": "Sitewide"
+    "category": "Shopping"
   },
   {
     "id": "openhagen-welcome-20-off",
@@ -11435,7 +11746,7 @@
     "isExclusive": false,
     "terms": "Valid for new Openhagen customers on first order. Cannot be combined with other promo codes.",
     "affiliateUrl": "https://plrvq.com/g/olc68kplo4b68b264a760ad4f263fe/",
-    "category": "First Order"
+    "category": "Shopping"
   },
   {
     "id": "openhagen-hangwithme-15-off",
@@ -11450,7 +11761,7 @@
     "isExclusive": true,
     "terms": "Valid on Oak, Walnut, Smoked Oak, Black, and White HangWithMe models.",
     "affiliateUrl": "https://plrvq.com/g/olc68kplo4b68b264a760ad4f263fe/",
-    "category": "Wall Mounts"
+    "category": "Entertainment"
   },
   {
     "id": "openhagen-studio-20-dollar-off",
@@ -11465,7 +11776,7 @@
     "isExclusive": false,
     "terms": "Minimum cart total of 00 required before discount is applied at checkout.",
     "affiliateUrl": "https://plrvq.com/g/olc68kplo4b68b264a760ad4f263fe/",
-    "category": "Studio Gear"
+    "category": "Entertainment"
   },
   {
     "id": "openhagen-nordicstand-10-off",
@@ -11480,7 +11791,7 @@
     "isExclusive": false,
     "terms": "Valid on all NordicStand wood finishes. One use per customer.",
     "affiliateUrl": "https://plrvq.com/g/olc68kplo4b68b264a760ad4f263fe/",
-    "category": "Guitar Stands"
+    "category": "Entertainment"
   },
   {
     "id": "openhagen-littlemajor-15-off",
@@ -11495,7 +11806,7 @@
     "isExclusive": false,
     "terms": "Valid across all LittleMajor capo finishes including Oak, Walnut, and Black.",
     "affiliateUrl": "https://plrvq.com/g/olc68kplo4b68b264a760ad4f263fe/",
-    "category": "Accessories"
+    "category": "Fashion"
   },
   {
     "id": "openhagen-duo-trio-25-off",
@@ -11510,7 +11821,7 @@
     "isExclusive": false,
     "terms": "Discount automatically applied at checkout when bundling 2 or more wall mounts.",
     "affiliateUrl": "https://plrvq.com/g/olc68kplo4b68b264a760ad4f263fe/",
-    "category": "Bundles"
+    "category": "Shopping"
   },
   {
     "id": "openhagen-free-shipping",
@@ -11525,7 +11836,7 @@
     "isExclusive": false,
     "terms": "Applicable worldwide to USA, Canada, UK, EU, Australia, and Asia on orders over 5.",
     "affiliateUrl": "https://plrvq.com/g/olc68kplo4b68b264a760ad4f263fe/",
-    "category": "Shipping"
+    "category": "Shopping"
   },
   {
     "id": "openhagen-standbyme-15-off",
@@ -11540,7 +11851,7 @@
     "isExclusive": false,
     "terms": "Enter coupon code at checkout to claim 15% discount.",
     "affiliateUrl": "https://plrvq.com/g/olc68kplo4b68b264a760ad4f263fe/",
-    "category": "Studio Gear"
+    "category": "Entertainment"
   },
   {
     "id": "openhagen-sixtone-10-off",
@@ -11555,7 +11866,7 @@
     "isExclusive": false,
     "terms": "Valid on SixTone signature guitar pick multi-packs.",
     "affiliateUrl": "https://plrvq.com/g/olc68kplo4b68b264a760ad4f263fe/",
-    "category": "Accessories"
+    "category": "Fashion"
   },
   {
     "id": "openhagen-harmoni-15-off",
@@ -11570,7 +11881,7 @@
     "isExclusive": true,
     "terms": "Valid on Harmoni guitar pre-orders and inventory shipments.",
     "affiliateUrl": "https://plrvq.com/g/olc68kplo4b68b264a760ad4f263fe/",
-    "category": "Guitars"
+    "category": "Entertainment"
   },
   {
     "id": "openhagen-nordicvault-50-dollar-off",
@@ -11585,7 +11896,7 @@
     "isExclusive": false,
     "terms": "Valid on all NordicVault illuminated acoustic and electric cases.",
     "affiliateUrl": "https://plrvq.com/g/olc68kplo4b68b264a760ad4f263fe/",
-    "category": "Display Cases"
+    "category": "Mobile Phones & Accessories"
   },
   {
     "id": "openhagen-nordicspeaker-15-off",
@@ -11600,7 +11911,7 @@
     "isExclusive": false,
     "terms": "Valid on Walnut and Oak NordicSpeaker units.",
     "affiliateUrl": "https://plrvq.com/g/olc68kplo4b68b264a760ad4f263fe/",
-    "category": "Audio"
+    "category": "Electronics"
   },
   {
     "id": "openhagen-edu-20-off",
@@ -11630,7 +11941,7 @@
     "isExclusive": false,
     "terms": "Requires minimum 2 HangWithMe wall mounts in shopping cart before applying code.",
     "affiliateUrl": "https://plrvq.com/g/olc68kplo4b68b264a760ad4f263fe/",
-    "category": "Gifts"
+    "category": "Shopping"
   },
   {
     "id": "openhagen-sleepods-15-off",
@@ -11645,7 +11956,7 @@
     "isExclusive": false,
     "terms": "Enter coupon code during checkout on SleePods order.",
     "affiliateUrl": "https://plrvq.com/g/olc68kplo4b68b264a760ad4f263fe/",
-    "category": "Audio"
+    "category": "Electronics"
   },
   {
     "id": "openhagen-lightboks-10-off",
@@ -11660,7 +11971,7 @@
     "isExclusive": false,
     "terms": "Valid on LightBoks II projector and motorized projection screen bundles.",
     "affiliateUrl": "https://plrvq.com/g/olc68kplo4b68b264a760ad4f263fe/",
-    "category": "Cinema"
+    "category": "Entertainment"
   },
   {
     "id": "openhagen-staywithme-10-off",
@@ -11675,7 +11986,7 @@
     "isExclusive": false,
     "terms": "Valid on StayWithMe and PickGrip guitar pick collections.",
     "affiliateUrl": "https://plrvq.com/g/olc68kplo4b68b264a760ad4f263fe/",
-    "category": "Accessories"
+    "category": "Fashion"
   },
   {
     "id": "openhagen-holiday-40-off",
@@ -11690,7 +12001,7 @@
     "isExclusive": false,
     "terms": "Clearance prices marked directly on store pages while supplies last.",
     "affiliateUrl": "https://plrvq.com/g/olc68kplo4b68b264a760ad4f263fe/",
-    "category": "Clearance"
+    "category": "Shopping"
   },
   {
     "id": "openhagen-hangwithme-ukulele-deal",
@@ -11705,7 +12016,7 @@
     "isExclusive": false,
     "terms": "Direct store price on HangWithMe Ukulele edition in Natural Oak and Walnut.",
     "affiliateUrl": "https://plrvq.com/g/olc68kplo4b68b264a760ad4f263fe/",
-    "category": "Wall Mounts"
+    "category": "Entertainment"
   },
   {
     "id": "openhagen-stillstanding-deal",
@@ -11720,7 +12031,7 @@
     "isExclusive": false,
     "terms": "Direct pricing on black attachable ukulele stands.",
     "affiliateUrl": "https://plrvq.com/g/olc68kplo4b68b264a760ad4f263fe/",
-    "category": "Stands"
+    "category": "Entertainment"
   },
   {
     "id": "openhagen-staywithme-deal",
@@ -11735,7 +12046,7 @@
     "isExclusive": false,
     "terms": "Available in multiple colorways and rubberized finishes.",
     "affiliateUrl": "https://plrvq.com/g/olc68kplo4b68b264a760ad4f263fe/",
-    "category": "Accessories"
+    "category": "Fashion"
   },
   {
     "id": "openhagen-30day-trial",
@@ -11750,7 +12061,7 @@
     "isExclusive": false,
     "terms": "Standard policy on all genuine Openhagen hardware purchases.",
     "affiliateUrl": "https://plrvq.com/g/olc68kplo4b68b264a760ad4f263fe/",
-    "category": "Guarantee"
+    "category": "Entertainment"
   },
   {
     "id": "openhagen-2yr-warranty",
@@ -11765,7 +12076,7 @@
     "isExclusive": false,
     "terms": "Covers structural and manufacturing defects worldwide.",
     "affiliateUrl": "https://plrvq.com/g/olc68kplo4b68b264a760ad4f263fe/",
-    "category": "Warranty"
+    "category": "Shopping"
   },
   {
     "id": "openhagen-nordiccase-sale",
@@ -11780,7 +12091,7 @@
     "isExclusive": false,
     "terms": "Direct markdown on NordicCase acoustic and electric versions.",
     "affiliateUrl": "https://plrvq.com/g/olc68kplo4b68b264a760ad4f263fe/",
-    "category": "Cases"
+    "category": "Mobile Phones & Accessories"
   },
   {
     "id": "openhagen-gui-table-deal",
@@ -11795,7 +12106,7 @@
     "isExclusive": false,
     "terms": "Limited production run. Discount reflected directly in pre-order cart.",
     "affiliateUrl": "https://plrvq.com/g/olc68kplo4b68b264a760ad4f263fe/",
-    "category": "Furniture"
+    "category": "Home & Kitchen"
   },
   {
     "id": "openhagen-oak-bundle-deal",
@@ -11810,7 +12121,7 @@
     "isExclusive": false,
     "terms": "Discount applies when purchasing 3 or more Natural Oak finish items.",
     "affiliateUrl": "https://plrvq.com/g/olc68kplo4b68b264a760ad4f263fe/",
-    "category": "Bundles"
+    "category": "Shopping"
   },
   {
     "id": "openhagen-walnut-bundle-deal",
@@ -11825,7 +12136,7 @@
     "isExclusive": false,
     "terms": "Automatic savings on matched American Walnut instrument accessories.",
     "affiliateUrl": "https://plrvq.com/g/olc68kplo4b68b264a760ad4f263fe/",
-    "category": "Bundles"
+    "category": "Shopping"
   },
   {
     "id": "openhagen-smoked-oak-deal",
@@ -11840,7 +12151,7 @@
     "isExclusive": false,
     "terms": "Direct pricing on premium Smoked Oak series.",
     "affiliateUrl": "https://plrvq.com/g/olc68kplo4b68b264a760ad4f263fe/",
-    "category": "Wall Mounts"
+    "category": "Entertainment"
   },
   {
     "id": "openhagen-bogo-50-off",
@@ -11855,7 +12166,7 @@
     "isExclusive": false,
     "terms": "Applies to second wall mount of equal or lesser value in shopping cart.",
     "affiliateUrl": "https://plrvq.com/g/olc68kplo4b68b264a760ad4f263fe/",
-    "category": "BOGO"
+    "category": "Shopping"
   },
   {
     "id": "openhagen-vip-flash-25",
@@ -11870,7 +12181,7 @@
     "isExclusive": true,
     "terms": "Limited time promotional code. Check validity at checkout.",
     "affiliateUrl": "https://plrvq.com/g/olc68kplo4b68b264a760ad4f263fe/",
-    "category": "Sitewide"
+    "category": "Shopping"
   },
   {
     "id": "openhagen-save-10-sitewide",
@@ -11885,7 +12196,7 @@
     "isExclusive": false,
     "terms": "No minimum purchase required. Enter code at checkout.",
     "affiliateUrl": "https://plrvq.com/g/olc68kplo4b68b264a760ad4f263fe/",
-    "category": "Sitewide"
+    "category": "Shopping"
   },
   {
     "id": "openhagen-guitar-trio-deal",
@@ -11900,7 +12211,7 @@
     "isExclusive": false,
     "terms": "Discount calculated automatically on the 3rd unit in cart.",
     "affiliateUrl": "https://plrvq.com/g/olc68kplo4b68b264a760ad4f263fe/",
-    "category": "Bundles"
+    "category": "Shopping"
   },
   {
     "id": "openhagen-fsc-wood-guarantee",
@@ -11915,7 +12226,7 @@
     "isExclusive": false,
     "terms": "Official FSC certification verification across all solid wood collections.",
     "affiliateUrl": "https://plrvq.com/g/olc68kplo4b68b264a760ad4f263fe/",
-    "category": "Eco"
+    "category": "Shopping"
   },
   {
     "id": "surfshark-starter-86-off",
@@ -11930,7 +12241,7 @@
     "isExclusive": true,
     "terms": "Valid on new 2-year Surfshark Starter subscriptions. Includes 30-day money-back guarantee.",
     "affiliateUrl": "https://surfshark.com",
-    "category": "VPN & Privacy"
+    "category": "VPN & Security"
   },
   {
     "id": "surfshark-one-84-off",
@@ -11945,7 +12256,7 @@
     "isExclusive": false,
     "terms": "Applies to 2-year Surfshark One plan. Billed every 24 months after initial period.",
     "affiliateUrl": "https://surfshark.com",
-    "category": "Cybersecurity"
+    "category": "VPN & Security"
   },
   {
     "id": "surfshark-one-plus-77-off",
@@ -11960,7 +12271,7 @@
     "isExclusive": false,
     "terms": "Discount calculated directly on official Surfshark checkout for 24-month One+ plan.",
     "affiliateUrl": "https://surfshark.com",
-    "category": "Privacy & Security"
+    "category": "VPN & Security"
   },
   {
     "id": "surfshark-student-discount",
@@ -11975,7 +12286,7 @@
     "isExclusive": false,
     "terms": "Requires student status verification via Student Beans with valid academic email.",
     "affiliateUrl": "https://surfshark.com",
-    "category": "Student Discounts"
+    "category": "Education"
   },
   {
     "id": "surfshark-1-year-plan-deal",
@@ -11990,7 +12301,7 @@
     "isExclusive": false,
     "terms": "Applies to 1-year annual billing cycles for all new accounts.",
     "affiliateUrl": "https://surfshark.com",
-    "category": "VPN & Privacy"
+    "category": "VPN & Security"
   },
   {
     "id": "surfshark-free-trial-guarantee",
@@ -12005,7 +12316,7 @@
     "isExclusive": false,
     "terms": "Available to all new subscribers contacting 24/7 support within 30 days of purchase.",
     "affiliateUrl": "https://surfshark.com",
-    "category": "Free Trial"
+    "category": "Shopping"
   },
   {
     "id": "surfshark-dedicated-ip-addon",
@@ -12020,7 +12331,7 @@
     "isExclusive": false,
     "terms": "Can be added to any active 1-year or 2-year VPN subscription.",
     "affiliateUrl": "https://surfshark.com",
-    "category": "Add-Ons"
+    "category": "Shopping"
   },
   {
     "id": "surfshark-alternative-number-deal",
@@ -12035,7 +12346,7 @@
     "isExclusive": false,
     "terms": "Available in supported geographic regions within the Surfshark application.",
     "affiliateUrl": "https://surfshark.com",
-    "category": "Privacy & Security"
+    "category": "VPN & Security"
   },
   {
     "id": "planner5d-annual-premium-50-off",
@@ -12045,7 +12356,7 @@
     "code": "PLANNER50ANNUAL",
     "discount": "50% OFF",
     "type": "code",
-    "category": "Premium & Pro",
+    "category": "Shopping",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -12069,7 +12380,7 @@
     "code": "COMMERCIAL40PRO",
     "discount": "40% OFF",
     "type": "code",
-    "category": "Premium & Pro",
+    "category": "Shopping",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -12093,7 +12404,7 @@
     "code": "STARTFREE2026",
     "discount": "FREE PLAN",
     "type": "code",
-    "category": "Free Access",
+    "category": "Home & Kitchen",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -12141,7 +12452,7 @@
     "code": "HDRENDER25",
     "discount": "25% OFF",
     "type": "code",
-    "category": "Add-ons",
+    "category": "Shopping",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -12165,7 +12476,7 @@
     "code": "SCHOOL30DESIGN",
     "discount": "30% OFF",
     "type": "code",
-    "category": "Design School",
+    "category": "Education",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -12189,7 +12500,7 @@
     "code": "EDU30ACADEMIC",
     "discount": "30% OFF",
     "type": "code",
-    "category": "Educational",
+    "category": "Education",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -12213,7 +12524,7 @@
     "code": "WELCOME15P5D",
     "discount": "15% OFF",
     "type": "code",
-    "category": "Promo Codes",
+    "category": "Shopping",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -12237,7 +12548,7 @@
     "code": "CATALOGACCESS2026",
     "discount": "SAVE 50%",
     "type": "code",
-    "category": "Sales",
+    "category": "Shopping",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -12261,7 +12572,7 @@
     "code": "ARFREE2026",
     "discount": "FREE APP",
     "type": "code",
-    "category": "Free Access",
+    "category": "Home & Kitchen",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -12285,7 +12596,7 @@
     "code": "HOLIDAY60P5D",
     "discount": "60% OFF",
     "type": "code",
-    "category": "Sales",
+    "category": "Shopping",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -12309,7 +12620,7 @@
     "code": "TEXTURES20OFF",
     "discount": "20% OFF",
     "type": "code",
-    "category": "Add-ons",
+    "category": "Shopping",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -12334,7 +12645,7 @@
     "code": "AOVICA20",
     "discount": "20% OFF",
     "type": "code",
-    "category": "Sitewide",
+    "category": "Shopping",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -12354,7 +12665,7 @@
     "code": "",
     "discount": "FREE SHIPPING",
     "type": "deal",
-    "category": "Shipping",
+    "category": "Shopping",
     "verified": true,
     "featured": true,
     "isTop": false,
@@ -12374,7 +12685,7 @@
     "code": "SUIT15",
     "discount": "5 OFF",
     "type": "code",
-    "category": "Blazers & Sets",
+    "category": "Fashion",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -12394,7 +12705,7 @@
     "code": "SWIM15",
     "discount": "15% OFF",
     "type": "code",
-    "category": "Swimwear",
+    "category": "Fashion",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -12414,7 +12725,7 @@
     "code": "",
     "discount": "UP TO 50% OFF",
     "type": "deal",
-    "category": "Clearance",
+    "category": "Shopping",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -12434,7 +12745,7 @@
     "code": "WELCOME10",
     "discount": "10% OFF",
     "type": "code",
-    "category": "Welcome",
+    "category": "Shopping",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -12452,7 +12763,7 @@
     "code": "",
     "discount": "30-DAY FREE TRIAL",
     "type": "deal",
-    "category": "Streaming & Entertainment",
+    "category": "Entertainment",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -12476,7 +12787,7 @@
     "code": "PRIME50STU",
     "discount": "6-MO FREE + 50% OFF",
     "type": "code",
-    "category": "Streaming & Entertainment",
+    "category": "Entertainment",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -12500,7 +12811,7 @@
     "code": "",
     "discount": "SAVE /MO",
     "type": "deal",
-    "category": "Streaming & Entertainment",
+    "category": "Entertainment",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -12524,7 +12835,7 @@
     "code": "",
     "discount": "FROM sh.99/MO",
     "type": "deal",
-    "category": "Streaming & Entertainment",
+    "category": "Entertainment",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -12548,7 +12859,7 @@
     "code": "",
     "discount": "SAVE 0/YR",
     "type": "deal",
-    "category": "Streaming & Entertainment",
+    "category": "Entertainment",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -12572,7 +12883,7 @@
     "code": "NORUSHRENT",
     "discount": "FREE CREDITS",
     "type": "code",
-    "category": "Streaming & Entertainment",
+    "category": "Entertainment",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -12596,7 +12907,7 @@
     "code": "",
     "discount": "FROM .99",
     "type": "deal",
-    "category": "Streaming & Entertainment",
+    "category": "Entertainment",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -12620,7 +12931,7 @@
     "code": "",
     "discount": "100% FREE",
     "type": "deal",
-    "category": "Streaming & Entertainment",
+    "category": "Entertainment",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -12650,7 +12961,7 @@
     "code": "EDA0070271",
     "discount": "15% OFF",
     "type": "code",
-    "category": "Electronics & Wholesale",
+    "category": "Shopping",
     "verified": true,
     "featured": true,
     "isTop": true,
@@ -12674,7 +12985,7 @@
     "code": "EDA0070272",
     "discount": "15% OFF",
     "type": "code",
-    "category": "Electronics & Wholesale",
+    "category": "Shopping",
     "verified": true,
     "featured": true,
     "isTop": false,
@@ -12698,7 +13009,7 @@
     "code": "EDA0070273",
     "discount": "15% OFF",
     "type": "code",
-    "category": "Electronics & Wholesale",
+    "category": "Shopping",
     "verified": true,
     "featured": true,
     "isTop": false,
@@ -12722,7 +13033,7 @@
     "code": "EDA0070274",
     "discount": "15% OFF",
     "type": "code",
-    "category": "Electronics & Wholesale",
+    "category": "Shopping",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -12746,7 +13057,7 @@
     "code": "TBD06051669",
     "discount": "15% OFF",
     "type": "code",
-    "category": "Electronics & Wholesale",
+    "category": "Shopping",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -12770,7 +13081,7 @@
     "code": "NEWARRIVALS",
     "discount": "25% OFF",
     "type": "code",
-    "category": "Electronics & Wholesale",
+    "category": "Shopping",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -12794,7 +13105,7 @@
     "code": "BULKSAVE35",
     "discount": "35% OFF",
     "type": "code",
-    "category": "Electronics & Wholesale",
+    "category": "Shopping",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -12818,7 +13129,7 @@
     "code": "DROPSHIPVIP",
     "discount": "FREE VIP",
     "type": "code",
-    "category": "Electronics & Wholesale",
+    "category": "Shopping",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -12842,7 +13153,7 @@
     "code": "FLASH70",
     "discount": "70% OFF",
     "type": "code",
-    "category": "Electronics & Wholesale",
+    "category": "Shopping",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -12866,7 +13177,7 @@
     "code": "WELCOME5",
     "discount": "$5 OFF",
     "type": "code",
-    "category": "Electronics & Wholesale",
+    "category": "Shopping",
     "verified": true,
     "featured": false,
     "isTop": false,
@@ -12890,7 +13201,7 @@
     "code": "BUNDLE60",
     "discount": "60% OFF",
     "type": "code",
-    "category": "Design & Graphics",
+    "category": "Design & Creative",
     "featured": false,
     "isFeatured": false,
     "link": "https://naiawork.com/g/a0exmi3bfqb68b264a7671cd9bc0ec/",
@@ -12913,7 +13224,7 @@
     "code": "EDRAW20",
     "discount": "20% OFF",
     "type": "code",
-    "category": "Design & Graphics",
+    "category": "Design & Creative",
     "featured": false,
     "isFeatured": false,
     "link": "https://naiawork.com/g/a0exmi3bfqb68b264a7671cd9bc0ec/",
@@ -12936,7 +13247,7 @@
     "code": "EDU40",
     "discount": "40% OFF",
     "type": "code",
-    "category": "Design & Graphics",
+    "category": "Design & Creative",
     "featured": false,
     "isFeatured": false,
     "link": "https://naiawork.com/g/a0exmi3bfqb68b264a7671cd9bc0ec/",
@@ -12959,7 +13270,7 @@
     "code": "",
     "discount": "FREE TRIAL",
     "type": "deal",
-    "category": "Design & Graphics",
+    "category": "Design & Creative",
     "featured": false,
     "isFeatured": false,
     "link": "https://naiawork.com/g/a0exmi3bfqb68b264a7671cd9bc0ec/",
@@ -12982,7 +13293,7 @@
     "code": "TEAM25",
     "discount": "25% OFF",
     "type": "code",
-    "category": "Design & Graphics",
+    "category": "Design & Creative",
     "featured": false,
     "isFeatured": false,
     "link": "https://naiawork.com/g/a0exmi3bfqb68b264a7671cd9bc0ec/",
@@ -13005,7 +13316,7 @@
     "code": "AIBONUS",
     "discount": "FREE AI TOKENS",
     "type": "code",
-    "category": "Design & Graphics",
+    "category": "Design & Creative",
     "featured": false,
     "isFeatured": false,
     "link": "https://naiawork.com/g/a0exmi3bfqb68b264a7671cd9bc0ec/",
@@ -13028,7 +13339,7 @@
     "code": "METRO25",
     "discount": "25% OFF",
     "type": "code",
-    "category": "Brazilian Corsets & Cinchers",
+    "category": "Fashion",
     "featured": false,
     "isFeatured": false,
     "link": "https://wpmsx.com/g/qlyyds59e0b68b264a76278029db65/?ulp=https://metrobrazil.com/en-int",
@@ -13052,7 +13363,7 @@
     "code": "",
     "discount": "",
     "type": "deal",
-    "category": "Brazilian Corsets & Cinchers",
+    "category": "Fashion",
     "featured": false,
     "isFeatured": false,
     "link": "https://wpmsx.com/g/qlyyds59e0b68b264a76278029db65/?ulp=https://metrobrazil.com/en-int",
@@ -13075,7 +13386,7 @@
     "code": "CORSET30",
     "discount": "30% OFF",
     "type": "code",
-    "category": "Brazilian Corsets & Cinchers",
+    "category": "Fashion",
     "featured": false,
     "isFeatured": false,
     "link": "https://wpmsx.com/g/qlyyds59e0b68b264a76278029db65/?ulp=https://metrobrazil.com/en-int/collections/brazilian-corsets",
@@ -13098,7 +13409,7 @@
     "code": "BRAZIL25",
     "discount": "$25 OFF",
     "type": "code",
-    "category": "Brazilian Corsets & Cinchers",
+    "category": "Fashion",
     "featured": false,
     "isFeatured": false,
     "link": "https://wpmsx.com/g/qlyyds59e0b68b264a76278029db65/?ulp=https://metrobrazil.com/en-int/collections/fullbodysuits",
@@ -13121,7 +13432,7 @@
     "code": "",
     "discount": "20% OFF",
     "type": "deal",
-    "category": "Brazilian Corsets & Cinchers",
+    "category": "Fashion",
     "featured": false,
     "isFeatured": false,
     "link": "https://wpmsx.com/g/qlyyds59e0b68b264a76278029db65/?ulp=https://metrobrazil.com/en-int/collections/pregnancy-and-puerperium",
@@ -13144,7 +13455,7 @@
     "code": "KERATIN25",
     "discount": "25% OFF",
     "type": "code",
-    "category": "Brazilian Corsets & Cinchers",
+    "category": "Fashion",
     "featured": false,
     "isFeatured": false,
     "link": "https://wpmsx.com/g/qlyyds59e0b68b264a76278029db65/?ulp=https://metrobrazil.com/en-int/collections/best-sellers",
@@ -13167,7 +13478,7 @@
     "code": "WELCOME15",
     "discount": "15% OFF",
     "type": "code",
-    "category": "Brazilian Corsets & Cinchers",
+    "category": "Fashion",
     "featured": false,
     "isFeatured": false,
     "link": "https://wpmsx.com/g/qlyyds59e0b68b264a76278029db65/?ulp=https://metrobrazil.com/en-int",
@@ -13926,7 +14237,7 @@
     "code": "CORSAIR15",
     "discount": "",
     "type": "code",
-    "category": "PC Components & DIY",
+    "category": "Computers & Technology",
     "featured": false,
     "isFeatured": false,
     "link": "https://ntzgd.com/g/hpl2levo9fb68b264a7645cfa0a3aa/?ulp=https://www.corsair.com/ww/en",
@@ -13949,7 +14260,7 @@
     "code": "",
     "discount": "",
     "type": "deal",
-    "category": "PC Components & DIY",
+    "category": "Computers & Technology",
     "featured": false,
     "isFeatured": false,
     "link": "https://ntzgd.com/g/hpl2levo9fb68b264a7645cfa0a3aa/?ulp=https://www.corsair.com/ww/en",
@@ -13972,7 +14283,7 @@
     "code": "MEMORY20",
     "discount": "",
     "type": "code",
-    "category": "PC Components & DIY",
+    "category": "Computers & Technology",
     "featured": false,
     "isFeatured": false,
     "link": "https://ntzgd.com/g/hpl2levo9fb68b264a7645cfa0a3aa/?ulp=https://www.corsair.com/ww/en",
@@ -13995,7 +14306,7 @@
     "code": "ICUELINK50",
     "discount": "",
     "type": "code",
-    "category": "PC Components & DIY",
+    "category": "Computers & Technology",
     "featured": false,
     "isFeatured": false,
     "link": "https://ntzgd.com/g/hpl2levo9fb68b264a7645cfa0a3aa/?ulp=https://www.corsair.com/ww/en",
@@ -14018,7 +14329,7 @@
     "code": "",
     "discount": "",
     "type": "deal",
-    "category": "PC Components & DIY",
+    "category": "Computers & Technology",
     "featured": false,
     "isFeatured": false,
     "link": "https://ntzgd.com/g/hpl2levo9fb68b264a7645cfa0a3aa/?ulp=https://www.corsair.com/ww/en",
@@ -14041,7 +14352,7 @@
     "code": "STUDENT15",
     "discount": "",
     "type": "code",
-    "category": "PC Components & DIY",
+    "category": "Computers & Technology",
     "featured": false,
     "isFeatured": false,
     "link": "https://ntzgd.com/g/hpl2levo9fb68b264a7645cfa0a3aa/?ulp=https://www.corsair.com/ww/en",
@@ -14064,7 +14375,7 @@
     "code": "WELCOME10",
     "discount": "",
     "type": "code",
-    "category": "PC Components & DIY",
+    "category": "Computers & Technology",
     "featured": false,
     "isFeatured": false,
     "link": "https://ntzgd.com/g/hpl2levo9fb68b264a7645cfa0a3aa/?ulp=https://www.corsair.com/ww/en",
@@ -14087,7 +14398,7 @@
     "code": "",
     "discount": "",
     "type": "deal",
-    "category": "PC Components & DIY",
+    "category": "Computers & Technology",
     "featured": false,
     "isFeatured": false,
     "link": "https://ntzgd.com/g/hpl2levo9fb68b264a7645cfa0a3aa/?ulp=https://www.corsair.com/ww/en",
@@ -14708,7 +15019,7 @@
     "code": "CREW20",
     "discount": "$20 OFF",
     "type": "code",
-    "category": "Sneakers & Streetwear",
+    "category": "Fashion",
     "featured": false,
     "isFeatured": false,
     "link": "https://dkfrh.com/g/mecn64hou7b68b264a761910db6aa6/",
@@ -14731,7 +15042,7 @@
     "code": "CREWAPP15",
     "discount": "15% OFF",
     "type": "code",
-    "category": "Sneakers & Streetwear",
+    "category": "Fashion",
     "featured": false,
     "isFeatured": false,
     "link": "https://dkfrh.com/g/mecn64hou7b68b264a761910db6aa6/",
@@ -14754,7 +15065,7 @@
     "code": "",
     "discount": "60% OFF",
     "type": "deal",
-    "category": "Sneakers & Streetwear",
+    "category": "Fashion",
     "featured": false,
     "isFeatured": false,
     "link": "https://dkfrh.com/g/mecn64hou7b68b264a761910db6aa6/",
@@ -14777,7 +15088,7 @@
     "code": "WELCOME10",
     "discount": "$10 OFF",
     "type": "code",
-    "category": "Sneakers & Streetwear",
+    "category": "Fashion",
     "featured": false,
     "isFeatured": false,
     "link": "https://dkfrh.com/g/mecn64hou7b68b264a761910db6aa6/",
@@ -14800,7 +15111,7 @@
     "code": "STREET25",
     "discount": "25% OFF",
     "type": "code",
-    "category": "Sneakers & Streetwear",
+    "category": "Fashion",
     "featured": false,
     "isFeatured": false,
     "link": "https://dkfrh.com/g/mecn64hou7b68b264a761910db6aa6/",
@@ -14823,7 +15134,7 @@
     "code": "",
     "discount": "FREE",
     "type": "deal",
-    "category": "Sneakers & Streetwear",
+    "category": "Fashion",
     "featured": false,
     "isFeatured": false,
     "link": "https://dkfrh.com/g/mecn64hou7b68b264a761910db6aa6/",
@@ -14846,7 +15157,7 @@
     "code": "RETRO10",
     "discount": "10% OFF",
     "type": "code",
-    "category": "Sneakers & Streetwear",
+    "category": "Fashion",
     "featured": false,
     "isFeatured": false,
     "link": "https://dkfrh.com/g/mecn64hou7b68b264a761910db6aa6/",
@@ -14869,7 +15180,7 @@
     "code": "HOOPS15",
     "discount": "15% OFF",
     "type": "code",
-    "category": "Sneakers & Streetwear",
+    "category": "Fashion",
     "featured": false,
     "isFeatured": false,
     "link": "https://dkfrh.com/g/mecn64hou7b68b264a761910db6aa6/",
@@ -14938,7 +15249,7 @@
     "code": "",
     "discount": "UP TO 65% OFF",
     "type": "deal",
-    "category": "Software",
+    "category": "Software & Apps",
     "featured": false,
     "isFeatured": false,
     "link": "https://grfpr.com/g/m5f0y6qe4xb68b264a765fef375e5b/",
@@ -15030,7 +15341,7 @@
     "code": "MATCH15",
     "discount": "",
     "type": "code",
-    "category": "Women's Fashion & Clothing",
+    "category": "Fashion",
     "featured": false,
     "isFeatured": false,
     "link": "https://rcpsj.com/g/76ypdp9d6wb68b264a76caca192191/?ulp=https://aovica.top",
@@ -15053,7 +15364,7 @@
     "code": "",
     "discount": "",
     "type": "deal",
-    "category": "Women's Fashion & Clothing",
+    "category": "Fashion",
     "featured": false,
     "isFeatured": false,
     "link": "https://rcpsj.com/g/76ypdp9d6wb68b264a76caca192191/?ulp=https://aovica.top",
@@ -15168,7 +15479,7 @@
     "code": "",
     "discount": "",
     "type": "deal",
-    "category": "Fashion & Apparel",
+    "category": "Fashion",
     "featured": true,
     "link": "https://www.namshi.com/saudi-ar/",
     "affiliateUrl": "https://www.namshi.com/saudi-ar/",
@@ -15191,7 +15502,7 @@
     "code": "",
     "discount": "",
     "type": "deal",
-    "category": "Fashion & Apparel",
+    "category": "Fashion",
     "featured": false,
     "link": "https://www.namshi.com/saudi-ar/",
     "affiliateUrl": "https://www.namshi.com/saudi-ar/",
@@ -15214,7 +15525,7 @@
     "code": "",
     "discount": "",
     "type": "deal",
-    "category": "Fashion & Apparel",
+    "category": "Fashion",
     "featured": false,
     "link": "https://www.namshi.com/saudi-ar/",
     "affiliateUrl": "https://www.namshi.com/saudi-ar/",
@@ -15237,7 +15548,7 @@
     "code": "",
     "discount": "",
     "type": "deal",
-    "category": "Fashion & Apparel",
+    "category": "Fashion",
     "featured": true,
     "link": "https://www.trendyol.com/ar/sa",
     "affiliateUrl": "https://www.trendyol.com/ar/sa",
@@ -15260,7 +15571,7 @@
     "code": "",
     "discount": "",
     "type": "deal",
-    "category": "Fashion & Apparel",
+    "category": "Fashion",
     "featured": false,
     "link": "https://www.trendyol.com/ar/sa",
     "affiliateUrl": "https://www.trendyol.com/ar/sa",
@@ -15283,7 +15594,7 @@
     "code": "",
     "discount": "",
     "type": "deal",
-    "category": "Fashion & Apparel",
+    "category": "Fashion",
     "featured": false,
     "link": "https://www.trendyol.com/ar/sa",
     "affiliateUrl": "https://www.trendyol.com/ar/sa",
@@ -15306,7 +15617,7 @@
     "code": "",
     "discount": "",
     "type": "deal",
-    "category": "Fashion & Apparel",
+    "category": "Fashion",
     "featured": true,
     "link": "https://ar.shein.com/",
     "affiliateUrl": "https://ar.shein.com/",
@@ -15329,7 +15640,7 @@
     "code": "",
     "discount": "",
     "type": "deal",
-    "category": "Fashion & Apparel",
+    "category": "Fashion",
     "featured": false,
     "link": "https://ar.shein.com/",
     "affiliateUrl": "https://ar.shein.com/",
@@ -15352,7 +15663,7 @@
     "code": "",
     "discount": "",
     "type": "deal",
-    "category": "Fashion & Apparel",
+    "category": "Fashion",
     "featured": false,
     "link": "https://ar.shein.com/",
     "affiliateUrl": "https://ar.shein.com/",
@@ -15375,7 +15686,7 @@
     "code": "",
     "discount": "",
     "type": "deal",
-    "category": "Health & Beauty",
+    "category": "Beauty & Personal Care",
     "featured": true,
     "link": "https://sa.iherb.com/",
     "affiliateUrl": "https://sa.iherb.com/",
@@ -15398,7 +15709,7 @@
     "code": "",
     "discount": "",
     "type": "deal",
-    "category": "Health & Beauty",
+    "category": "Beauty & Personal Care",
     "featured": false,
     "link": "https://sa.iherb.com/",
     "affiliateUrl": "https://sa.iherb.com/",
@@ -15421,7 +15732,7 @@
     "code": "",
     "discount": "",
     "type": "deal",
-    "category": "Health & Beauty",
+    "category": "Beauty & Personal Care",
     "featured": false,
     "link": "https://sa.iherb.com/",
     "affiliateUrl": "https://sa.iherb.com/",
@@ -15444,7 +15755,7 @@
     "code": "",
     "discount": "",
     "type": "deal",
-    "category": "Health & Beauty",
+    "category": "Beauty & Personal Care",
     "featured": true,
     "link": "https://niceonesa.com/ar",
     "affiliateUrl": "https://niceonesa.com/ar",
@@ -15467,7 +15778,7 @@
     "code": "",
     "discount": "",
     "type": "deal",
-    "category": "Health & Beauty",
+    "category": "Beauty & Personal Care",
     "featured": false,
     "link": "https://niceonesa.com/ar",
     "affiliateUrl": "https://niceonesa.com/ar",
@@ -15490,7 +15801,7 @@
     "code": "",
     "discount": "",
     "type": "deal",
-    "category": "Health & Beauty",
+    "category": "Beauty & Personal Care",
     "featured": false,
     "link": "https://niceonesa.com/ar",
     "affiliateUrl": "https://niceonesa.com/ar",
@@ -15513,7 +15824,7 @@
     "code": "",
     "discount": "",
     "type": "deal",
-    "category": "Fashion & Apparel",
+    "category": "Fashion",
     "featured": true,
     "link": "https://www.ounass.com/saudi/ar/",
     "affiliateUrl": "https://www.ounass.com/saudi/ar/",
@@ -15536,7 +15847,7 @@
     "code": "",
     "discount": "",
     "type": "deal",
-    "category": "Fashion & Apparel",
+    "category": "Fashion",
     "featured": false,
     "link": "https://www.ounass.com/saudi/ar/",
     "affiliateUrl": "https://www.ounass.com/saudi/ar/",
@@ -15559,7 +15870,7 @@
     "code": "",
     "discount": "",
     "type": "deal",
-    "category": "Fashion & Apparel",
+    "category": "Fashion",
     "featured": false,
     "link": "https://www.ounass.com/saudi/ar/",
     "affiliateUrl": "https://www.ounass.com/saudi/ar/",
@@ -15651,7 +15962,7 @@
     "code": "",
     "discount": "",
     "type": "deal",
-    "category": "Health & Beauty",
+    "category": "Beauty & Personal Care",
     "featured": true,
     "link": "https://dorinebeaumont.com/g/5brfq9vg0ib68b264a76b7da7466f8/?ulp=https://www.eyewa.com/sa-ar/",
     "affiliateUrl": "https://dorinebeaumont.com/g/5brfq9vg0ib68b264a76b7da7466f8/?ulp=https://www.eyewa.com/sa-ar/",
@@ -15674,7 +15985,7 @@
     "code": "",
     "discount": "",
     "type": "deal",
-    "category": "Health & Beauty",
+    "category": "Beauty & Personal Care",
     "featured": false,
     "link": "https://dorinebeaumont.com/g/5brfq9vg0ib68b264a76b7da7466f8/?ulp=https://www.eyewa.com/sa-ar/",
     "affiliateUrl": "https://dorinebeaumont.com/g/5brfq9vg0ib68b264a76b7da7466f8/?ulp=https://www.eyewa.com/sa-ar/",
@@ -15697,7 +16008,7 @@
     "code": "",
     "discount": "",
     "type": "deal",
-    "category": "Health & Beauty",
+    "category": "Beauty & Personal Care",
     "featured": false,
     "link": "https://dorinebeaumont.com/g/5brfq9vg0ib68b264a76b7da7466f8/?ulp=https://www.eyewa.com/sa-ar/",
     "affiliateUrl": "https://dorinebeaumont.com/g/5brfq9vg0ib68b264a76b7da7466f8/?ulp=https://www.eyewa.com/sa-ar/",
@@ -15720,7 +16031,7 @@
     "code": "",
     "discount": "",
     "type": "deal",
-    "category": "Fashion & Apparel",
+    "category": "Fashion",
     "featured": true,
     "link": "https://plrvq.com/g/o8vhdobxgsb68b264a76414deb9469/?ulp=https://dkny.sa/ar",
     "affiliateUrl": "https://plrvq.com/g/o8vhdobxgsb68b264a76414deb9469/?ulp=https://dkny.sa/ar",
@@ -15743,7 +16054,7 @@
     "code": "",
     "discount": "",
     "type": "deal",
-    "category": "Fashion & Apparel",
+    "category": "Fashion",
     "featured": false,
     "link": "https://plrvq.com/g/o8vhdobxgsb68b264a76414deb9469/?ulp=https://dkny.sa/ar",
     "affiliateUrl": "https://plrvq.com/g/o8vhdobxgsb68b264a76414deb9469/?ulp=https://dkny.sa/ar",
@@ -15766,7 +16077,7 @@
     "code": "",
     "discount": "",
     "type": "deal",
-    "category": "Fashion & Apparel",
+    "category": "Fashion",
     "featured": false,
     "link": "https://plrvq.com/g/o8vhdobxgsb68b264a76414deb9469/?ulp=https://dkny.sa/ar",
     "affiliateUrl": "https://plrvq.com/g/o8vhdobxgsb68b264a76414deb9469/?ulp=https://dkny.sa/ar",
@@ -15789,7 +16100,7 @@
     "code": "",
     "discount": "",
     "type": "deal",
-    "category": "Health & Beauty",
+    "category": "Beauty & Personal Care",
     "featured": true,
     "link": "https://wpmsx.com/g/ymc795qmu0b68b264a766cde95af8d/?ulp=https://nazih.sa/",
     "affiliateUrl": "https://wpmsx.com/g/ymc795qmu0b68b264a766cde95af8d/?ulp=https://nazih.sa/",
@@ -15812,7 +16123,7 @@
     "code": "",
     "discount": "",
     "type": "deal",
-    "category": "Health & Beauty",
+    "category": "Beauty & Personal Care",
     "featured": false,
     "link": "https://wpmsx.com/g/ymc795qmu0b68b264a766cde95af8d/?ulp=https://nazih.sa/",
     "affiliateUrl": "https://wpmsx.com/g/ymc795qmu0b68b264a766cde95af8d/?ulp=https://nazih.sa/",
@@ -15835,7 +16146,7 @@
     "code": "",
     "discount": "",
     "type": "deal",
-    "category": "Health & Beauty",
+    "category": "Beauty & Personal Care",
     "featured": false,
     "link": "https://wpmsx.com/g/ymc795qmu0b68b264a766cde95af8d/?ulp=https://nazih.sa/",
     "affiliateUrl": "https://wpmsx.com/g/ymc795qmu0b68b264a766cde95af8d/?ulp=https://nazih.sa/",
