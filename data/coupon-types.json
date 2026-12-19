@@ -1,74 +1,101 @@
 [
   {
-    "key": "coupon",
-    "label": "COUPON",
-    "color": "#f97316",
+    "key": "code",
+    "label": "CODE",
+    "color": "#ea580c",
     "textColor": "#ffffff",
-    "enabled": false,
+    "enabled": true,
     "builtin": true,
     "position": 1
   },
   {
-    "key": "sale",
-    "label": "SALE",
-    "color": "#122f52",
+    "key": "deal",
+    "label": "DEAL",
+    "color": "#14213d",
     "textColor": "#ffffff",
-    "enabled": false,
+    "enabled": true,
     "builtin": true,
     "position": 2
   },
   {
-    "key": "printable",
-    "label": "PRINTABLE",
-    "color": "#16a34a",
+    "key": "black-friday",
+    "label": "Black Friday",
+    "color": "#111827",
     "textColor": "#ffffff",
-    "enabled": false,
-    "builtin": true,
+    "enabled": true,
+    "builtin": false,
     "position": 3
   },
   {
-    "key": "code",
-    "label": "CODE",
-    "color": "#7c3aed",
+    "key": "christmas",
+    "label": "Christmas",
+    "color": "#15803d",
     "textColor": "#ffffff",
     "enabled": true,
     "builtin": false,
     "position": 4
   },
   {
-    "key": "deal",
-    "label": "DEAL",
-    "color": "#0891b2",
+    "key": "new-year",
+    "label": "New Year",
+    "color": "#1d4ed8",
     "textColor": "#ffffff",
     "enabled": true,
     "builtin": false,
     "position": 5
   },
   {
-    "key": "promo",
-    "label": "PROMO",
-    "color": "#334155",
+    "key": "cyber-monday",
+    "label": "Cyber Monday",
+    "color": "#6d28d9",
     "textColor": "#ffffff",
-    "enabled": false,
+    "enabled": true,
     "builtin": false,
     "position": 6
   },
   {
-    "key": "app-deal",
-    "label": "APP DEAL",
-    "color": "#334155",
+    "key": "ramadan",
+    "label": "Ramadan",
+    "color": "#0f766e",
     "textColor": "#ffffff",
-    "enabled": false,
+    "enabled": true,
     "builtin": false,
     "position": 7
   },
   {
-    "key": "rewards",
-    "label": "REWARDS",
-    "color": "#334155",
+    "key": "national-day",
+    "label": "National Day",
+    "color": "#166534",
     "textColor": "#ffffff",
-    "enabled": false,
+    "enabled": true,
     "builtin": false,
     "position": 8
+  },
+  {
+    "key": "white-friday",
+    "label": "White Friday",
+    "color": "#475569",
+    "textColor": "#ffffff",
+    "enabled": true,
+    "builtin": false,
+    "position": 9
+  },
+  {
+    "key": "back-to-school",
+    "label": "Back to School",
+    "color": "#b45309",
+    "textColor": "#ffffff",
+    "enabled": true,
+    "builtin": false,
+    "position": 10
+  },
+  {
+    "key": "free-shipping",
+    "label": "Free Shipping",
+    "color": "#0369a1",
+    "textColor": "#ffffff",
+    "enabled": true,
+    "builtin": false,
+    "position": 11
   }
 ]
