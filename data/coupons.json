@@ -4,7 +4,7 @@
     "store": {
       "id": "nordpass",
       "name": "NordPass",
-      "logo": "/assets/images/brands/nordpass.svg"
+      "logo": "/assets/stores/nordpass/logo.svg"
     },
     "storeId": "nordpass",
     "title": "NordPass Premium 2-Year Plan — Save 56% + 3 Months Free (.49/mo)",
@@ -28,7 +28,7 @@
     "store": {
       "id": "nordpass",
       "name": "NordPass",
-      "logo": "/assets/images/brands/nordpass.svg"
+      "logo": "/assets/stores/nordpass/logo.svg"
     },
     "storeId": "nordpass",
     "title": "NordPass Family 2-Year Plan — Save 53% for Up to 6 Independent Vaults (.79/mo)",
@@ -52,7 +52,7 @@
     "store": {
       "id": "nordpass",
       "name": "NordPass",
-      "logo": "/assets/images/brands/nordpass.svg"
+      "logo": "/assets/stores/nordpass/logo.svg"
     },
     "storeId": "nordpass",
     "title": "NordPass Premium 1-Year Plan — Save 40% with Annual Billing (.39/mo)",
@@ -76,7 +76,7 @@
     "store": {
       "id": "nordpass",
       "name": "NordPass",
-      "logo": "/assets/images/brands/nordpass.svg"
+      "logo": "/assets/stores/nordpass/logo.svg"
     },
     "storeId": "nordpass",
     "title": "Extra 15% OFF NordPass for Students & Youths (Ages 18–26)",
@@ -100,7 +100,7 @@
     "store": {
       "id": "nordpass",
       "name": "NordPass",
-      "logo": "/assets/images/brands/nordpass.svg"
+      "logo": "/assets/stores/nordpass/logo.svg"
     },
     "storeId": "nordpass",
     "title": "NordPass Business & Teams — Up to 30% OFF Organization Cybersecurity (.59/user/mo)",
@@ -124,7 +124,7 @@
     "store": {
       "id": "nordpass",
       "name": "NordPass",
-      "logo": "/assets/images/brands/nordpass.svg"
+      "logo": "/assets/stores/nordpass/logo.svg"
     },
     "storeId": "nordpass",
     "title": "NordPass Free Forever Edition & 30-Day Risk-Free Premium Trial",
@@ -1644,7 +1644,7 @@
     "store": {
       "id": "1password",
       "name": "1Password",
-      "logo": "/assets/images/brands/1password.svg"
+      "logo": "/assets/stores/1password/logo.svg"
     }
   },
   {
@@ -1668,7 +1668,7 @@
     "store": {
       "id": "1password",
       "name": "1Password",
-      "logo": "/assets/images/brands/1password.svg"
+      "logo": "/assets/stores/1password/logo.svg"
     }
   },
   {
@@ -1692,7 +1692,7 @@
     "store": {
       "id": "1password",
       "name": "1Password",
-      "logo": "/assets/images/brands/1password.svg"
+      "logo": "/assets/stores/1password/logo.svg"
     }
   },
   {
@@ -1716,7 +1716,7 @@
     "store": {
       "id": "1password",
       "name": "1Password",
-      "logo": "/assets/images/brands/1password.svg"
+      "logo": "/assets/stores/1password/logo.svg"
     }
   },
   {
@@ -1740,7 +1740,7 @@
     "store": {
       "id": "1password",
       "name": "1Password",
-      "logo": "/assets/images/brands/1password.svg"
+      "logo": "/assets/stores/1password/logo.svg"
     }
   },
   {
@@ -1764,7 +1764,7 @@
     "store": {
       "id": "1password",
       "name": "1Password",
-      "logo": "/assets/images/brands/1password.svg"
+      "logo": "/assets/stores/1password/logo.svg"
     }
   },
   {
@@ -1788,7 +1788,7 @@
     "store": {
       "id": "1password",
       "name": "1Password",
-      "logo": "/assets/images/brands/1password.svg"
+      "logo": "/assets/stores/1password/logo.svg"
     }
   },
   {
@@ -1812,7 +1812,7 @@
     "store": {
       "id": "1password",
       "name": "1Password",
-      "logo": "/assets/images/brands/1password.svg"
+      "logo": "/assets/stores/1password/logo.svg"
     }
   },
   {
@@ -1836,7 +1836,7 @@
     "store": {
       "id": "expressvpn",
       "name": "ExpressVPN",
-      "logo": "/assets/images/brands/expressvpn.svg"
+      "logo": "/assets/stores/expressvpn/logo.svg"
     }
   },
   {
@@ -1860,7 +1860,7 @@
     "store": {
       "id": "expressvpn",
       "name": "ExpressVPN",
-      "logo": "/assets/images/brands/expressvpn.svg"
+      "logo": "/assets/stores/expressvpn/logo.svg"
     }
   },
   {
@@ -1884,7 +1884,7 @@
     "store": {
       "id": "expressvpn",
       "name": "ExpressVPN",
-      "logo": "/assets/images/brands/expressvpn.svg"
+      "logo": "/assets/stores/expressvpn/logo.svg"
     }
   },
   {
@@ -1908,7 +1908,7 @@
     "store": {
       "id": "expressvpn",
       "name": "ExpressVPN",
-      "logo": "/assets/images/brands/expressvpn.svg"
+      "logo": "/assets/stores/expressvpn/logo.svg"
     }
   },
   {
@@ -1932,7 +1932,7 @@
     "store": {
       "id": "expressvpn",
       "name": "ExpressVPN",
-      "logo": "/assets/images/brands/expressvpn.svg"
+      "logo": "/assets/stores/expressvpn/logo.svg"
     }
   },
   {
@@ -1956,7 +1956,7 @@
     "store": {
       "id": "expressvpn",
       "name": "ExpressVPN",
-      "logo": "/assets/images/brands/expressvpn.svg"
+      "logo": "/assets/stores/expressvpn/logo.svg"
     }
   },
   {
@@ -1980,7 +1980,7 @@
     "store": {
       "id": "expressvpn",
       "name": "ExpressVPN",
-      "logo": "/assets/images/brands/expressvpn.svg"
+      "logo": "/assets/stores/expressvpn/logo.svg"
     }
   },
   {
@@ -2004,7 +2004,7 @@
     "store": {
       "id": "expressvpn",
       "name": "ExpressVPN",
-      "logo": "/assets/images/brands/expressvpn.svg"
+      "logo": "/assets/stores/expressvpn/logo.svg"
     }
   },
   {
@@ -2028,7 +2028,7 @@
     "store": {
       "id": "protonvpn",
       "name": "Proton VPN",
-      "logo": "/assets/images/brands/protonvpn.svg"
+      "logo": "/assets/stores/protonvpn/logo.svg"
     }
   },
   {
@@ -2052,7 +2052,7 @@
     "store": {
       "id": "protonvpn",
       "name": "Proton VPN",
-      "logo": "/assets/images/brands/protonvpn.svg"
+      "logo": "/assets/stores/protonvpn/logo.svg"
     }
   },
   {
@@ -2076,7 +2076,7 @@
     "store": {
       "id": "protonvpn",
       "name": "Proton VPN",
-      "logo": "/assets/images/brands/protonvpn.svg"
+      "logo": "/assets/stores/protonvpn/logo.svg"
     }
   },
   {
@@ -2100,7 +2100,7 @@
     "store": {
       "id": "protonvpn",
       "name": "Proton VPN",
-      "logo": "/assets/images/brands/protonvpn.svg"
+      "logo": "/assets/stores/protonvpn/logo.svg"
     }
   },
   {
@@ -2124,7 +2124,7 @@
     "store": {
       "id": "protonvpn",
       "name": "Proton VPN",
-      "logo": "/assets/images/brands/protonvpn.svg"
+      "logo": "/assets/stores/protonvpn/logo.svg"
     }
   },
   {
@@ -2148,7 +2148,7 @@
     "store": {
       "id": "protonvpn",
       "name": "Proton VPN",
-      "logo": "/assets/images/brands/protonvpn.svg"
+      "logo": "/assets/stores/protonvpn/logo.svg"
     }
   },
   {
@@ -2172,7 +2172,7 @@
     "store": {
       "id": "protonvpn",
       "name": "Proton VPN",
-      "logo": "/assets/images/brands/protonvpn.svg"
+      "logo": "/assets/stores/protonvpn/logo.svg"
     }
   },
   {
@@ -2196,7 +2196,7 @@
     "store": {
       "id": "protonvpn",
       "name": "Proton VPN",
-      "logo": "/assets/images/brands/protonvpn.svg"
+      "logo": "/assets/stores/protonvpn/logo.svg"
     }
   },
   {
@@ -3147,7 +3147,7 @@
     "store": {
       "id": "tiqets",
       "name": "Tiqets",
-      "logo": "/assets/images/brands/tiqets.svg"
+      "logo": "/assets/stores/tiqets/logo.svg"
     }
   },
   {
@@ -3171,7 +3171,7 @@
     "store": {
       "id": "tiqets",
       "name": "Tiqets",
-      "logo": "/assets/images/brands/tiqets.svg"
+      "logo": "/assets/stores/tiqets/logo.svg"
     }
   },
   {
@@ -3195,7 +3195,7 @@
     "store": {
       "id": "tiqets",
       "name": "Tiqets",
-      "logo": "/assets/images/brands/tiqets.svg"
+      "logo": "/assets/stores/tiqets/logo.svg"
     }
   },
   {
@@ -3219,7 +3219,7 @@
     "store": {
       "id": "tiqets",
       "name": "Tiqets",
-      "logo": "/assets/images/brands/tiqets.svg"
+      "logo": "/assets/stores/tiqets/logo.svg"
     }
   },
   {
@@ -3243,7 +3243,7 @@
     "store": {
       "id": "tiqets",
       "name": "Tiqets",
-      "logo": "/assets/images/brands/tiqets.svg"
+      "logo": "/assets/stores/tiqets/logo.svg"
     }
   },
   {
@@ -3267,7 +3267,7 @@
     "store": {
       "id": "asaptickets",
       "name": "ASAP Tickets",
-      "logo": "/assets/images/brands/asaptickets.svg"
+      "logo": "/assets/stores/asaptickets/logo.svg"
     }
   },
   {
@@ -3291,7 +3291,7 @@
     "store": {
       "id": "asaptickets",
       "name": "ASAP Tickets",
-      "logo": "/assets/images/brands/asaptickets.svg"
+      "logo": "/assets/stores/asaptickets/logo.svg"
     }
   },
   {
@@ -3315,7 +3315,7 @@
     "store": {
       "id": "asaptickets",
       "name": "ASAP Tickets",
-      "logo": "/assets/images/brands/asaptickets.svg"
+      "logo": "/assets/stores/asaptickets/logo.svg"
     }
   },
   {
@@ -3339,7 +3339,7 @@
     "store": {
       "id": "asaptickets",
       "name": "ASAP Tickets",
-      "logo": "/assets/images/brands/asaptickets.svg"
+      "logo": "/assets/stores/asaptickets/logo.svg"
     }
   },
   {
@@ -3363,7 +3363,7 @@
     "store": {
       "id": "asaptickets",
       "name": "ASAP Tickets",
-      "logo": "/assets/images/brands/asaptickets.svg"
+      "logo": "/assets/stores/asaptickets/logo.svg"
     }
   },
   {
@@ -3387,7 +3387,7 @@
     "store": {
       "id": "kissandfly",
       "name": "KissAndFly",
-      "logo": "/assets/images/brands/kissandfly.svg"
+      "logo": "/assets/stores/kissandfly/logo.svg"
     }
   },
   {
@@ -3411,7 +3411,7 @@
     "store": {
       "id": "kissandfly",
       "name": "KissAndFly",
-      "logo": "/assets/images/brands/kissandfly.svg"
+      "logo": "/assets/stores/kissandfly/logo.svg"
     }
   },
   {
@@ -3435,7 +3435,7 @@
     "store": {
       "id": "kissandfly",
       "name": "KissAndFly",
-      "logo": "/assets/images/brands/kissandfly.svg"
+      "logo": "/assets/stores/kissandfly/logo.svg"
     }
   },
   {
@@ -3459,7 +3459,7 @@
     "store": {
       "id": "kissandfly",
       "name": "KissAndFly",
-      "logo": "/assets/images/brands/kissandfly.svg"
+      "logo": "/assets/stores/kissandfly/logo.svg"
     }
   },
   {
@@ -3483,7 +3483,7 @@
     "store": {
       "id": "kissandfly",
       "name": "KissAndFly",
-      "logo": "/assets/images/brands/kissandfly.svg"
+      "logo": "/assets/stores/kissandfly/logo.svg"
     }
   },
   {
@@ -3507,7 +3507,7 @@
     "store": {
       "id": "gomlab",
       "name": "Gomlab",
-      "logo": "/assets/images/brands/gomlab.svg"
+      "logo": "/assets/stores/gomlab/logo.svg"
     }
   },
   {
@@ -3531,7 +3531,7 @@
     "store": {
       "id": "gomlab",
       "name": "Gomlab",
-      "logo": "/assets/images/brands/gomlab.svg"
+      "logo": "/assets/stores/gomlab/logo.svg"
     }
   },
   {
@@ -3555,7 +3555,7 @@
     "store": {
       "id": "gomlab",
       "name": "Gomlab",
-      "logo": "/assets/images/brands/gomlab.svg"
+      "logo": "/assets/stores/gomlab/logo.svg"
     }
   },
   {
@@ -3579,7 +3579,7 @@
     "store": {
       "id": "gomlab",
       "name": "Gomlab",
-      "logo": "/assets/images/brands/gomlab.svg"
+      "logo": "/assets/stores/gomlab/logo.svg"
     }
   },
   {
@@ -3603,7 +3603,7 @@
     "store": {
       "id": "gomlab",
       "name": "Gomlab",
-      "logo": "/assets/images/brands/gomlab.svg"
+      "logo": "/assets/stores/gomlab/logo.svg"
     }
   },
   {
@@ -3627,7 +3627,7 @@
     "store": {
       "id": "gomlab",
       "name": "Gomlab",
-      "logo": "/assets/images/brands/gomlab.svg"
+      "logo": "/assets/stores/gomlab/logo.svg"
     }
   },
   {
@@ -3651,7 +3651,7 @@
     "store": {
       "id": "keeper-security",
       "name": "Keeper Security",
-      "logo": "/assets/images/brands/keeper-security.svg"
+      "logo": "/assets/stores/keeper-security/logo.svg"
     }
   },
   {
@@ -3675,7 +3675,7 @@
     "store": {
       "id": "keeper-security",
       "name": "Keeper Security",
-      "logo": "/assets/images/brands/keeper-security.svg"
+      "logo": "/assets/stores/keeper-security/logo.svg"
     }
   },
   {
@@ -3699,7 +3699,7 @@
     "store": {
       "id": "keeper-security",
       "name": "Keeper Security",
-      "logo": "/assets/images/brands/keeper-security.svg"
+      "logo": "/assets/stores/keeper-security/logo.svg"
     }
   },
   {
@@ -3723,7 +3723,7 @@
     "store": {
       "id": "keeper-security",
       "name": "Keeper Security",
-      "logo": "/assets/images/brands/keeper-security.svg"
+      "logo": "/assets/stores/keeper-security/logo.svg"
     }
   },
   {
@@ -3747,7 +3747,7 @@
     "store": {
       "id": "keeper-security",
       "name": "Keeper Security",
-      "logo": "/assets/images/brands/keeper-security.svg"
+      "logo": "/assets/stores/keeper-security/logo.svg"
     }
   },
   {
@@ -3771,7 +3771,7 @@
     "store": {
       "id": "keeper-security",
       "name": "Keeper Security",
-      "logo": "/assets/images/brands/keeper-security.svg"
+      "logo": "/assets/stores/keeper-security/logo.svg"
     }
   },
   {
@@ -3795,7 +3795,7 @@
     "store": {
       "id": "keeper-security",
       "name": "Keeper Security",
-      "logo": "/assets/images/brands/keeper-security.svg"
+      "logo": "/assets/stores/keeper-security/logo.svg"
     }
   },
   {
@@ -3819,7 +3819,7 @@
     "store": {
       "id": "keeper-security",
       "name": "Keeper Security",
-      "logo": "/assets/images/brands/keeper-security.svg"
+      "logo": "/assets/stores/keeper-security/logo.svg"
     }
   },
   {
@@ -3843,7 +3843,7 @@
     "store": {
       "id": "keeper-security",
       "name": "Keeper Security",
-      "logo": "/assets/images/brands/keeper-security.svg"
+      "logo": "/assets/stores/keeper-security/logo.svg"
     }
   },
   {
@@ -3867,7 +3867,7 @@
     "store": {
       "id": "walmart",
       "name": "Walmart",
-      "logo": "/assets/images/brands/walmart.svg"
+      "logo": "/assets/stores/walmart/logo.svg"
     }
   },
   {
@@ -3891,7 +3891,7 @@
     "store": {
       "id": "walmart",
       "name": "Walmart",
-      "logo": "/assets/images/brands/walmart.svg"
+      "logo": "/assets/stores/walmart/logo.svg"
     }
   },
   {
@@ -3915,7 +3915,7 @@
     "store": {
       "id": "walmart",
       "name": "Walmart",
-      "logo": "/assets/images/brands/walmart.svg"
+      "logo": "/assets/stores/walmart/logo.svg"
     }
   },
   {
@@ -3939,7 +3939,7 @@
     "store": {
       "id": "walmart",
       "name": "Walmart",
-      "logo": "/assets/images/brands/walmart.svg"
+      "logo": "/assets/stores/walmart/logo.svg"
     }
   },
   {
@@ -3963,7 +3963,7 @@
     "store": {
       "id": "walmart",
       "name": "Walmart",
-      "logo": "/assets/images/brands/walmart.svg"
+      "logo": "/assets/stores/walmart/logo.svg"
     }
   },
   {
@@ -3987,7 +3987,7 @@
     "store": {
       "id": "walmart",
       "name": "Walmart",
-      "logo": "/assets/images/brands/walmart.svg"
+      "logo": "/assets/stores/walmart/logo.svg"
     }
   },
   {
@@ -4011,7 +4011,7 @@
     "store": {
       "id": "walmart",
       "name": "Walmart",
-      "logo": "/assets/images/brands/walmart.svg"
+      "logo": "/assets/stores/walmart/logo.svg"
     }
   },
   {
@@ -4035,7 +4035,7 @@
     "store": {
       "id": "walmart",
       "name": "Walmart",
-      "logo": "/assets/images/brands/walmart.svg"
+      "logo": "/assets/stores/walmart/logo.svg"
     }
   },
   {
@@ -4059,7 +4059,7 @@
     "store": {
       "id": "italiarail",
       "name": "ItaliaRail",
-      "logo": "/assets/images/brands/italiarail.svg"
+      "logo": "/assets/stores/italiarail/logo.svg"
     }
   },
   {
@@ -4083,7 +4083,7 @@
     "store": {
       "id": "italiarail",
       "name": "ItaliaRail",
-      "logo": "/assets/images/brands/italiarail.svg"
+      "logo": "/assets/stores/italiarail/logo.svg"
     }
   },
   {
@@ -4107,7 +4107,7 @@
     "store": {
       "id": "italiarail",
       "name": "ItaliaRail",
-      "logo": "/assets/images/brands/italiarail.svg"
+      "logo": "/assets/stores/italiarail/logo.svg"
     }
   },
   {
@@ -4131,7 +4131,7 @@
     "store": {
       "id": "italiarail",
       "name": "ItaliaRail",
-      "logo": "/assets/images/brands/italiarail.svg"
+      "logo": "/assets/stores/italiarail/logo.svg"
     }
   },
   {
@@ -4155,7 +4155,7 @@
     "store": {
       "id": "italiarail",
       "name": "ItaliaRail",
-      "logo": "/assets/images/brands/italiarail.svg"
+      "logo": "/assets/stores/italiarail/logo.svg"
     }
   },
   {
@@ -4179,7 +4179,7 @@
     "store": {
       "id": "italiarail",
       "name": "ItaliaRail",
-      "logo": "/assets/images/brands/italiarail.svg"
+      "logo": "/assets/stores/italiarail/logo.svg"
     }
   },
   {
@@ -4203,7 +4203,7 @@
     "store": {
       "id": "italiarail",
       "name": "ItaliaRail",
-      "logo": "/assets/images/brands/italiarail.svg"
+      "logo": "/assets/stores/italiarail/logo.svg"
     }
   },
   {
@@ -4227,7 +4227,7 @@
     "store": {
       "id": "italiarail",
       "name": "ItaliaRail",
-      "logo": "/assets/images/brands/italiarail.svg"
+      "logo": "/assets/stores/italiarail/logo.svg"
     }
   },
   {
@@ -4251,7 +4251,7 @@
     "store": {
       "id": "italiarail",
       "name": "ItaliaRail",
-      "logo": "/assets/images/brands/italiarail.svg"
+      "logo": "/assets/stores/italiarail/logo.svg"
     }
   },
   {
@@ -4275,7 +4275,7 @@
     "store": {
       "id": "italiarail",
       "name": "ItaliaRail",
-      "logo": "/assets/images/brands/italiarail.svg"
+      "logo": "/assets/stores/italiarail/logo.svg"
     }
   },
   {
@@ -4299,7 +4299,7 @@
     "store": {
       "id": "italiarail",
       "name": "ItaliaRail",
-      "logo": "/assets/images/brands/italiarail.svg"
+      "logo": "/assets/stores/italiarail/logo.svg"
     }
   },
   {
@@ -4323,7 +4323,7 @@
     "store": {
       "id": "italiarail",
       "name": "ItaliaRail",
-      "logo": "/assets/images/brands/italiarail.svg"
+      "logo": "/assets/stores/italiarail/logo.svg"
     }
   },
   {
@@ -4347,7 +4347,7 @@
     "store": {
       "id": "naga",
       "name": "NAGA",
-      "logo": "/assets/images/brands/naga.svg"
+      "logo": "/assets/stores/naga/logo.svg"
     }
   },
   {
@@ -4371,7 +4371,7 @@
     "store": {
       "id": "naga",
       "name": "NAGA",
-      "logo": "/assets/images/brands/naga.svg"
+      "logo": "/assets/stores/naga/logo.svg"
     }
   },
   {
@@ -4395,7 +4395,7 @@
     "store": {
       "id": "naga",
       "name": "NAGA",
-      "logo": "/assets/images/brands/naga.svg"
+      "logo": "/assets/stores/naga/logo.svg"
     }
   },
   {
@@ -4419,7 +4419,7 @@
     "store": {
       "id": "naga",
       "name": "NAGA",
-      "logo": "/assets/images/brands/naga.svg"
+      "logo": "/assets/stores/naga/logo.svg"
     }
   },
   {
@@ -4443,7 +4443,7 @@
     "store": {
       "id": "naga",
       "name": "NAGA",
-      "logo": "/assets/images/brands/naga.svg"
+      "logo": "/assets/stores/naga/logo.svg"
     }
   },
   {
@@ -4467,7 +4467,7 @@
     "store": {
       "id": "naga",
       "name": "NAGA",
-      "logo": "/assets/images/brands/naga.svg"
+      "logo": "/assets/stores/naga/logo.svg"
     }
   },
   {
@@ -4491,7 +4491,7 @@
     "store": {
       "id": "naga",
       "name": "NAGA",
-      "logo": "/assets/images/brands/naga.svg"
+      "logo": "/assets/stores/naga/logo.svg"
     }
   },
   {
@@ -4515,7 +4515,7 @@
     "store": {
       "id": "naga",
       "name": "NAGA",
-      "logo": "/assets/images/brands/naga.svg"
+      "logo": "/assets/stores/naga/logo.svg"
     }
   },
   {
@@ -4539,7 +4539,7 @@
     "store": {
       "id": "cheapvuelos",
       "name": "Cheapvuelos",
-      "logo": "/assets/images/brands/cheapvuelos.svg"
+      "logo": "/assets/stores/cheapvuelos/logo.svg"
     }
   },
   {
@@ -4563,7 +4563,7 @@
     "store": {
       "id": "cheapvuelos",
       "name": "Cheapvuelos",
-      "logo": "/assets/images/brands/cheapvuelos.svg"
+      "logo": "/assets/stores/cheapvuelos/logo.svg"
     }
   },
   {
@@ -4587,7 +4587,7 @@
     "store": {
       "id": "cheapvuelos",
       "name": "Cheapvuelos",
-      "logo": "/assets/images/brands/cheapvuelos.svg"
+      "logo": "/assets/stores/cheapvuelos/logo.svg"
     }
   },
   {
@@ -4611,7 +4611,7 @@
     "store": {
       "id": "cheapvuelos",
       "name": "Cheapvuelos",
-      "logo": "/assets/images/brands/cheapvuelos.svg"
+      "logo": "/assets/stores/cheapvuelos/logo.svg"
     }
   },
   {
@@ -4635,7 +4635,7 @@
     "store": {
       "id": "cheapvuelos",
       "name": "Cheapvuelos",
-      "logo": "/assets/images/brands/cheapvuelos.svg"
+      "logo": "/assets/stores/cheapvuelos/logo.svg"
     }
   },
   {
@@ -4659,7 +4659,7 @@
     "store": {
       "id": "cheapvuelos",
       "name": "Cheapvuelos",
-      "logo": "/assets/images/brands/cheapvuelos.svg"
+      "logo": "/assets/stores/cheapvuelos/logo.svg"
     }
   },
   {
@@ -4683,7 +4683,7 @@
     "store": {
       "id": "cheapvuelos",
       "name": "Cheapvuelos",
-      "logo": "/assets/images/brands/cheapvuelos.svg"
+      "logo": "/assets/stores/cheapvuelos/logo.svg"
     }
   },
   {
@@ -4707,7 +4707,7 @@
     "store": {
       "id": "cheapvuelos",
       "name": "Cheapvuelos",
-      "logo": "/assets/images/brands/cheapvuelos.svg"
+      "logo": "/assets/stores/cheapvuelos/logo.svg"
     }
   },
   {
@@ -4731,7 +4731,7 @@
     "store": {
       "id": "cheapvuelos",
       "name": "Cheapvuelos",
-      "logo": "/assets/images/brands/cheapvuelos.svg"
+      "logo": "/assets/stores/cheapvuelos/logo.svg"
     }
   },
   {
@@ -4755,7 +4755,7 @@
     "store": {
       "id": "cheapvuelos",
       "name": "Cheapvuelos",
-      "logo": "/assets/images/brands/cheapvuelos.svg"
+      "logo": "/assets/stores/cheapvuelos/logo.svg"
     }
   },
   {
@@ -4779,7 +4779,7 @@
     "store": {
       "id": "cheapvuelos",
       "name": "Cheapvuelos",
-      "logo": "/assets/images/brands/cheapvuelos.svg"
+      "logo": "/assets/stores/cheapvuelos/logo.svg"
     }
   },
   {
@@ -4803,7 +4803,7 @@
     "store": {
       "id": "cheapvuelos",
       "name": "Cheapvuelos",
-      "logo": "/assets/images/brands/cheapvuelos.svg"
+      "logo": "/assets/stores/cheapvuelos/logo.svg"
     }
   },
   {
@@ -4828,7 +4828,7 @@
     "store": {
       "id": "redmagic",
       "name": "REDMAGIC",
-      "logo": "/assets/images/brands/redmagic.svg"
+      "logo": "/assets/stores/redmagic/logo.svg"
     }
   },
   {
@@ -4853,7 +4853,7 @@
     "store": {
       "id": "redmagic",
       "name": "REDMAGIC",
-      "logo": "/assets/images/brands/redmagic.svg"
+      "logo": "/assets/stores/redmagic/logo.svg"
     }
   },
   {
@@ -4878,7 +4878,7 @@
     "store": {
       "id": "redmagic",
       "name": "REDMAGIC",
-      "logo": "/assets/images/brands/redmagic.svg"
+      "logo": "/assets/stores/redmagic/logo.svg"
     }
   },
   {
@@ -4903,7 +4903,7 @@
     "store": {
       "id": "redmagic",
       "name": "REDMAGIC",
-      "logo": "/assets/images/brands/redmagic.svg"
+      "logo": "/assets/stores/redmagic/logo.svg"
     }
   },
   {
@@ -4928,7 +4928,7 @@
     "store": {
       "id": "redmagic",
       "name": "REDMAGIC",
-      "logo": "/assets/images/brands/redmagic.svg"
+      "logo": "/assets/stores/redmagic/logo.svg"
     }
   },
   {
@@ -4953,7 +4953,7 @@
     "store": {
       "id": "redmagic",
       "name": "REDMAGIC",
-      "logo": "/assets/images/brands/redmagic.svg"
+      "logo": "/assets/stores/redmagic/logo.svg"
     }
   },
   {
@@ -4978,7 +4978,7 @@
     "store": {
       "id": "redmagic",
       "name": "REDMAGIC",
-      "logo": "/assets/images/brands/redmagic.svg"
+      "logo": "/assets/stores/redmagic/logo.svg"
     }
   },
   {
@@ -5003,7 +5003,7 @@
     "store": {
       "id": "redmagic",
       "name": "REDMAGIC",
-      "logo": "/assets/images/brands/redmagic.svg"
+      "logo": "/assets/stores/redmagic/logo.svg"
     }
   },
   {
@@ -5028,7 +5028,7 @@
     "store": {
       "id": "redmagic",
       "name": "REDMAGIC",
-      "logo": "/assets/images/brands/redmagic.svg"
+      "logo": "/assets/stores/redmagic/logo.svg"
     }
   },
   {
@@ -5053,7 +5053,7 @@
     "store": {
       "id": "redmagic",
       "name": "REDMAGIC",
-      "logo": "/assets/images/brands/redmagic.svg"
+      "logo": "/assets/stores/redmagic/logo.svg"
     }
   },
   {
@@ -5078,7 +5078,7 @@
     "store": {
       "id": "redmagic",
       "name": "REDMAGIC",
-      "logo": "/assets/images/brands/redmagic.svg"
+      "logo": "/assets/stores/redmagic/logo.svg"
     }
   },
   {
@@ -5103,7 +5103,7 @@
     "store": {
       "id": "redmagic",
       "name": "REDMAGIC",
-      "logo": "/assets/images/brands/redmagic.svg"
+      "logo": "/assets/stores/redmagic/logo.svg"
     }
   },
   {
@@ -5128,7 +5128,7 @@
     "store": {
       "id": "redmagic",
       "name": "REDMAGIC",
-      "logo": "/assets/images/brands/redmagic.svg"
+      "logo": "/assets/stores/redmagic/logo.svg"
     }
   },
   {
@@ -5153,7 +5153,7 @@
     "store": {
       "id": "redmagic",
       "name": "REDMAGIC",
-      "logo": "/assets/images/brands/redmagic.svg"
+      "logo": "/assets/stores/redmagic/logo.svg"
     }
   },
   {
@@ -5389,7 +5389,7 @@
     "store": {
       "id": "keycense",
       "name": "Keycense",
-      "logo": "/assets/images/brands/keycense.svg"
+      "logo": "/assets/stores/keycense/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -5410,7 +5410,7 @@
     "store": {
       "id": "keycense",
       "name": "Keycense",
-      "logo": "/assets/images/brands/keycense.svg"
+      "logo": "/assets/stores/keycense/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -5431,7 +5431,7 @@
     "store": {
       "id": "keycense",
       "name": "Keycense",
-      "logo": "/assets/images/brands/keycense.svg"
+      "logo": "/assets/stores/keycense/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -5452,7 +5452,7 @@
     "store": {
       "id": "keycense",
       "name": "Keycense",
-      "logo": "/assets/images/brands/keycense.svg"
+      "logo": "/assets/stores/keycense/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -5473,7 +5473,7 @@
     "store": {
       "id": "keycense",
       "name": "Keycense",
-      "logo": "/assets/images/brands/keycense.svg"
+      "logo": "/assets/stores/keycense/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -5494,7 +5494,7 @@
     "store": {
       "id": "crsed",
       "name": "CRSED: F.O.A.D.",
-      "logo": "/assets/images/brands/crsed.svg"
+      "logo": "/assets/stores/crsed/logo.svg"
     },
     "category": "Gaming"
   },
@@ -5515,7 +5515,7 @@
     "store": {
       "id": "crsed",
       "name": "CRSED: F.O.A.D.",
-      "logo": "/assets/images/brands/crsed.svg"
+      "logo": "/assets/stores/crsed/logo.svg"
     },
     "category": "Gaming"
   },
@@ -5536,7 +5536,7 @@
     "store": {
       "id": "crsed",
       "name": "CRSED: F.O.A.D.",
-      "logo": "/assets/images/brands/crsed.svg"
+      "logo": "/assets/stores/crsed/logo.svg"
     },
     "category": "Gaming"
   },
@@ -5557,7 +5557,7 @@
     "store": {
       "id": "crsed",
       "name": "CRSED: F.O.A.D.",
-      "logo": "/assets/images/brands/crsed.svg"
+      "logo": "/assets/stores/crsed/logo.svg"
     },
     "category": "Gaming"
   },
@@ -5578,7 +5578,7 @@
     "store": {
       "id": "crsed",
       "name": "CRSED: F.O.A.D.",
-      "logo": "/assets/images/brands/crsed.svg"
+      "logo": "/assets/stores/crsed/logo.svg"
     },
     "category": "Gaming"
   },
@@ -5599,7 +5599,7 @@
     "store": {
       "id": "crsed",
       "name": "CRSED: F.O.A.D.",
-      "logo": "/assets/images/brands/crsed.svg"
+      "logo": "/assets/stores/crsed/logo.svg"
     },
     "category": "Gaming"
   },
@@ -5620,7 +5620,7 @@
     "store": {
       "id": "crsed",
       "name": "CRSED: F.O.A.D.",
-      "logo": "/assets/images/brands/crsed.svg"
+      "logo": "/assets/stores/crsed/logo.svg"
     },
     "category": "Gaming"
   },
@@ -5641,7 +5641,7 @@
     "store": {
       "id": "crsed",
       "name": "CRSED: F.O.A.D.",
-      "logo": "/assets/images/brands/crsed.svg"
+      "logo": "/assets/stores/crsed/logo.svg"
     },
     "category": "Gaming"
   },
@@ -5662,7 +5662,7 @@
     "store": {
       "id": "placeit",
       "name": "Placeit by Envato",
-      "logo": "/assets/images/brands/placeit.svg"
+      "logo": "/assets/stores/placeit/logo.svg"
     },
     "category": "Design & Creative"
   },
@@ -5683,7 +5683,7 @@
     "store": {
       "id": "placeit",
       "name": "Placeit by Envato",
-      "logo": "/assets/images/brands/placeit.svg"
+      "logo": "/assets/stores/placeit/logo.svg"
     },
     "category": "Design & Creative"
   },
@@ -5704,7 +5704,7 @@
     "store": {
       "id": "placeit",
       "name": "Placeit by Envato",
-      "logo": "/assets/images/brands/placeit.svg"
+      "logo": "/assets/stores/placeit/logo.svg"
     },
     "category": "Design & Creative"
   },
@@ -5725,7 +5725,7 @@
     "store": {
       "id": "placeit",
       "name": "Placeit by Envato",
-      "logo": "/assets/images/brands/placeit.svg"
+      "logo": "/assets/stores/placeit/logo.svg"
     },
     "category": "Design & Creative"
   },
@@ -5746,7 +5746,7 @@
     "store": {
       "id": "placeit",
       "name": "Placeit by Envato",
-      "logo": "/assets/images/brands/placeit.svg"
+      "logo": "/assets/stores/placeit/logo.svg"
     },
     "category": "Design & Creative"
   },
@@ -5767,7 +5767,7 @@
     "store": {
       "id": "placeit",
       "name": "Placeit by Envato",
-      "logo": "/assets/images/brands/placeit.svg"
+      "logo": "/assets/stores/placeit/logo.svg"
     },
     "category": "Design & Creative"
   },
@@ -5788,7 +5788,7 @@
     "store": {
       "id": "placeit",
       "name": "Placeit by Envato",
-      "logo": "/assets/images/brands/placeit.svg"
+      "logo": "/assets/stores/placeit/logo.svg"
     },
     "category": "Design & Creative"
   },
@@ -5809,7 +5809,7 @@
     "store": {
       "id": "placeit",
       "name": "Placeit by Envato",
-      "logo": "/assets/images/brands/placeit.svg"
+      "logo": "/assets/stores/placeit/logo.svg"
     },
     "category": "Design & Creative"
   },
@@ -5830,7 +5830,7 @@
     "store": {
       "id": "f-secure",
       "name": "F-Secure",
-      "logo": "/assets/images/brands/f-secure.svg"
+      "logo": "/assets/stores/f-secure/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -5851,7 +5851,7 @@
     "store": {
       "id": "f-secure",
       "name": "F-Secure",
-      "logo": "/assets/images/brands/f-secure.svg"
+      "logo": "/assets/stores/f-secure/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -5872,7 +5872,7 @@
     "store": {
       "id": "f-secure",
       "name": "F-Secure",
-      "logo": "/assets/images/brands/f-secure.svg"
+      "logo": "/assets/stores/f-secure/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -5893,7 +5893,7 @@
     "store": {
       "id": "lenovo",
       "name": "Lenovo",
-      "logo": "/assets/images/brands/lenovo.svg"
+      "logo": "/assets/stores/lenovo/logo.svg"
     },
     "category": "Computers & Technology"
   },
@@ -5914,7 +5914,7 @@
     "store": {
       "id": "lenovo",
       "name": "Lenovo",
-      "logo": "/assets/images/brands/lenovo.svg"
+      "logo": "/assets/stores/lenovo/logo.svg"
     },
     "category": "Computers & Technology"
   },
@@ -5935,7 +5935,7 @@
     "store": {
       "id": "lenovo",
       "name": "Lenovo",
-      "logo": "/assets/images/brands/lenovo.svg"
+      "logo": "/assets/stores/lenovo/logo.svg"
     },
     "category": "Computers & Technology"
   },
@@ -5956,7 +5956,7 @@
     "store": {
       "id": "lenovo",
       "name": "Lenovo",
-      "logo": "/assets/images/brands/lenovo.svg"
+      "logo": "/assets/stores/lenovo/logo.svg"
     },
     "category": "Computers & Technology"
   },
@@ -5977,7 +5977,7 @@
     "store": {
       "id": "lenovo",
       "name": "Lenovo",
-      "logo": "/assets/images/brands/lenovo.svg"
+      "logo": "/assets/stores/lenovo/logo.svg"
     },
     "category": "Computers & Technology"
   },
@@ -5998,7 +5998,7 @@
     "store": {
       "id": "lenovo",
       "name": "Lenovo",
-      "logo": "/assets/images/brands/lenovo.svg"
+      "logo": "/assets/stores/lenovo/logo.svg"
     },
     "category": "Computers & Technology"
   },
@@ -6019,7 +6019,7 @@
     "store": {
       "id": "lenovo",
       "name": "Lenovo",
-      "logo": "/assets/images/brands/lenovo.svg"
+      "logo": "/assets/stores/lenovo/logo.svg"
     },
     "category": "Computers & Technology"
   },
@@ -6040,7 +6040,7 @@
     "store": {
       "id": "lenovo",
       "name": "Lenovo",
-      "logo": "/assets/images/brands/lenovo.svg"
+      "logo": "/assets/stores/lenovo/logo.svg"
     },
     "category": "Computers & Technology"
   },
@@ -6061,7 +6061,7 @@
     "store": {
       "id": "lenovo",
       "name": "Lenovo",
-      "logo": "/assets/images/brands/lenovo.svg"
+      "logo": "/assets/stores/lenovo/logo.svg"
     },
     "category": "Computers & Technology"
   },
@@ -6082,7 +6082,7 @@
     "store": {
       "id": "lenovo",
       "name": "Lenovo",
-      "logo": "/assets/images/brands/lenovo.svg"
+      "logo": "/assets/stores/lenovo/logo.svg"
     },
     "category": "Computers & Technology"
   },
@@ -6103,7 +6103,7 @@
     "store": {
       "id": "lenovo",
       "name": "Lenovo",
-      "logo": "/assets/images/brands/lenovo.svg"
+      "logo": "/assets/stores/lenovo/logo.svg"
     },
     "category": "Computers & Technology"
   },
@@ -6124,7 +6124,7 @@
     "store": {
       "id": "lenovo",
       "name": "Lenovo",
-      "logo": "/assets/images/brands/lenovo.svg"
+      "logo": "/assets/stores/lenovo/logo.svg"
     },
     "category": "Computers & Technology"
   },
@@ -6145,7 +6145,7 @@
     "store": {
       "id": "lenovo",
       "name": "Lenovo",
-      "logo": "/assets/images/brands/lenovo.svg"
+      "logo": "/assets/stores/lenovo/logo.svg"
     },
     "category": "Computers & Technology"
   },
@@ -6166,7 +6166,7 @@
     "store": {
       "id": "lenovo",
       "name": "Lenovo",
-      "logo": "/assets/images/brands/lenovo.svg"
+      "logo": "/assets/stores/lenovo/logo.svg"
     },
     "category": "Computers & Technology"
   },
@@ -6187,7 +6187,7 @@
     "store": {
       "id": "lenovo",
       "name": "Lenovo",
-      "logo": "/assets/images/brands/lenovo.svg"
+      "logo": "/assets/stores/lenovo/logo.svg"
     },
     "category": "Computers & Technology"
   },
@@ -6208,7 +6208,7 @@
     "store": {
       "id": "lenovo",
       "name": "Lenovo",
-      "logo": "/assets/images/brands/lenovo.svg"
+      "logo": "/assets/stores/lenovo/logo.svg"
     },
     "category": "Computers & Technology"
   },
@@ -6229,7 +6229,7 @@
     "store": {
       "id": "lenovo",
       "name": "Lenovo",
-      "logo": "/assets/images/brands/lenovo.svg"
+      "logo": "/assets/stores/lenovo/logo.svg"
     },
     "category": "Computers & Technology"
   },
@@ -6250,7 +6250,7 @@
     "store": {
       "id": "lenovo",
       "name": "Lenovo",
-      "logo": "/assets/images/brands/lenovo.svg"
+      "logo": "/assets/stores/lenovo/logo.svg"
     },
     "category": "Computers & Technology"
   },
@@ -6271,7 +6271,7 @@
     "store": {
       "id": "lenovo",
       "name": "Lenovo",
-      "logo": "/assets/images/brands/lenovo.svg"
+      "logo": "/assets/stores/lenovo/logo.svg"
     },
     "category": "Computers & Technology"
   },
@@ -6292,7 +6292,7 @@
     "store": {
       "id": "lenovo",
       "name": "Lenovo",
-      "logo": "/assets/images/brands/lenovo.svg"
+      "logo": "/assets/stores/lenovo/logo.svg"
     },
     "category": "Computers & Technology"
   },
@@ -6313,7 +6313,7 @@
     "store": {
       "id": "lenovo",
       "name": "Lenovo",
-      "logo": "/assets/images/brands/lenovo.svg"
+      "logo": "/assets/stores/lenovo/logo.svg"
     },
     "category": "Computers & Technology"
   },
@@ -6334,7 +6334,7 @@
     "store": {
       "id": "lenovo",
       "name": "Lenovo",
-      "logo": "/assets/images/brands/lenovo.svg"
+      "logo": "/assets/stores/lenovo/logo.svg"
     },
     "category": "Computers & Technology"
   },
@@ -6355,7 +6355,7 @@
     "store": {
       "id": "lenovo",
       "name": "Lenovo",
-      "logo": "/assets/images/brands/lenovo.svg"
+      "logo": "/assets/stores/lenovo/logo.svg"
     },
     "category": "Computers & Technology"
   },
@@ -6376,7 +6376,7 @@
     "store": {
       "id": "lenovo",
       "name": "Lenovo",
-      "logo": "/assets/images/brands/lenovo.svg"
+      "logo": "/assets/stores/lenovo/logo.svg"
     },
     "category": "Computers & Technology"
   },
@@ -6397,7 +6397,7 @@
     "store": {
       "id": "lenovo",
       "name": "Lenovo",
-      "logo": "/assets/images/brands/lenovo.svg"
+      "logo": "/assets/stores/lenovo/logo.svg"
     },
     "category": "Computers & Technology"
   },
@@ -6418,7 +6418,7 @@
     "store": {
       "id": "lenovo",
       "name": "Lenovo",
-      "logo": "/assets/images/brands/lenovo.svg"
+      "logo": "/assets/stores/lenovo/logo.svg"
     },
     "category": "Computers & Technology"
   },
@@ -6439,7 +6439,7 @@
     "store": {
       "id": "lenovo",
       "name": "Lenovo",
-      "logo": "/assets/images/brands/lenovo.svg"
+      "logo": "/assets/stores/lenovo/logo.svg"
     },
     "category": "Computers & Technology"
   },
@@ -6460,7 +6460,7 @@
     "store": {
       "id": "lenovo",
       "name": "Lenovo",
-      "logo": "/assets/images/brands/lenovo.svg"
+      "logo": "/assets/stores/lenovo/logo.svg"
     },
     "category": "Computers & Technology"
   },
@@ -6481,7 +6481,7 @@
     "store": {
       "id": "lenovo",
       "name": "Lenovo",
-      "logo": "/assets/images/brands/lenovo.svg"
+      "logo": "/assets/stores/lenovo/logo.svg"
     },
     "category": "Computers & Technology"
   },
@@ -6502,7 +6502,7 @@
     "store": {
       "id": "lenovo",
       "name": "Lenovo",
-      "logo": "/assets/images/brands/lenovo.svg"
+      "logo": "/assets/stores/lenovo/logo.svg"
     },
     "category": "Computers & Technology"
   },
@@ -6523,7 +6523,7 @@
     "store": {
       "id": "forcedrop",
       "name": "ForceDrop",
-      "logo": "/assets/images/brands/forcedrop.svg"
+      "logo": "/assets/stores/forcedrop/logo.svg"
     },
     "category": "Gaming"
   },
@@ -6544,7 +6544,7 @@
     "store": {
       "id": "forcedrop",
       "name": "ForceDrop",
-      "logo": "/assets/images/brands/forcedrop.svg"
+      "logo": "/assets/stores/forcedrop/logo.svg"
     },
     "category": "Gaming"
   },
@@ -6565,7 +6565,7 @@
     "store": {
       "id": "forcedrop",
       "name": "ForceDrop",
-      "logo": "/assets/images/brands/forcedrop.svg"
+      "logo": "/assets/stores/forcedrop/logo.svg"
     },
     "category": "Gaming"
   },
@@ -6586,7 +6586,7 @@
     "store": {
       "id": "forcedrop",
       "name": "ForceDrop",
-      "logo": "/assets/images/brands/forcedrop.svg"
+      "logo": "/assets/stores/forcedrop/logo.svg"
     },
     "category": "Gaming"
   },
@@ -6607,7 +6607,7 @@
     "store": {
       "id": "forcedrop",
       "name": "ForceDrop",
-      "logo": "/assets/images/brands/forcedrop.svg"
+      "logo": "/assets/stores/forcedrop/logo.svg"
     },
     "category": "Gaming"
   },
@@ -6628,7 +6628,7 @@
     "store": {
       "id": "godlike-host",
       "name": "GODLIKE.Host",
-      "logo": "/assets/images/brands/godlike-host.svg"
+      "logo": "/assets/stores/godlike-host/logo.svg"
     },
     "category": "Web Hosting"
   },
@@ -6649,7 +6649,7 @@
     "store": {
       "id": "godlike-host",
       "name": "GODLIKE.Host",
-      "logo": "/assets/images/brands/godlike-host.svg"
+      "logo": "/assets/stores/godlike-host/logo.svg"
     },
     "category": "Web Hosting"
   },
@@ -6670,7 +6670,7 @@
     "store": {
       "id": "godlike-host",
       "name": "GODLIKE.Host",
-      "logo": "/assets/images/brands/godlike-host.svg"
+      "logo": "/assets/stores/godlike-host/logo.svg"
     },
     "category": "Web Hosting"
   },
@@ -6691,7 +6691,7 @@
     "store": {
       "id": "godlike-host",
       "name": "GODLIKE.Host",
-      "logo": "/assets/images/brands/godlike-host.svg"
+      "logo": "/assets/stores/godlike-host/logo.svg"
     },
     "category": "Web Hosting"
   },
@@ -6712,7 +6712,7 @@
     "store": {
       "id": "godlike-host",
       "name": "GODLIKE.Host",
-      "logo": "/assets/images/brands/godlike-host.svg"
+      "logo": "/assets/stores/godlike-host/logo.svg"
     },
     "category": "Web Hosting"
   },
@@ -6733,7 +6733,7 @@
     "store": {
       "id": "godlike-host",
       "name": "GODLIKE.Host",
-      "logo": "/assets/images/brands/godlike-host.svg"
+      "logo": "/assets/stores/godlike-host/logo.svg"
     },
     "category": "Web Hosting"
   },
@@ -6754,7 +6754,7 @@
     "store": {
       "id": "godlike-host",
       "name": "GODLIKE.Host",
-      "logo": "/assets/images/brands/godlike-host.svg"
+      "logo": "/assets/stores/godlike-host/logo.svg"
     },
     "category": "Web Hosting"
   },
@@ -6775,7 +6775,7 @@
     "store": {
       "id": "vectorstock",
       "name": "VectorStock",
-      "logo": "/assets/images/brands/vectorstock.svg"
+      "logo": "/assets/stores/vectorstock/logo.svg"
     },
     "category": "Design & Creative"
   },
@@ -6796,7 +6796,7 @@
     "store": {
       "id": "vectorstock",
       "name": "VectorStock",
-      "logo": "/assets/images/brands/vectorstock.svg"
+      "logo": "/assets/stores/vectorstock/logo.svg"
     },
     "category": "Design & Creative"
   },
@@ -6817,7 +6817,7 @@
     "store": {
       "id": "vectorstock",
       "name": "VectorStock",
-      "logo": "/assets/images/brands/vectorstock.svg"
+      "logo": "/assets/stores/vectorstock/logo.svg"
     },
     "category": "Design & Creative"
   },
@@ -6838,7 +6838,7 @@
     "store": {
       "id": "vectorstock",
       "name": "VectorStock",
-      "logo": "/assets/images/brands/vectorstock.svg"
+      "logo": "/assets/stores/vectorstock/logo.svg"
     },
     "category": "Design & Creative"
   },
@@ -6859,7 +6859,7 @@
     "store": {
       "id": "vectorstock",
       "name": "VectorStock",
-      "logo": "/assets/images/brands/vectorstock.svg"
+      "logo": "/assets/stores/vectorstock/logo.svg"
     },
     "category": "Design & Creative"
   },
@@ -6880,7 +6880,7 @@
     "store": {
       "id": "enlisted",
       "name": "Enlisted",
-      "logo": "/assets/images/brands/enlisted.svg"
+      "logo": "/assets/stores/enlisted/logo.svg"
     },
     "category": "Gaming"
   },
@@ -6901,7 +6901,7 @@
     "store": {
       "id": "enlisted",
       "name": "Enlisted",
-      "logo": "/assets/images/brands/enlisted.svg"
+      "logo": "/assets/stores/enlisted/logo.svg"
     },
     "category": "Gaming"
   },
@@ -6922,7 +6922,7 @@
     "store": {
       "id": "enlisted",
       "name": "Enlisted",
-      "logo": "/assets/images/brands/enlisted.svg"
+      "logo": "/assets/stores/enlisted/logo.svg"
     },
     "category": "Gaming"
   },
@@ -6943,7 +6943,7 @@
     "store": {
       "id": "enlisted",
       "name": "Enlisted",
-      "logo": "/assets/images/brands/enlisted.svg"
+      "logo": "/assets/stores/enlisted/logo.svg"
     },
     "category": "Gaming"
   },
@@ -6964,7 +6964,7 @@
     "store": {
       "id": "crossout",
       "name": "Crossout",
-      "logo": "/assets/images/brands/crossout.svg"
+      "logo": "/assets/stores/crossout/logo.svg"
     },
     "category": "Gaming"
   },
@@ -6985,7 +6985,7 @@
     "store": {
       "id": "crossout",
       "name": "Crossout",
-      "logo": "/assets/images/brands/crossout.svg"
+      "logo": "/assets/stores/crossout/logo.svg"
     },
     "category": "Gaming"
   },
@@ -7006,7 +7006,7 @@
     "store": {
       "id": "crossout",
       "name": "Crossout",
-      "logo": "/assets/images/brands/crossout.svg"
+      "logo": "/assets/stores/crossout/logo.svg"
     },
     "category": "Gaming"
   },
@@ -7027,7 +7027,7 @@
     "store": {
       "id": "crossout",
       "name": "Crossout",
-      "logo": "/assets/images/brands/crossout.svg"
+      "logo": "/assets/stores/crossout/logo.svg"
     },
     "category": "Gaming"
   },
@@ -7048,7 +7048,7 @@
     "store": {
       "id": "crossout",
       "name": "Crossout",
-      "logo": "/assets/images/brands/crossout.svg"
+      "logo": "/assets/stores/crossout/logo.svg"
     },
     "category": "Gaming"
   },
@@ -7069,7 +7069,7 @@
     "store": {
       "id": "doctronic-us",
       "name": "Doctronic US",
-      "logo": "/assets/images/brands/doctronic.svg"
+      "logo": "/assets/stores/doctronic-us/logo.svg"
     },
     "category": "Beauty & Personal Care"
   },
@@ -7090,7 +7090,7 @@
     "store": {
       "id": "doctronic-us",
       "name": "Doctronic US",
-      "logo": "/assets/images/brands/doctronic.svg"
+      "logo": "/assets/stores/doctronic-us/logo.svg"
     },
     "category": "Beauty & Personal Care"
   },
@@ -7111,7 +7111,7 @@
     "store": {
       "id": "doctronic-us",
       "name": "Doctronic US",
-      "logo": "/assets/images/brands/doctronic.svg"
+      "logo": "/assets/stores/doctronic-us/logo.svg"
     },
     "category": "Beauty & Personal Care"
   },
@@ -7132,7 +7132,7 @@
     "store": {
       "id": "doctronic-us",
       "name": "Doctronic US",
-      "logo": "/assets/images/brands/doctronic.svg"
+      "logo": "/assets/stores/doctronic-us/logo.svg"
     },
     "category": "Beauty & Personal Care"
   },
@@ -7153,7 +7153,7 @@
     "store": {
       "id": "doctronic-us",
       "name": "Doctronic US",
-      "logo": "/assets/images/brands/doctronic.svg"
+      "logo": "/assets/stores/doctronic-us/logo.svg"
     },
     "category": "Beauty & Personal Care"
   },
@@ -7174,7 +7174,7 @@
     "store": {
       "id": "doctronic-us",
       "name": "Doctronic US",
-      "logo": "/assets/images/brands/doctronic.svg"
+      "logo": "/assets/stores/doctronic-us/logo.svg"
     },
     "category": "Beauty & Personal Care"
   },
@@ -7195,7 +7195,7 @@
     "store": {
       "id": "movavi",
       "name": "Movavi",
-      "logo": "/assets/images/brands/movavi.svg"
+      "logo": "/assets/stores/movavi/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -7216,7 +7216,7 @@
     "store": {
       "id": "movavi",
       "name": "Movavi",
-      "logo": "/assets/images/brands/movavi.svg"
+      "logo": "/assets/stores/movavi/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -7237,7 +7237,7 @@
     "store": {
       "id": "movavi",
       "name": "Movavi",
-      "logo": "/assets/images/brands/movavi.svg"
+      "logo": "/assets/stores/movavi/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -7258,7 +7258,7 @@
     "store": {
       "id": "movavi",
       "name": "Movavi",
-      "logo": "/assets/images/brands/movavi.svg"
+      "logo": "/assets/stores/movavi/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -7279,7 +7279,7 @@
     "store": {
       "id": "movavi",
       "name": "Movavi",
-      "logo": "/assets/images/brands/movavi.svg"
+      "logo": "/assets/stores/movavi/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -7300,7 +7300,7 @@
     "store": {
       "id": "movavi",
       "name": "Movavi",
-      "logo": "/assets/images/brands/movavi.svg"
+      "logo": "/assets/stores/movavi/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -7554,7 +7554,7 @@
     "store": {
       "id": "alibaba",
       "name": "Alibaba",
-      "logo": "/assets/images/brands/alibaba.svg"
+      "logo": "/assets/stores/alibaba/logo.svg"
     },
     "discount": "$20 OFF",
     "badges": [
@@ -7577,7 +7577,7 @@
     "store": {
       "id": "alibaba",
       "name": "Alibaba",
-      "logo": "/assets/images/brands/alibaba.svg"
+      "logo": "/assets/stores/alibaba/logo.svg"
     },
     "discount": "UP TO 80% OFF",
     "badges": [
@@ -7600,7 +7600,7 @@
     "store": {
       "id": "alibaba",
       "name": "Alibaba",
-      "logo": "/assets/images/brands/alibaba.svg"
+      "logo": "/assets/stores/alibaba/logo.svg"
     },
     "discount": "UP TO 50% OFF",
     "badges": [
@@ -7623,7 +7623,7 @@
     "store": {
       "id": "alibaba",
       "name": "Alibaba",
-      "logo": "/assets/images/brands/alibaba.svg"
+      "logo": "/assets/stores/alibaba/logo.svg"
     },
     "discount": "LOW MOQ SAMPLES",
     "badges": [
@@ -7669,7 +7669,7 @@
     "store": {
       "id": "flyfi",
       "name": "Flyfi",
-      "logo": "/assets/images/brands/flyfi.svg"
+      "logo": "/assets/stores/flyfi/logo.svg"
     },
     "discount": "CRYPTO TRAVEL",
     "code": null,
@@ -7693,7 +7693,7 @@
     "store": {
       "id": "flyfi",
       "name": "Flyfi",
-      "logo": "/assets/images/brands/flyfi.svg"
+      "logo": "/assets/stores/flyfi/logo.svg"
     },
     "discount": "UAE SPECIAL",
     "code": null,
@@ -7716,7 +7716,7 @@
     "store": {
       "id": "flyfi",
       "name": "Flyfi",
-      "logo": "/assets/images/brands/flyfi.svg"
+      "logo": "/assets/stores/flyfi/logo.svg"
     },
     "discount": "BITCOIN PAY",
     "code": null,
@@ -7740,7 +7740,7 @@
     "store": {
       "id": "flyfi",
       "name": "Flyfi",
-      "logo": "/assets/images/brands/flyfi.svg"
+      "logo": "/assets/stores/flyfi/logo.svg"
     },
     "discount": "ETHEREUM PAY",
     "code": null,
@@ -7763,7 +7763,7 @@
     "store": {
       "id": "flyfi",
       "name": "Flyfi",
-      "logo": "/assets/images/brands/flyfi.svg"
+      "logo": "/assets/stores/flyfi/logo.svg"
     },
     "discount": "NO KYC",
     "code": null,
@@ -7786,7 +7786,7 @@
     "store": {
       "id": "flyfi",
       "name": "Flyfi",
-      "logo": "/assets/images/brands/flyfi.svg"
+      "logo": "/assets/stores/flyfi/logo.svg"
     },
     "discount": "STABLECOIN",
     "code": null,
@@ -7809,7 +7809,7 @@
     "store": {
       "id": "flyfi",
       "name": "Flyfi",
-      "logo": "/assets/images/brands/flyfi.svg"
+      "logo": "/assets/stores/flyfi/logo.svg"
     },
     "discount": "EVENT PASS",
     "code": null,
@@ -7832,7 +7832,7 @@
     "store": {
       "id": "flyfi",
       "name": "Flyfi",
-      "logo": "/assets/images/brands/flyfi.svg"
+      "logo": "/assets/stores/flyfi/logo.svg"
     },
     "discount": "LUXURY STAYS",
     "code": null,
@@ -7855,7 +7855,7 @@
     "store": {
       "id": "flyfi",
       "name": "Flyfi",
-      "logo": "/assets/images/brands/flyfi.svg"
+      "logo": "/assets/stores/flyfi/logo.svg"
     },
     "discount": "BEST VALUE",
     "code": null,
@@ -7878,7 +7878,7 @@
     "store": {
       "id": "flyfi",
       "name": "Flyfi",
-      "logo": "/assets/images/brands/flyfi.svg"
+      "logo": "/assets/stores/flyfi/logo.svg"
     },
     "discount": "INSTANT VOUCHER",
     "code": null,
@@ -7901,7 +7901,7 @@
     "store": {
       "id": "war-thunder",
       "name": "War Thunder",
-      "logo": "/assets/images/brands/war-thunder.svg"
+      "logo": "/assets/stores/war-thunder/logo.svg"
     },
     "discount": "FREE BONUS",
     "code": null,
@@ -7925,7 +7925,7 @@
     "store": {
       "id": "war-thunder",
       "name": "War Thunder",
-      "logo": "/assets/images/brands/war-thunder.svg"
+      "logo": "/assets/stores/war-thunder/logo.svg"
     },
     "discount": "FREE PLAY",
     "code": null,
@@ -7948,7 +7948,7 @@
     "store": {
       "id": "war-thunder",
       "name": "War Thunder",
-      "logo": "/assets/images/brands/war-thunder.svg"
+      "logo": "/assets/stores/war-thunder/logo.svg"
     },
     "discount": "2X BOOST",
     "code": null,
@@ -7972,7 +7972,7 @@
     "store": {
       "id": "war-thunder",
       "name": "War Thunder",
-      "logo": "/assets/images/brands/war-thunder.svg"
+      "logo": "/assets/stores/war-thunder/logo.svg"
     },
     "discount": "BEST VALUE",
     "code": null,
@@ -7995,7 +7995,7 @@
     "store": {
       "id": "war-thunder",
       "name": "War Thunder",
-      "logo": "/assets/images/brands/war-thunder.svg"
+      "logo": "/assets/stores/war-thunder/logo.svg"
     },
     "discount": "SPECIAL OFFER",
     "code": null,
@@ -8018,7 +8018,7 @@
     "store": {
       "id": "war-thunder",
       "name": "War Thunder",
-      "logo": "/assets/images/brands/war-thunder.svg"
+      "logo": "/assets/stores/war-thunder/logo.svg"
     },
     "discount": "STARTER PACK",
     "code": null,
@@ -8041,7 +8041,7 @@
     "store": {
       "id": "war-thunder",
       "name": "War Thunder",
-      "logo": "/assets/images/brands/war-thunder.svg"
+      "logo": "/assets/stores/war-thunder/logo.svg"
     },
     "discount": "PREMIUM ACCESS",
     "code": null,
@@ -8064,7 +8064,7 @@
     "store": {
       "id": "war-thunder",
       "name": "War Thunder",
-      "logo": "/assets/images/brands/war-thunder.svg"
+      "logo": "/assets/stores/war-thunder/logo.svg"
     },
     "discount": "EVENT REWARDS",
     "code": null,
@@ -8087,7 +8087,7 @@
     "store": {
       "id": "war-thunder",
       "name": "War Thunder",
-      "logo": "/assets/images/brands/war-thunder.svg"
+      "logo": "/assets/stores/war-thunder/logo.svg"
     },
     "discount": "BATTLE PASS",
     "code": null,
@@ -8110,7 +8110,7 @@
     "store": {
       "id": "war-thunder",
       "name": "War Thunder",
-      "logo": "/assets/images/brands/war-thunder.svg"
+      "logo": "/assets/stores/war-thunder/logo.svg"
     },
     "discount": "OFFICIAL STORE",
     "code": null,
@@ -8133,7 +8133,7 @@
     "store": {
       "id": "aliexpress",
       "name": "AliExpress",
-      "logo": "/assets/images/brands/aliexpress.svg"
+      "logo": "/assets/stores/aliexpress/logo.svg"
     },
     "discount": "$2 OFF",
     "code": "AFA2",
@@ -8166,7 +8166,7 @@
     "store": {
       "id": "aliexpress",
       "name": "AliExpress",
-      "logo": "/assets/images/brands/aliexpress.svg"
+      "logo": "/assets/stores/aliexpress/logo.svg"
     },
     "discount": "$9 OFF",
     "code": "AFA9",
@@ -8189,7 +8189,7 @@
     "store": {
       "id": "aliexpress",
       "name": "AliExpress",
-      "logo": "/assets/images/brands/aliexpress.svg"
+      "logo": "/assets/stores/aliexpress/logo.svg"
     },
     "discount": "$55 OFF",
     "code": "AFA55",
@@ -8212,7 +8212,7 @@
     "store": {
       "id": "aliexpress",
       "name": "AliExpress",
-      "logo": "/assets/images/brands/aliexpress.svg"
+      "logo": "/assets/stores/aliexpress/logo.svg"
     },
     "discount": "80% OFF",
     "code": null,
@@ -8235,7 +8235,7 @@
     "store": {
       "id": "aliexpress",
       "name": "AliExpress",
-      "logo": "/assets/images/brands/aliexpress.svg"
+      "logo": "/assets/stores/aliexpress/logo.svg"
     },
     "discount": "60% OFF",
     "code": null,
@@ -8257,7 +8257,7 @@
     "store": {
       "id": "aliexpress",
       "name": "AliExpress",
-      "logo": "/assets/images/brands/aliexpress.svg"
+      "logo": "/assets/stores/aliexpress/logo.svg"
     },
     "discount": "FREE SHIPPING",
     "code": null,
@@ -8279,7 +8279,7 @@
     "store": {
       "id": "aliexpress",
       "name": "AliExpress",
-      "logo": "/assets/images/brands/aliexpress.svg"
+      "logo": "/assets/stores/aliexpress/logo.svg"
     },
     "discount": "85% OFF",
     "code": null,
@@ -8301,7 +8301,7 @@
     "store": {
       "id": "wps-office",
       "name": "WPS Office",
-      "logo": "/assets/images/brands/wps-office.svg"
+      "logo": "/assets/stores/wps-office/logo.svg"
     },
     "discount": "70% OFF",
     "badges": [
@@ -8321,7 +8321,7 @@
     "store": {
       "id": "wps-office",
       "name": "WPS Office",
-      "logo": "/assets/images/brands/wps-office.svg"
+      "logo": "/assets/stores/wps-office/logo.svg"
     },
     "discount": "FREE",
     "badges": [
@@ -8341,7 +8341,7 @@
     "store": {
       "id": "hacoo",
       "name": "Hacoo",
-      "logo": "/assets/images/brands/hacoo.svg"
+      "logo": "/assets/stores/hacoo/logo.svg"
     },
     "discount": "14% OFF",
     "code": "NEWUSER14",
@@ -8365,7 +8365,7 @@
     "store": {
       "id": "hacoo",
       "name": "Hacoo",
-      "logo": "/assets/images/brands/hacoo.svg"
+      "logo": "/assets/stores/hacoo/logo.svg"
     },
     "discount": "20% OFF",
     "code": "TOP20",
@@ -8388,7 +8388,7 @@
     "store": {
       "id": "hacoo",
       "name": "Hacoo",
-      "logo": "/assets/images/brands/hacoo.svg"
+      "logo": "/assets/stores/hacoo/logo.svg"
     },
     "discount": "$2 OFF",
     "code": "OL39",
@@ -8411,7 +8411,7 @@
     "store": {
       "id": "hacoo",
       "name": "Hacoo",
-      "logo": "/assets/images/brands/hacoo.svg"
+      "logo": "/assets/stores/hacoo/logo.svg"
     },
     "discount": "5% OFF",
     "code": "SAUK11",
@@ -8434,7 +8434,7 @@
     "store": {
       "id": "hacoo",
       "name": "Hacoo",
-      "logo": "/assets/images/brands/hacoo.svg"
+      "logo": "/assets/stores/hacoo/logo.svg"
     },
     "discount": "80% OFF",
     "code": null,
@@ -8457,7 +8457,7 @@
     "store": {
       "id": "hacoo",
       "name": "Hacoo",
-      "logo": "/assets/images/brands/hacoo.svg"
+      "logo": "/assets/stores/hacoo/logo.svg"
     },
     "discount": "HUGE DISCOUNTS",
     "code": null,
@@ -8480,7 +8480,7 @@
     "store": {
       "id": "hacoo",
       "name": "Hacoo",
-      "logo": "/assets/images/brands/hacoo.svg"
+      "logo": "/assets/stores/hacoo/logo.svg"
     },
     "discount": "BEST SELLERS",
     "code": null,
@@ -8503,7 +8503,7 @@
     "store": {
       "id": "hacoo",
       "name": "Hacoo",
-      "logo": "/assets/images/brands/hacoo.svg"
+      "logo": "/assets/stores/hacoo/logo.svg"
     },
     "discount": "NEW ARRIVALS",
     "code": null,
@@ -8526,7 +8526,7 @@
     "store": {
       "id": "hacoo",
       "name": "Hacoo",
-      "logo": "/assets/images/brands/hacoo.svg"
+      "logo": "/assets/stores/hacoo/logo.svg"
     },
     "discount": "FLASH DEALS",
     "code": null,
@@ -8549,7 +8549,7 @@
     "store": {
       "id": "hacoo",
       "name": "Hacoo",
-      "logo": "/assets/images/brands/hacoo.svg"
+      "logo": "/assets/stores/hacoo/logo.svg"
     },
     "discount": "CLEARANCE",
     "code": null,
@@ -8572,7 +8572,7 @@
     "store": {
       "id": "hacoo",
       "name": "Hacoo",
-      "logo": "/assets/images/brands/hacoo.svg"
+      "logo": "/assets/stores/hacoo/logo.svg"
     },
     "discount": "$5 SHIPPING",
     "code": null,
@@ -8595,7 +8595,7 @@
     "store": {
       "id": "adobe",
       "name": "Adobe",
-      "logo": "/assets/images/brands/adobe.svg"
+      "logo": "/assets/stores/adobe/logo.svg"
     },
     "discount": "60% OFF",
     "badges": [
@@ -8617,7 +8617,7 @@
     "store": {
       "id": "adobe",
       "name": "Adobe",
-      "logo": "/assets/images/brands/adobe.svg"
+      "logo": "/assets/stores/adobe/logo.svg"
     },
     "discount": "FREE TRIAL",
     "badges": [
@@ -8639,7 +8639,7 @@
     "store": {
       "id": "adobe",
       "name": "Adobe",
-      "logo": "/assets/images/brands/adobe.svg"
+      "logo": "/assets/stores/adobe/logo.svg"
     },
     "discount": "FROM $9.99",
     "badges": [
@@ -8661,7 +8661,7 @@
     "store": {
       "id": "adobe",
       "name": "Adobe",
-      "logo": "/assets/images/brands/adobe.svg"
+      "logo": "/assets/stores/adobe/logo.svg"
     },
     "discount": "100% FREE",
     "badges": [
@@ -8683,7 +8683,7 @@
     "store": {
       "id": "adobe",
       "name": "Adobe",
-      "logo": "/assets/images/brands/adobe.svg"
+      "logo": "/assets/stores/adobe/logo.svg"
     },
     "discount": "UP TO 25%",
     "badges": [
@@ -8705,7 +8705,7 @@
     "store": {
       "id": "canva",
       "name": "Canva",
-      "logo": "/assets/images/brands/canva.svg"
+      "logo": "/assets/stores/canva/logo.svg"
     },
     "discount": "30 DAYS FREE",
     "badges": [
@@ -8727,7 +8727,7 @@
     "store": {
       "id": "canva",
       "name": "Canva",
-      "logo": "/assets/images/brands/canva.svg"
+      "logo": "/assets/stores/canva/logo.svg"
     },
     "discount": "16% OFF",
     "badges": [
@@ -8749,7 +8749,7 @@
     "store": {
       "id": "canva",
       "name": "Canva",
-      "logo": "/assets/images/brands/canva.svg"
+      "logo": "/assets/stores/canva/logo.svg"
     },
     "discount": "100% FREE",
     "badges": [
@@ -8771,7 +8771,7 @@
     "store": {
       "id": "canva",
       "name": "Canva",
-      "logo": "/assets/images/brands/canva.svg"
+      "logo": "/assets/stores/canva/logo.svg"
     },
     "discount": "100% FREE",
     "badges": [
@@ -8793,7 +8793,7 @@
     "store": {
       "id": "canva",
       "name": "Canva",
-      "logo": "/assets/images/brands/canva.svg"
+      "logo": "/assets/stores/canva/logo.svg"
     },
     "discount": "FROM $10/MO",
     "badges": [
@@ -8815,7 +8815,7 @@
     "store": {
       "id": "envato",
       "name": "Envato",
-      "logo": "/assets/images/brands/envato.svg"
+      "logo": "/assets/stores/envato/logo.svg"
     },
     "discount": "50% OFF",
     "badges": [
@@ -8837,7 +8837,7 @@
     "store": {
       "id": "envato",
       "name": "Envato",
-      "logo": "/assets/images/brands/envato.svg"
+      "logo": "/assets/stores/envato/logo.svg"
     },
     "discount": "30% OFF",
     "badges": [
@@ -8859,7 +8859,7 @@
     "store": {
       "id": "envato",
       "name": "Envato",
-      "logo": "/assets/images/brands/envato.svg"
+      "logo": "/assets/stores/envato/logo.svg"
     },
     "discount": "100% FREE",
     "badges": [
@@ -8881,7 +8881,7 @@
     "store": {
       "id": "envato",
       "name": "Envato",
-      "logo": "/assets/images/brands/envato.svg"
+      "logo": "/assets/stores/envato/logo.svg"
     },
     "discount": "FROM $10.75",
     "badges": [
@@ -8903,7 +8903,7 @@
     "store": {
       "id": "envato",
       "name": "Envato",
-      "logo": "/assets/images/brands/envato.svg"
+      "logo": "/assets/stores/envato/logo.svg"
     },
     "discount": "UP TO 50%",
     "badges": [
@@ -8925,7 +8925,7 @@
     "store": {
       "id": "grammarly",
       "name": "Grammarly",
-      "logo": "/assets/images/brands/grammarly.svg"
+      "logo": "/assets/stores/grammarly/logo.svg"
     },
     "discount": "60% OFF",
     "badges": [
@@ -8947,7 +8947,7 @@
     "store": {
       "id": "grammarly",
       "name": "Grammarly",
-      "logo": "/assets/images/brands/grammarly.svg"
+      "logo": "/assets/stores/grammarly/logo.svg"
     },
     "discount": "100% FREE",
     "badges": [
@@ -8969,7 +8969,7 @@
     "store": {
       "id": "grammarly",
       "name": "Grammarly",
-      "logo": "/assets/images/brands/grammarly.svg"
+      "logo": "/assets/stores/grammarly/logo.svg"
     },
     "discount": "33% OFF",
     "badges": [
@@ -8991,7 +8991,7 @@
     "store": {
       "id": "grammarly",
       "name": "Grammarly",
-      "logo": "/assets/images/brands/grammarly.svg"
+      "logo": "/assets/stores/grammarly/logo.svg"
     },
     "discount": "FROM $15/MO",
     "badges": [
@@ -9013,7 +9013,7 @@
     "store": {
       "id": "grammarly",
       "name": "Grammarly",
-      "logo": "/assets/images/brands/grammarly.svg"
+      "logo": "/assets/stores/grammarly/logo.svg"
     },
     "discount": "FREE AI",
     "badges": [
@@ -9035,7 +9035,7 @@
     "store": {
       "id": "hostinger",
       "name": "Hostinger",
-      "logo": "/assets/images/brands/hostinger.svg"
+      "logo": "/assets/stores/hostinger/logo.svg"
     },
     "discount": "75% OFF + 10%",
     "badges": [
@@ -9057,7 +9057,7 @@
     "store": {
       "id": "hostinger",
       "name": "Hostinger",
-      "logo": "/assets/images/brands/hostinger.svg"
+      "logo": "/assets/stores/hostinger/logo.svg"
     },
     "discount": "FREE DOMAIN",
     "badges": [
@@ -9079,7 +9079,7 @@
     "store": {
       "id": "hostinger",
       "name": "Hostinger",
-      "logo": "/assets/images/brands/hostinger.svg"
+      "logo": "/assets/stores/hostinger/logo.svg"
     },
     "discount": "70% OFF",
     "badges": [
@@ -9101,7 +9101,7 @@
     "store": {
       "id": "hostinger",
       "name": "Hostinger",
-      "logo": "/assets/images/brands/hostinger.svg"
+      "logo": "/assets/stores/hostinger/logo.svg"
     },
     "discount": "65% OFF",
     "badges": [
@@ -9123,7 +9123,7 @@
     "store": {
       "id": "hostinger",
       "name": "Hostinger",
-      "logo": "/assets/images/brands/hostinger.svg"
+      "logo": "/assets/stores/hostinger/logo.svg"
     },
     "discount": "60% OFF",
     "badges": [
@@ -9145,7 +9145,7 @@
     "store": {
       "id": "notta-ai",
       "name": "Notta AI",
-      "logo": "/assets/images/brands/notta-ai.svg"
+      "logo": "/assets/stores/notta-ai/logo.svg"
     },
     "discount": "30% OFF",
     "badges": [
@@ -9168,7 +9168,7 @@
     "store": {
       "id": "notta-ai",
       "name": "Notta AI",
-      "logo": "/assets/images/brands/notta-ai.svg"
+      "logo": "/assets/stores/notta-ai/logo.svg"
     },
     "discount": "40% OFF",
     "badges": [
@@ -9191,7 +9191,7 @@
     "store": {
       "id": "notta-ai",
       "name": "Notta AI",
-      "logo": "/assets/images/brands/notta-ai.svg"
+      "logo": "/assets/stores/notta-ai/logo.svg"
     },
     "discount": "AUTO MINUTES",
     "badges": [
@@ -9213,7 +9213,7 @@
     "store": {
       "id": "notta-ai",
       "name": "Notta AI",
-      "logo": "/assets/images/brands/notta-ai.svg"
+      "logo": "/assets/stores/notta-ai/logo.svg"
     },
     "discount": "5 MIN SPEED",
     "badges": [
@@ -9235,7 +9235,7 @@
     "store": {
       "id": "notta-ai",
       "name": "Notta AI",
-      "logo": "/assets/images/brands/notta-ai.svg"
+      "logo": "/assets/stores/notta-ai/logo.svg"
     },
     "discount": "AUTO JOIN",
     "badges": [
@@ -9257,7 +9257,7 @@
     "store": {
       "id": "notta-ai",
       "name": "Notta AI",
-      "logo": "/assets/images/brands/notta-ai.svg"
+      "logo": "/assets/stores/notta-ai/logo.svg"
     },
     "discount": "200 FREE MINS",
     "badges": [
@@ -9279,7 +9279,7 @@
     "store": {
       "id": "notta-ai",
       "name": "Notta AI",
-      "logo": "/assets/images/brands/notta-ai.svg"
+      "logo": "/assets/stores/notta-ai/logo.svg"
     },
     "discount": "58+ LANGUAGES",
     "badges": [
@@ -9301,7 +9301,7 @@
     "store": {
       "id": "notta-ai",
       "name": "Notta AI",
-      "logo": "/assets/images/brands/notta-ai.svg"
+      "logo": "/assets/stores/notta-ai/logo.svg"
     },
     "discount": "FROM $13.49",
     "badges": [
@@ -9323,7 +9323,7 @@
     "store": {
       "id": "notta-ai",
       "name": "Notta AI",
-      "logo": "/assets/images/brands/notta-ai.svg"
+      "logo": "/assets/stores/notta-ai/logo.svg"
     },
     "discount": "FROM $27.99",
     "badges": [
@@ -9345,7 +9345,7 @@
     "store": {
       "id": "nordvpn",
       "name": "NordVPN",
-      "logo": "/assets/images/brands/nordvpn.svg"
+      "logo": "/assets/stores/nordvpn/logo.svg"
     },
     "discount": "75% OFF",
     "badges": [
@@ -9368,7 +9368,7 @@
     "store": {
       "id": "nordvpn",
       "name": "NordVPN",
-      "logo": "/assets/images/brands/nordvpn.svg"
+      "logo": "/assets/stores/nordvpn/logo.svg"
     },
     "discount": "72% OFF",
     "badges": [
@@ -9391,7 +9391,7 @@
     "store": {
       "id": "nordvpn",
       "name": "NordVPN",
-      "logo": "/assets/images/brands/nordvpn.svg"
+      "logo": "/assets/stores/nordvpn/logo.svg"
     },
     "discount": "70% OFF",
     "badges": [
@@ -9413,7 +9413,7 @@
     "store": {
       "id": "nordvpn",
       "name": "NordVPN",
-      "logo": "/assets/images/brands/nordvpn.svg"
+      "logo": "/assets/stores/nordvpn/logo.svg"
     },
     "discount": "CLOUD STORAGE",
     "badges": [
@@ -9435,7 +9435,7 @@
     "store": {
       "id": "nordvpn",
       "name": "NordVPN",
-      "logo": "/assets/images/brands/nordvpn.svg"
+      "logo": "/assets/stores/nordvpn/logo.svg"
     },
     "discount": "FOR TEAMS",
     "badges": [
@@ -9457,7 +9457,7 @@
     "store": {
       "id": "nordvpn",
       "name": "NordVPN",
-      "logo": "/assets/images/brands/nordvpn.svg"
+      "logo": "/assets/stores/nordvpn/logo.svg"
     },
     "discount": "EXTRA 15% OFF",
     "badges": [
@@ -9479,7 +9479,7 @@
     "store": {
       "id": "nordvpn",
       "name": "NordVPN",
-      "logo": "/assets/images/brands/nordvpn.svg"
+      "logo": "/assets/stores/nordvpn/logo.svg"
     },
     "discount": "MAX SAVINGS",
     "badges": [
@@ -9501,7 +9501,7 @@
     "store": {
       "id": "nordvpn",
       "name": "NordVPN",
-      "logo": "/assets/images/brands/nordvpn.svg"
+      "logo": "/assets/stores/nordvpn/logo.svg"
     },
     "discount": "RISK FREE",
     "badges": [
@@ -9523,7 +9523,7 @@
     "store": {
       "id": "nordvpn",
       "name": "NordVPN",
-      "logo": "/assets/images/brands/nordvpn.svg"
+      "logo": "/assets/stores/nordvpn/logo.svg"
     },
     "discount": "INCLUDED FREE",
     "badges": [
@@ -9545,7 +9545,7 @@
     "store": {
       "id": "nordvpn",
       "name": "NordVPN",
-      "logo": "/assets/images/brands/nordvpn.svg"
+      "logo": "/assets/stores/nordvpn/logo.svg"
     },
     "discount": "10 DEVICES",
     "badges": [
@@ -9567,7 +9567,7 @@
     "store": {
       "id": "wondershare",
       "name": "Wondershare",
-      "logo": "/assets/images/brands/wondershare.svg"
+      "logo": "/assets/stores/wondershare/logo.svg"
     },
     "discount": "20% OFF",
     "badges": [
@@ -9590,7 +9590,7 @@
     "store": {
       "id": "wondershare",
       "name": "Wondershare",
-      "logo": "/assets/images/brands/wondershare.svg"
+      "logo": "/assets/stores/wondershare/logo.svg"
     },
     "discount": "15% OFF",
     "badges": [
@@ -9613,7 +9613,7 @@
     "store": {
       "id": "wondershare",
       "name": "Wondershare",
-      "logo": "/assets/images/brands/wondershare.svg"
+      "logo": "/assets/stores/wondershare/logo.svg"
     },
     "discount": "UP TO 60% OFF",
     "badges": [
@@ -9637,7 +9637,7 @@
     "store": {
       "id": "wondershare",
       "name": "Wondershare",
-      "logo": "/assets/images/brands/wondershare.svg"
+      "logo": "/assets/stores/wondershare/logo.svg"
     },
     "discount": "15% OFF",
     "badges": [
@@ -9659,7 +9659,7 @@
     "store": {
       "id": "wondershare",
       "name": "Wondershare",
-      "logo": "/assets/images/brands/wondershare.svg"
+      "logo": "/assets/stores/wondershare/logo.svg"
     },
     "discount": "30% OFF",
     "badges": [
@@ -9681,7 +9681,7 @@
     "store": {
       "id": "wondershare",
       "name": "Wondershare",
-      "logo": "/assets/images/brands/wondershare.svg"
+      "logo": "/assets/stores/wondershare/logo.svg"
     },
     "discount": "40% OFF",
     "badges": [
@@ -9704,7 +9704,7 @@
     "store": {
       "id": "wondershare",
       "name": "Wondershare",
-      "logo": "/assets/images/brands/wondershare.svg"
+      "logo": "/assets/stores/wondershare/logo.svg"
     },
     "discount": "UP TO 45% OFF",
     "badges": [
@@ -9726,7 +9726,7 @@
     "store": {
       "id": "wondershare",
       "name": "Wondershare",
-      "logo": "/assets/images/brands/wondershare.svg"
+      "logo": "/assets/stores/wondershare/logo.svg"
     },
     "discount": "FREE TRIAL",
     "badges": [
@@ -9748,7 +9748,7 @@
     "store": {
       "id": "wondershare",
       "name": "Wondershare",
-      "logo": "/assets/images/brands/wondershare.svg"
+      "logo": "/assets/stores/wondershare/logo.svg"
     },
     "discount": "RISK FREE",
     "badges": [
@@ -9770,7 +9770,7 @@
     "store": {
       "id": "fiverr",
       "name": "Fiverr",
-      "logo": "/assets/images/brands/fiverr.svg"
+      "logo": "/assets/stores/fiverr/logo.svg"
     },
     "discount": "10% OFF",
     "badges": [
@@ -9793,7 +9793,7 @@
     "store": {
       "id": "fiverr",
       "name": "Fiverr",
-      "logo": "/assets/images/brands/fiverr.svg"
+      "logo": "/assets/stores/fiverr/logo.svg"
     },
     "discount": "FEATURED DEAL",
     "badges": [
@@ -9816,7 +9816,7 @@
     "store": {
       "id": "fiverr",
       "name": "Fiverr",
-      "logo": "/assets/images/brands/fiverr.svg"
+      "logo": "/assets/stores/fiverr/logo.svg"
     },
     "discount": "PREMIUM TALENT",
     "badges": [
@@ -9839,7 +9839,7 @@
     "store": {
       "id": "way",
       "name": "Way.com",
-      "logo": "/assets/images/brands/way.svg"
+      "logo": "/assets/stores/way/logo.svg"
     },
     "discount": "$100 REWARD",
     "badges": [
@@ -9862,7 +9862,7 @@
     "store": {
       "id": "way",
       "name": "Way.com",
-      "logo": "/assets/images/brands/way.svg"
+      "logo": "/assets/stores/way/logo.svg"
     },
     "discount": "$12 OFF",
     "badges": [
@@ -9885,7 +9885,7 @@
     "store": {
       "id": "way",
       "name": "Way.com",
-      "logo": "/assets/images/brands/way.svg"
+      "logo": "/assets/stores/way/logo.svg"
     },
     "discount": "8% OFF",
     "badges": [
@@ -9908,7 +9908,7 @@
     "store": {
       "id": "way",
       "name": "Way.com",
-      "logo": "/assets/images/brands/way.svg"
+      "logo": "/assets/stores/way/logo.svg"
     },
     "discount": "10% OFF",
     "badges": [
@@ -9931,7 +9931,7 @@
     "store": {
       "id": "way",
       "name": "Way.com",
-      "logo": "/assets/images/brands/way.svg"
+      "logo": "/assets/stores/way/logo.svg"
     },
     "discount": "30% OFF",
     "badges": [
@@ -9954,7 +9954,7 @@
     "store": {
       "id": "adheart",
       "name": "Adheart",
-      "logo": "/assets/images/brands/adheart.svg"
+      "logo": "/assets/stores/adheart/logo.svg"
     },
     "discount": "25% OFF",
     "badges": [
@@ -9977,7 +9977,7 @@
     "store": {
       "id": "adheart",
       "name": "Adheart",
-      "logo": "/assets/images/brands/adheart.svg"
+      "logo": "/assets/stores/adheart/logo.svg"
     },
     "discount": "10% OFF",
     "badges": [
@@ -10000,7 +10000,7 @@
     "store": {
       "id": "adheart",
       "name": "Adheart",
-      "logo": "/assets/images/brands/adheart.svg"
+      "logo": "/assets/stores/adheart/logo.svg"
     },
     "discount": "$70 / MO",
     "badges": [
@@ -10022,7 +10022,7 @@
     "store": {
       "id": "jetpac",
       "name": "Jetpac eSIM",
-      "logo": "/assets/images/brands/jetpac.svg"
+      "logo": "/assets/stores/jetpac/logo.svg"
     },
     "discount": "10% OFF",
     "badges": [
@@ -10044,7 +10044,7 @@
     "store": {
       "id": "jetpac",
       "name": "Jetpac eSIM",
-      "logo": "/assets/images/brands/jetpac.svg"
+      "logo": "/assets/stores/jetpac/logo.svg"
     },
     "discount": "10% OFF",
     "badges": [
@@ -10066,7 +10066,7 @@
     "store": {
       "id": "jetpac",
       "name": "Jetpac eSIM",
-      "logo": "/assets/images/brands/jetpac.svg"
+      "logo": "/assets/stores/jetpac/logo.svg"
     },
     "discount": "10% OFF",
     "badges": [
@@ -10088,7 +10088,7 @@
     "store": {
       "id": "jetpac",
       "name": "Jetpac eSIM",
-      "logo": "/assets/images/brands/jetpac.svg"
+      "logo": "/assets/stores/jetpac/logo.svg"
     },
     "discount": "10% OFF",
     "badges": [
@@ -10110,7 +10110,7 @@
     "store": {
       "id": "jetpac",
       "name": "Jetpac eSIM",
-      "logo": "/assets/images/brands/jetpac.svg"
+      "logo": "/assets/stores/jetpac/logo.svg"
     },
     "discount": "10% OFF",
     "badges": [
@@ -10300,7 +10300,7 @@
     "store": {
       "id": "3dlabprint",
       "name": "3DLabPrint",
-      "logo": "/assets/images/brands/3dlabprint.svg"
+      "logo": "/assets/stores/3dlabprint/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -10322,7 +10322,7 @@
     "store": {
       "id": "3dlabprint",
       "name": "3DLabPrint",
-      "logo": "/assets/images/brands/3dlabprint.svg"
+      "logo": "/assets/stores/3dlabprint/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -10344,7 +10344,7 @@
     "store": {
       "id": "3dlabprint",
       "name": "3DLabPrint",
-      "logo": "/assets/images/brands/3dlabprint.svg"
+      "logo": "/assets/stores/3dlabprint/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -10366,7 +10366,7 @@
     "store": {
       "id": "3dlabprint",
       "name": "3DLabPrint",
-      "logo": "/assets/images/brands/3dlabprint.svg"
+      "logo": "/assets/stores/3dlabprint/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -10388,7 +10388,7 @@
     "store": {
       "id": "3dlabprint",
       "name": "3DLabPrint",
-      "logo": "/assets/images/brands/3dlabprint.svg"
+      "logo": "/assets/stores/3dlabprint/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -10410,7 +10410,7 @@
     "store": {
       "id": "3dlabprint",
       "name": "3DLabPrint",
-      "logo": "/assets/images/brands/3dlabprint.svg"
+      "logo": "/assets/stores/3dlabprint/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -10432,7 +10432,7 @@
     "store": {
       "id": "presenti-ai",
       "name": "Presenti.ai",
-      "logo": "/assets/images/brands/presenti-ai.svg"
+      "logo": "/assets/stores/presenti-ai/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -10454,7 +10454,7 @@
     "store": {
       "id": "presenti-ai",
       "name": "Presenti.ai",
-      "logo": "/assets/images/brands/presenti-ai.svg"
+      "logo": "/assets/stores/presenti-ai/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -10476,7 +10476,7 @@
     "store": {
       "id": "presenti-ai",
       "name": "Presenti.ai",
-      "logo": "/assets/images/brands/presenti-ai.svg"
+      "logo": "/assets/stores/presenti-ai/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -10497,7 +10497,7 @@
     "store": {
       "id": "star-conflict",
       "name": "Star Conflict",
-      "logo": "/assets/images/brands/star-conflict.svg"
+      "logo": "/assets/stores/star-conflict/logo.svg"
     },
     "category": "Gaming"
   },
@@ -10518,7 +10518,7 @@
     "store": {
       "id": "star-conflict",
       "name": "Star Conflict",
-      "logo": "/assets/images/brands/star-conflict.svg"
+      "logo": "/assets/stores/star-conflict/logo.svg"
     },
     "category": "Gaming"
   },
@@ -10539,7 +10539,7 @@
     "store": {
       "id": "star-conflict",
       "name": "Star Conflict",
-      "logo": "/assets/images/brands/star-conflict.svg"
+      "logo": "/assets/stores/star-conflict/logo.svg"
     },
     "category": "Gaming"
   },
@@ -10560,7 +10560,7 @@
     "store": {
       "id": "star-conflict",
       "name": "Star Conflict",
-      "logo": "/assets/images/brands/star-conflict.svg"
+      "logo": "/assets/stores/star-conflict/logo.svg"
     },
     "category": "Gaming"
   },
@@ -10581,7 +10581,7 @@
     "store": {
       "id": "aomei",
       "name": "AOMEI",
-      "logo": "/assets/images/brands/aomei.svg"
+      "logo": "/assets/stores/aomei/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -10602,7 +10602,7 @@
     "store": {
       "id": "aomei",
       "name": "AOMEI",
-      "logo": "/assets/images/brands/aomei.svg"
+      "logo": "/assets/stores/aomei/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -10623,7 +10623,7 @@
     "store": {
       "id": "aomei",
       "name": "AOMEI",
-      "logo": "/assets/images/brands/aomei.svg"
+      "logo": "/assets/stores/aomei/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -10644,7 +10644,7 @@
     "store": {
       "id": "aomei",
       "name": "AOMEI",
-      "logo": "/assets/images/brands/aomei.svg"
+      "logo": "/assets/stores/aomei/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -10665,7 +10665,7 @@
     "store": {
       "id": "aomei",
       "name": "AOMEI",
-      "logo": "/assets/images/brands/aomei.svg"
+      "logo": "/assets/stores/aomei/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -10686,7 +10686,7 @@
     "store": {
       "id": "aomei",
       "name": "AOMEI",
-      "logo": "/assets/images/brands/aomei.svg"
+      "logo": "/assets/stores/aomei/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -10707,7 +10707,7 @@
     "store": {
       "id": "aomei",
       "name": "AOMEI",
-      "logo": "/assets/images/brands/aomei.svg"
+      "logo": "/assets/stores/aomei/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -10728,7 +10728,7 @@
     "store": {
       "id": "qustodio",
       "name": "Qustodio",
-      "logo": "/assets/images/brands/qustodio.svg"
+      "logo": "/assets/stores/qustodio/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -10749,7 +10749,7 @@
     "store": {
       "id": "qustodio",
       "name": "Qustodio",
-      "logo": "/assets/images/brands/qustodio.svg"
+      "logo": "/assets/stores/qustodio/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -10770,7 +10770,7 @@
     "store": {
       "id": "qustodio",
       "name": "Qustodio",
-      "logo": "/assets/images/brands/qustodio.svg"
+      "logo": "/assets/stores/qustodio/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -10791,7 +10791,7 @@
     "store": {
       "id": "qustodio",
       "name": "Qustodio",
-      "logo": "/assets/images/brands/qustodio.svg"
+      "logo": "/assets/stores/qustodio/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -10812,7 +10812,7 @@
     "store": {
       "id": "qustodio",
       "name": "Qustodio",
-      "logo": "/assets/images/brands/qustodio.svg"
+      "logo": "/assets/stores/qustodio/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -10833,7 +10833,7 @@
     "store": {
       "id": "qustodio",
       "name": "Qustodio",
-      "logo": "/assets/images/brands/qustodio.svg"
+      "logo": "/assets/stores/qustodio/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -10854,7 +10854,7 @@
     "store": {
       "id": "qustodio",
       "name": "Qustodio",
-      "logo": "/assets/images/brands/qustodio.svg"
+      "logo": "/assets/stores/qustodio/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -10875,7 +10875,7 @@
     "store": {
       "id": "qustodio",
       "name": "Qustodio",
-      "logo": "/assets/images/brands/qustodio.svg"
+      "logo": "/assets/stores/qustodio/logo.svg"
     },
     "category": "Software & Apps"
   },
@@ -12369,7 +12369,7 @@
     "store": {
       "id": "planner5d",
       "name": "Planner 5D",
-      "logo": "/assets/images/brands/planner5d.svg"
+      "logo": "/assets/stores/planner5d/logo.svg"
     }
   },
   {
@@ -12393,7 +12393,7 @@
     "store": {
       "id": "planner5d",
       "name": "Planner 5D",
-      "logo": "/assets/images/brands/planner5d.svg"
+      "logo": "/assets/stores/planner5d/logo.svg"
     }
   },
   {
@@ -12417,7 +12417,7 @@
     "store": {
       "id": "planner5d",
       "name": "Planner 5D",
-      "logo": "/assets/images/brands/planner5d.svg"
+      "logo": "/assets/stores/planner5d/logo.svg"
     }
   },
   {
@@ -12441,7 +12441,7 @@
     "store": {
       "id": "planner5d",
       "name": "Planner 5D",
-      "logo": "/assets/images/brands/planner5d.svg"
+      "logo": "/assets/stores/planner5d/logo.svg"
     }
   },
   {
@@ -12465,7 +12465,7 @@
     "store": {
       "id": "planner5d",
       "name": "Planner 5D",
-      "logo": "/assets/images/brands/planner5d.svg"
+      "logo": "/assets/stores/planner5d/logo.svg"
     }
   },
   {
@@ -12489,7 +12489,7 @@
     "store": {
       "id": "planner5d",
       "name": "Planner 5D",
-      "logo": "/assets/images/brands/planner5d.svg"
+      "logo": "/assets/stores/planner5d/logo.svg"
     }
   },
   {
@@ -12513,7 +12513,7 @@
     "store": {
       "id": "planner5d",
       "name": "Planner 5D",
-      "logo": "/assets/images/brands/planner5d.svg"
+      "logo": "/assets/stores/planner5d/logo.svg"
     }
   },
   {
@@ -12537,7 +12537,7 @@
     "store": {
       "id": "planner5d",
       "name": "Planner 5D",
-      "logo": "/assets/images/brands/planner5d.svg"
+      "logo": "/assets/stores/planner5d/logo.svg"
     }
   },
   {
@@ -12561,7 +12561,7 @@
     "store": {
       "id": "planner5d",
       "name": "Planner 5D",
-      "logo": "/assets/images/brands/planner5d.svg"
+      "logo": "/assets/stores/planner5d/logo.svg"
     }
   },
   {
@@ -12585,7 +12585,7 @@
     "store": {
       "id": "planner5d",
       "name": "Planner 5D",
-      "logo": "/assets/images/brands/planner5d.svg"
+      "logo": "/assets/stores/planner5d/logo.svg"
     }
   },
   {
@@ -12609,7 +12609,7 @@
     "store": {
       "id": "planner5d",
       "name": "Planner 5D",
-      "logo": "/assets/images/brands/planner5d.svg"
+      "logo": "/assets/stores/planner5d/logo.svg"
     }
   },
   {
@@ -12633,7 +12633,7 @@
     "store": {
       "id": "planner5d",
       "name": "Planner 5D",
-      "logo": "/assets/images/brands/planner5d.svg"
+      "logo": "/assets/stores/planner5d/logo.svg"
     }
   },
   {
@@ -12776,7 +12776,7 @@
     "store": {
       "id": "amazon-prime-video",
       "name": "Amazon Prime Video",
-      "logo": "/assets/images/brands/prime-video.svg",
+      "logo": "/assets/stores/amazon-prime-video/logo.svg",
       "affiliateLink": "https://kdbov.com/g/6osk6x1ky4b68b264a76ce4f0d0bb0/"
     }
   },
@@ -12800,7 +12800,7 @@
     "store": {
       "id": "amazon-prime-video",
       "name": "Amazon Prime Video",
-      "logo": "/assets/images/brands/prime-video.svg",
+      "logo": "/assets/stores/amazon-prime-video/logo.svg",
       "affiliateLink": "https://kdbov.com/g/6osk6x1ky4b68b264a76ce4f0d0bb0/"
     }
   },
@@ -12824,7 +12824,7 @@
     "store": {
       "id": "amazon-prime-video",
       "name": "Amazon Prime Video",
-      "logo": "/assets/images/brands/prime-video.svg",
+      "logo": "/assets/stores/amazon-prime-video/logo.svg",
       "affiliateLink": "https://kdbov.com/g/6osk6x1ky4b68b264a76ce4f0d0bb0/"
     }
   },
@@ -12848,7 +12848,7 @@
     "store": {
       "id": "amazon-prime-video",
       "name": "Amazon Prime Video",
-      "logo": "/assets/images/brands/prime-video.svg",
+      "logo": "/assets/stores/amazon-prime-video/logo.svg",
       "affiliateLink": "https://kdbov.com/g/6osk6x1ky4b68b264a76ce4f0d0bb0/"
     }
   },
@@ -12872,7 +12872,7 @@
     "store": {
       "id": "amazon-prime-video",
       "name": "Amazon Prime Video",
-      "logo": "/assets/images/brands/prime-video.svg",
+      "logo": "/assets/stores/amazon-prime-video/logo.svg",
       "affiliateLink": "https://kdbov.com/g/6osk6x1ky4b68b264a76ce4f0d0bb0/"
     }
   },
@@ -12896,7 +12896,7 @@
     "store": {
       "id": "amazon-prime-video",
       "name": "Amazon Prime Video",
-      "logo": "/assets/images/brands/prime-video.svg",
+      "logo": "/assets/stores/amazon-prime-video/logo.svg",
       "affiliateLink": "https://kdbov.com/g/6osk6x1ky4b68b264a76ce4f0d0bb0/"
     }
   },
@@ -12920,7 +12920,7 @@
     "store": {
       "id": "amazon-prime-video",
       "name": "Amazon Prime Video",
-      "logo": "/assets/images/brands/prime-video.svg",
+      "logo": "/assets/stores/amazon-prime-video/logo.svg",
       "affiliateLink": "https://kdbov.com/g/6osk6x1ky4b68b264a76ce4f0d0bb0/"
     }
   },
@@ -12944,7 +12944,7 @@
     "store": {
       "id": "amazon-prime-video",
       "name": "Amazon Prime Video",
-      "logo": "/assets/images/brands/prime-video.svg",
+      "logo": "/assets/stores/amazon-prime-video/logo.svg",
       "affiliateLink": "https://kdbov.com/g/6osk6x1ky4b68b264a76ce4f0d0bb0/"
     }
   },
@@ -12953,7 +12953,7 @@
     "store": {
       "id": "sunsky-online",
       "name": "SUNSKY",
-      "logo": "/assets/images/brands/sunsky.svg"
+      "logo": "/assets/stores/sunsky-online/logo.svg"
     },
     "storeId": "sunsky-online",
     "title": "15% OFF iPhone 16 Pro Max / Pro / Plus Lichi Texture PU Leather Cases",
@@ -12977,7 +12977,7 @@
     "store": {
       "id": "sunsky-online",
       "name": "SUNSKY",
-      "logo": "/assets/images/brands/sunsky.svg"
+      "logo": "/assets/stores/sunsky-online/logo.svg"
     },
     "storeId": "sunsky-online",
     "title": "15% OFF Google Pixel 9 Pro XL & Pixel 9 Hybrid Ring Kickstand Shockproof Cases",
@@ -13001,7 +13001,7 @@
     "store": {
       "id": "sunsky-online",
       "name": "SUNSKY",
-      "logo": "/assets/images/brands/sunsky.svg"
+      "logo": "/assets/stores/sunsky-online/logo.svg"
     },
     "storeId": "sunsky-online",
     "title": "15% OFF iPhone 16 Series Black Frame Two-Color Calf Texture PU Cases",
@@ -13025,7 +13025,7 @@
     "store": {
       "id": "sunsky-online",
       "name": "SUNSKY",
-      "logo": "/assets/images/brands/sunsky.svg"
+      "logo": "/assets/stores/sunsky-online/logo.svg"
     },
     "storeId": "sunsky-online",
     "title": "15% OFF Google Pixel 9 Pro XL Dual-Color Skin-Feel MagSafe Magnetic Cases",
@@ -13049,7 +13049,7 @@
     "store": {
       "id": "sunsky-online",
       "name": "SUNSKY",
-      "logo": "/assets/images/brands/sunsky.svg"
+      "logo": "/assets/stores/sunsky-online/logo.svg"
     },
     "storeId": "sunsky-online",
     "title": "15% OFF Woodturning Pen Mandrel Collet Lathe Turning Clamping Tool",
@@ -13073,7 +13073,7 @@
     "store": {
       "id": "sunsky-online",
       "name": "SUNSKY",
-      "logo": "/assets/images/brands/sunsky.svg"
+      "logo": "/assets/stores/sunsky-online/logo.svg"
     },
     "storeId": "sunsky-online",
     "title": "Up to 25% OFF Trending New Arrivals in Consumer Electronics & Accessories",
@@ -13097,7 +13097,7 @@
     "store": {
       "id": "sunsky-online",
       "name": "SUNSKY",
-      "logo": "/assets/images/brands/sunsky.svg"
+      "logo": "/assets/stores/sunsky-online/logo.svg"
     },
     "storeId": "sunsky-online",
     "title": "Up to 35% OFF Tiered Bulk Wholesale Volume Pricing",
@@ -13121,7 +13121,7 @@
     "store": {
       "id": "sunsky-online",
       "name": "SUNSKY",
-      "logo": "/assets/images/brands/sunsky.svg"
+      "logo": "/assets/stores/sunsky-online/logo.svg"
     },
     "storeId": "sunsky-online",
     "title": "Free Global Dropshipping Membership with Automated Order Sync",
@@ -13145,7 +13145,7 @@
     "store": {
       "id": "sunsky-online",
       "name": "SUNSKY",
-      "logo": "/assets/images/brands/sunsky.svg"
+      "logo": "/assets/stores/sunsky-online/logo.svg"
     },
     "storeId": "sunsky-online",
     "title": "Up to 70% OFF Clearance Electronics, Tempered Glass & Cables",
@@ -13169,7 +13169,7 @@
     "store": {
       "id": "sunsky-online",
       "name": "SUNSKY",
-      "logo": "/assets/images/brands/sunsky.svg"
+      "logo": "/assets/stores/sunsky-online/logo.svg"
     },
     "storeId": "sunsky-online",
     "title": "$5 OFF Your First Wholesale Order of $50 or More",
@@ -13193,7 +13193,7 @@
     "store": {
       "id": "edrawsoft",
       "name": "Edrawsoft",
-      "logo": "/assets/images/brands/edrawsoft.svg"
+      "logo": "/assets/stores/edrawsoft/logo.svg"
     },
     "storeId": "edrawsoft",
     "title": "Save Up to 60% OFF EdrawMax + EdrawMind Perpetual Bundle",
@@ -13216,7 +13216,7 @@
     "store": {
       "id": "edrawsoft",
       "name": "Edrawsoft",
-      "logo": "/assets/images/brands/edrawsoft.svg"
+      "logo": "/assets/stores/edrawsoft/logo.svg"
     },
     "storeId": "edrawsoft",
     "title": "Exclusive 20% OFF Sitewide on All Edraw Software & Licenses",
@@ -13239,7 +13239,7 @@
     "store": {
       "id": "edrawsoft",
       "name": "Edrawsoft",
-      "logo": "/assets/images/brands/edrawsoft.svg"
+      "logo": "/assets/stores/edrawsoft/logo.svg"
     },
     "storeId": "edrawsoft",
     "title": "Up to 40% OFF Student & Educator Academic Discount",
@@ -13262,7 +13262,7 @@
     "store": {
       "id": "edrawsoft",
       "name": "Edrawsoft",
-      "logo": "/assets/images/brands/edrawsoft.svg"
+      "logo": "/assets/stores/edrawsoft/logo.svg"
     },
     "storeId": "edrawsoft",
     "title": "EdrawMax & EdrawMind Official Free Download & Web Trial",
@@ -13285,7 +13285,7 @@
     "store": {
       "id": "edrawsoft",
       "name": "Edrawsoft",
-      "logo": "/assets/images/brands/edrawsoft.svg"
+      "logo": "/assets/stores/edrawsoft/logo.svg"
     },
     "storeId": "edrawsoft",
     "title": "25% OFF Team & Business Multi-User Licensing (5+ Seats)",
@@ -13308,7 +13308,7 @@
     "store": {
       "id": "edrawsoft",
       "name": "Edrawsoft",
-      "logo": "/assets/images/brands/edrawsoft.svg"
+      "logo": "/assets/stores/edrawsoft/logo.svg"
     },
     "storeId": "edrawsoft",
     "title": "Free AI Diagram Tokens with Edraw.AI & EdrawMind Active Plans",
@@ -13331,7 +13331,7 @@
     "store": {
       "id": "metrobrazil",
       "name": "Metro Brazil",
-      "logo": "/assets/images/brands/metrobrazil.svg"
+      "logo": "/assets/stores/metrobrazil/logo.svg"
     },
     "storeId": "metrobrazil",
     "title": "25% Direct Discount on All Products Sitewide at Metro Brazil",
@@ -13355,7 +13355,7 @@
     "store": {
       "id": "metrobrazil",
       "name": "Metro Brazil",
-      "logo": "/assets/images/brands/metrobrazil.svg"
+      "logo": "/assets/stores/metrobrazil/logo.svg"
     },
     "storeId": "metrobrazil",
     "title": "Worldwide Free Express Delivery on All Orders to Over 100 Countries",
@@ -13378,7 +13378,7 @@
     "store": {
       "id": "metrobrazil",
       "name": "Metro Brazil",
-      "logo": "/assets/images/brands/metrobrazil.svg"
+      "logo": "/assets/stores/metrobrazil/logo.svg"
     },
     "storeId": "metrobrazil",
     "title": "Extra 30% Off Brazilian Corsets & Waist Cinchers with Flexible Steel Boning",
@@ -13401,7 +13401,7 @@
     "store": {
       "id": "metrobrazil",
       "name": "Metro Brazil",
-      "logo": "/assets/images/brands/metrobrazil.svg"
+      "logo": "/assets/stores/metrobrazil/logo.svg"
     },
     "storeId": "metrobrazil",
     "title": "$25 Instant Discount on Full Body Shapewear Orders Over $100",
@@ -13424,7 +13424,7 @@
     "store": {
       "id": "metrobrazil",
       "name": "Metro Brazil",
-      "logo": "/assets/images/brands/metrobrazil.svg"
+      "logo": "/assets/stores/metrobrazil/logo.svg"
     },
     "storeId": "metrobrazil",
     "title": "Up to 20% Off Postpartum Support Garments & Post-Surgery Shapers",
@@ -13447,7 +13447,7 @@
     "store": {
       "id": "metrobrazil",
       "name": "Metro Brazil",
-      "logo": "/assets/images/brands/metrobrazil.svg"
+      "logo": "/assets/stores/metrobrazil/logo.svg"
     },
     "storeId": "metrobrazil",
     "title": "25% Off Brazilian Hair Botox, Keratin Blowout Kits & Argan Hair Oils",
@@ -13470,7 +13470,7 @@
     "store": {
       "id": "metrobrazil",
       "name": "Metro Brazil",
-      "logo": "/assets/images/brands/metrobrazil.svg"
+      "logo": "/assets/stores/metrobrazil/logo.svg"
     },
     "storeId": "metrobrazil",
     "title": "Extra 15% Off Your First Order with Metro Brazil VIP Welcome Code",
@@ -13493,7 +13493,7 @@
     "store": {
       "id": "klook",
       "name": "Klook",
-      "logo": "/assets/images/brands/klook.svg"
+      "logo": "/assets/stores/klook/logo.svg"
     },
     "storeId": "klook",
     "title": "10% OFF Your First Activity or Tour Booking (New User Voucher)",
@@ -13516,7 +13516,7 @@
     "store": {
       "id": "klook",
       "name": "Klook",
-      "logo": "/assets/images/brands/klook.svg"
+      "logo": "/assets/stores/klook/logo.svg"
     },
     "storeId": "klook",
     "title": "Up to 85% OFF Global Flash Deals, Theme Parks & Hotel Packages",
@@ -13539,7 +13539,7 @@
     "store": {
       "id": "klook",
       "name": "Klook",
-      "logo": "/assets/images/brands/klook.svg"
+      "logo": "/assets/stores/klook/logo.svg"
     },
     "storeId": "klook",
     "title": "10% OFF Klook App Orders (Capped at $100 Savings)",
@@ -13562,7 +13562,7 @@
     "store": {
       "id": "klook",
       "name": "Klook",
-      "logo": "/assets/images/brands/klook.svg"
+      "logo": "/assets/stores/klook/logo.svg"
     },
     "storeId": "klook",
     "title": "10% OFF for New Users & 5% OFF for Existing Travelers",
@@ -13585,7 +13585,7 @@
     "store": {
       "id": "headway",
       "name": "Headway",
-      "logo": "/assets/images/brands/headway.svg"
+      "logo": "/assets/stores/headway/logo.svg"
     },
     "storeId": "headway",
     "title": "Headway Premium Lifetime Access Deal — Save Up to 85% OFF ($39.97 vs $299.95)",
@@ -13608,7 +13608,7 @@
     "store": {
       "id": "headway",
       "name": "Headway",
-      "logo": "/assets/images/brands/headway.svg"
+      "logo": "/assets/stores/headway/logo.svg"
     },
     "storeId": "headway",
     "title": "Headway Annual Premium Membership Voucher — Flat 50% Discount",
@@ -13631,7 +13631,7 @@
     "store": {
       "id": "headway",
       "name": "Headway",
-      "logo": "/assets/images/brands/headway.svg"
+      "logo": "/assets/stores/headway/logo.svg"
     },
     "storeId": "headway",
     "title": "Headway Sitewide Microlearning Promo Code — Extra 20% OFF Any Plan",
@@ -13654,7 +13654,7 @@
     "store": {
       "id": "headway",
       "name": "Headway",
-      "logo": "/assets/images/brands/headway.svg"
+      "logo": "/assets/stores/headway/logo.svg"
     },
     "storeId": "headway",
     "title": "Headway 7-Day Unlimited Free Trial — Full Library & Audio Access",
@@ -13677,7 +13677,7 @@
     "store": {
       "id": "headway",
       "name": "Headway",
-      "logo": "/assets/images/brands/headway.svg"
+      "logo": "/assets/stores/headway/logo.svg"
     },
     "storeId": "headway",
     "title": "Headway 2-User Duo & Family Lifetime Bundle — Up to 70% Discount",
@@ -13700,7 +13700,7 @@
     "store": {
       "id": "headway",
       "name": "Headway",
-      "logo": "/assets/images/brands/headway.svg"
+      "logo": "/assets/stores/headway/logo.svg"
     },
     "storeId": "headway",
     "title": "Headway Student & Academic Growth Discount — Extra 30% Savings",
@@ -13723,7 +13723,7 @@
     "store": {
       "id": "headway",
       "name": "Headway",
-      "logo": "/assets/images/brands/headway.svg"
+      "logo": "/assets/stores/headway/logo.svg"
     },
     "storeId": "headway",
     "title": "Headway 30-Day Growth Challenge Voucher — Save $15 on Quarterly Plans",
@@ -13746,7 +13746,7 @@
     "store": {
       "id": "headway",
       "name": "Headway",
-      "logo": "/assets/images/brands/headway.svg"
+      "logo": "/assets/stores/headway/logo.svg"
     },
     "storeId": "headway",
     "title": "Free Studio Audio Narration & Offline Download Access with Headway Premium",
@@ -13769,7 +13769,7 @@
     "store": {
       "id": "headway",
       "name": "Headway",
-      "logo": "/assets/images/brands/headway.svg"
+      "logo": "/assets/stores/headway/logo.svg"
     },
     "storeId": "headway",
     "title": "Headway Memory Mastery Package — 25% OFF Spaced Repetition Tools",
@@ -13792,7 +13792,7 @@
     "store": {
       "id": "headway",
       "name": "Headway",
-      "logo": "/assets/images/brands/headway.svg"
+      "logo": "/assets/stores/headway/logo.svg"
     },
     "storeId": "headway",
     "title": "Headway for Teams & Corporate Learning — 40% Volume Discount",
@@ -13815,7 +13815,7 @@
     "store": {
       "id": "headway",
       "name": "Headway",
-      "logo": "/assets/images/brands/headway.svg"
+      "logo": "/assets/stores/headway/logo.svg"
     },
     "storeId": "headway",
     "title": "Headway 30-Day Happiness & Habit Guarantee — Zero Risk Policy",
@@ -13838,7 +13838,7 @@
     "store": {
       "id": "sanatoriums",
       "name": "Sanatoriums",
-      "logo": "/assets/images/brands/sanatoriums.svg"
+      "logo": "/assets/stores/sanatoriums/logo.svg"
     },
     "storeId": "sanatoriums",
     "title": "Sanatoriums Special Seasonal Offers — Save Up to 40% OFF Premier Spa Resorts",
@@ -13861,7 +13861,7 @@
     "store": {
       "id": "sanatoriums",
       "name": "Sanatoriums",
-      "logo": "/assets/images/brands/sanatoriums.svg"
+      "logo": "/assets/stores/sanatoriums/logo.svg"
     },
     "storeId": "sanatoriums",
     "title": "Sanatoriums First-Time Booking Voucher — Flat 10% OFF Sitewide",
@@ -13884,7 +13884,7 @@
     "store": {
       "id": "sanatoriums",
       "name": "Sanatoriums",
-      "logo": "/assets/images/brands/sanatoriums.svg"
+      "logo": "/assets/stores/sanatoriums/logo.svg"
     },
     "storeId": "sanatoriums",
     "title": "Sanatoriums Long-Stay Medical Cure Discount — Save Up to 25% OFF (14+ Nights)",
@@ -13907,7 +13907,7 @@
     "store": {
       "id": "sanatoriums",
       "name": "Sanatoriums",
-      "logo": "/assets/images/brands/sanatoriums.svg"
+      "logo": "/assets/stores/sanatoriums/logo.svg"
     },
     "storeId": "sanatoriums",
     "title": "Karlovy Vary Thermal Spa Hotels & Drinking Cure Deals — Up to 20% OFF",
@@ -13930,7 +13930,7 @@
     "store": {
       "id": "sanatoriums",
       "name": "Sanatoriums",
-      "logo": "/assets/images/brands/sanatoriums.svg"
+      "logo": "/assets/stores/sanatoriums/logo.svg"
     },
     "storeId": "sanatoriums",
     "title": "Marianske Lazne Mineral Spring & CO2 Bath Resorts — Save Up to 20% OFF",
@@ -13953,7 +13953,7 @@
     "store": {
       "id": "sanatoriums",
       "name": "Sanatoriums",
-      "logo": "/assets/images/brands/sanatoriums.svg"
+      "logo": "/assets/stores/sanatoriums/logo.svg"
     },
     "storeId": "sanatoriums",
     "title": "Free Medical Consultation with Certified Spa Physician Dr. Elena Khorosheva",
@@ -13976,7 +13976,7 @@
     "store": {
       "id": "sanatoriums",
       "name": "Sanatoriums",
-      "logo": "/assets/images/brands/sanatoriums.svg"
+      "logo": "/assets/stores/sanatoriums/logo.svg"
     },
     "storeId": "sanatoriums",
     "title": "0% Advance Prepayment — Book Online & Pay at Hotel Reception",
@@ -13999,7 +13999,7 @@
     "store": {
       "id": "sanatoriums",
       "name": "Sanatoriums",
-      "logo": "/assets/images/brands/sanatoriums.svg"
+      "logo": "/assets/stores/sanatoriums/logo.svg"
     },
     "storeId": "sanatoriums",
     "title": "Lake Heviz Natural Thermal Bath Resorts — Save Up to 15% OFF",
@@ -14022,7 +14022,7 @@
     "store": {
       "id": "sanatoriums",
       "name": "Sanatoriums",
-      "logo": "/assets/images/brands/sanatoriums.svg"
+      "logo": "/assets/stores/sanatoriums/logo.svg"
     },
     "storeId": "sanatoriums",
     "title": "Rogaska Slatina Donat Mg Magnesium Spa Hotels — Up to 15% OFF",
@@ -14045,7 +14045,7 @@
     "store": {
       "id": "sanatoriums",
       "name": "Sanatoriums",
-      "logo": "/assets/images/brands/sanatoriums.svg"
+      "logo": "/assets/stores/sanatoriums/logo.svg"
     },
     "storeId": "sanatoriums",
     "title": "Piestany Sulfur Mud & Thermal Springs Spa Hotels — Up to 15% OFF",
@@ -14068,7 +14068,7 @@
     "store": {
       "id": "sanatoriums",
       "name": "Sanatoriums",
-      "logo": "/assets/images/brands/sanatoriums.svg"
+      "logo": "/assets/stores/sanatoriums/logo.svg"
     },
     "storeId": "sanatoriums",
     "title": "Free Cancellation Guarantee on 90%+ of European Sanatoriums",
@@ -14091,7 +14091,7 @@
     "store": {
       "id": "sanatoriums",
       "name": "Sanatoriums",
-      "logo": "/assets/images/brands/sanatoriums.svg"
+      "logo": "/assets/stores/sanatoriums/logo.svg"
     },
     "storeId": "sanatoriums",
     "title": "Early Bird Seasonal Booking Discount — Save Extra 15% OFF",
@@ -14114,7 +14114,7 @@
     "store": {
       "id": "sanatoriums",
       "name": "Sanatoriums",
-      "logo": "/assets/images/brands/sanatoriums.svg"
+      "logo": "/assets/stores/sanatoriums/logo.svg"
     },
     "storeId": "sanatoriums",
     "title": "Free Airport & Train Station Transfers with Selected 4★ & 5★ Spa Hotels",
@@ -14137,7 +14137,7 @@
     "store": {
       "id": "sanatoriums",
       "name": "Sanatoriums",
-      "logo": "/assets/images/brands/sanatoriums.svg"
+      "logo": "/assets/stores/sanatoriums/logo.svg"
     },
     "storeId": "sanatoriums",
     "title": "Official Hotel Voucher & Schengen Visa Support Documentation Provided Free",
@@ -14160,7 +14160,7 @@
     "store": {
       "id": "adguard",
       "name": "AdGuard",
-      "logo": "/assets/images/brands/adguard.svg"
+      "logo": "/assets/stores/adguard/logo.svg"
     },
     "storeId": "adguard",
     "title": "30% Off AdGuard Ad Blocker",
@@ -14183,7 +14183,7 @@
     "store": {
       "id": "adguard",
       "name": "AdGuard",
-      "logo": "/assets/images/brands/adguard.svg"
+      "logo": "/assets/stores/adguard/logo.svg"
     },
     "storeId": "adguard",
     "title": "75% Off AdGuard VPN Annual Subscription",
@@ -14206,7 +14206,7 @@
     "store": {
       "id": "adguard",
       "name": "AdGuard",
-      "logo": "/assets/images/brands/adguard.svg"
+      "logo": "/assets/stores/adguard/logo.svg"
     },
     "storeId": "adguard",
     "title": "20% Off AdGuard Private DNS Subscription",
@@ -14229,7 +14229,7 @@
     "store": {
       "id": "corsair",
       "name": "Corsair",
-      "logo": "/assets/images/brands/corsair.svg"
+      "logo": "/assets/stores/corsair/logo.svg"
     },
     "storeId": "corsair",
     "title": "15% Off Sitewide on High-Performance PC Hardware & Gaming Gear",
@@ -14252,7 +14252,7 @@
     "store": {
       "id": "corsair",
       "name": "Corsair",
-      "logo": "/assets/images/brands/corsair.svg"
+      "logo": "/assets/stores/corsair/logo.svg"
     },
     "storeId": "corsair",
     "title": "Free Standard Shipping on All Domestic Orders Exceeding $79",
@@ -14275,7 +14275,7 @@
     "store": {
       "id": "corsair",
       "name": "Corsair",
-      "logo": "/assets/images/brands/corsair.svg"
+      "logo": "/assets/stores/corsair/logo.svg"
     },
     "storeId": "corsair",
     "title": "20% Off Vengeance & Dominator Titanium DDR5 Memory Kits",
@@ -14298,7 +14298,7 @@
     "store": {
       "id": "corsair",
       "name": "Corsair",
-      "logo": "/assets/images/brands/corsair.svg"
+      "logo": "/assets/stores/corsair/logo.svg"
     },
     "storeId": "corsair",
     "title": "$50 Instant Savings on iCUE LINK Titan AIO Liquid Coolers & QX Fans",
@@ -14321,7 +14321,7 @@
     "store": {
       "id": "corsair",
       "name": "Corsair",
-      "logo": "/assets/images/brands/corsair.svg"
+      "logo": "/assets/stores/corsair/logo.svg"
     },
     "storeId": "corsair",
     "title": "Up to 40% Off Corsair Certified Refurbished Keyboards, Mice & PSUs",
@@ -14344,7 +14344,7 @@
     "store": {
       "id": "corsair",
       "name": "Corsair",
-      "logo": "/assets/images/brands/corsair.svg"
+      "logo": "/assets/stores/corsair/logo.svg"
     },
     "storeId": "corsair",
     "title": "15% Off Corsair Student & Educator Program",
@@ -14367,7 +14367,7 @@
     "store": {
       "id": "corsair",
       "name": "Corsair",
-      "logo": "/assets/images/brands/corsair.svg"
+      "logo": "/assets/stores/corsair/logo.svg"
     },
     "storeId": "corsair",
     "title": "10% Off Your First Corsair Order with VIP Email Subscription",
@@ -14390,7 +14390,7 @@
     "store": {
       "id": "corsair",
       "name": "Corsair",
-      "logo": "/assets/images/brands/corsair.svg"
+      "logo": "/assets/stores/corsair/logo.svg"
     },
     "storeId": "corsair",
     "title": "Up to 50% Off Seasonal Corsair Hardware & Gaming Gear Clearance",
@@ -14413,7 +14413,7 @@
     "store": {
       "id": "appygamer",
       "name": "Appy Gamer",
-      "logo": "/assets/images/brands/appygamer.svg"
+      "logo": "/assets/stores/appygamer/logo.svg"
     },
     "storeId": "appygamer",
     "title": "Save Up to 85% Off Steam & PC Game Publisher Sales",
@@ -14436,7 +14436,7 @@
     "store": {
       "id": "appygamer",
       "name": "Appy Gamer",
-      "logo": "/assets/images/brands/appygamer.svg"
+      "logo": "/assets/stores/appygamer/logo.svg"
     },
     "storeId": "appygamer",
     "title": "100% Off Weekly PC Mystery & Indie Game Drops",
@@ -14459,7 +14459,7 @@
     "store": {
       "id": "appygamer",
       "name": "Appy Gamer",
-      "logo": "/assets/images/brands/appygamer.svg"
+      "logo": "/assets/stores/appygamer/logo.svg"
     },
     "storeId": "appygamer",
     "title": "20% Off Xbox Game Pass Ultimate & PC Game Pass",
@@ -14482,7 +14482,7 @@
     "store": {
       "id": "appygamer",
       "name": "Appy Gamer",
-      "logo": "/assets/images/brands/appygamer.svg"
+      "logo": "/assets/stores/appygamer/logo.svg"
     },
     "storeId": "appygamer",
     "title": "5 Off PlayStation Plus Essential, Extra & Premium Codes",
@@ -14505,7 +14505,7 @@
     "store": {
       "id": "appygamer",
       "name": "Appy Gamer",
-      "logo": "/assets/images/brands/appygamer.svg"
+      "logo": "/assets/stores/appygamer/logo.svg"
     },
     "storeId": "appygamer",
     "title": "Extra 12% Off Digital Game Keys, Bundles & Pre-Orders",
@@ -14528,7 +14528,7 @@
     "store": {
       "id": "appygamer",
       "name": "Appy Gamer",
-      "logo": "/assets/images/brands/appygamer.svg"
+      "logo": "/assets/stores/appygamer/logo.svg"
     },
     "storeId": "appygamer",
     "title": "Up to 70% Off Nintendo Switch Digital eShop Deals",
@@ -14551,7 +14551,7 @@
     "store": {
       "id": "appygamer",
       "name": "Appy Gamer",
-      "logo": "/assets/images/brands/appygamer.svg"
+      "logo": "/assets/stores/appygamer/logo.svg"
     },
     "storeId": "appygamer",
     "title": "15% Off High-Performance Headsets, Mice & Keyboards",
@@ -14574,7 +14574,7 @@
     "store": {
       "id": "temu",
       "name": "Temu",
-      "logo": "/assets/images/brands/temu.svg"
+      "logo": "/assets/stores/temu/logo.svg"
     },
     "storeId": "temu",
     "title": "$100 Coupon Bundle for New App Downloaders & Registered Shoppers",
@@ -14597,7 +14597,7 @@
     "store": {
       "id": "temu",
       "name": "Temu",
-      "logo": "/assets/images/brands/temu.svg"
+      "logo": "/assets/stores/temu/logo.svg"
     },
     "storeId": "temu",
     "title": "30% Off Your Entire First Order with Zero Minimum Spend",
@@ -14620,7 +14620,7 @@
     "store": {
       "id": "temu",
       "name": "Temu",
-      "logo": "/assets/images/brands/temu.svg"
+      "logo": "/assets/stores/temu/logo.svg"
     },
     "storeId": "temu",
     "title": "Free Standard Shipping on All Orders + 90-Day Free Returns",
@@ -14643,7 +14643,7 @@
     "store": {
       "id": "planet-of-hotels",
       "name": "Planet of Hotels",
-      "logo": "/assets/images/brands/planet-of-hotels.svg"
+      "logo": "/assets/stores/planet-of-hotels/logo.svg"
     },
     "storeId": "planet-of-hotels",
     "title": "Up to 60% OFF Early Bird & Seasonal Hotel Promotions",
@@ -14666,7 +14666,7 @@
     "store": {
       "id": "planet-of-hotels",
       "name": "Planet of Hotels",
-      "logo": "/assets/images/brands/planet-of-hotels.svg"
+      "logo": "/assets/stores/planet-of-hotels/logo.svg"
     },
     "storeId": "planet-of-hotels",
     "title": "15% OFF Sitewide on Eligible Hotel Bookings",
@@ -14689,7 +14689,7 @@
     "store": {
       "id": "planet-of-hotels",
       "name": "Planet of Hotels",
-      "logo": "/assets/images/brands/planet-of-hotels.svg"
+      "logo": "/assets/stores/planet-of-hotels/logo.svg"
     },
     "storeId": "planet-of-hotels",
     "title": "$50 OFF Extended Luxury Stays on Orders Over $350",
@@ -14712,7 +14712,7 @@
     "store": {
       "id": "planet-of-hotels",
       "name": "Planet of Hotels",
-      "logo": "/assets/images/brands/planet-of-hotels.svg"
+      "logo": "/assets/stores/planet-of-hotels/logo.svg"
     },
     "storeId": "planet-of-hotels",
     "title": "Up to 40% OFF Last-Minute Weekend Getaway Hotel Deals",
@@ -14735,7 +14735,7 @@
     "store": {
       "id": "planet-of-hotels",
       "name": "Planet of Hotels",
-      "logo": "/assets/images/brands/planet-of-hotels.svg"
+      "logo": "/assets/stores/planet-of-hotels/logo.svg"
     },
     "storeId": "planet-of-hotels",
     "title": "10% OFF City Center Boutique Hotels & Urban Apartments",
@@ -14758,7 +14758,7 @@
     "store": {
       "id": "planet-of-hotels",
       "name": "Planet of Hotels",
-      "logo": "/assets/images/brands/planet-of-hotels.svg"
+      "logo": "/assets/stores/planet-of-hotels/logo.svg"
     },
     "storeId": "planet-of-hotels",
     "title": "Flexible Stays with Free Cancellation & $0 Deposit Option",
@@ -14781,7 +14781,7 @@
     "store": {
       "id": "planet-of-hotels",
       "name": "Planet of Hotels",
-      "logo": "/assets/images/brands/planet-of-hotels.svg"
+      "logo": "/assets/stores/planet-of-hotels/logo.svg"
     },
     "storeId": "planet-of-hotels",
     "title": "Up to 35% OFF Beachfront Resorts & Island Getaways",
@@ -14804,7 +14804,7 @@
     "store": {
       "id": "planet-of-hotels",
       "name": "Planet of Hotels",
-      "logo": "/assets/images/brands/planet-of-hotels.svg"
+      "logo": "/assets/stores/planet-of-hotels/logo.svg"
     },
     "storeId": "planet-of-hotels",
     "title": "$25 OFF First Hotel Reservation on Orders Over $150",
@@ -14827,7 +14827,7 @@
     "store": {
       "id": "italo-jewelry",
       "name": "Italo Jewelry",
-      "logo": "/assets/images/brands/italo-jewelry.svg"
+      "logo": "/assets/stores/italo-jewelry/logo.svg"
     },
     "storeId": "italo-jewelry",
     "title": "20% OFF Sitewide on All Jewelry Orders",
@@ -14850,7 +14850,7 @@
     "store": {
       "id": "italo-jewelry",
       "name": "Italo Jewelry",
-      "logo": "/assets/images/brands/italo-jewelry.svg"
+      "logo": "/assets/stores/italo-jewelry/logo.svg"
     },
     "storeId": "italo-jewelry",
     "title": "Buy 1, Get 1 FREE on Select Bridal Bands & Rings",
@@ -14873,7 +14873,7 @@
     "store": {
       "id": "italo-jewelry",
       "name": "Italo Jewelry",
-      "logo": "/assets/images/brands/italo-jewelry.svg"
+      "logo": "/assets/stores/italo-jewelry/logo.svg"
     },
     "storeId": "italo-jewelry",
     "title": "$30 OFF Orders Over $150",
@@ -14896,7 +14896,7 @@
     "store": {
       "id": "italo-jewelry",
       "name": "Italo Jewelry",
-      "logo": "/assets/images/brands/italo-jewelry.svg"
+      "logo": "/assets/stores/italo-jewelry/logo.svg"
     },
     "storeId": "italo-jewelry",
     "title": "Up to 60% OFF Flash Sale on Engagement Rings",
@@ -14919,7 +14919,7 @@
     "store": {
       "id": "italo-jewelry",
       "name": "Italo Jewelry",
-      "logo": "/assets/images/brands/italo-jewelry.svg"
+      "logo": "/assets/stores/italo-jewelry/logo.svg"
     },
     "storeId": "italo-jewelry",
     "title": "15% OFF Matching Bridal Ring Sets",
@@ -14942,7 +14942,7 @@
     "store": {
       "id": "italo-jewelry",
       "name": "Italo Jewelry",
-      "logo": "/assets/images/brands/italo-jewelry.svg"
+      "logo": "/assets/stores/italo-jewelry/logo.svg"
     },
     "storeId": "italo-jewelry",
     "title": "Free Worldwide Standard Shipping on Orders Over $79",
@@ -14965,7 +14965,7 @@
     "store": {
       "id": "italo-jewelry",
       "name": "Italo Jewelry",
-      "logo": "/assets/images/brands/italo-jewelry.svg"
+      "logo": "/assets/stores/italo-jewelry/logo.svg"
     },
     "storeId": "italo-jewelry",
     "title": "25% OFF Gemstone Earrings, Bracelets & Necklaces",
@@ -14988,7 +14988,7 @@
     "store": {
       "id": "italo-jewelry",
       "name": "Italo Jewelry",
-      "logo": "/assets/images/brands/italo-jewelry.svg"
+      "logo": "/assets/stores/italo-jewelry/logo.svg"
     },
     "storeId": "italo-jewelry",
     "title": "Extra 10% OFF First Order with VIP Club Access",
@@ -15011,7 +15011,7 @@
     "store": {
       "id": "kicks-crew",
       "name": "KICKS CREW",
-      "logo": "/assets/images/brands/kicks-crew.svg"
+      "logo": "/assets/stores/kicks-crew/logo.svg"
     },
     "storeId": "kicks-crew",
     "title": "$20 OFF Sneaker & Streetwear Orders Over $150",
@@ -15034,7 +15034,7 @@
     "store": {
       "id": "kicks-crew",
       "name": "KICKS CREW",
-      "logo": "/assets/images/brands/kicks-crew.svg"
+      "logo": "/assets/stores/kicks-crew/logo.svg"
     },
     "storeId": "kicks-crew",
     "title": "15% OFF First In-App Order on KICKS CREW Mobile",
@@ -15057,7 +15057,7 @@
     "store": {
       "id": "kicks-crew",
       "name": "KICKS CREW",
-      "logo": "/assets/images/brands/kicks-crew.svg"
+      "logo": "/assets/stores/kicks-crew/logo.svg"
     },
     "storeId": "kicks-crew",
     "title": "Up to 60% OFF Flash Sale on Retro Basketball & Running Shoes",
@@ -15080,7 +15080,7 @@
     "store": {
       "id": "kicks-crew",
       "name": "KICKS CREW",
-      "logo": "/assets/images/brands/kicks-crew.svg"
+      "logo": "/assets/stores/kicks-crew/logo.svg"
     },
     "storeId": "kicks-crew",
     "title": "$10 OFF Sitewide with Zero Order Minimum",
@@ -15103,7 +15103,7 @@
     "store": {
       "id": "kicks-crew",
       "name": "KICKS CREW",
-      "logo": "/assets/images/brands/kicks-crew.svg"
+      "logo": "/assets/stores/kicks-crew/logo.svg"
     },
     "storeId": "kicks-crew",
     "title": "25% OFF Streetwear, Hoodies & Designer Apparel",
@@ -15126,7 +15126,7 @@
     "store": {
       "id": "kicks-crew",
       "name": "KICKS CREW",
-      "logo": "/assets/images/brands/kicks-crew.svg"
+      "logo": "/assets/stores/kicks-crew/logo.svg"
     },
     "storeId": "kicks-crew",
     "title": "Free Worldwide Shipping on Select Featured Sneaker Drops",
@@ -15149,7 +15149,7 @@
     "store": {
       "id": "kicks-crew",
       "name": "KICKS CREW",
-      "logo": "/assets/images/brands/kicks-crew.svg"
+      "logo": "/assets/stores/kicks-crew/logo.svg"
     },
     "storeId": "kicks-crew",
     "title": "Extra 10% OFF New Balance, ASICS & Salomon Lifestyle Pairs",
@@ -15172,7 +15172,7 @@
     "store": {
       "id": "kicks-crew",
       "name": "KICKS CREW",
-      "logo": "/assets/images/brands/kicks-crew.svg"
+      "logo": "/assets/stores/kicks-crew/logo.svg"
     },
     "storeId": "kicks-crew",
     "title": "15% OFF Austin Reaves AR1 & Signature Basketball Shoes",
@@ -15195,7 +15195,7 @@
     "store": {
       "id": "cheapvuelos",
       "name": "Cheapvuelos",
-      "logo": "/assets/images/brands/cheapvuelos.svg"
+      "logo": "/assets/stores/cheapvuelos/logo.svg"
     },
     "storeId": "cheapvuelos",
     "title": "Cheapvuelos New Year & Holiday Flight Deals — Save Up to $50 OFF",
@@ -15218,7 +15218,7 @@
     "store": {
       "id": "cheapvuelos",
       "name": "Cheapvuelos",
-      "logo": "/assets/images/brands/cheapvuelos.svg"
+      "logo": "/assets/stores/cheapvuelos/logo.svg"
     },
     "storeId": "cheapvuelos",
     "title": "Cheapvuelos Ongoing Flight Deals & Flexible Dates — Save Up to $50 OFF",
@@ -15241,7 +15241,7 @@
     "store": {
       "id": "keycense",
       "name": "Keycense",
-      "logo": "/assets/images/brands/keycense.svg"
+      "logo": "/assets/stores/keycense/logo.svg"
     },
     "storeId": "keycense",
     "title": "Up to 65% Off Kaspersky, Bitdefender & Norton 360 Cybersecurity",
@@ -15264,7 +15264,7 @@
     "store": {
       "id": "planner5d",
       "name": "Planner 5D",
-      "logo": "/assets/images/brands/planner5d.svg"
+      "logo": "/assets/stores/planner5d/logo.svg"
     },
     "storeId": "planner5d",
     "title": "Weekly Design Battle Competition — Win Free HD Renders & Catalog Credits",
@@ -15287,7 +15287,7 @@
     "store": {
       "id": "planner5d",
       "name": "Planner 5D",
-      "logo": "/assets/images/brands/planner5d.svg"
+      "logo": "/assets/stores/planner5d/logo.svg"
     },
     "storeId": "planner5d",
     "title": "Planner 5D Windows & macOS Desktop App — Optimized GPU Acceleration",
@@ -15310,7 +15310,7 @@
     "store": {
       "id": "planner5d",
       "name": "Planner 5D",
-      "logo": "/assets/images/brands/planner5d.svg"
+      "logo": "/assets/stores/planner5d/logo.svg"
     },
     "storeId": "planner5d",
     "title": "Planner 5D Multi-Seat Classroom & Agency License — 35% Off 5+ Users",
@@ -15333,7 +15333,7 @@
     "store": {
       "id": "aovica",
       "name": "Aovica",
-      "logo": "/assets/images/brands/aovica.svg"
+      "logo": "/assets/stores/aovica/logo.svg"
     },
     "storeId": "aovica",
     "title": "Buy 2 Matching Sets, Get an Extra 15% Off Entire Cart",
@@ -15356,7 +15356,7 @@
     "store": {
       "id": "aovica",
       "name": "Aovica",
-      "logo": "/assets/images/brands/aovica.svg"
+      "logo": "/assets/stores/aovica/logo.svg"
     },
     "storeId": "aovica",
     "title": "Maxi Dresses & African Kaftan Robes Starting from Just $29",
@@ -15379,7 +15379,7 @@
     "store": {
       "id": "headway",
       "name": "Headway",
-      "logo": "/assets/images/brands/headway.svg"
+      "logo": "/assets/stores/headway/logo.svg"
     },
     "storeId": "headway",
     "title": "New Member Introduction Voucher — Instant 35% OFF First Order",
@@ -15402,7 +15402,7 @@
     "store": {
       "id": "noon",
       "name": "noon",
-      "logo": "/assets/images/brands/noon.png"
+      "logo": "/assets/stores/noon/logo.svg"
     },
     "storeId": "noon",
     "title": "Today's deals and sale prices on noon for Saudi Arabia",
@@ -15425,7 +15425,7 @@
     "store": {
       "id": "noon",
       "name": "noon",
-      "logo": "/assets/images/brands/noon.png"
+      "logo": "/assets/stores/noon/logo.svg"
     },
     "storeId": "noon",
     "title": "noon Ramadan, Saudi National Day and White Friday sales",
@@ -15448,7 +15448,7 @@
     "store": {
       "id": "noon",
       "name": "noon",
-      "logo": "/assets/images/brands/noon.png"
+      "logo": "/assets/stores/noon/logo.svg"
     },
     "storeId": "noon",
     "title": "noon app and bank card offers",
@@ -15471,7 +15471,7 @@
     "store": {
       "id": "namshi",
       "name": "Namshi",
-      "logo": "/assets/images/brands/namshi.svg"
+      "logo": "/assets/stores/namshi/logo.svg"
     },
     "storeId": "namshi",
     "title": "Today's deals and sale prices on Namshi for Saudi Arabia",
@@ -15494,7 +15494,7 @@
     "store": {
       "id": "namshi",
       "name": "Namshi",
-      "logo": "/assets/images/brands/namshi.svg"
+      "logo": "/assets/stores/namshi/logo.svg"
     },
     "storeId": "namshi",
     "title": "Namshi Ramadan, Saudi National Day and White Friday sales",
@@ -15517,7 +15517,7 @@
     "store": {
       "id": "namshi",
       "name": "Namshi",
-      "logo": "/assets/images/brands/namshi.svg"
+      "logo": "/assets/stores/namshi/logo.svg"
     },
     "storeId": "namshi",
     "title": "Namshi app and bank card offers",
@@ -15540,7 +15540,7 @@
     "store": {
       "id": "trendyol",
       "name": "Trendyol",
-      "logo": "/assets/images/brands/trendyol.svg"
+      "logo": "/assets/stores/trendyol/logo.svg"
     },
     "storeId": "trendyol",
     "title": "Today's deals and sale prices on Trendyol for Saudi Arabia",
@@ -15563,7 +15563,7 @@
     "store": {
       "id": "trendyol",
       "name": "Trendyol",
-      "logo": "/assets/images/brands/trendyol.svg"
+      "logo": "/assets/stores/trendyol/logo.svg"
     },
     "storeId": "trendyol",
     "title": "Trendyol Ramadan, Saudi National Day and White Friday sales",
@@ -15586,7 +15586,7 @@
     "store": {
       "id": "trendyol",
       "name": "Trendyol",
-      "logo": "/assets/images/brands/trendyol.svg"
+      "logo": "/assets/stores/trendyol/logo.svg"
     },
     "storeId": "trendyol",
     "title": "Trendyol app and bank card offers",
@@ -15609,7 +15609,7 @@
     "store": {
       "id": "shein",
       "name": "SHEIN",
-      "logo": "/assets/images/brands/shein.svg"
+      "logo": "/assets/stores/shein/logo.svg"
     },
     "storeId": "shein",
     "title": "Today's deals and sale prices on SHEIN for Saudi Arabia",
@@ -15632,7 +15632,7 @@
     "store": {
       "id": "shein",
       "name": "SHEIN",
-      "logo": "/assets/images/brands/shein.svg"
+      "logo": "/assets/stores/shein/logo.svg"
     },
     "storeId": "shein",
     "title": "SHEIN Ramadan, Saudi National Day and White Friday sales",
@@ -15655,7 +15655,7 @@
     "store": {
       "id": "shein",
       "name": "SHEIN",
-      "logo": "/assets/images/brands/shein.svg"
+      "logo": "/assets/stores/shein/logo.svg"
     },
     "storeId": "shein",
     "title": "SHEIN app and bank card offers",
@@ -15678,7 +15678,7 @@
     "store": {
       "id": "iherb",
       "name": "iHerb",
-      "logo": "/assets/images/brands/iherb.svg"
+      "logo": "/assets/stores/iherb/logo.svg"
     },
     "storeId": "iherb",
     "title": "Today's deals and sale prices on iHerb for Saudi Arabia",
@@ -15701,7 +15701,7 @@
     "store": {
       "id": "iherb",
       "name": "iHerb",
-      "logo": "/assets/images/brands/iherb.svg"
+      "logo": "/assets/stores/iherb/logo.svg"
     },
     "storeId": "iherb",
     "title": "iHerb Ramadan, Saudi National Day and White Friday sales",
@@ -15724,7 +15724,7 @@
     "store": {
       "id": "iherb",
       "name": "iHerb",
-      "logo": "/assets/images/brands/iherb.svg"
+      "logo": "/assets/stores/iherb/logo.svg"
     },
     "storeId": "iherb",
     "title": "iHerb app and bank card offers",
@@ -15747,7 +15747,7 @@
     "store": {
       "id": "nice-one",
       "name": "Nice One",
-      "logo": "/assets/images/brands/nice-one.svg"
+      "logo": "/assets/stores/nice-one/logo.svg"
     },
     "storeId": "nice-one",
     "title": "Today's deals and sale prices on Nice One for Saudi Arabia",
@@ -15770,7 +15770,7 @@
     "store": {
       "id": "nice-one",
       "name": "Nice One",
-      "logo": "/assets/images/brands/nice-one.svg"
+      "logo": "/assets/stores/nice-one/logo.svg"
     },
     "storeId": "nice-one",
     "title": "Nice One Ramadan, Saudi National Day and White Friday sales",
@@ -15793,7 +15793,7 @@
     "store": {
       "id": "nice-one",
       "name": "Nice One",
-      "logo": "/assets/images/brands/nice-one.svg"
+      "logo": "/assets/stores/nice-one/logo.svg"
     },
     "storeId": "nice-one",
     "title": "Nice One app and bank card offers",
@@ -15816,7 +15816,7 @@
     "store": {
       "id": "ounass",
       "name": "Ounass",
-      "logo": "/assets/images/brands/ounass.svg"
+      "logo": "/assets/stores/ounass/logo.svg"
     },
     "storeId": "ounass",
     "title": "Today's deals and sale prices on Ounass for Saudi Arabia",
@@ -15839,7 +15839,7 @@
     "store": {
       "id": "ounass",
       "name": "Ounass",
-      "logo": "/assets/images/brands/ounass.svg"
+      "logo": "/assets/stores/ounass/logo.svg"
     },
     "storeId": "ounass",
     "title": "Ounass Ramadan, Saudi National Day and White Friday sales",
@@ -15862,7 +15862,7 @@
     "store": {
       "id": "ounass",
       "name": "Ounass",
-      "logo": "/assets/images/brands/ounass.svg"
+      "logo": "/assets/stores/ounass/logo.svg"
     },
     "storeId": "ounass",
     "title": "Ounass app and bank card offers",
@@ -15885,7 +15885,7 @@
     "store": {
       "id": "amazon-sa",
       "name": "Amazon.sa",
-      "logo": "/assets/images/brands/amazon-sa.svg"
+      "logo": "/assets/stores/amazon-sa/logo.svg"
     },
     "storeId": "amazon-sa",
     "title": "Today's deals and sale prices on Amazon.sa for Saudi Arabia",
@@ -15908,7 +15908,7 @@
     "store": {
       "id": "amazon-sa",
       "name": "Amazon.sa",
-      "logo": "/assets/images/brands/amazon-sa.svg"
+      "logo": "/assets/stores/amazon-sa/logo.svg"
     },
     "storeId": "amazon-sa",
     "title": "Amazon.sa Ramadan, Saudi National Day and White Friday sales",
@@ -15931,7 +15931,7 @@
     "store": {
       "id": "amazon-sa",
       "name": "Amazon.sa",
-      "logo": "/assets/images/brands/amazon-sa.svg"
+      "logo": "/assets/stores/amazon-sa/logo.svg"
     },
     "storeId": "amazon-sa",
     "title": "Amazon.sa app and bank card offers",
@@ -15954,7 +15954,7 @@
     "store": {
       "id": "eyewa",
       "name": "Eyewa",
-      "logo": "/assets/images/brands/eyewa.svg"
+      "logo": "/assets/stores/eyewa/logo.svg"
     },
     "storeId": "eyewa",
     "title": "Today's deals and sale prices on Eyewa for Saudi Arabia",
@@ -15977,7 +15977,7 @@
     "store": {
       "id": "eyewa",
       "name": "Eyewa",
-      "logo": "/assets/images/brands/eyewa.svg"
+      "logo": "/assets/stores/eyewa/logo.svg"
     },
     "storeId": "eyewa",
     "title": "Eyewa Ramadan, Saudi National Day and White Friday sales",
@@ -16000,7 +16000,7 @@
     "store": {
       "id": "eyewa",
       "name": "Eyewa",
-      "logo": "/assets/images/brands/eyewa.svg"
+      "logo": "/assets/stores/eyewa/logo.svg"
     },
     "storeId": "eyewa",
     "title": "Eyewa app and bank card offers",
@@ -16023,7 +16023,7 @@
     "store": {
       "id": "dkny",
       "name": "DKNY",
-      "logo": "/assets/images/brands/dkny.svg"
+      "logo": "/assets/stores/dkny/logo.svg"
     },
     "storeId": "dkny",
     "title": "Today's deals and sale prices on DKNY for Saudi Arabia",
@@ -16046,7 +16046,7 @@
     "store": {
       "id": "dkny",
       "name": "DKNY",
-      "logo": "/assets/images/brands/dkny.svg"
+      "logo": "/assets/stores/dkny/logo.svg"
     },
     "storeId": "dkny",
     "title": "DKNY Ramadan, Saudi National Day and White Friday sales",
@@ -16069,7 +16069,7 @@
     "store": {
       "id": "dkny",
       "name": "DKNY",
-      "logo": "/assets/images/brands/dkny.svg"
+      "logo": "/assets/stores/dkny/logo.svg"
     },
     "storeId": "dkny",
     "title": "DKNY app and bank card offers",
@@ -16092,7 +16092,7 @@
     "store": {
       "id": "nazih",
       "name": "Nazih",
-      "logo": "/assets/images/brands/nazih.svg"
+      "logo": "/assets/stores/nazih/logo.svg"
     },
     "storeId": "nazih",
     "title": "Today's deals and sale prices on Nazih for Saudi Arabia",
@@ -16115,7 +16115,7 @@
     "store": {
       "id": "nazih",
       "name": "Nazih",
-      "logo": "/assets/images/brands/nazih.svg"
+      "logo": "/assets/stores/nazih/logo.svg"
     },
     "storeId": "nazih",
     "title": "Nazih Ramadan, Saudi National Day and White Friday sales",
@@ -16138,7 +16138,7 @@
     "store": {
       "id": "nazih",
       "name": "Nazih",
-      "logo": "/assets/images/brands/nazih.svg"
+      "logo": "/assets/stores/nazih/logo.svg"
     },
     "storeId": "nazih",
     "title": "Nazih app and bank card offers",
@@ -16161,7 +16161,7 @@
     "store": {
       "id": "reebok",
       "name": "Reebok",
-      "logo": "/assets/images/brands/reebok.svg"
+      "logo": "/assets/stores/reebok/logo.svg"
     },
     "storeId": "reebok",
     "title": "Today's deals and sale prices on Reebok for Saudi Arabia",
@@ -16184,7 +16184,7 @@
     "store": {
       "id": "reebok",
       "name": "Reebok",
-      "logo": "/assets/images/brands/reebok.svg"
+      "logo": "/assets/stores/reebok/logo.svg"
     },
     "storeId": "reebok",
     "title": "Reebok Ramadan, Saudi National Day and White Friday sales",
@@ -16207,7 +16207,7 @@
     "store": {
       "id": "reebok",
       "name": "Reebok",
-      "logo": "/assets/images/brands/reebok.svg"
+      "logo": "/assets/stores/reebok/logo.svg"
     },
     "storeId": "reebok",
     "title": "Reebok app and bank card offers",
@@ -16230,7 +16230,7 @@
     "store": {
       "id": "protonvpn",
       "name": "Proton VPN",
-      "logo": "/assets/images/brands/protonvpn.svg"
+      "logo": "/assets/stores/protonvpn/logo.svg"
     },
     "storeId": "protonvpn",
     "title": "Proton VPN Arabic page: plans and current pricing",

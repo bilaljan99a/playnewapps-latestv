@@ -200,7 +200,7 @@
     "id": "crossout",
     "title": "Crossout: 2026 In-Depth Game Review",
     "description": "Post-apocalyptic vehicular combat MMO featuring custom vehicle crafting from hundreds of modular parts, real-time positional destruction, 8v8 PvP, and market economy.",
-    "icon": "/assets/images/brands/crossout.svg",
+    "icon": "/assets/stores/crossout/logo.svg",
     "banner": "/assets/images/brands/crossout-anatomy-diagram.svg",
     "rating": 4.9,
     "categoryId": "action",

@@ -3,7 +3,7 @@
     {
       "link": "/aliexpress-coupons",
       "image": "/assets/images/banners/aliexpress-real-promo.svg",
-      "logo": "/assets/images/brands/aliexpress.svg",
+      "logo": "/assets/stores/aliexpress/logo.svg",
       "tag": "Choice Day Sale",
       "headline": "UP TO 80% OFF",
       "sub": "Smart Tech, Drones & Wireless Audio",
@@ -14,7 +14,7 @@
     {
       "link": "/wondershare-filmora-coupons",
       "image": "/assets/images/banners/wondershare-real-promo.svg",
-      "logo": "/assets/images/brands/wondershare.svg",
+      "logo": "/assets/stores/wondershare/logo.svg",
       "tag": "Official Partner",
       "headline": "SAVE UP TO 60%",
       "sub": "Filmora 15, PDFelement & Recoverit",
@@ -25,7 +25,7 @@
     {
       "link": "/lenovo-coupons",
       "image": "/assets/images/banners/lenovo-hero-banner.jpg",
-      "logo": "/assets/images/brands/lenovo.svg",
+      "logo": "/assets/stores/lenovo/logo.svg",
       "tag": "Exclusive Deals",
       "headline": "UP TO 60% OFF",
       "sub": "ThinkPad X1, Legion AI & Yoga PCs",
