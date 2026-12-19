@@ -70,9 +70,9 @@
       '.pna-offer-action .pna-get-deal{width:100%;justify-content:center;box-sizing:border-box}.pna-offer-sort{margin-inline-start:0}}';
     document.head.appendChild(st);
   }
-  var storeLogo = '';
+  var storeLogo = ''; var storeLink = '';
   function cardHTML(c) {
-    var link = c.link || c.affiliateUrl || c.affiliateLink || c.url || '#';
+    var link = c.link || c.affiliateUrl || c.affiliateLink || c.url || storeLink || '#';
     var code = String(c.code || '').trim();
     if (/^no code/i.test(code)) code = '';
     var exp = parseExpiry(c);
@@ -91,9 +91,7 @@
       '<div class="pna-offer-main">' + left +
         '<div class="pna-offer-body">' +
           '<h2 class="pna-offer-title"><a href="' + esc(link) + '" target="_blank" rel="noopener noreferrer nofollow sponsored">' + esc(c.title || '') + '</a></h2>' +
-          '<p class="pna-offer-meta"><span class="pna-offer-type">' + (code ? 'CODE' : 'DEAL') + '</span>' +
-            (c.discount ? '<span class="pna-offer-pill">' + esc(c.discount) + '</span>' : '') +
-            (expiry ? '<span>' + esc(expiry) + '</span>' : '') + '</p>' +
+          (expiry ? '<p class="pna-offer-meta"><span>' + esc(expiry) + '</span></p>' : '') +
           (c.description ? '<p class="pna-offer-desc">' + esc(c.description) + '</p>' : '') +
           (c.terms ? '<p class="pna-offer-desc" style="font-size:12px;color:#94a3b8;margin-top:6px">' + esc(c.terms) + '</p>' : '') +
         '</div>' +
@@ -108,6 +106,7 @@
     if (!mine.length) return;
     var st = (stores || []).filter(function (s) { return String(s.id).toLowerCase() === String(storeId).toLowerCase(); })[0];
     storeLogo = (st && st.logo) || (mine[0].store && mine[0].store.logo) || '';
+    storeLink = (st && (st.affiliateUrl || st.affiliateLink)) || '';
     if (!storeLogo) {
       var pageLogo = document.querySelector('.store-logo-box img, .store-top-header-card img');
       if (pageLogo) storeLogo = pageLogo.getAttribute('src') || '';
