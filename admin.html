@@ -64,10 +64,10 @@ small{color:#646970}
   <div id="setup" style="display:none"><p><b>One-time setup needed.</b> The panel needs three secrets in Cloudflare Pages before it can sign in or save. Nothing is stored in the website code.</p>
   <ol><li>GitHub &rarr; Settings &rarr; Developer settings &rarr; Fine-grained tokens: create a token for repository <code>bilaljan99a/playnewapps-latestv</code> only, permission <b>Contents: Read and write</b>.</li>
   <li>Choose an admin password and make its SHA-256 hash (any offline SHA-256 tool). Never paste the password or token in chat.</li>
-  <li>Cloudflare dashboard &rarr; Pages &rarr; playnewapps project &rarr; Settings &rarr; Environment variables (Production): add <code>ADMIN_PASSWORD_SHA256</code> (the hash), <code>ADMIN_SESSION_SECRET</code> (any long random text), <code>GITHUB_TOKEN</code> (the token). Optional: <code>ADMIN_USERNAME</code> to change the main admin username (default <code>bilaljan99a@gmail.com</code>).</li>
+  <li>Cloudflare dashboard &rarr; Pages &rarr; playnewapps project &rarr; Settings &rarr; Environment variables (Production): add <code>ADMIN_PASSWORD_SHA256</code> (the hash), <code>ADMIN_SESSION_SECRET</code> (any long random text), <code>GITHUB_TOKEN</code> (the token). Optional: <code>ADMIN_USERNAME</code> to set the main admin username.</li>
   <li>Redeploy the site (or push any commit), then reload this page and sign in.</li></ol></div>
   <form id="login-form">
-   <label>Username</label><input type="text" id="un" autocomplete="username" placeholder="bilaljan99a@gmail.com" required>
+   <label>Username</label><input type="text" id="un" autocomplete="username" placeholder="Enter username" required>
    <label>Password</label><input type="password" id="pw" autocomplete="current-password" required>
    <button class="btn" type="submit" style="width:100%;padding:10px">Sign in</button>
   </form>
@@ -562,7 +562,7 @@ function viewSettings(v){
   <tr><th>Site</th><td><a href="https://www.playnewapps.store" target="_blank">www.playnewapps.store</a></td></tr>
   <tr><th>Data</th><td>GitHub repo bilaljan99a/playnewapps-latestv, data/*.json files. Saves go live after the Cloudflare deploy.</td></tr></table>
   ${ME.mainAdmin
-    ?`<p style="margin-top:14px">Main admin password is set in Cloudflare Pages environment variables (<code>ADMIN_PASSWORD_SHA256</code>). To change it, update that hash in Cloudflare and redeploy. Main admin username defaults to <code>bilaljan99a@gmail.com</code>; set <code>ADMIN_USERNAME</code> in Cloudflare to change it. This env login always works, even if the users list is empty.</p>`
+    ?`<p style="margin-top:14px">Main admin password is set in Cloudflare Pages environment variables (<code>ADMIN_PASSWORD_SHA256</code>). To change it, update that hash in Cloudflare and redeploy. Main admin username is set server-side; set <code>ADMIN_USERNAME</code> in Cloudflare to change it. This env login always works, even if the users list is empty.</p>`
     :`<p class="row" style="margin-top:14px"><button class="btn" id="own-pw">Change my password</button></p>`}
   </div>
   <div class="panel"><h3>Panel rules</h3>
