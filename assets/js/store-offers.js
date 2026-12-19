@@ -1,8 +1,9 @@
 /* PlayNewApps store offers — renders this store's offers from admin data
- * (data/coupons.json) in the standard card pattern, so editing an offer
- * in the admin panel changes the live store page after deploy.
- * Static cards already in the page are kept as a no-JS/SEO fallback and
- * are replaced in the browser by the admin-data cards. */
+ * (data/coupons.json) Rabatigo-style: logo left, title, expiry, description,
+ * normal-size Show Code / Get Deal button on the right (desktop); joined
+ * full-width control on mobile. Filter tabs All/Coupons/Offers + sort.
+ * Expired offers go below in an "Expired Coupons & Offers" section.
+ * Static cards in the page are a no-JS/SEO fallback, replaced in browser. */
 (function () {
   var script = document.currentScript;
   var storeId = script && script.getAttribute('data-store');
@@ -12,58 +13,105 @@
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
     });
   }
+  // Expiry may live in expiryDate (ISO) or expiry ("Aug 7, 2026", "Dec 31, 2026").
+  function parseExpiry(c) {
+    var raw = c.expiryDate || c.expiry || '';
+    if (!raw) return null;
+    var d = new Date(String(raw).length <= 10 ? raw + 'T00:00:00' : raw);
+    return isNaN(d) ? null : d;
+  }
   function heroText(discount) {
     var d = String(discount || '').trim();
     if (!d) return 'DEAL';
     var m = d.match(/(\d+(?:\.\d+)?%|\$\d+(?:\.\d+)?|FREE(?:\s+[A-Z]+)?|BOGO)/i);
-    return m ? m[1].toUpperCase() : d.slice(0, 14).toUpperCase();
+    return (m ? m[1] : d.slice(0, 14)).toUpperCase();
   }
+  // Discount tile font auto-fit: long words (FREE SHIPPING) shrink so text
+  // never breaks mid-word (FREE / SHIP / PING).
+  function tileFont(text) {
+    var longest = Math.max.apply(null, text.split(/\s+/).map(function (w) { return w.length; }).concat([1]));
+    if (longest <= 4) return 24;
+    if (longest <= 6) return 19;
+    if (longest <= 8) return 15;
+    return 12;
+  }
+  function injectCSS() {
+    if (document.getElementById('pna-offer-css')) return;
+    var st = document.createElement('style');
+    st.id = 'pna-offer-css';
+    st.textContent =
+      '.pna-offer{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:20px 24px;margin-bottom:16px;box-shadow:0 1px 2px rgba(15,23,42,.05)}' +
+      '.pna-offer-main{display:flex;align-items:center;gap:20px}' +
+      '.pna-offer-logo{width:128px;min-height:76px;flex-shrink:0;border:1px solid #eef2f7;border-radius:10px;display:flex;align-items:center;justify-content:center;padding:10px;box-sizing:border-box;background:#fff}' +
+      '.pna-offer-logo img{max-width:100%;max-height:56px;object-fit:contain}' +
+      '.pna-offer-tile{width:96px;min-height:76px;flex-shrink:0;background:#14213d;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:8px;box-sizing:border-box;overflow:hidden}' +
+      '.pna-offer-tile b{font-weight:800;line-height:1.15;word-break:keep-all;overflow-wrap:normal;hyphens:none}' +
+      '.pna-offer-body{flex:1;min-width:0}' +
+      '.pna-offer-title{font-size:18px;font-weight:600;color:#0f172a;line-height:1.35;margin:0 0 4px}' +
+      '.pna-offer-title a{color:inherit;text-decoration:none}' +
+      '.pna-offer-meta{font-size:13px;color:#94a3b8;margin:0 0 6px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}' +
+      '.pna-offer-pill{padding:2px 10px;border-radius:999px;background:#fff3e8;color:#c2410c;font-weight:600;font-size:12px}' +
+      '.pna-offer-type{padding:2px 10px;border-radius:999px;background:#f4f1ea;color:#4b5565;font-weight:600;font-size:12px;letter-spacing:.5px}' +
+      '.pna-offer-desc{font-size:14px;color:#64748b;margin:0;line-height:1.55}' +
+      '.pna-offer-action{flex-shrink:0;display:flex;align-items:stretch}' +
+      '.pna-offer-action .code-reveal-wrapper{display:flex;align-items:stretch}' +
+      '.pna-offer-action .hidden-code-mask{border:2px dashed rgba(20,33,61,.35);background:#fbf9f5;color:#14213d;font-family:ui-monospace,monospace;font-weight:700;padding:12px 14px;border-radius:8px 0 0 8px;display:flex;align-items:center;justify-content:center;font-size:14px;letter-spacing:2px}' +
+      '.pna-offer-action .pna-show-code{background:#ea580c;color:#fff;border:0;padding:13px 22px;border-radius:0 8px 8px 0;font-weight:700;cursor:pointer;white-space:nowrap;font-size:15px}' +
+      '.pna-offer-action .pna-get-deal{background:#ea580c;color:#fff;font-weight:700;padding:13px 26px;border-radius:8px;text-align:center;text-decoration:none;white-space:nowrap;display:inline-flex;align-items:center;font-size:15px}' +
+      '.pna-offer-tabs{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 16px}' +
+      '.pna-offer-tab{border:1px solid #e2e8f0;background:#fff;color:#334155;border-radius:8px;padding:8px 14px;font-weight:600;cursor:pointer;font-size:14px}' +
+      '.pna-offer-tab.active{background:#14213d;color:#fff;border-color:#14213d}' +
+      '.pna-offer-tab .n{background:#ea580c;color:#fff;border-radius:999px;padding:0 7px;font-size:12px;margin-inline-start:6px}' +
+      '.pna-offer-sort{margin-inline-start:auto;border:1px solid #e2e8f0;border-radius:8px;padding:8px 10px;font-size:14px;background:#fff;color:#334155}' +
+      '.pna-expired-head{font-size:20px;font-weight:600;color:#4b5565;margin:32px 0 16px}' +
+      '.pna-expired{opacity:.55;filter:grayscale(.4)}' +
+      '@media(max-width:640px){.pna-offer{padding:16px}.pna-offer-main{flex-wrap:wrap}.pna-offer-logo{width:96px;min-height:60px}.pna-offer-tile{width:84px;min-height:64px}' +
+      '.pna-offer-action{width:100%;margin-top:14px}.pna-offer-action .code-reveal-wrapper{width:100%}.pna-offer-action .hidden-code-mask{flex:1}' +
+      '.pna-offer-action .pna-get-deal{width:100%;justify-content:center;box-sizing:border-box}.pna-offer-sort{margin-inline-start:0}}';
+    document.head.appendChild(st);
+  }
+  var storeLogo = '';
   function cardHTML(c) {
-    var link = c.link || c.affiliateUrl || c.url || '#';
+    var link = c.link || c.affiliateUrl || c.affiliateLink || c.url || '#';
     var code = String(c.code || '').trim();
     if (/^no code/i.test(code)) code = '';
-    var typeLabel = code ? 'CODE' : 'DEAL';
-    var expiry = '';
-    if (c.expiryDate) {
-      var d = new Date(c.expiryDate + 'T00:00:00');
-      if (!isNaN(d)) expiry = 'Expires: ' + d.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
-    }
+    var exp = parseExpiry(c);
+    var expiry = exp ? 'Expires: ' + exp.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' }) : '';
     var action = code
-      ? '<div class="code-reveal-wrapper" data-code="' + esc(code) + '" data-link="' + esc(link) + '" style="display:flex;gap:0;align-items:stretch;width:100%">' +
-          '<span class="hidden-code-mask" style="border:2px dashed rgba(20,33,61,.35);background:#fbf9f5;color:#14213d;font-family:ui-monospace,monospace;font-weight:700;padding:12px 16px;border-radius:8px 0 0 8px;flex:1;display:flex;align-items:center;justify-content:center;font-size:14px;letter-spacing:2px;text-align:center">••••••••</span>' +
-          '<button type="button" class="btn show-code-btn pna-show-code" style="background:#ea580c;color:#fff;border:0;padding:13px 24px;border-radius:0 8px 8px 0;font-weight:700;cursor:pointer;white-space:nowrap">Show Code</button></div>'
-      : '<a href="' + esc(link) + '" target="_blank" rel="noopener noreferrer nofollow sponsored" class="pna-get-deal" style="background:#14213d;color:#fff;font-weight:700;padding:13px 28px;border-radius:8px;width:100%;text-align:center;box-sizing:border-box;text-decoration:none;white-space:nowrap;display:inline-block">Get Deal</a>';
-    return '<article class="deal-card pna-admin-offer" style="background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:20px 24px;margin-bottom:20px;box-shadow:0 1px 2px rgba(15,23,42,.05)">' +
-      '<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding-bottom:12px;margin-bottom:16px;border-bottom:1px solid #f1f5f9;font-size:12px;font-weight:600">' +
-        '<span style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">' +
-          '<span style="padding:2px 10px;border-radius:999px;background:#f4f1ea;color:#4b5565;font-weight:600;letter-spacing:.5px">' + typeLabel + '</span>' +
-          (c.discount ? '<span style="padding:2px 10px;border-radius:999px;background:#fff3e8;color:#c2410c;font-weight:600">' + esc(c.discount) + '</span>' : '') +
-        '</span>' +
-        (expiry ? '<span style="color:#94a3b8">' + esc(expiry) + '</span>' : '') +
-      '</div>' +
-      '<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px">' +
-        '<div style="display:flex;align-items:flex-start;gap:20px;flex:1;min-width:260px">' +
-          '<div style="width:88px;min-height:72px;background:#14213d;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;flex-shrink:0;text-align:center;padding:8px">' +
-            '<span style="font-size:24px;font-weight:900;line-height:1.1">' + esc(heroText(c.discount)) + '</span>' +
-            (/OFF/i.test(c.discount || '') && !/OFF/i.test(heroText(c.discount)) ? '<span style="font-size:11px;font-weight:600;letter-spacing:1px">OFF</span>' : '') +
-          '</div>' +
-          '<div>' +
-            '<h2 style="font-size:19px;font-weight:600;color:#0f172a;line-height:1.35;margin:0 0 6px"><a href="' + esc(link) + '" target="_blank" rel="noopener noreferrer nofollow sponsored" style="color:inherit;text-decoration:none">' + esc(c.title || '') + '</a></h2>' +
-            (c.description ? '<p style="font-size:14px;color:#64748b;margin:0;line-height:1.55">' + esc(c.description) + '</p>' : '') +
-          '</div>' +
+      ? '<div class="code-reveal-wrapper" data-code="' + esc(code) + '" data-link="' + esc(link) + '">' +
+          '<span class="hidden-code-mask">••••••••</span>' +
+          '<button type="button" class="btn show-code-btn pna-show-code">Show Code</button></div>'
+      : '<a href="' + esc(link) + '" target="_blank" rel="noopener noreferrer nofollow sponsored" class="pna-get-deal">Get Deal</a>';
+    var hero = heroText(c.discount);
+    var left = storeLogo
+      ? '<div class="pna-offer-logo"><img src="' + esc(storeLogo) + '" alt="" loading="lazy"></div>'
+      : '<div class="pna-offer-tile"><b style="font-size:' + tileFont(hero) + 'px">' + esc(hero) + '</b>' +
+          (/OFF/i.test(c.discount || '') && !/OFF/i.test(hero) ? '<span style="font-size:11px;font-weight:600;letter-spacing:1px">OFF</span>' : '') + '</div>';
+    return '<article class="deal-card pna-admin-offer pna-offer">' +
+      '<div class="pna-offer-main">' + left +
+        '<div class="pna-offer-body">' +
+          '<h2 class="pna-offer-title"><a href="' + esc(link) + '" target="_blank" rel="noopener noreferrer nofollow sponsored">' + esc(c.title || '') + '</a></h2>' +
+          '<p class="pna-offer-meta"><span class="pna-offer-type">' + (code ? 'CODE' : 'DEAL') + '</span>' +
+            (c.discount ? '<span class="pna-offer-pill">' + esc(c.discount) + '</span>' : '') +
+            (expiry ? '<span>' + esc(expiry) + '</span>' : '') + '</p>' +
+          (c.description ? '<p class="pna-offer-desc">' + esc(c.description) + '</p>' : '') +
+          (c.terms ? '<p class="pna-offer-desc" style="font-size:12px;color:#94a3b8;margin-top:6px">' + esc(c.terms) + '</p>' : '') +
         '</div>' +
-        '<div style="width:100%;margin-top:16px">' + action + '</div>' +
-      '</div>' +
-      (c.terms ? '<p style="font-size:12px;color:#94a3b8;margin:14px 0 0">' + esc(c.terms) + '</p>' : '') +
-    '</article>';
+        '<div class="pna-offer-action">' + action + '</div>' +
+      '</div></article>';
   }
-  function render(coupons) {
+  function render(coupons, stores) {
     var mine = coupons.filter(function (c) {
       var sid = c.storeId || (c.store && c.store.id);
       return sid && String(sid).toLowerCase() === String(storeId).toLowerCase() && c.status !== 'inactive';
     });
-    if (!mine.length) return; // keep static fallback cards
-    mine.sort(function (a, b) { return (a.position == null ? 9999 : a.position) - (b.position == null ? 9999 : b.position); });
+    if (!mine.length) return;
+    var st = (stores || []).filter(function (s) { return String(s.id).toLowerCase() === String(storeId).toLowerCase(); })[0];
+    storeLogo = (st && st.logo) || (mine[0].store && mine[0].store.logo) || '';
+    if (!storeLogo) {
+      var pageLogo = document.querySelector('.store-logo-box img, .store-top-header-card img');
+      if (pageLogo) storeLogo = pageLogo.getAttribute('src') || '';
+    }
     var cards = Array.prototype.slice.call(document.querySelectorAll('.coupon-card, .deal-card'))
       .filter(function (el) { return !el.classList.contains('pna-admin-offer'); });
     if (!cards.length) {
@@ -73,32 +121,76 @@
         if (!/^(Show Code|Get Deal|Get Free|إظهار الكود|احصل على العرض)/.test(bt)) return;
         var el = b.closest('article') || b.parentElement;
         while (el && el !== document.body && !/rounded|card|border/.test(el.className || '')) el = el.parentElement;
-        if (el && el !== document.body && seen.indexOf(el) === -1 && !el.querySelector('h1')) { seen.push(el); }
+        if (el && el !== document.body && seen.indexOf(el) === -1 && !el.querySelector('h1')) seen.push(el);
       });
       cards = seen;
     }
-    // Only replace real offer cards (with a Show Code / Get Deal action).
     cards = cards.filter(function (el) {
       var t = el.textContent || '';
-      return t.indexOf('Show Code') !== -1 || t.indexOf('Get Deal') !== -1 || t.indexOf('Get Free') !== -1 || t.indexOf('احصل على العرض') !== -1 || el.querySelector('a[href]') ||
-        t.indexOf('إظهار الكود') !== -1 || el.querySelector('[data-code], .pna-show-code, .show-code-btn, .btn-show-code, [onclick*="Modal"], [onclick*="ShowCode"], [onclick*="CouponClick"]');
+      return t.indexOf('Show Code') !== -1 || t.indexOf('Get Deal') !== -1 || t.indexOf('Get Free') !== -1 ||
+        t.indexOf('احصل على العرض') !== -1 || t.indexOf('إظهار الكود') !== -1 ||
+        el.querySelector('[data-code], .pna-show-code, .show-code-btn, .btn-show-code, [onclick*="Modal"], [onclick*="ShowCode"], [onclick*="CouponClick"]');
     });
     if (!cards.length) return;
-    var today = new Date(); today.setHours(0,0,0,0);
-    var isExp = function(c){ return c.status==='expired' || (c.expiryDate && new Date(c.expiryDate+'T00:00:00') < today); };
-    var active = mine.filter(function(c){return !isExp(c)}), expired = mine.filter(isExp);
+    injectCSS();
+    var today = new Date(); today.setHours(0, 0, 0, 0);
+    function isExp(c) { var d = parseExpiry(c); return c.status === 'expired' || (d && d < today); }
+    function hasCode(c) { var code = String(c.code || '').trim(); return code && !/^no code/i.test(code); }
+    var active = mine.filter(function (c) { return !isExp(c); });
+    var expired = mine.filter(isExp);
+    var state = { filter: 'all', sort: 'position' };
     var container = document.createElement('div');
     container.id = 'pna-admin-offers';
-    container.innerHTML = active.map(cardHTML).join('') +
-      (expired.length ? '<h2 style="font-size:20px;font-weight:600;color:#4b5565;margin:32px 0 16px">Expired Coupons &amp; Offers</h2><div style="opacity:.55;filter:grayscale(.4)">' + expired.map(cardHTML).join('') + '</div>' : '');
+    function sorted(list) {
+      var l = list.slice();
+      if (state.sort === 'ending') {
+        l.sort(function (a, b) {
+          var da = parseExpiry(a), db = parseExpiry(b);
+          if (!da && !db) return 0; if (!da) return 1; if (!db) return -1;
+          return da - db;
+        });
+      } else if (state.sort === 'discount') {
+        var num = function (c) { var m = String(c.discount || '').match(/(\d+(?:\.\d+)?)/); return m ? parseFloat(m[1]) : 0; };
+        l.sort(function (a, b) { return num(b) - num(a); });
+      } else {
+        l.sort(function (a, b) { return (a.position == null ? 9999 : a.position) - (b.position == null ? 9999 : b.position); });
+      }
+      return l;
+    }
+    function draw() {
+      var shown = active.filter(function (c) {
+        return state.filter === 'all' || (state.filter === 'coupons' ? hasCode(c) : !hasCode(c));
+      });
+      var nCode = active.filter(hasCode).length;
+      var tab = function (key, label, n) {
+        return '<button type="button" class="pna-offer-tab' + (state.filter === key ? ' active' : '') + '" data-filter="' + key + '">' + label + '<span class="n">' + n + '</span></button>';
+      };
+      container.innerHTML =
+        '<div class="pna-offer-tabs">' + tab('all', 'All', active.length) + tab('coupons', 'Coupons', nCode) + tab('offers', 'Offers', active.length - nCode) +
+          '<select class="pna-offer-sort" aria-label="Sort offers">' +
+            '<option value="position"' + (state.sort === 'position' ? ' selected' : '') + '>Sort: Featured</option>' +
+            '<option value="ending"' + (state.sort === 'ending' ? ' selected' : '') + '>Sort: Ending soon</option>' +
+            '<option value="discount"' + (state.sort === 'discount' ? ' selected' : '') + '>Sort: Biggest discount</option>' +
+          '</select></div>' +
+        (shown.length ? sorted(shown).map(cardHTML).join('') : '<p style="color:#64748b;padding:8px 0 20px">No offers in this filter.</p>') +
+        (expired.length
+          ? '<h2 class="pna-expired-head">Expired Coupons &amp; Offers (' + expired.length + ')</h2><div class="pna-expired">' + sorted(expired).map(cardHTML).join('') + '</div>'
+          : '');
+      Array.prototype.forEach.call(container.querySelectorAll('.pna-offer-tab'), function (b) {
+        b.addEventListener('click', function () { state.filter = b.getAttribute('data-filter'); draw(); });
+      });
+      var sel = container.querySelector('.pna-offer-sort');
+      if (sel) sel.addEventListener('change', function () { state.sort = sel.value; draw(); });
+    }
+    draw();
     cards[0].parentNode.insertBefore(container, cards[0]);
     cards.forEach(function (el) { el.remove(); });
   }
   function start() {
-    fetch('/data/coupons.json', { cache: 'no-cache' })
-      .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (data) { if (Array.isArray(data)) render(data); })
-      .catch(function () { /* static fallback stays */ });
+    Promise.all([
+      fetch('/data/coupons.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
+      fetch('/data/stores.json').then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; })
+    ]).then(function (d) { if (Array.isArray(d[0])) render(d[0], d[1]); });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
   else start();

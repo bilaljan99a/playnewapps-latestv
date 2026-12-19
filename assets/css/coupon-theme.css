@@ -59,3 +59,11 @@
    screenshots showed mask dots and button text wrapping onto two lines. */
 span[class*="border-dashed"] { white-space: nowrap !important; flex-shrink: 0; }
 .pna-show-code, .show-code-btn, .btn-text { white-space: nowrap !important; flex-shrink: 0; }
+
+/* Discount tile text: never break mid-word (FREE SHIPPING stays whole). */
+.discount-hero, .coupon-discount-box, .pna-offer-tile b {
+  word-break: keep-all !important;
+  overflow-wrap: normal !important;
+  hyphens: none !important;
+  text-wrap: balance;
+}
