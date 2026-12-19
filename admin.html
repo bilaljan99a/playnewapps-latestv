@@ -297,7 +297,6 @@ async function saveNewCategories(names){
 }
 function regionSelectHTML(current){
   return `<label>Region — ye Saudi store hai ya Global/English?</label>
-  <small class="help">Dropdown se select karen, type nahi karna. <b>Saudi Arabia</b> select karne se store Dashboard ke Saudi count, Stores ke Saudi filter aur homepage Saudi section mein aayega. <b>Global / English</b> matlab aam English store.</small>
   <select id="f-region">
    <option value="Saudi Arabia" ${current==='Saudi Arabia'?'selected':''}>Saudi Arabia</option>
    <option value="" ${current!=='Saudi Arabia'?'selected':''}>Global / English</option>
@@ -306,7 +305,6 @@ function regionSelectHTML(current){
 function networkSelectHTML(store){
   const cur=networkRecordForStore(store||{});
   return `<label>Affiliate network — commission kahan se milega?</label>
-  <small class="help">Dropdown se select karen. Example: Admitad, ArabClicks. Maloom na ho to “No network” rehne den; baad mein Networks section se add kar sakte hain.</small>
   <select id="f-network"><option value="">— No network —</option>
   ${(DB.networks||[]).map(n=>{const val=n.slug||slugify(n.name||n.domain);return `<option value="${esc(val)}" ${cur&&(cur.slug||slugify(cur.name||cur.domain))===val?'selected':''}>${esc(n.name||val)}</option>`}).join('')}
   </select>`;
@@ -326,12 +324,11 @@ async function uploadImage(file,folder,baseName){
   return d.path;
 }
 function imageFieldHTML(id,label,value,wide,help){
-  return `<label>${esc(label)}</label><small class="help inline">${esc(help||'')}</small><div class="imgfield">
+  return `<label>${esc(label)}</label><div class="imgfield">
    <img class="prev ${wide?'wide':''}" id="${id}-prev" src="${esc(value||'/assets/images/brands/default-store.svg')}" alt="" onerror="this.src='/assets/images/brands/default-store.svg'">
    <div class="ctl">
     <div class="row"><input type="file" id="${id}-file" accept="image/png,image/jpeg,image/webp,image/svg+xml,image/gif,image/x-icon">
     <button class="btn alt small" type="button" id="${id}-upload">Upload image</button></div>
-    <small>Upload dabane se image website mein save ho jayegi aur neeche us ka path aa jayega. Phir form ka Save dabana hai.</small>
     <input type="text" id="${id}" value="${esc(value||'')}" placeholder="/assets/images/brands/name.svg or https://...">
    </div></div>`;
 }
@@ -432,8 +429,8 @@ function faqBuilderHTML(id,faqs){
 }
 function faqItemHTML(id,f,i){
   return `<div class="faqitem" data-faq>
-   <label>Sawaal (Question)</label><small class="help inline">Customer jo sawaal pooch sakta hai. Example: Kya cash on delivery available hai?</small><input type="text" data-q value="${esc(f.question||'')}" placeholder="Example: How do I use a coupon code?">
-   <label>Jawaab (Answer)</label><small class="help inline">Sawaal ka simple, sachcha jawaab. Ye page ke neeche FAQ section mein dikhega.</small><textarea data-a rows="3" placeholder="Example: Checkout par code wale box mein code likh kar Apply dabayen.">${esc(f.answer||'')}</textarea>
+   <label>Sawaal (Question)</label><input type="text" data-q value="${esc(f.question||'')}" placeholder="Question">
+   <label>Jawaab (Answer)</label><textarea data-a rows="3" placeholder="Answer">${esc(f.answer||'')}</textarea>
    <div class="row"><button class="btn alt small" type="button" data-up>↑ Up</button>
    <button class="btn alt small" type="button" data-down>↓ Down</button>
    <button class="btn danger small" type="button" data-del>Delete FAQ</button></div></div>`;
@@ -489,41 +486,41 @@ function openModal(title,html,onSubmit,submitLabel,wide){
 function closeModal(){$('#modal-bg').style.display='none';$('#modal').innerHTML=''}
 $('#modal-bg').addEventListener('click',e=>{if(e.target.id==='modal-bg')closeModal()});
 const PLAIN_LABELS={
- 'About / intro text (directory data)':'Store ke baare mein short text',
- 'Store id (URL slug)':'URL wala naam (slug)',
- 'Slug':'URL wala naam (slug)','Slug (auto from name if empty)':'URL wala naam (slug) — khaali chhoda to naam se khud ban jayega',
- 'Slug (page file, without .html)':'URL wala naam (slug)',
- 'Meta title':'SEO title — Google search mein dikhne wala title',
- 'SEO title':'SEO title — Google search mein dikhne wala title',
- 'Meta description':'SEO description — Google search mein title ke neeche dikhne wala text',
- 'SEO meta description':'SEO description — Google search mein title ke neeche dikhne wala text',
- 'Excerpt (also meta description)':'Short summary — blog list aur Google search mein dikhega',
- 'Short description':'Ek line ki short description',
- 'Page on this site':'Is website par store page ka URL',
- 'Affiliate link / deeplink base':'Affiliate link (commission wala link)',
- 'Affiliate link / deeplink':'Affiliate link (commission wala link)',
- 'Default affiliate link / deeplink':'Sab coupons ke liye common affiliate link',
- 'Position (order, lower first)':'Order number (chhota number pehle dikhega)',
- 'Position (order)':'Order number (chhota number pehle dikhega)',
- 'Position':'Order number (chhota number pehle dikhega)',
- 'Key':'System naam (key)','Link domain':'Link ki website (domain)',
- 'Notes / link format':'Apne notes / link banane ka tareeqa',
- 'From path':'Purana URL (jahan se bhejna hai)','To path or URL':'Naya URL (jahan bhejna hai)','Type':'Redirect ki qisam',
- 'Admin list items per page':'Admin list mein ek page par kitni cheezen dikhen',
- 'Affiliate disclosure text':'Affiliate disclosure — commission ki wazahat wala text',
- 'Material icon name':'Icon ka naam','Date label':'Date jo post par dikhegi',
- 'Tags (comma separated)':'Tags (comma se alag karen)',
- 'Code (only if real and checked)':'Coupon code (sirf asli aur check kiya hua)',
- 'Discount label (only if real)':'Discount jo card par dikhega (sirf asli)',
- 'Expiry date (only if real)':'Aakhri date (sirf asli date ho to)',
- 'Default expiry date (only if real)':'Sab coupons ki common aakhri date (sirf asli ho to)',
- 'Original price (only if real)':'Purani qeemat (sirf asli ho to)',
- 'Sale price (as shown, e.g. $49.99)':'Qeemat jo website par dikhegi',
- 'Discount value':'Discount ki value (sirf number)','Discount type':'Discount ki qisam',
- 'Badge colour (hex)':'Badge ka rang','Badge text colour':'Badge ke text ka rang',
- 'Store / merchant':'Store ka naam','CTA button text':'Button par likha text','Button text':'Button par likha text',
- 'Sub text':'Headline ke neeche wala chhota text','Tag':'Chhota label (tag)',
- 'Title / headline':'Bari headline','Headline':'Bari headline'
+ 'About / intro text (directory data)':'About text',
+ 'Store id (URL slug)':'Slug',
+ 'Slug':'Slug','Slug (auto from name if empty)':'Slug',
+ 'Slug (page file, without .html)':'Slug',
+ 'Meta title':'SEO title',
+ 'SEO title':'SEO title',
+ 'Meta description':'SEO description',
+ 'SEO meta description':'SEO description',
+ 'Excerpt (also meta description)':'Short summary',
+ 'Short description':'Short description',
+ 'Page on this site':'Store page URL',
+ 'Affiliate link / deeplink base':'Affiliate link',
+ 'Affiliate link / deeplink':'Affiliate link',
+ 'Default affiliate link / deeplink':'Affiliate link',
+ 'Position (order, lower first)':'Order number',
+ 'Position (order)':'Order number',
+ 'Position':'Order number',
+ 'Key':'Key','Link domain':'Domain',
+ 'Notes / link format':'Notes/link format',
+ 'From path':'From URL','To path or URL':'To URL','Type':'Type',
+ 'Admin list items per page':'Items per page',
+ 'Affiliate disclosure text':'Affiliate disclosure',
+ 'Material icon name':'Icon','Date label':'Date',
+ 'Tags (comma separated)':'Tags',
+ 'Code (only if real and checked)':'Coupon code',
+ 'Discount label (only if real)':'Discount',
+ 'Expiry date (only if real)':'Expiry date',
+ 'Default expiry date (only if real)':'Expiry date',
+ 'Original price (only if real)':'Original price',
+ 'Sale price (as shown, e.g. $49.99)':'Sale price',
+ 'Discount value':'Discount value','Discount type':'Discount type',
+ 'Badge colour (hex)':'Badge colour','Badge text colour':'Badge text colour',
+ 'Store / merchant':'Store','CTA button text':'Button text','Button text':'Button text',
+ 'Sub text':'Sub text','Tag':'Tag',
+ 'Title / headline':'Headline','Headline':'Headline'
 };
 const FIELD_HELP={
  name:'Naam jo website/admin mein dikhega. Example: noon, Admitad ya Fashion.',
@@ -1075,18 +1072,18 @@ function newStoreEditor(v){openRoute('stores',{add:1});
   <div class="panel"><h3 class="step-head"><span class="step-num">1</span> Store ki basic maloomat</h3>
    <div class="grid2">
     <div>${field('name','Store name','',{required:true,placeholder:'e.g. noon'})}</div>
-    <div>${field('id','URL wala naam (slug)','',{required:true,pattern:'[a-z0-9-]+',placeholder:'e.g. noon'})}</div>
+    <div>${field('id','Slug','',{required:true,pattern:'[a-z0-9-]+',placeholder:'e.g. noon'})}</div>
     <div>${regionSelectHTML('Saudi Arabia')}</div>
     <div>${field('website','Store website','',{type:'url',placeholder:'https://www.noon.com'})}</div>
-    <div>${field('storeUrl','Is website par store page ka URL','',{placeholder:'/noon-coupons — khaali chhoda to khud ban jayega'})}</div>
-    <div>${field('affiliateLink','Affiliate link (commission wala link)','',{type:'url',placeholder:'https://.../?ulp=https://store...'})}</div>
+    <div>${field('storeUrl','Store page URL','',{placeholder:'/noon-coupons — khaali chhoda to khud ban jayega'})}</div>
+    <div>${field('affiliateLink','Affiliate link','',{type:'url',placeholder:'https://.../?ulp=https://store...'})}</div>
     <div>${networkSelectHTML({})}</div>
-    <div>${field('shortDescription','Ek line ki short description','',{placeholder:'Example: Saudi Arabia ke liye fashion aur electronics offers'})}</div>
-    <div>${field('position','Order number (chhota number pehle dikhega)','',{type:'number',placeholder:'Example: 1'})}</div>
+    <div>${field('shortDescription','Short description','',{placeholder:'Example: Saudi Arabia ke liye fashion aur electronics offers'})}</div>
+    <div>${field('position','Order number','',{type:'number',placeholder:'Example: 1'})}</div>
     <div>${field('status','Status','active',{type:'select',options:[{value:'active',label:'Active — website par dikhega'},{value:'inactive',label:'Inactive — abhi chhupa rahega'}]})}</div>
    </div>
    ${categoryPickerHTML('new-store-cats',[])}
-   ${field('about','Store ke baare mein short text','',{type:'textarea',rows:4,placeholder:'Example: noon Saudi Arabia ka bara online store hai jahan fashion, electronics aur daily-use cheezen milti hain.'})}
+   ${field('about','About text','',{type:'textarea',rows:4,placeholder:'Example: noon Saudi Arabia ka bara online store hai jahan fashion, electronics aur daily-use cheezen milti hain.'})}
    ${field('featured','Featured store',false,{type:'checkbox'})}
   </div>
 
@@ -1101,8 +1098,8 @@ function newStoreEditor(v){openRoute('stores',{add:1});
   </div>
 
   <div class="panel"><h3 class="step-head"><span class="step-num">4</span> SEO — Google search mein kaisa dikhega</h3>
-   ${field('seoTitle','SEO title — Google search mein dikhne wala title','',{limit:60,placeholder:'Example: noon Coupon Codes & Offers in Saudi Arabia (2026)'})}
-   ${field('seoDescription','SEO description — Google search mein title ke neeche dikhne wala text','',{type:'textarea',rows:3,limit:160,placeholder:'Example: Check current noon Saudi Arabia offers, payment options, delivery and returns before you order.'})}
+   ${field('seoTitle','SEO title','',{limit:60,placeholder:'Example: noon Coupon Codes & Offers in Saudi Arabia (2026)'})}
+   ${field('seoDescription','SEO description','',{type:'textarea',rows:3,limit:160,placeholder:'Example: Check current noon Saudi Arabia offers, payment options, delivery and returns before you order.'})}
    ${field('focusKeyword','Focus keyword','',{placeholder:'Example: noon coupon code Saudi Arabia'})}
   </div>
 
@@ -1223,7 +1220,7 @@ async function storeEditor(idx,tab){
        <div>${field('status','Status',s.status||'active',{type:'select',options:[{value:'active',label:'Active'},{value:'inactive',label:'Inactive'}]})}</div>
       </div>
       ${categoryPickerHTML('store-cats',s.categories||[])}
-      ${field('about','Store ke baare mein short text',s.about||'',{type:'textarea',rows:4,placeholder:'Example: noon Saudi Arabia ka bara online store hai jahan fashion, electronics aur daily-use cheezen milti hain.'})}
+      ${field('about','About text',s.about||'',{type:'textarea',rows:4,placeholder:'Example: noon Saudi Arabia ka bara online store hai jahan fashion, electronics aur daily-use cheezen milti hain.'})}
       ${field('featured','Featured store',isFeatured(s),{type:'checkbox'})}
       <div class="row"><button class="btn" id="save-general">${isNew?'Add store & save':'Save general'}</button></div></div>`;
       const catPicker=wireCategoryPicker('store-cats',s.categories||[]);
@@ -1275,8 +1272,8 @@ async function storeEditor(idx,tab){
       loadPage().then(p=>{
         if(storeTab==='seo'){
           body.innerHTML=`<div class="panel"><h3>SEO — ${esc(p.file)}</h3>
-          ${field('title','SEO title — Google search mein dikhne wala title',p.title,{limit:60,required:true})}
-          ${field('meta','SEO description — Google search mein title ke neeche dikhne wala text',p.metaDescription,{type:'textarea',rows:3,limit:160})}
+          ${field('title','SEO title',p.title,{limit:60,required:true})}
+          ${field('meta','SEO description',p.metaDescription,{type:'textarea',rows:3,limit:160})}
           ${field('focusKeyword','Focus keyword',s.focusKeyword||'',{placeholder:'e.g. noon coupon code'})}
           <p><small>Page heading (H1) on the live page: <b>${esc(p.h1||'(none)')}</b> — change it in Page Content.</small></p>
           <div class="row"><button class="btn" id="save-seo">Save SEO to live page</button></div></div>`;
@@ -1478,7 +1475,7 @@ function offerForm(idx,presetStore,after){
    ${imageFieldHTML('offer-img','Offer image (optional, store logo used if empty)',c.image||'',true)}
    ${field('terms','Terms (optional)',c.terms||'',{type:'textarea',rows:2})}
    ${field('featured','Featured offer',isFeatured(c),{type:'checkbox'})}
-   <p><small>Offer image/logo is taken from the store logo automatically.</small></p>`,
+   `,
   async fd=>{
     const get=n=>String(fd.get(n)||'').trim();
     if(!get('storeId'))throw new Error('Store select karen — naam type karke matching store par click karen.');
@@ -1704,7 +1701,7 @@ function typeForm(key){if(key)openRoute('types',{edit:key});else openRoute('type
   openModal(key?'Edit coupon type':'Add coupon type',`
    <div class="grid2"><div>${field('label','Badge label',t.label,{required:true,placeholder:'e.g. APP DEAL'})}</div>
    <div>${field('key','Key',t.key,{required:true,pattern:'[a-z0-9-]+',placeholder:'e.g. app-deal'})}</div></div>
-   <label>Badge ka rang</label><small class="help">Neeche rangon par click karen, ya Random colour dabayen. Preview neeche dikhega ke badge kaisa lagega.</small>
+   <label>Badge ka rang</label>
    <div class="swatches">${swatches.map(c=>`<button type="button" class="swatch" data-swatch="${c}" style="background:${c}" title="${c}"></button>`).join('')}
    <button type="button" class="btn alt small" id="random-color">Random colour</button></div>
    <div class="grid2"><div>${field('color','Badge colour (hex)',t.color||'#f97316',{type:'color'})}</div>
@@ -1759,8 +1756,8 @@ async function pageEditor(file,label,backFn,opts={}){
   }
   $('#page-body').innerHTML=`
    <div class="panel"><h3>SEO</h3>
-    ${field('title','SEO title — Google search mein dikhne wala title',p.title,{limit:60,required:true})}
-    ${field('meta','SEO description — Google search mein title ke neeche dikhne wala text',p.metaDescription,{type:'textarea',rows:3,limit:160})}
+    ${field('title','SEO title',p.title,{limit:60,required:true})}
+    ${field('meta','SEO description',p.metaDescription,{type:'textarea',rows:3,limit:160})}
     <p><small>Page ka URL/file: <code>${esc(file)}</code> · H1 on page: <b>${esc(p.h1||'(none)')}</b></small></p>
    </div>
    <div class="panel"><h3>Content</h3>
@@ -1840,8 +1837,8 @@ function blogEditor(idx){
    <p class="sub">Asal article yahan likhen. Toolbar se heading, bold, list, link aur image laga sakte hain.</p>
    ${editorHTML('new-blog-content','<p>Write the article here.</p>')}
    <h3 style="margin-top:18px">SEO — Google search mein kaisa dikhega</h3>
-   ${field('seoTitle','SEO title — Google search mein dikhne wala title','',{limit:60,placeholder:'Khaali chhoda to post title istemal hoga'})}
-   ${field('seoDescription','SEO description — Google search mein title ke neeche dikhne wala text','',{type:'textarea',rows:3,limit:160,placeholder:'Khaali chhoda to short summary istemal hogi'})}
+   ${field('seoTitle','SEO title','',{limit:60,placeholder:'Khaali chhoda to post title istemal hoga'})}
+   ${field('seoDescription','SEO description','',{type:'textarea',rows:3,limit:160,placeholder:'Khaali chhoda to short summary istemal hogi'})}
    ${field('focusKeyword','Focus keyword','',{placeholder:'Example: noon ramadan sale guide'})}
    <h3 style="margin-top:18px">FAQs — aam sawaal jawaab</h3>
    <p class="sub">Ye article ke neeche FAQ section mein dikhenge. Na hon to khaali chhod den.</p>
@@ -2247,9 +2244,9 @@ function networkForm(slug){if(slug)openRoute('networks',{edit:slug});else openRo
   const existing=slug?(DB.networks||[]).find(n=>n.slug===slug):null;
   const n=existing||{name:'',slug:'',domain:'',notes:''};
   openModal(slug?'Edit network':'Add network',`
-   ${field('name','Network ka naam',n.name,{required:true,placeholder:'e.g. Admitad, Awin, CJ',help:'Asal affiliate network ka naam likhen. Kisi random website ka domain network nahi hota. Example: Admitad.'})}
+   ${field('name','Network ka naam',n.name,{required:true,placeholder:'e.g. Admitad, Awin, CJ'})}
    ${field('slug','Slug (auto from name if empty)',n.slug,{pattern:'[a-z0-9-]*',placeholder:'e.g. admitad'})}
-   ${field('domain','Network ki main website (domain)',n.domain,{placeholder:'e.g. ad.admitad.com',help:'Network ki pehchan wali main website. Admitad ke deeplink domains alag alag hote hain, wo yahan nahi likhne. Example: ad.admitad.com.'})}
+   ${field('domain','Network ki main website (domain)',n.domain,{placeholder:'e.g. ad.admitad.com'})}
    ${field('notes','Notes / link format',n.notes,{type:'textarea',rows:3,placeholder:'e.g. Deeplink: base + ?ulp= + plain target URL, no encoding'})}`,
   async fd=>{
     const name=String(fd.get('name')||'').trim();
