@@ -63,9 +63,18 @@
       '.pna-offer-action .pna-show-code{background:#16a34a!important;color:#fff;border:0;padding:13px 22px;border-radius:0 8px 8px 0;font-weight:700;cursor:pointer;white-space:nowrap;font-size:15px}' +
       '.pna-offer-action .pna-get-deal{background:#1d4ed8!important;color:#fff;font-weight:700;padding:13px 26px;border-radius:8px;text-align:center;text-decoration:none;white-space:nowrap;display:inline-flex;align-items:center;font-size:15px}' +
       '.pna-offer-tabs{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 16px}' +
-      '.pna-offer-tab{border:1px solid #e2e8f0;background:#fff;color:#334155;border-radius:8px;padding:8px 14px;font-weight:600;cursor:pointer;font-size:14px}' +
+      '.pna-offer-tab{border:1px solid #e2e8f0;background:#fff;color:#334155;border-radius:8px;padding:10px 16px;font-weight:700;cursor:pointer;font-size:15px;line-height:1.2}' +
       '.pna-offer-tab.active{background:#14213d;color:#fff;border-color:#14213d}' +
-      '.pna-offer-tab .n{background:#ea580c;color:#fff;border-radius:999px;padding:0 7px;font-size:12px;margin-inline-start:6px}' +
+      '.pna-offer-tab .n{background:#ea580c;color:#fff;border-radius:999px;padding:1px 8px;font-size:12px;font-weight:700;margin-inline-start:6px}' +
+      '.pna-offer-tab.pna-tab-empty{opacity:.45;cursor:default}.pna-offer-tab.pna-tab-empty .n{background:#94a3b8}' +
+      '.pna-recommended{margin:36px 0 8px}.pna-rec-head{font-size:22px;font-weight:800;color:#0f172a;margin:0 0 16px}' +
+      '.pna-rec-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}' +
+      '.pna-rec-card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:18px 14px;text-align:center;text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:8px}' +
+      '.pna-rec-logo{height:52px;display:flex;align-items:center;justify-content:center}.pna-rec-logo img{max-height:52px;max-width:140px;object-fit:contain}' +
+      '.pna-rec-name{font-size:16px;font-weight:700;color:#0f172a}.pna-rec-offer{font-size:13px;color:#64748b;line-height:1.45}' +
+      '.pna-rec-all{display:inline-block;margin-top:16px;background:#14213d;color:#fff;font-weight:700;font-size:15px;padding:12px 22px;border-radius:8px;text-decoration:none}' +
+      '@media(max-width:640px){.pna-rec-grid{grid-template-columns:repeat(2,1fr)}}' +
+      'footer{padding-bottom:120px!important}.pna-launcher-tooltip{display:none!important}' +
       '.pna-offer-sort{margin-inline-start:auto;border:1px solid #e2e8f0;border-radius:8px;padding:8px 10px;font-size:14px;background:#fff;color:#334155}' +
       '.pna-offer-details{display:none;margin-top:10px;border-top:1px solid #f1f5f9;padding-top:10px}' +
       '.pna-offer-details.open{display:block}' +
@@ -80,6 +89,10 @@
     document.head.appendChild(st);
   }
   var storeLogo = ''; var storeLink = '';
+  function cleanPrice(s) {
+    return String(s || '').replace(/\s*\(\.\d+\/mo\)/g, '').replace(/\s+for \.\d+\/mo/g, '')
+      .replace(/Billed [\d.]+ (?:for the first \d+ months|annually) \(\.\d+\/mo\)\.?\s*/g, '').trim();
+  }
   function cardHTML(c) {
     var link = c.link || c.affiliateUrl || c.affiliateLink || c.url || storeLink || '#';
     var code = String(c.code || '').trim();
@@ -99,18 +112,54 @@
     return '<article class="deal-card pna-admin-offer pna-offer">' +
       '<div class="pna-offer-main">' + left +
         '<div class="pna-offer-body">' +
-          '<h2 class="pna-offer-title"><a href="' + esc(link) + '" target="_blank" rel="noopener noreferrer nofollow sponsored">' + esc(c.title || '') + '</a></h2>' +
+          '<h2 class="pna-offer-title"><a href="' + esc(link) + '" target="_blank" rel="noopener noreferrer nofollow sponsored">' + esc(cleanPrice(c.title || '')) + '</a></h2>' +
           (expiry ? '<p class="pna-offer-meta"><span>' + esc(expiry) + '</span></p>' : '') +
           ((c.description || c.terms)
             ? '<button type="button" class="pna-see-details" aria-expanded="false">See Details <span aria-hidden="true">+</span></button>' +
               '<div class="pna-offer-details">' +
-              (c.description ? '<p class="pna-offer-desc">' + esc(c.description) + '</p>' : '') +
-              (c.terms ? '<p class="pna-offer-desc" style="font-size:12px;color:#94a3b8;margin-top:6px">' + esc(c.terms) + '</p>' : '') +
+              (c.description ? '<p class="pna-offer-desc">' + esc(cleanPrice(c.description)) + '</p>' : '') +
+              (c.terms ? '<p class="pna-offer-desc" style="font-size:12px;color:#94a3b8;margin-top:6px">' + esc(cleanPrice(c.terms)) + '</p>' : '') +
               '</div>'
             : '') +
         '</div>' +
         '<div class="pna-offer-action">' + action + '</div>' +
       '</div></article>';
+  }
+  function renderRecommended(coupons, stores) {
+    var box = document.querySelector('[data-pna-recommended]');
+    if (!box || !Array.isArray(stores)) return;
+    var SAUDI = ['namshi','trendyol','shein','amazon-sa','temu','iherb','noon','nice-one','eyewa','reebok','dkny','nazih','ounass'];
+    var byId = {}; stores.forEach(function (s) { byId[String(s.id).toLowerCase()] = s; });
+    var cur = byId[String(storeId).toLowerCase()] || {};
+    var ids;
+    if (cur.region === 'Saudi Arabia' || (cur.categories || []).indexOf('Saudi Arabia') !== -1) {
+      ids = SAUDI.filter(function (x) { return x !== String(storeId).toLowerCase(); }).slice(0, 6);
+    } else {
+      var cats = (cur.categories || []).filter(function (c) { return c !== 'Saudi Arabia'; });
+      ids = stores.filter(function (s) { return String(s.id).toLowerCase() !== String(storeId).toLowerCase(); })
+        .map(function (s) { return { id: String(s.id).toLowerCase(), score: (s.categories || []).filter(function (c) { return cats.indexOf(c) !== -1; }).length }; })
+        .filter(function (x) { return x.score > 0; })
+        .sort(function (a, b) { return b.score - a.score || a.id.localeCompare(b.id); })
+        .slice(0, 6).map(function (x) { return x.id; });
+      SAUDI.forEach(function (x) { if (ids.length < 6 && ids.indexOf(x) === -1) ids.push(x); });
+    }
+    var today = new Date(); today.setHours(0,0,0,0);
+    function best(sid) {
+      var mine = coupons.filter(function (c) {
+        var id = c.storeId || (c.store && c.store.id);
+        var d = parseExpiry(c);
+        return id && String(id).toLowerCase() === sid && c.status !== 'inactive' && c.status !== 'expired' && !(d && d < today);
+      }).sort(function (a,b) { return (a.position == null ? 9999 : a.position) - (b.position == null ? 9999 : b.position); });
+      return mine.length ? cleanPrice(mine[0].title || '') : 'Current offers and deals';
+    }
+    box.innerHTML = '<h2 class="pna-rec-head">Recommended Stores</h2><div class="pna-rec-grid">' +
+      ids.map(function (sid) {
+        var s = byId[sid]; if (!s) return '';
+        return '<a class="pna-rec-card" href="' + esc(s.storeUrl || ('/' + sid + '-coupons')) + '">' +
+          '<span class="pna-rec-logo"><img src="' + esc(s.logo || '') + '" alt="' + esc(s.name) + ' logo" loading="lazy"></span>' +
+          '<span class="pna-rec-name">' + esc(s.name) + '</span>' +
+          '<span class="pna-rec-offer">' + esc(best(sid)) + '</span></a>';
+      }).join('') + '</div><a class="pna-rec-all" href="/stores">View All Stores</a>';
   }
   function render(coupons, stores) {
     var mine = coupons.filter(function (c) {
@@ -141,15 +190,21 @@
         if (st && alt && alt.indexOf(String(st.name || '').toLowerCase()) !== -1 && alt.indexOf('logo') !== -1 &&
             img.getBoundingClientRect().top < 900) mark(img);
       });
-      var og = document.querySelector('meta[property="og:image"]');
-      if (og) og.setAttribute('content', location.origin + storeLogo);
     }
     if (!storeLogo) {
       var pageLogo = document.querySelector('.store-logo-box img, .store-top-header-card img');
       if (pageLogo) storeLogo = pageLogo.getAttribute('src') || '';
     }
     var cards = Array.prototype.slice.call(document.querySelectorAll('.coupon-card, .deal-card'))
-      .filter(function (el) { return !el.classList.contains('pna-admin-offer'); });
+      .filter(function (el) {
+        if (el.classList.contains('pna-admin-offer')) return false;
+        // Guide/content article (Saudi pages) is not an offer card: it holds
+        // headings/long prose and no Show Code / Get Deal button. Removing
+        // it hid the whole noon/SHEIN guide below the offers.
+        var hasBtn = /Show Code|Get Deal|إظهار الكود|احصل على العرض/.test(el.textContent || '');
+        if (!hasBtn && (el.querySelector('h2,h3') || (el.textContent || '').length > 500)) return false;
+        return true;
+      });
     if (!cards.length) {
       var seen = [];
       Array.prototype.forEach.call(document.querySelectorAll('button, a'), function (b) {
@@ -161,7 +216,6 @@
       });
       cards = seen;
     }
-    if (!cards.length) return;
     injectCSS();
     var today = new Date(); today.setHours(0, 0, 0, 0);
     function isExp(c) { var d = parseExpiry(c); return c.status === 'expired' || (d && d < today); }
@@ -193,7 +247,8 @@
       });
       var nCode = active.filter(hasCode).length;
       var tab = function (key, label, n) {
-        return '<button type="button" class="pna-offer-tab' + (state.filter === key ? ' active' : '') + '" data-filter="' + key + '">' + label + '<span class="n">' + n + '</span></button>';
+        var empty = n === 0;
+        return '<button type="button" class="pna-offer-tab' + (state.filter === key ? ' active' : '') + (empty ? ' pna-tab-empty' : '') + '" data-filter="' + key + '"' + (empty ? ' disabled aria-disabled="true"' : '') + '>' + label + '<span class="n">' + n + '</span></button>';
       };
       container.innerHTML =
         '<div class="pna-offer-tabs">' + tab('all', 'All', active.length) + tab('coupons', 'Coupons', nCode) + tab('offers', 'Offers', active.length - nCode) + '</div>' +
@@ -215,8 +270,17 @@
       if (sel) sel.addEventListener('change', function () { state.sort = sel.value; draw(); });
     }
     draw();
-    cards[0].parentNode.insertBefore(container, cards[0]);
-    cards.forEach(function (el) { el.remove(); });
+    if (cards.length) {
+      cards[0].parentNode.insertBefore(container, cards[0]);
+      cards.forEach(function (el) { el.remove(); });
+    } else {
+      var guide = document.querySelector('.pna-guide');
+      if (guide) {
+        var anchor = guide.closest('section') || guide;
+        anchor.parentNode.insertBefore(container, anchor);
+      }
+    }
+    renderRecommended(coupons, stores);
   }
   function cleanStoreTop() {
     // Bilal rule (20 Dec): store top = logo + name only, then tabs, then

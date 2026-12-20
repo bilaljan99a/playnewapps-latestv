@@ -70,7 +70,8 @@ span[class*="border-dashed"] { white-space: nowrap !important; flex-shrink: 0; }
 
 /* No flash of old static cards: hide them until admin offers render.
    Fallback animation reveals them if JS/data fails. */
-body:has(> script[data-store]) article:not(.pna-admin-offer) {
+body:has(> script[data-store]) article.coupon-card:not(.pna-admin-offer),
+body:has(> script[data-store]) article.deal-card:has(button):not(.pna-admin-offer) {
   opacity: 0;
   animation: pnaStaticReveal 0.01s ease 2.6s forwards;
 }
@@ -81,3 +82,18 @@ body:has(> script[data-store]) article:not(.pna-admin-offer) {
   html, body { overflow-x: hidden; }
   img, table, iframe { max-width: 100%; }
 }
+
+/* Recommended stores grid (Bilal/Claude mockup 20 Dec): real logos + best offer */
+.pna-recommended{margin:36px 0 8px}
+.pna-rec-head{font-size:22px;font-weight:800;color:#0f172a;margin:0 0 16px}
+.pna-rec-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.pna-rec-card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:18px 14px;text-align:center;text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:8px}
+.pna-rec-logo{height:52px;display:flex;align-items:center;justify-content:center}
+.pna-rec-logo img{max-height:52px;max-width:140px;object-fit:contain}
+.pna-rec-name{font-size:16px;font-weight:700;color:#0f172a}
+.pna-rec-offer{font-size:13px;color:#64748b;line-height:1.45}
+.pna-rec-all{display:inline-block;margin-top:16px;background:#14213d;color:#fff;font-weight:700;font-size:15px;padding:12px 22px;border-radius:8px;text-decoration:none}
+@media(max-width:640px){.pna-rec-grid{grid-template-columns:repeat(2,1fr)}}
+/* Footer/disclosure must not hide under the chat bubble */
+footer{padding-bottom:120px!important}
+.pna-launcher-tooltip{display:none!important}

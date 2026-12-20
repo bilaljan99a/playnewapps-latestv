@@ -86,7 +86,7 @@
       coupons.forEach(function (c) { byCoupon[c.id] = c; });
       var cards = home.mostPopularOfferIds.map(function (id) {
         var c = byCoupon[id];
-        if (!c || c.status === 'inactive') return '';
+        if (!c || c.status === 'inactive' || c.status === 'expired' || (c.expiryDate && c.expiryDate < new Date().toISOString().slice(0,10))) return '';
         var stRec = byId[c.storeId || (c.store && c.store.id)] || {};
         var logo = stRec.logo || (c.store && c.store.logo) || '/assets/images/brands/default-store.svg';
         var link = c.link || c.affiliateUrl || c.url || '#';
@@ -96,7 +96,7 @@
           '<div class="home-deal-body"><div class="home-deal-badge-row">' +
           (c.discount ? '<span class="home-deal-discount-tag">' + esc(c.discount) + '</span>' : '') +
           '<span class="home-deal-verified-tag">Offer</span></div>' +
-          '<h3 class="home-deal-title"><a href="' + esc(link) + '" target="_blank" rel="noopener sponsored">' + esc(c.title || '') + '</a></h3>' +
+          '<h3 class="home-deal-title"><a href="' + esc(link) + '" target="_blank" rel="noopener sponsored">' + esc(String(c.title || '').replace(/\s*\(\.\d+\/mo\)/g,'')) + '</a></h3>' +
           (c.expiryDate ? '<div class="home-deal-expiry">Expires ' + esc(c.expiryDate) + '</div>' : '') +
           '</div></article>';
       }).join('');
