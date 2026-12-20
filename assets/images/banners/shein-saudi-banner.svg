@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+<rect width="1200" height="400" fill="#111111"/>
+<circle cx="1050" cy="-60" r="260" fill="#e11d48" opacity="0.35"/>
+<circle cx="1120" cy="360" r="190" fill="#e11d48" opacity="0.25"/>
+<circle cx="880" cy="330" r="70" fill="#e11d48" opacity="0.35"/>
+<rect x="70" y="62" width="330" height="110" rx="18" fill="#ffffff"/>
+<image href="/assets/stores/shein/logo.svg" x="95" y="82" width="280" height="70" preserveAspectRatio="xMidYMid meet"/>
+<text x="72" y="250" font-family="Arial, sans-serif" font-size="58" font-weight="800" fill="#ffffff">عروض SHEIN السعودية</text>
+<text x="74" y="302" font-family="Arial, sans-serif" font-size="30" fill="#ffffff" opacity="0.85">Today's deals and sale prices</text>
+<rect x="72" y="322" width="190" height="48" rx="24" fill="#e11d48"/>
+<text x="167" y="354" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">View Offers</text>
+</svg>

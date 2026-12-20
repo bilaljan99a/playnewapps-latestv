@@ -616,3 +616,10 @@
     display: none;
   }
 }
+
+/* pna-blank-fix: product image box always light, no blank dark box */
+.product-img-wrapper,[data-theme=dark] .product-img-wrapper{background:#f8fafc!important}.product-card-img{object-fit:contain!important;background:#f8fafc}.brand-banner-bg{object-fit:cover}
+
+.card-img-wrap,.card-image,[data-theme=dark] .card-img-wrap,[data-theme=dark] .card-image{background:#f8fafc!important}
+
+.card-img-wrapper,[data-theme=dark] .card-img-wrapper,[data-theme=dark] .card-img-wrapper.has-logo-bg{background:#f8fafc!important}

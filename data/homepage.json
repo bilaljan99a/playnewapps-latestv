@@ -2,7 +2,7 @@
  "banners": [
   {
    "link": "/noon-coupons",
-   "image": "/assets/stores/noon/logo.svg",
+   "image": "/assets/images/banners/noon-saudi-banner.svg",
    "logo": "/assets/stores/noon/logo.svg",
    "tag": "Saudi Arabia",
    "headline": "عروض noon",
@@ -13,7 +13,7 @@
   },
   {
    "link": "/shein-coupons",
-   "image": "/assets/stores/shein/logo.svg",
+   "image": "/assets/images/banners/shein-saudi-banner.svg",
    "logo": "/assets/stores/shein/logo.svg",
    "tag": "Saudi Arabia",
    "headline": "عروض SHEIN",
@@ -24,7 +24,7 @@
   },
   {
    "link": "/namshi-coupons",
-   "image": "/assets/stores/namshi/logo.svg",
+   "image": "/assets/images/banners/namshi-saudi-banner.svg",
    "logo": "/assets/stores/namshi/logo.svg",
    "tag": "Saudi Arabia",
    "headline": "عروض Namshi",
