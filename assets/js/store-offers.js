@@ -40,6 +40,10 @@
     var st = document.createElement('style');
     st.id = 'pna-offer-css';
     st.textContent =
+      '.pna-store-top{padding:14px 18px!important;margin-bottom:14px!important;gap:16px!important}'+
+      '.pna-store-top h1{font-size:clamp(20px,3vw,27px)!important;line-height:1.25!important}'+
+      '.pna-store-top img{max-height:48px!important}'+
+      '@media(max-width:640px){.pna-store-top{flex-direction:row!important;text-align:left!important;padding:12px 14px!important}.pna-store-top h1{font-size:19px!important}}'+
       '.pna-offer{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:20px 24px;margin-bottom:16px;box-shadow:0 1px 2px rgba(15,23,42,.05)}' +
       '.pna-offer-main{display:flex;align-items:center;gap:20px}' +
       '.pna-offer-logo{width:128px;min-height:76px;flex-shrink:0;border:1px solid #eef2f7;border-radius:10px;display:flex;align-items:center;justify-content:center;padding:10px;box-sizing:border-box;background:#fff}' +
@@ -214,6 +218,30 @@
     cards[0].parentNode.insertBefore(container, cards[0]);
     cards.forEach(function (el) { el.remove(); });
   }
+  function cleanStoreTop() {
+    // Bilal rule (20 Dec): store top = logo + name only, then tabs, then
+    // offers. No breadcrumb, badge row, intro paragraph or review links
+    // above the offers; content stays below.
+    injectCSS();
+    document.querySelectorAll('nav[aria-label="Breadcrumb"],nav[aria-label="breadcrumb"]').forEach(function (el) { el.remove(); });
+    var h1 = document.querySelector('h1');
+    var hero = h1 && h1.closest('section');
+    if (hero) {
+      hero.classList.add('pna-store-top');
+      var node = hero.nextElementSibling, guard = 0;
+      while (node && guard++ < 8) {
+        if (node.querySelector && node.querySelector('.coupon-card,.deal-card,#pna-admin-offers')) break;
+        if (/^(H2|H3)$/.test(node.tagName)) break;
+        var txt = (node.textContent || '').trim();
+        var next = node.nextElementSibling;
+        if (/updated today|exclusive deals|verified .*partner|read full .*review|compare .*pricing|offers available today/i.test(txt) ||
+            ((node.tagName === 'P' || node.tagName === 'DIV') && txt.length < 600 && !(node.querySelector && node.querySelector('h2,h3,article')))) {
+          node.remove();
+        } else break;
+        node = next;
+      }
+    }
+  }
   function removeStatusBar() {
     // Bilal rule: no strip under the store title, ever. Title, then tabs, then offers.
     document.querySelectorAll('.store-live-status-bar').forEach(function (el) { el.remove(); });
@@ -227,6 +255,7 @@
     });
   }
   function start() {
+    cleanStoreTop();
     removeStatusBar();
     Promise.all([
       fetch('/data/coupons.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
