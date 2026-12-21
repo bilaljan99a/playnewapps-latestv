@@ -1,54 +1,48 @@
 {
-  "date": "2026-12-21T08:31:10.757Z",
+  "date": "2026-12-21T08:39:42.691Z",
   "total": 102,
-  "done": 100,
-  "moved": 77,
+  "done": 96,
+  "moved": 88,
   "added": [
-    "amazon-sa",
-    "apk-files",
+    "al-rugaib-furniture-coupons",
     "appygamer",
-    "doctronic",
     "envato",
-    "flyfi",
-    "hacoo",
-    "hidemyname-vpn",
-    "iherb",
-    "kicks-crew",
     "klook",
-    "nazih",
     "nordpass",
-    "nordvpn",
-    "planet-of-hotels",
-    "sanatoriums",
-    "the-luxury-closet",
-    "trendyol",
-    "wps-office"
+    "sunsky-online",
+    "temu",
+    "wondershare-filmora"
   ],
   "sources": {
-    "amazon-sa": "app-store:Amazon - Shopping made easy 1600x900",
-    "apk-files": "app-store-ipad:Total files 1600x1199",
+    "al-rugaib-furniture-coupons": "app-store-ipad:Al Rugaib Furniture 1199x1600",
     "appygamer": "app-store-ipad:Puzzle Page - Daily Games! 1199x1600",
-    "doctronic": "app-store:Doctronic 737x1600",
-    "envato": "app-store-ipad:Eden: Envato Sales Tracker 1200x1600",
-    "flyfi": "app-store-ipad:FlyFi App 1200x1600",
-    "hacoo": "app-store-ipad:Hacoo - Discovering &Inspiring 1200x1600",
-    "hidemyname-vpn": "app-store-ipad:hidemy.name VPN 1600x1199",
-    "iherb": "app-store-ipad:iHerb: Vitamins & Supplements 1199x1600",
-    "kicks-crew": "app-store:KICKS CREW: Shoes & Apparel 900x1600",
-    "klook": "wikimedia:File:Hans Rossbach (links) mit Kenny Clark und Bud Powell, circa 1960.jpg 1920x1335",
-    "nazih": "app-store:Nazih Beauty Store 900x1600",
-    "nordpass": "wikimedia:File:Dülmen, Kirchspiel, ehem. Munitionslager Visbeck, Bunker -- 2020 -- 8874 (bw).jpg 1920x1280",
-    "nordvpn": "app-store-ipad:NordVPN: VPN Fast & Secure 1199x1600",
-    "planet-of-hotels": "app-store-ipad:Motel 6: Book Hotels My6 Deals 1199x1600",
-    "sanatoriums": "wikimedia:File:Sanatorium Uetikon Com FC24-8707-0002.jpg 1920x1363",
-    "the-luxury-closet": "app-store-ipad:FARFETCH - Shop Luxury Fashion 1600x1199",
-    "trendyol": "app-store-ipad:Trendyol: Online Shopping 1199x1600",
-    "wps-office": "app-store-ipad:WPS Office-AI Doc, PDF, Sheet 1199x1600"
+    "envato": "app-store:Envato: Creative Asset Toolkit 736x1600",
+    "klook": "app-store:Klook: Travel & Activities 900x1600",
+    "nordpass": "app-store-ipad:NordPass: Password Manager 1200x1600",
+    "sunsky-online": "app-store-ipad:SUNSKY - Wholesale & Dropship 1199x1600",
+    "temu": "app-store-ipad:Temu: Shop Like a Billionaire 1199x1600",
+    "wondershare-filmora": "app-store-ipad:Filmora: AI Video Editor&Maker 1199x1600"
   },
   "remaining": [
     {
+      "store": "apk-files",
+      "reason": "no wide trusted banner found (0 candidates) | "
+    },
+    {
       "store": "forcedrop",
       "reason": "no wide trusted banner found (12 candidates) | official 600x600 134572"
+    },
+    {
+      "store": "planet-of-hotels",
+      "reason": "no wide trusted banner found (0 candidates) | "
+    },
+    {
+      "store": "sanatoriums",
+      "reason": "no wide trusted banner found (0 candidates) | "
+    },
+    {
+      "store": "the-luxury-closet",
+      "reason": "no wide trusted banner found (0 candidates) | "
     },
     {
       "store": "top-of-the-results",
