@@ -1,5 +1,116 @@
 [
   {
+    "id": "shein-1797833188223-0",
+    "storeId": "shein",
+    "store": {
+      "id": "shein",
+      "name": "SHEIN",
+      "logo": "/assets/stores/shein/logo.svg"
+    },
+    "type": "deal",
+    "title": "Up to 85% Off in SHEIN Year-End Clearance Saudi Arabia",
+    "code": "",
+    "discount": "UP TO 85% OFF",
+    "description": "Year-End Clearance up to 85% off selected items, verified live on SHEIN Saudi Arabia. Terms apply.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://ar.shein.com/",
+    "affiliateUrl": "https://ar.shein.com/",
+    "url": "https://ar.shein.com/",
+    "expiryDate": "2026-12-31"
+  },
+  {
+    "id": "shein-1797833188223-1",
+    "storeId": "shein",
+    "store": {
+      "id": "shein",
+      "name": "SHEIN",
+      "logo": "/assets/stores/shein/logo.svg"
+    },
+    "type": "deal",
+    "title": "Shop SHEIN Women's Fashion Deals in Saudi Arabia",
+    "code": "",
+    "discount": "SALE",
+    "description": "Women's fashion offers live on SHEIN Saudi Arabia. Selected items, prices vary.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://ar.shein.com/",
+    "affiliateUrl": "https://ar.shein.com/",
+    "url": "https://ar.shein.com/"
+  },
+  {
+    "id": "shein-1797833188223-2",
+    "storeId": "shein",
+    "store": {
+      "id": "shein",
+      "name": "SHEIN",
+      "logo": "/assets/stores/shein/logo.svg"
+    },
+    "type": "deal",
+    "title": "Shop SHEIN Men's Fashion Deals in Saudi Arabia",
+    "code": "",
+    "discount": "SALE",
+    "description": "Men's fashion offers live on SHEIN Saudi Arabia. Selected items, prices vary.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://ar.shein.com/",
+    "affiliateUrl": "https://ar.shein.com/",
+    "url": "https://ar.shein.com/"
+  },
+  {
+    "id": "shein-1797833188223-3",
+    "storeId": "shein",
+    "store": {
+      "id": "shein",
+      "name": "SHEIN",
+      "logo": "/assets/stores/shein/logo.svg"
+    },
+    "type": "deal",
+    "title": "Shop SHEIN Beauty Deals in Saudi Arabia",
+    "code": "",
+    "discount": "SALE",
+    "description": "Beauty offers live on SHEIN Saudi Arabia. Selected items, terms apply.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://ar.shein.com/",
+    "affiliateUrl": "https://ar.shein.com/",
+    "url": "https://ar.shein.com/"
+  },
+  {
+    "id": "shein-1797833188223-4",
+    "storeId": "shein",
+    "store": {
+      "id": "shein",
+      "name": "SHEIN",
+      "logo": "/assets/stores/shein/logo.svg"
+    },
+    "type": "deal",
+    "title": "Shop SHEIN Home and Living Deals in Saudi Arabia",
+    "code": "",
+    "discount": "SALE",
+    "description": "Home and living offers live on SHEIN Saudi Arabia. Selected items, terms apply.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://ar.shein.com/",
+    "affiliateUrl": "https://ar.shein.com/",
+    "url": "https://ar.shein.com/"
+  },
+  {
     "id": "eyewa-1797832975993-0",
     "storeId": "eyewa",
     "store": {
