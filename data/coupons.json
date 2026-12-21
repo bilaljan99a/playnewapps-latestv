@@ -15629,13 +15629,14 @@
     "type": "deal",
     "category": "Shopping",
     "featured": true,
-    "link": "https://www.noon.com/saudi-ar/",
-    "affiliateUrl": "https://www.noon.com/saudi-ar/",
-    "url": "https://www.noon.com/saudi-ar/",
-    "expiryDate": "",
+    "link": "https://www.noon.com/saudi-en/",
+    "affiliateUrl": "https://www.noon.com/saudi-en/",
+    "url": "https://www.noon.com/saudi-en/",
     "status": "active",
     "position": 2,
-    "terms": "Trial once per mobile number. Then SAR 29.99/month; cancel before renewal. Check noon app for eligibility."
+    "terms": "Trial once per mobile number. Then SAR 29.99/month; cancel before renewal. Check noon app for eligibility.",
+    "image": "",
+    "isFeatured": true
   },
   {
     "id": "namshi-official-offer-20261219",
