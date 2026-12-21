@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-21T08:02:57.780Z",
+  "date": "2026-12-21T08:09:00.384Z",
   "total": 102,
-  "done": 77,
-  "moved": 74,
+  "done": 78,
+  "moved": 75,
   "added": [
-    "corsair"
+    "eurowings"
   ],
   "sources": {
-    "corsair": "official:https://www.corsair.com 1200x630"
+    "eurowings": "wikipedia:Eurowings 1920x1080"
   },
   "remaining": [
     {
       "store": "amazon-sa",
-      "reason": "no wide trusted banner found (63 candidates)"
+      "reason": "no wide trusted banner found (178 candidates)"
     },
     {
       "store": "apk-files",
-      "reason": "no wide trusted banner found (48 candidates)"
+      "reason": "no wide trusted banner found (25 candidates)"
     },
     {
       "store": "appygamer",
@@ -24,7 +24,7 @@
     },
     {
       "store": "canva",
-      "reason": "no wide trusted banner found (19 candidates)"
+      "reason": "no wide trusted banner found (21 candidates)"
     },
     {
       "store": "doctronic",
@@ -33,10 +33,6 @@
     {
       "store": "envato",
       "reason": "no wide trusted banner found (23 candidates)"
-    },
-    {
-      "store": "eurowings",
-      "reason": "no wide trusted banner found (5 candidates)"
     },
     {
       "store": "flyfi",
@@ -52,11 +48,11 @@
     },
     {
       "store": "hidemyname-vpn",
-      "reason": "no wide trusted banner found (16 candidates)"
+      "reason": "no wide trusted banner found (58 candidates)"
     },
     {
       "store": "iherb",
-      "reason": "no wide trusted banner found (8 candidates)"
+      "reason": "no wide trusted banner found (24 candidates)"
     },
     {
       "store": "kicks-crew",
@@ -64,7 +60,7 @@
     },
     {
       "store": "klook",
-      "reason": "no wide trusted banner found (16 candidates)"
+      "reason": "no wide trusted banner found (11 candidates)"
     },
     {
       "store": "nazih",
