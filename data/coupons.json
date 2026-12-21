@@ -1,5 +1,28 @@
 [
   {
+    "id": "al-rugaib-furniture-1797827092584",
+    "storeId": "al-rugaib-furniture",
+    "store": {
+      "id": "al-rugaib-furniture",
+      "name": "Al Rugaib Furniture",
+      "logo": "/assets/stores/al-rugaib-furniture-coupons/logo.png"
+    },
+    "type": "deal",
+    "title": "شحن مجاني للطلبات بقيمة 1500 ريال سعودي أو أكثر",
+    "description": "استمتعوا بالشحن المجاني من مفروشات الرقيب عند وصول قيمة طلبكم إلى 1500 ريال سعودي أو أكثر في السعودية، وفق شروط وأحكام المتجر.",
+    "code": "",
+    "discount": "Free Shipping",
+    "link": "https://www.alrugaibfurniture.com/?ref=dvujsifj",
+    "affiliateUrl": "https://www.alrugaibfurniture.com/?ref=dvujsifj",
+    "url": "https://www.alrugaibfurniture.com/?ref=dvujsifj",
+    "category": "Home & Kitchen",
+    "terms": "يسري عرض الشحن المجاني على الطلبات بقيمة 1500 ريال سعودي أو أكثر، وفق شروط وأحكام متجر مفروشات الرقيب.",
+    "status": "active",
+    "image": "",
+    "featured": true,
+    "isFeatured": true
+  },
+  {
     "id": "al-rugaib-furniture-1797827035035",
     "storeId": "al-rugaib-furniture",
     "store": {
