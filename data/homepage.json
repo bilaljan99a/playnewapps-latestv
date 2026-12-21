@@ -1,15 +1,14 @@
 {
   "banners": [
     {
-      "link": "/noon-coupons",
-      "image": "/assets/images/banners/noon-saudi-banner.svg",
+      "image": "/assets/images/banners/noon-1797827232022.jpg",
       "logo": "/assets/stores/noon/logo.svg",
-      "tag": "Saudi Arabia",
       "headline": "عروض noon",
       "sub": "noon One free trial & sale prices",
+      "tag": "Saudi Arabia",
       "cta": "View Offers",
-      "active": true,
-      "position": 1
+      "link": "/noon-coupons",
+      "active": true
     },
     {
       "link": "/shein-coupons",
