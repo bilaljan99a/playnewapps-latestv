@@ -23,13 +23,13 @@
   function heroText(discount) {
     var d = String(discount || '').trim();
     if (!d) return 'DEAL';
-    var m = d.match(/(\d+(?:\.\d+)?%|\$\d+(?:\.\d+)?|FREE(?:\s+[A-Z]+)?|BOGO)/i);
+    var m = d.match(/(\d+(?:\.\d+)?%|\d+(?:\.\d+)?\s*(?:SAR|SR|AED|USD)|\$\d+(?:\.\d+)?|BOGO)/i); if (!m && /free\s*(shipping|delivery)/i.test(d)) return 'FREE SHIPPING'; if (!m && /free/i.test(d)) return 'FREE';
     return (m ? m[1] : d.slice(0, 14)).toUpperCase();
   }
   // Discount tile font auto-fit: long words (FREE SHIPPING) shrink so text
   // never breaks mid-word (FREE / SHIP / PING).
-  function tileFont(text) {
-    var longest = Math.max.apply(null, text.split(/\s+/).map(function (w) { return w.length; }).concat([1]));
+  function moveBanner(){var f=document.querySelector('.pna-content-banner');if(f){var s=f.closest('section');if(s&&s.parentNode&&s.nextSibling!==f)s.parentNode.insertBefore(f,s.nextSibling);}} if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',moveBanner);else moveBanner(); function tileFont(text) { function tileFont(text) {
+    function tileFont(text) { var longest = Math.max.apply(null, text.split(/\s+/).map(function (w) { return w.length; }).concat([1]));
     if (longest <= 4) return 24;
     if (longest <= 6) return 19;
     if (longest <= 8) return 15;
@@ -42,7 +42,7 @@
     st.textContent =
       '.pna-store-top{padding:14px 18px!important;margin-bottom:14px!important;gap:16px!important}'+
       '.pna-store-top h1{font-size:clamp(20px,3vw,27px)!important;line-height:1.25!important}'+
-      '.pna-store-top img{max-height:48px!important}'+
+      '.pna-store-top img{max-height:48px!important}.pna-content-banner{width:100%!important;aspect-ratio:1600/533!important;overflow:hidden!important;border-radius:12px!important;margin:12px auto!important}.pna-content-banner img{width:100%!important;height:100%!important;max-height:none!important;object-fit:cover!important}'+
       '@media(max-width:640px){.pna-store-top{flex-direction:row!important;text-align:left!important;padding:12px 14px!important}.pna-store-top h1{font-size:19px!important}}'+
       '.pna-offer{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:20px 24px;margin-bottom:16px;box-shadow:0 1px 2px rgba(15,23,42,.05)}' +
       '.pna-offer-main{display:flex;align-items:center;gap:20px}' +
@@ -104,8 +104,8 @@
           '<span class="hidden-code-mask">••••••••</span>' +
           '<button type="button" class="btn show-code-btn pna-show-code">Show Code</button></div>'
       : '<a href="' + esc(link) + '" target="_blank" rel="noopener noreferrer nofollow sponsored" class="pna-get-deal">Get Deal</a>';
-    var hero = heroText(c.discount);
-    var left = storeLogo
+    var hero = heroText((c.discount||'')+' '+(c.title||'')+' '+(c.type||''));
+    var left = false && storeLogo
       ? '<div class="pna-offer-logo"><img src="' + esc(storeLogo) + '" alt="" loading="lazy"></div>'
       : '<div class="pna-offer-tile"><b style="font-size:' + tileFont(hero) + 'px">' + esc(hero) + '</b>' +
           (/OFF/i.test(c.discount || '') && !/OFF/i.test(hero) ? '<span style="font-size:11px;font-weight:600;letter-spacing:1px">OFF</span>' : '') + '</div>';
