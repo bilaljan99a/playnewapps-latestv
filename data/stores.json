@@ -7038,7 +7038,7 @@
     "network": "admitad"
   },
   {
-    "id": "al-rugaib-furniture-coupons",
+    "id": "al-rugaib-furniture",
     "name": "Al Rugaib Furniture",
     "icon": "storefront",
     "coupons": [],
@@ -7058,7 +7058,7 @@
     ],
     "logo": "/assets/stores/al-rugaib-furniture-coupons/logo.png",
     "website": "https://www.alrugaibfurniture.com",
-    "storeUrl": "/al-rugaib-furniture-coupons-coupons",
+    "storeUrl": "/al-rugaib-furniture-coupons",
     "affiliateLink": "https://www.alrugaibfurniture.com/?ref=dvujsifj",
     "affiliateUrl": "https://www.alrugaibfurniture.com/?ref=dvujsifj",
     "categories": [
