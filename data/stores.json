@@ -7075,5 +7075,30 @@
     "region": "Saudi Arabia",
     "featured": false,
     "isFeatured": false
+  },
+  {
+    "id": "test-template-check",
+    "name": "Test Template Check",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/test-template-check/logo.png",
+    "website": "https://example.com",
+    "storeUrl": "/test-template-check-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Saudi Arabia"
+    ],
+    "about": "Temporary test store created to verify the PlayNewApps store template, logo size, header, offers area and page rendering. This store will be deleted after verification.",
+    "shortDescription": "Temporary test store for template verification",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Test Template Check Coupon Codes & Discount Offers (2026)",
+    "seoDescription": "Temporary test store for PlayNewApps template verification.",
+    "focusKeyword": "",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false
   }
 ]
