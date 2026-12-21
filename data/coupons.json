@@ -1,5 +1,116 @@
 [
   {
+    "id": "ounass-1797834255247-0",
+    "storeId": "ounass",
+    "store": {
+      "id": "ounass",
+      "name": "Ounass",
+      "logo": "/assets/stores/ounass/logo.svg"
+    },
+    "type": "deal",
+    "title": "Up to 50% Off Ounass Luxury Sale in Saudi Arabia",
+    "code": "",
+    "discount": "UP TO 50% OFF",
+    "description": "Luxury sale up to 50% off selected designers, verified live on Ounass Saudi Arabia.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.ounass.com/saudi/en/",
+    "affiliateUrl": "https://www.ounass.com/saudi/en/",
+    "url": "https://www.ounass.com/saudi/en/",
+    "expiryDate": "2026-12-31"
+  },
+  {
+    "id": "ounass-1797834255247-1",
+    "storeId": "ounass",
+    "store": {
+      "id": "ounass",
+      "name": "Ounass",
+      "logo": "/assets/stores/ounass/logo.svg"
+    },
+    "type": "deal",
+    "title": "Shop Ounass Women's Luxury Fashion Deals",
+    "code": "",
+    "discount": "SALE",
+    "description": "Women's luxury fashion offers live on Ounass Saudi Arabia. Selected items.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.ounass.com/saudi/en/",
+    "affiliateUrl": "https://www.ounass.com/saudi/en/",
+    "url": "https://www.ounass.com/saudi/en/"
+  },
+  {
+    "id": "ounass-1797834255247-2",
+    "storeId": "ounass",
+    "store": {
+      "id": "ounass",
+      "name": "Ounass",
+      "logo": "/assets/stores/ounass/logo.svg"
+    },
+    "type": "deal",
+    "title": "Shop Ounass Men's Luxury Fashion Deals",
+    "code": "",
+    "discount": "SALE",
+    "description": "Men's luxury fashion offers live on Ounass Saudi Arabia. Selected items.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.ounass.com/saudi/en/",
+    "affiliateUrl": "https://www.ounass.com/saudi/en/",
+    "url": "https://www.ounass.com/saudi/en/"
+  },
+  {
+    "id": "ounass-1797834255247-3",
+    "storeId": "ounass",
+    "store": {
+      "id": "ounass",
+      "name": "Ounass",
+      "logo": "/assets/stores/ounass/logo.svg"
+    },
+    "type": "deal",
+    "title": "Shop Ounass Beauty Deals in Saudi Arabia",
+    "code": "",
+    "discount": "SALE",
+    "description": "Luxury beauty offers live on Ounass Saudi Arabia. Selected items.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.ounass.com/saudi/en/",
+    "affiliateUrl": "https://www.ounass.com/saudi/en/",
+    "url": "https://www.ounass.com/saudi/en/"
+  },
+  {
+    "id": "ounass-1797834255247-4",
+    "storeId": "ounass",
+    "store": {
+      "id": "ounass",
+      "name": "Ounass",
+      "logo": "/assets/stores/ounass/logo.svg"
+    },
+    "type": "deal",
+    "title": "Buy Now Pay Later Options Available at Ounass",
+    "code": "",
+    "discount": "PAY LATER",
+    "description": "Buy now pay later options are shown live on Ounass Saudi Arabia. Eligibility and terms apply.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.ounass.com/saudi/en/",
+    "affiliateUrl": "https://www.ounass.com/saudi/en/",
+    "url": "https://www.ounass.com/saudi/en/"
+  },
+  {
     "id": "nice-one-1797834064877-0",
     "storeId": "nice-one",
     "store": {
