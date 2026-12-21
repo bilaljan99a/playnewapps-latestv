@@ -7099,5 +7099,29 @@
     "focusKeyword": "LEF Cosmetics offers",
     "featured": false,
     "isFeatured": false
+  },
+  {
+    "id": "cade-cosmetics",
+    "name": "Cade Cosmetics",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "https://www.cadecosmetics.com/cdn/shop/files/cade_white_100x.svg?v=1755541682",
+    "website": "https://www.cadecosmetics.com/",
+    "storeUrl": "/cade-cosmetics-coupons",
+    "affiliateLink": "https://www.cadecosmetics.com/?ref=playnewapps",
+    "affiliateUrl": "https://www.cadecosmetics.com/?ref=playnewapps",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "about": "Cade Cosmetics is a beauty and skincare store offering skincare, Korean beauty and beauty bundles. Browse the current Cade Cosmetics offers on PlayNewApps and use Get Deal to shop directly on the official store, with Tabby and Tamara payment options and delivery in Saudi Arabia in 2-5 days.",
+    "shortDescription": "",
+    "network": "other",
+    "status": "active",
+    "seoTitle": "Cade Cosmetics Offers & Sale Deals (2026)",
+    "seoDescription": "Explore Cade Cosmetics skincare, Korean beauty and bundle offers, with Tabby and Tamara options and Saudi delivery in 2-5 days.",
+    "focusKeyword": "Cade Cosmetics offers",
+    "featured": false,
+    "isFeatured": false
   }
 ]
