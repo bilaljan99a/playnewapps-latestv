@@ -8,7 +8,8 @@
       "tag": "Saudi Arabia",
       "cta": "View Offers",
       "link": "/noon-coupons",
-      "active": true
+      "active": true,
+      "position": 1
     },
     {
       "image": "/assets/images/banners/shein-1797827279564.jpg",
