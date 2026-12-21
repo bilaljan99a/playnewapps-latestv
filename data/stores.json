@@ -7100,5 +7100,30 @@
     "region": "Saudi Arabia",
     "featured": false,
     "isFeatured": false
+  },
+  {
+    "id": "test-template-two",
+    "name": "Test Template Two",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/test-template-two/logo.png",
+    "website": "https://example.com",
+    "storeUrl": "/test-template-two-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Saudi Arabia"
+    ],
+    "about": "Temporary test store to verify fixed template rendering, logo, header and offers area. Will be deleted after verification.",
+    "shortDescription": "Temporary template test",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Test Template Two Coupon Codes & Discount Offers (2026)",
+    "seoDescription": "Temporary test store for template verification.",
+    "focusKeyword": "",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false
   }
 ]
