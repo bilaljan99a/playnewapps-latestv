@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-21T13:17:41.083Z",
+  "date": "2026-12-21T16:34:54.722Z",
   "total": 109,
-  "done": 101,
-  "moved": 86,
+  "done": 103,
+  "moved": 88,
   "added": [
     "aovica",
     "applicantally",
@@ -51,19 +51,11 @@
       "reason": "no wide trusted banner found (12 candidates) | official 600x600 134572"
     },
     {
-      "store": "lef-cosmetics",
-      "reason": "no wide trusted banner found (3 candidates) | official-social 900x900 32353"
-    },
-    {
       "store": "planet-of-hotels",
       "reason": "no wide trusted banner found (0 candidates) | "
     },
     {
       "store": "sanatoriums",
-      "reason": "no wide trusted banner found (0 candidates) | "
-    },
-    {
-      "store": "the-luxury-closet",
       "reason": "no wide trusted banner found (0 candidates) | "
     },
     {
