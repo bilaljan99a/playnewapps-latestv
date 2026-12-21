@@ -1,5 +1,28 @@
 [
   {
+    "id": "al-rugaib-furniture-1797827035035",
+    "storeId": "al-rugaib-furniture",
+    "store": {
+      "id": "al-rugaib-furniture",
+      "name": "Al Rugaib Furniture",
+      "logo": "/assets/stores/al-rugaib-furniture-coupons/logo.png"
+    },
+    "type": "code",
+    "title": "خصم 100 ريال سعودي مع كود مفروشات الرقيب",
+    "description": "استخدموا كود الخصم FIRST100 للحصول على خصم بقيمة 100 ريال سعودي على مشترياتكم من مفروشات الرقيب في السعودية، وفق الشروط والأحكام الخاصة بالمتجر.",
+    "code": "FIRST100",
+    "discount": "100 SAR OFF",
+    "link": "https://www.alrugaibfurniture.com/?ref=dvujsifj",
+    "affiliateUrl": "https://www.alrugaibfurniture.com/?ref=dvujsifj",
+    "url": "https://www.alrugaibfurniture.com/?ref=dvujsifj",
+    "category": "Home & Kitchen",
+    "terms": "يسري العرض وفق شروط وأحكام متجر مفروشات الرقيب، وقد لا يشمل بعض المنتجات المخفضة.",
+    "status": "active",
+    "image": "",
+    "featured": true,
+    "isFeatured": true
+  },
+  {
     "id": "nordpass-2yr-premium-56",
     "store": {
       "id": "nordpass",
