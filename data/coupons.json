@@ -1,5 +1,161 @@
 [
   {
+    "id": "trendyol-1797833504653-0",
+    "storeId": "trendyol",
+    "store": {
+      "id": "trendyol",
+      "name": "Trendyol",
+      "logo": "/assets/stores/trendyol/logo.svg"
+    },
+    "type": "code",
+    "title": "25% Off First Trendyol App Order in Saudi Arabia",
+    "code": "WELCOME25",
+    "discount": "25% OFF",
+    "description": "Welcome discount: 25% off first order, app only, using the code behind the Show Code button. Verified live on Trendyol Saudi Arabia.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.trendyol.com/en/sa",
+    "affiliateUrl": "https://www.trendyol.com/en/sa",
+    "url": "https://www.trendyol.com/en/sa",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "trendyol-1797833504653-1",
+    "storeId": "trendyol",
+    "store": {
+      "id": "trendyol",
+      "name": "Trendyol",
+      "logo": "/assets/stores/trendyol/logo.svg"
+    },
+    "type": "code",
+    "title": "Extra 20% Off Trendyol Big Essentials Sale Up to 50% Off",
+    "code": "BIG20",
+    "discount": "EXTRA 20% OFF",
+    "description": "Big Essentials Sale up to 50% off with an extra 20% off using the code behind the Show Code button. Limited codes, verified live.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.trendyol.com/en/sa",
+    "affiliateUrl": "https://www.trendyol.com/en/sa",
+    "url": "https://www.trendyol.com/en/sa",
+    "expiryDate": "2026-12-31"
+  },
+  {
+    "id": "trendyol-1797833504653-2",
+    "storeId": "trendyol",
+    "store": {
+      "id": "trendyol",
+      "name": "Trendyol",
+      "logo": "/assets/stores/trendyol/logo.svg"
+    },
+    "type": "deal",
+    "title": "Shop Trendyol Electronics Deals in Saudi Arabia",
+    "code": "",
+    "discount": "SALE",
+    "description": "Electronics offers live on Trendyol Saudi Arabia. Selected items, terms apply.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.trendyol.com/en/sa",
+    "affiliateUrl": "https://www.trendyol.com/en/sa",
+    "url": "https://www.trendyol.com/en/sa"
+  },
+  {
+    "id": "trendyol-1797833504653-3",
+    "storeId": "trendyol",
+    "store": {
+      "id": "trendyol",
+      "name": "Trendyol",
+      "logo": "/assets/stores/trendyol/logo.svg"
+    },
+    "type": "deal",
+    "title": "Shop Trendyol Fashion Deals in Saudi Arabia",
+    "code": "",
+    "discount": "SALE",
+    "description": "Fashion offers live on Trendyol Saudi Arabia. Selected items, prices vary.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.trendyol.com/en/sa",
+    "affiliateUrl": "https://www.trendyol.com/en/sa",
+    "url": "https://www.trendyol.com/en/sa"
+  },
+  {
+    "id": "trendyol-1797833504653-4",
+    "storeId": "trendyol",
+    "store": {
+      "id": "trendyol",
+      "name": "Trendyol",
+      "logo": "/assets/stores/trendyol/logo.svg"
+    },
+    "type": "deal",
+    "title": "Shop Trendyol Beauty Deals in Saudi Arabia",
+    "code": "",
+    "discount": "SALE",
+    "description": "Beauty offers live on Trendyol Saudi Arabia. Selected items, terms apply.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.trendyol.com/en/sa",
+    "affiliateUrl": "https://www.trendyol.com/en/sa",
+    "url": "https://www.trendyol.com/en/sa"
+  },
+  {
+    "id": "trendyol-1797833504653-5",
+    "storeId": "trendyol",
+    "store": {
+      "id": "trendyol",
+      "name": "Trendyol",
+      "logo": "/assets/stores/trendyol/logo.svg"
+    },
+    "type": "deal",
+    "title": "Shop Trendyol Home Deals in Saudi Arabia",
+    "code": "",
+    "discount": "SALE",
+    "description": "Home offers live on Trendyol Saudi Arabia. Selected items, terms apply.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.trendyol.com/en/sa",
+    "affiliateUrl": "https://www.trendyol.com/en/sa",
+    "url": "https://www.trendyol.com/en/sa"
+  },
+  {
+    "id": "trendyol-1797833504653-6",
+    "storeId": "trendyol",
+    "store": {
+      "id": "trendyol",
+      "name": "Trendyol",
+      "logo": "/assets/stores/trendyol/logo.svg"
+    },
+    "type": "deal",
+    "title": "Pay in 4 Interest-Free Payments with Tabby at Trendyol",
+    "code": "",
+    "discount": "PAY IN 4",
+    "description": "Tabby buy-now-pay-later is available for Trendyol in Saudi Arabia. Eligibility and terms apply.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.trendyol.com/en/sa",
+    "affiliateUrl": "https://www.trendyol.com/en/sa",
+    "url": "https://www.trendyol.com/en/sa"
+  },
+  {
     "id": "shein-1797833188223-0",
     "storeId": "shein",
     "store": {
