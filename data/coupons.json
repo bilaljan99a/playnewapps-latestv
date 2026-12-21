@@ -1,5 +1,139 @@
 [
   {
+    "id": "namshi-1797832406895-0",
+    "storeId": "namshi",
+    "store": {
+      "id": "namshi",
+      "name": "Namshi",
+      "logo": "/assets/stores/namshi/logo.svg"
+    },
+    "type": "code",
+    "title": "Up to 50% Cashback in Namshi End of Season Sale",
+    "code": "SAVE50",
+    "discount": "UP TO 50% CASHBACK",
+    "description": "Verified live on Namshi Saudi: End of Season Sale with up to 50% cashback using the code behind the Show Code button. Terms apply.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.namshi.com/saudi-en/end-of-season-sale",
+    "affiliateUrl": "https://www.namshi.com/saudi-en/end-of-season-sale",
+    "url": "https://www.namshi.com/saudi-en/end-of-season-sale",
+    "expiryDate": "2026-12-31"
+  },
+  {
+    "id": "namshi-1797832406895-1",
+    "storeId": "namshi",
+    "store": {
+      "id": "namshi",
+      "name": "Namshi",
+      "logo": "/assets/stores/namshi/logo.svg"
+    },
+    "type": "deal",
+    "title": "Shop Namshi Women's Fashion Deals in Saudi Arabia",
+    "code": "",
+    "discount": "SALE",
+    "description": "Women's fashion offers live on Namshi Saudi, including End of Season Sale styles. Prices vary.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.namshi.com/saudi-en/fashion/women-fashion/",
+    "affiliateUrl": "https://www.namshi.com/saudi-en/fashion/women-fashion/",
+    "url": "https://www.namshi.com/saudi-en/fashion/women-fashion/",
+    "expiryDate": "2026-12-31"
+  },
+  {
+    "id": "namshi-1797832406895-2",
+    "storeId": "namshi",
+    "store": {
+      "id": "namshi",
+      "name": "Namshi",
+      "logo": "/assets/stores/namshi/logo.svg"
+    },
+    "type": "deal",
+    "title": "Shop Namshi Men's Fashion Deals in Saudi Arabia",
+    "code": "",
+    "discount": "SALE",
+    "description": "Men's fashion offers live on Namshi Saudi. Selected items, terms apply.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.namshi.com/saudi-en/fashion/men-fashion/",
+    "affiliateUrl": "https://www.namshi.com/saudi-en/fashion/men-fashion/",
+    "url": "https://www.namshi.com/saudi-en/fashion/men-fashion/"
+  },
+  {
+    "id": "namshi-1797832406895-3",
+    "storeId": "namshi",
+    "store": {
+      "id": "namshi",
+      "name": "Namshi",
+      "logo": "/assets/stores/namshi/logo.svg"
+    },
+    "type": "deal",
+    "title": "Shop Namshi Beauty Deals in Saudi Arabia",
+    "code": "",
+    "discount": "SALE",
+    "description": "Beauty offers live on Namshi Saudi. Selected items, terms apply.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.namshi.com/saudi-en/beauty/for-you/",
+    "affiliateUrl": "https://www.namshi.com/saudi-en/beauty/for-you/",
+    "url": "https://www.namshi.com/saudi-en/beauty/for-you/"
+  },
+  {
+    "id": "namshi-1797832406895-4",
+    "storeId": "namshi",
+    "store": {
+      "id": "namshi",
+      "name": "Namshi",
+      "logo": "/assets/stores/namshi/logo.svg"
+    },
+    "type": "deal",
+    "title": "Shop Namshi Home Deals in Saudi Arabia",
+    "code": "",
+    "discount": "SALE",
+    "description": "Home offers live on Namshi Saudi. Selected items, terms apply.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.namshi.com/saudi-en/home/for-you/",
+    "affiliateUrl": "https://www.namshi.com/saudi-en/home/for-you/",
+    "url": "https://www.namshi.com/saudi-en/home/for-you/"
+  },
+  {
+    "id": "namshi-1797832406895-5",
+    "storeId": "namshi",
+    "store": {
+      "id": "namshi",
+      "name": "Namshi",
+      "logo": "/assets/stores/namshi/logo.svg"
+    },
+    "type": "deal",
+    "title": "Pay in 4 Interest-Free Payments with Tabby or Tamara at Namshi",
+    "code": "",
+    "discount": "PAY IN 4",
+    "description": "Tabby and Tamara payment options are shown live on Namshi Saudi. Eligibility and terms apply.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.namshi.com/saudi-en/",
+    "affiliateUrl": "https://www.namshi.com/saudi-en/",
+    "url": "https://www.namshi.com/saudi-en/"
+  },
+  {
     "id": "noon-1797831983438-0",
     "storeId": "noon",
     "store": {
