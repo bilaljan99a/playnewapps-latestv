@@ -1,99 +1,100 @@
 {
- "banners": [
-  {
-   "link": "/noon-coupons",
-   "image": "/assets/images/banners/noon-saudi-banner.svg",
-   "logo": "/assets/stores/noon/logo.svg",
-   "tag": "Saudi Arabia",
-   "headline": "عروض noon",
-   "sub": "noon One free trial & sale prices",
-   "cta": "View Offers",
-   "active": true,
-   "position": 1
-  },
-  {
-   "link": "/shein-coupons",
-   "image": "/assets/images/banners/shein-saudi-banner.svg",
-   "logo": "/assets/stores/shein/logo.svg",
-   "tag": "Saudi Arabia",
-   "headline": "عروض SHEIN",
-   "sub": "Today's deals and sale prices",
-   "cta": "View Offers",
-   "active": true,
-   "position": 2
-  },
-  {
-   "link": "/namshi-coupons",
-   "image": "/assets/images/banners/namshi-saudi-banner.svg",
-   "logo": "/assets/stores/namshi/logo.svg",
-   "tag": "Saudi Arabia",
-   "headline": "عروض Namshi",
-   "sub": "First app order & free delivery offers",
-   "cta": "View Offers",
-   "active": true,
-   "position": 3
+  "banners": [
+    {
+      "link": "/noon-coupons",
+      "image": "/assets/images/banners/noon-saudi-banner.svg",
+      "logo": "/assets/stores/noon/logo.svg",
+      "tag": "Saudi Arabia",
+      "headline": "عروض noon",
+      "sub": "noon One free trial & sale prices",
+      "cta": "View Offers",
+      "active": true,
+      "position": 1
+    },
+    {
+      "link": "/shein-coupons",
+      "image": "/assets/images/banners/shein-saudi-banner.svg",
+      "logo": "/assets/stores/shein/logo.svg",
+      "tag": "Saudi Arabia",
+      "headline": "عروض SHEIN",
+      "sub": "Today's deals and sale prices",
+      "cta": "View Offers",
+      "active": true,
+      "position": 2
+    },
+    {
+      "link": "/namshi-coupons",
+      "image": "/assets/images/banners/namshi-saudi-banner.svg",
+      "logo": "/assets/stores/namshi/logo.svg",
+      "tag": "Saudi Arabia",
+      "headline": "عروض Namshi",
+      "sub": "First app order & free delivery offers",
+      "cta": "View Offers",
+      "active": true,
+      "position": 3
+    }
+  ],
+  "saudiStoreIds": [
+    "namshi",
+    "trendyol",
+    "shein",
+    "temu",
+    "iherb",
+    "nice-one",
+    "ounass",
+    "amazon-sa",
+    "eyewa",
+    "dkny",
+    "nazih",
+    "reebok",
+    "noon",
+    "al-rugaib-furniture-coupons"
+  ],
+  "featuredStoreIds": [
+    "nordvpn",
+    "canva",
+    "wondershare",
+    "wps-office",
+    "retouch4me",
+    "box",
+    "aliexpress",
+    "elevenlabs",
+    "hostinger",
+    "lenovo",
+    "purevpn",
+    "temu"
+  ],
+  "mostPopularOfferIds": [
+    "nordpass-2yr-premium-56",
+    "tlc-new10-first-purchase",
+    "kkday-admitadnew10-sitewide",
+    "woodestic-wood10-sitewide",
+    "gamivo-basket-smart-60",
+    "casetify-impact-10",
+    "mytriv-aman-tokyo-35",
+    "myheritage-dna-traits-75",
+    "elevenlabs-starter-80",
+    "1password-individual-annual-25-off",
+    "expressvpn-12month-discount-3mo-free",
+    "protonvpn-2year-plus-discount"
+  ],
+  "popularCategories": [
+    "Fashion",
+    "Beauty & Personal Care",
+    "Electronics",
+    "Travel",
+    "Software & Apps",
+    "VPN & Security",
+    "Gaming",
+    "Home & Kitchen",
+    "Mobile Phones & Accessories",
+    "Saudi Arabia"
+  ],
+  "sections": {
+    "slider": true,
+    "saudi": true,
+    "featured": true,
+    "mostPopular": true,
+    "popularCategories": true
   }
- ],
- "saudiStoreIds": [
-  "namshi",
-  "trendyol",
-  "shein",
-  "temu",
-  "iherb",
-  "nice-one",
-  "ounass",
-  "amazon-sa",
-  "eyewa",
-  "dkny",
-  "nazih",
-  "reebok",
-  "noon"
- ],
- "featuredStoreIds": [
-  "nordvpn",
-  "canva",
-  "wondershare",
-  "wps-office",
-  "retouch4me",
-  "box",
-  "aliexpress",
-  "elevenlabs",
-  "hostinger",
-  "lenovo",
-  "purevpn",
-  "temu"
- ],
- "mostPopularOfferIds": [
-  "nordpass-2yr-premium-56",
-  "tlc-new10-first-purchase",
-  "kkday-admitadnew10-sitewide",
-  "woodestic-wood10-sitewide",
-  "gamivo-basket-smart-60",
-  "casetify-impact-10",
-  "mytriv-aman-tokyo-35",
-  "myheritage-dna-traits-75",
-  "elevenlabs-starter-80",
-  "1password-individual-annual-25-off",
-  "expressvpn-12month-discount-3mo-free",
-  "protonvpn-2year-plus-discount"
- ],
- "popularCategories": [
-  "Fashion",
-  "Beauty & Personal Care",
-  "Electronics",
-  "Travel",
-  "Software & Apps",
-  "VPN & Security",
-  "Gaming",
-  "Home & Kitchen",
-  "Mobile Phones & Accessories",
-  "Saudi Arabia"
- ],
- "sections": {
-  "slider": true,
-  "saudi": true,
-  "featured": true,
-  "mostPopular": true,
-  "popularCategories": true
- }
 }
