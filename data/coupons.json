@@ -20,7 +20,8 @@
     "link": "https://www.namshi.com/saudi-en/end-of-season-sale",
     "affiliateUrl": "https://www.namshi.com/saudi-en/end-of-season-sale",
     "url": "https://www.namshi.com/saudi-en/end-of-season-sale",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "position": 2
   },
   {
     "id": "namshi-1797832406895-1",
@@ -43,7 +44,8 @@
     "link": "https://www.namshi.com/saudi-en/fashion/women-fashion/",
     "affiliateUrl": "https://www.namshi.com/saudi-en/fashion/women-fashion/",
     "url": "https://www.namshi.com/saudi-en/fashion/women-fashion/",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "position": 4
   },
   {
     "id": "namshi-1797832406895-2",
@@ -65,7 +67,8 @@
     "status": "active",
     "link": "https://www.namshi.com/saudi-en/fashion/men-fashion/",
     "affiliateUrl": "https://www.namshi.com/saudi-en/fashion/men-fashion/",
-    "url": "https://www.namshi.com/saudi-en/fashion/men-fashion/"
+    "url": "https://www.namshi.com/saudi-en/fashion/men-fashion/",
+    "position": 5
   },
   {
     "id": "namshi-1797832406895-3",
@@ -87,7 +90,8 @@
     "status": "active",
     "link": "https://www.namshi.com/saudi-en/beauty/for-you/",
     "affiliateUrl": "https://www.namshi.com/saudi-en/beauty/for-you/",
-    "url": "https://www.namshi.com/saudi-en/beauty/for-you/"
+    "url": "https://www.namshi.com/saudi-en/beauty/for-you/",
+    "position": 6
   },
   {
     "id": "namshi-1797832406895-4",
@@ -109,7 +113,8 @@
     "status": "active",
     "link": "https://www.namshi.com/saudi-en/home/for-you/",
     "affiliateUrl": "https://www.namshi.com/saudi-en/home/for-you/",
-    "url": "https://www.namshi.com/saudi-en/home/for-you/"
+    "url": "https://www.namshi.com/saudi-en/home/for-you/",
+    "position": 7
   },
   {
     "id": "namshi-1797832406895-5",
@@ -131,7 +136,8 @@
     "status": "active",
     "link": "https://www.namshi.com/saudi-en/",
     "affiliateUrl": "https://www.namshi.com/saudi-en/",
-    "url": "https://www.namshi.com/saudi-en/"
+    "url": "https://www.namshi.com/saudi-en/",
+    "position": 8
   },
   {
     "id": "noon-1797831983438-0",
@@ -15792,7 +15798,7 @@
     "url": "https://www.namshi.com/saudi-ar/",
     "expiryDate": "",
     "status": "active",
-    "position": 0,
+    "position": 1,
     "terms": "First app order only, once per customer, discountable items, minimum AED 100 equivalent, verified phone required. Cap SAR 75 in Saudi Arabia."
   },
   {
@@ -15884,7 +15890,7 @@
     "url": "https://www.namshi.com/saudi-ar/",
     "expiryDate": "",
     "status": "active",
-    "position": 0,
+    "position": 3,
     "terms": "Free delivery from SAR 200; SAR 30 below.",
     "verified": false,
     "isTop": true
