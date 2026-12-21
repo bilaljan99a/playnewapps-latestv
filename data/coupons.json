@@ -1,5 +1,139 @@
 [
   {
+    "id": "dkny-1797834744775-0",
+    "storeId": "dkny",
+    "store": {
+      "id": "dkny",
+      "name": "DKNY",
+      "logo": "/assets/stores/dkny/logo.svg"
+    },
+    "type": "code",
+    "title": "15% Off When You Subscribe at DKNY Saudi Arabia",
+    "code": "WELCOME15",
+    "discount": "15% OFF",
+    "description": "Subscribe and get 15% off using the code behind the Show Code button, shown live on DKNY Saudi Arabia.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://plrvq.com/g/o8vhdobxgsb68b264a76414deb9469/?ulp=https://dkny.sa/ar",
+    "affiliateUrl": "https://plrvq.com/g/o8vhdobxgsb68b264a76414deb9469/?ulp=https://dkny.sa/ar",
+    "url": "https://plrvq.com/g/o8vhdobxgsb68b264a76414deb9469/?ulp=https://dkny.sa/ar",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "dkny-1797834744775-1",
+    "storeId": "dkny",
+    "store": {
+      "id": "dkny",
+      "name": "DKNY",
+      "logo": "/assets/stores/dkny/logo.svg"
+    },
+    "type": "deal",
+    "title": "Up to 50% Off DKNY Sale in Saudi Arabia",
+    "code": "",
+    "discount": "UP TO 50% OFF",
+    "description": "Sale up to 50% off bags, shoes and clothing, verified live on DKNY Saudi Arabia.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://plrvq.com/g/o8vhdobxgsb68b264a76414deb9469/?ulp=https://dkny.sa/ar",
+    "affiliateUrl": "https://plrvq.com/g/o8vhdobxgsb68b264a76414deb9469/?ulp=https://dkny.sa/ar",
+    "url": "https://plrvq.com/g/o8vhdobxgsb68b264a76414deb9469/?ulp=https://dkny.sa/ar",
+    "expiryDate": "2026-12-31"
+  },
+  {
+    "id": "dkny-1797834744775-2",
+    "storeId": "dkny",
+    "store": {
+      "id": "dkny",
+      "name": "DKNY",
+      "logo": "/assets/stores/dkny/logo.svg"
+    },
+    "type": "deal",
+    "title": "Shop DKNY Women's Fashion Deals in Saudi Arabia",
+    "code": "",
+    "discount": "SALE",
+    "description": "Women's clothing, shoes and bags offers live on DKNY Saudi Arabia.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://plrvq.com/g/o8vhdobxgsb68b264a76414deb9469/?ulp=https://dkny.sa/ar",
+    "affiliateUrl": "https://plrvq.com/g/o8vhdobxgsb68b264a76414deb9469/?ulp=https://dkny.sa/ar",
+    "url": "https://plrvq.com/g/o8vhdobxgsb68b264a76414deb9469/?ulp=https://dkny.sa/ar"
+  },
+  {
+    "id": "dkny-1797834744775-3",
+    "storeId": "dkny",
+    "store": {
+      "id": "dkny",
+      "name": "DKNY",
+      "logo": "/assets/stores/dkny/logo.svg"
+    },
+    "type": "deal",
+    "title": "Shop DKNY Men's Fashion Deals in Saudi Arabia",
+    "code": "",
+    "discount": "SALE",
+    "description": "Men's clothing and accessories offers live on DKNY Saudi Arabia.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://plrvq.com/g/o8vhdobxgsb68b264a76414deb9469/?ulp=https://dkny.sa/ar",
+    "affiliateUrl": "https://plrvq.com/g/o8vhdobxgsb68b264a76414deb9469/?ulp=https://dkny.sa/ar",
+    "url": "https://plrvq.com/g/o8vhdobxgsb68b264a76414deb9469/?ulp=https://dkny.sa/ar"
+  },
+  {
+    "id": "dkny-1797834744775-4",
+    "storeId": "dkny",
+    "store": {
+      "id": "dkny",
+      "name": "DKNY",
+      "logo": "/assets/stores/dkny/logo.svg"
+    },
+    "type": "deal",
+    "title": "Shop DKNY Bags and Shoes Deals in Saudi Arabia",
+    "code": "",
+    "discount": "SALE",
+    "description": "Bags and shoes offers live on DKNY Saudi Arabia. Selected items.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://plrvq.com/g/o8vhdobxgsb68b264a76414deb9469/?ulp=https://dkny.sa/ar",
+    "affiliateUrl": "https://plrvq.com/g/o8vhdobxgsb68b264a76414deb9469/?ulp=https://dkny.sa/ar",
+    "url": "https://plrvq.com/g/o8vhdobxgsb68b264a76414deb9469/?ulp=https://dkny.sa/ar"
+  },
+  {
+    "id": "dkny-1797834744775-5",
+    "storeId": "dkny",
+    "store": {
+      "id": "dkny",
+      "name": "DKNY",
+      "logo": "/assets/stores/dkny/logo.svg"
+    },
+    "type": "deal",
+    "title": "Buy Now Pay Later with Tabby or Tamara at DKNY",
+    "code": "",
+    "discount": "PAY LATER",
+    "description": "Tabby and Tamara buy-now-pay-later options are shown live on DKNY Saudi Arabia.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://plrvq.com/g/o8vhdobxgsb68b264a76414deb9469/?ulp=https://dkny.sa/ar",
+    "affiliateUrl": "https://plrvq.com/g/o8vhdobxgsb68b264a76414deb9469/?ulp=https://dkny.sa/ar",
+    "url": "https://plrvq.com/g/o8vhdobxgsb68b264a76414deb9469/?ulp=https://dkny.sa/ar"
+  },
+  {
     "id": "amazon-sa-1797834511945-0",
     "storeId": "amazon-sa",
     "store": {
