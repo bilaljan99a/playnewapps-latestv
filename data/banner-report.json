@@ -1,21 +1,41 @@
 {
-  "date": "2026-12-21T09:48:00.604Z",
-  "total": 104,
-  "done": 96,
-  "moved": 91,
+  "date": "2026-12-21T13:17:41.083Z",
+  "total": 109,
+  "done": 101,
+  "moved": 86,
   "added": [
-    "envato",
-    "klook",
-    "nordpass",
+    "aovica",
+    "applicantally",
+    "canva",
+    "dkny",
+    "elevenlabs",
+    "namshi",
+    "planner5d",
+    "shein",
     "sunsky-online",
-    "temu"
+    "woodestic",
+    "alibaba",
+    "fiverr",
+    "way",
+    "adheart",
+    "jetpac"
   ],
   "sources": {
-    "envato": "app-store:Envato: Creative Asset Toolkit 736x1600",
-    "klook": "app-store:Klook: Travel & Activities 900x1600",
-    "nordpass": "app-store-ipad:NordPass: Password Manager 1200x1600",
+    "aovica": "official-img:https://aovica.top 1920x800",
+    "applicantally": "official:https://applicantally.com 1200x630",
+    "canva": "app-store-ipad:Canva: AI Video & Photo Editor 1600x1200",
+    "dkny": "official-img:https://dkny.sa/ar 2000x1000",
+    "elevenlabs": "official-img:https://elevenlabs.io 1758x816",
+    "namshi": "app-store-ipad:Namshi - Online Fashion Store 1200x1600",
+    "planner5d": "app-store-ipad:Planner 5D: AI Home Design 1600x1199",
+    "shein": "official-img:https://ar.shein.com 1125x948",
     "sunsky-online": "app-store-ipad:SUNSKY - Wholesale & Dropship 1199x1600",
-    "temu": "app-store-ipad:Temu: Shop Like a Billionaire 1199x1600"
+    "woodestic": "official-img:https://woodestic.com/about-us 2048x1062",
+    "alibaba": "app-store-ipad:Alibaba.com B2B Trade App 1200x1600",
+    "fiverr": "app-store:Fiverr - Freelance Services 900x1600",
+    "way": "app-store-ipad:Way - #1 Car Services App 1199x1600",
+    "adheart": "official-img:https://adheart.me 2003x1022",
+    "jetpac": "official-img:https://www.jetpacglobal.com 1440x921"
   },
   "remaining": [
     {
