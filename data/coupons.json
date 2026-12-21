@@ -20,7 +20,8 @@
     "status": "active",
     "image": "",
     "featured": true,
-    "isFeatured": true
+    "isFeatured": true,
+    "position": 2
   },
   {
     "id": "al-rugaib-furniture-1797827035035",
@@ -43,7 +44,8 @@
     "status": "active",
     "image": "",
     "featured": true,
-    "isFeatured": true
+    "isFeatured": true,
+    "position": 1
   },
   {
     "id": "nordpass-2yr-premium-56",
