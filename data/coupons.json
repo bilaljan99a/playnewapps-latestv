@@ -1,5 +1,28 @@
 [
   {
+    "id": "test-template-two-1797829578232",
+    "storeId": "test-template-two",
+    "store": {
+      "id": "test-template-two",
+      "name": "Test Template Two",
+      "logo": "/assets/stores/test-template-two/logo.png"
+    },
+    "type": "code",
+    "title": "Test 10% off",
+    "description": "Temporary test offer",
+    "code": "TEST10",
+    "discount": "10% OFF",
+    "link": "",
+    "affiliateUrl": "",
+    "url": "",
+    "category": "Saudi Arabia",
+    "terms": "",
+    "status": "active",
+    "image": "",
+    "featured": false,
+    "isFeatured": false
+  },
+  {
     "id": "al-rugaib-furniture-1797827092584",
     "storeId": "al-rugaib-furniture",
     "store": {
