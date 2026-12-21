@@ -791,7 +791,7 @@
     "affiliateUrl": "https://www.trendyol.com/en/sa",
     "url": "https://www.trendyol.com/en/sa",
     "expiryDate": "2026-12-31",
-    "position": 3
+    "position": 2
   },
   {
     "id": "trendyol-1797833504653-2",
@@ -17080,7 +17080,7 @@
     "url": "https://www.trendyol.com/ar/sa",
     "expiryDate": "",
     "status": "active",
-    "position": 2,
+    "position": 3,
     "terms": "Free shipping over SAR 100; SAR 30 fee below.",
     "verified": false,
     "isTop": true
