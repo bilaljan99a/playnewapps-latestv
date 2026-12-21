@@ -1,5 +1,138 @@
 [
   {
+    "id": "amazon-sa-1797834511945-0",
+    "storeId": "amazon-sa",
+    "store": {
+      "id": "amazon-sa",
+      "name": "Amazon.sa",
+      "logo": "/assets/stores/amazon-sa/logo.svg"
+    },
+    "type": "deal",
+    "title": "Try Amazon Prime Saudi Arabia Free with Fast Free Delivery",
+    "code": "",
+    "discount": "FREE TRIAL",
+    "description": "Try Prime for free in Saudi Arabia with free same-day and next-day delivery on eligible items. Terms apply.",
+    "category": "Shopping",
+    "categories": [
+      "Shopping"
+    ],
+    "status": "active",
+    "link": "https://www.amazon.sa/-/en/",
+    "affiliateUrl": "https://www.amazon.sa/-/en/",
+    "url": "https://www.amazon.sa/-/en/",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "amazon-sa-1797834511945-1",
+    "storeId": "amazon-sa",
+    "store": {
+      "id": "amazon-sa",
+      "name": "Amazon.sa",
+      "logo": "/assets/stores/amazon-sa/logo.svg"
+    },
+    "type": "deal",
+    "title": "Shop Amazon.sa Electronics Deals in Saudi Arabia",
+    "code": "",
+    "discount": "SALE",
+    "description": "Electronics offers live on Amazon.sa. Selected items, prices vary.",
+    "category": "Shopping",
+    "categories": [
+      "Shopping"
+    ],
+    "status": "active",
+    "link": "https://www.amazon.sa/-/en/",
+    "affiliateUrl": "https://www.amazon.sa/-/en/",
+    "url": "https://www.amazon.sa/-/en/"
+  },
+  {
+    "id": "amazon-sa-1797834511945-2",
+    "storeId": "amazon-sa",
+    "store": {
+      "id": "amazon-sa",
+      "name": "Amazon.sa",
+      "logo": "/assets/stores/amazon-sa/logo.svg"
+    },
+    "type": "deal",
+    "title": "Shop Amazon.sa Fashion Deals in Saudi Arabia",
+    "code": "",
+    "discount": "SALE",
+    "description": "Fashion offers live on Amazon.sa. Selected items, prices vary.",
+    "category": "Shopping",
+    "categories": [
+      "Shopping"
+    ],
+    "status": "active",
+    "link": "https://www.amazon.sa/-/en/",
+    "affiliateUrl": "https://www.amazon.sa/-/en/",
+    "url": "https://www.amazon.sa/-/en/"
+  },
+  {
+    "id": "amazon-sa-1797834511945-3",
+    "storeId": "amazon-sa",
+    "store": {
+      "id": "amazon-sa",
+      "name": "Amazon.sa",
+      "logo": "/assets/stores/amazon-sa/logo.svg"
+    },
+    "type": "deal",
+    "title": "Shop Amazon.sa Beauty Deals in Saudi Arabia",
+    "code": "",
+    "discount": "SALE",
+    "description": "Beauty offers live on Amazon.sa. Selected items, terms apply.",
+    "category": "Shopping",
+    "categories": [
+      "Shopping"
+    ],
+    "status": "active",
+    "link": "https://www.amazon.sa/-/en/",
+    "affiliateUrl": "https://www.amazon.sa/-/en/",
+    "url": "https://www.amazon.sa/-/en/"
+  },
+  {
+    "id": "amazon-sa-1797834511945-4",
+    "storeId": "amazon-sa",
+    "store": {
+      "id": "amazon-sa",
+      "name": "Amazon.sa",
+      "logo": "/assets/stores/amazon-sa/logo.svg"
+    },
+    "type": "deal",
+    "title": "Shop Amazon.sa Home and Kitchen Deals",
+    "code": "",
+    "discount": "SALE",
+    "description": "Home and kitchen offers live on Amazon.sa. Selected items, terms apply.",
+    "category": "Shopping",
+    "categories": [
+      "Shopping"
+    ],
+    "status": "active",
+    "link": "https://www.amazon.sa/-/en/",
+    "affiliateUrl": "https://www.amazon.sa/-/en/",
+    "url": "https://www.amazon.sa/-/en/"
+  },
+  {
+    "id": "amazon-sa-1797834511945-5",
+    "storeId": "amazon-sa",
+    "store": {
+      "id": "amazon-sa",
+      "name": "Amazon.sa",
+      "logo": "/assets/stores/amazon-sa/logo.svg"
+    },
+    "type": "deal",
+    "title": "Buy Now Pay Later with Tabby at Amazon.sa",
+    "code": "",
+    "discount": "PAY LATER",
+    "description": "Tabby buy-now-pay-later is available for Amazon shoppers in Saudi Arabia. Eligibility and terms apply.",
+    "category": "Shopping",
+    "categories": [
+      "Shopping"
+    ],
+    "status": "active",
+    "link": "https://www.amazon.sa/-/en/",
+    "affiliateUrl": "https://www.amazon.sa/-/en/",
+    "url": "https://www.amazon.sa/-/en/"
+  },
+  {
     "id": "ounass-1797834255247-0",
     "storeId": "ounass",
     "store": {
