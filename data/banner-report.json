@@ -1,101 +1,22 @@
 {
-  "date": "2026-12-21T07:37:14.575Z",
-  "total": 99,
-  "done": 76,
-  "saudiDone": 11,
-  "saudiTotal": 16,
+  "date": "2026-12-21T07:59:17.791Z",
+  "total": 102,
+  "done": 74,
+  "moved": 74,
+  "added": [],
+  "sources": {},
   "remaining": [
     {
-      "store": "amazon-sa",
-      "reason": "no wide official/existing banner found"
+      "store": "apk-files",
+      "reason": "no wide trusted banner found (48 candidates)"
     },
     {
-      "store": "iherb",
-      "reason": "official fetch failed: HTTP 403"
+      "store": "doctronic",
+      "reason": "no wide trusted banner found (5 candidates)"
     },
     {
-      "store": "nazih",
-      "reason": "official fetch failed: HTTP 403"
-    },
-    {
-      "store": "temu",
-      "reason": "no wide official/existing banner found"
-    },
-    {
-      "store": "trendyol",
-      "reason": "no wide official/existing banner found"
-    },
-    {
-      "store": "appygamer",
-      "reason": "official fetch failed: fetch failed"
-    },
-    {
-      "store": "canva",
-      "reason": "official fetch failed: HTTP 403"
-    },
-    {
-      "store": "corsair",
-      "reason": "no wide official/existing banner found"
-    },
-    {
-      "store": "envato",
-      "reason": "official fetch failed: HTTP 403"
-    },
-    {
-      "store": "eurowings",
-      "reason": "official fetch failed: HTTP 403"
-    },
-    {
-      "store": "flyfi",
-      "reason": "official fetch failed: fetch failed"
-    },
-    {
-      "store": "forcedrop",
-      "reason": "no wide official/existing banner found"
-    },
-    {
-      "store": "hacoo",
-      "reason": "no wide official/existing banner found"
-    },
-    {
-      "store": "hidemyname",
-      "reason": "no wide official/existing banner found"
-    },
-    {
-      "store": "kicks-crew",
-      "reason": "official fetch failed: HTTP 403"
-    },
-    {
-      "store": "klook",
-      "reason": "official fetch failed: HTTP 403"
-    },
-    {
-      "store": "nordpass",
-      "reason": "official fetch failed: HTTP 403"
-    },
-    {
-      "store": "nordvpn",
-      "reason": "official fetch failed: HTTP 403"
-    },
-    {
-      "store": "planet-of-hotels",
-      "reason": "official fetch failed: HTTP 403"
-    },
-    {
-      "store": "sanatoriums",
-      "reason": "official fetch failed: HTTP 403"
-    },
-    {
-      "store": "sunsky-online",
-      "reason": "official fetch failed: HTTP 403"
-    },
-    {
-      "store": "the-luxury-closet",
-      "reason": "official fetch failed: HTTP 403"
-    },
-    {
-      "store": "wps-office",
-      "reason": "official fetch failed: fetch failed"
+      "store": "top-of-the-results",
+      "reason": "no wide trusted banner found (0 candidates)"
     }
   ]
 }

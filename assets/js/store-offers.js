@@ -28,7 +28,7 @@
   }
   // Discount tile font auto-fit: long words (FREE SHIPPING) shrink so text
   // never breaks mid-word (FREE / SHIP / PING).
-  function moveBanner(){var f=document.querySelector('.pna-content-banner');if(f){var s=f.closest('section');if(s&&s.parentNode&&s.nextSibling!==f)s.parentNode.insertBefore(f,s.nextSibling);}} if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',moveBanner);else moveBanner(); 
+  function moveBanner(){var f=document.querySelector('.pna-content-banner');if(!f)return;var g=document.querySelector('.pna-guide');if(g){var h=g.querySelector('h2');if(h){g.insertBefore(f,h);return;}g.appendChild(f);return;}var o=document.getElementById('pna-admin-offers');if(o&&o.parentNode)o.parentNode.insertBefore(f,o.nextSibling);} if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',moveBanner);else moveBanner(); 
     function tileFont(text) { var longest = Math.max.apply(null, text.split(/\s+/).map(function (w) { return w.length; }).concat([1]));
     if (longest <= 4) return 24;
     if (longest <= 6) return 19;
