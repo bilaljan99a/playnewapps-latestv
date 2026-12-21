@@ -1,5 +1,139 @@
 [
   {
+    "id": "iherb-1797833776280-0",
+    "storeId": "iherb",
+    "store": {
+      "id": "iherb",
+      "name": "iHerb",
+      "logo": "/assets/stores/iherb/logo.svg"
+    },
+    "type": "code",
+    "title": "25% Off iHerb Brands in Saudi Arabia",
+    "code": "DEC26HB",
+    "discount": "25% OFF",
+    "description": "25% off iHerb Brands using the code behind the Show Code button, verified live on iHerb Saudi Arabia.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://sa.iherb.com/",
+    "affiliateUrl": "https://sa.iherb.com/",
+    "url": "https://sa.iherb.com/",
+    "expiryDate": "2026-12-31"
+  },
+  {
+    "id": "iherb-1797833776281-1",
+    "storeId": "iherb",
+    "store": {
+      "id": "iherb",
+      "name": "iHerb",
+      "logo": "/assets/stores/iherb/logo.svg"
+    },
+    "type": "deal",
+    "title": "20% Off Your First iHerb Order by Email Sign-Up",
+    "code": "",
+    "discount": "20% OFF",
+    "description": "Sign up by email for 20% off your first iHerb order, shown live on iHerb Saudi Arabia. Terms apply.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://sa.iherb.com/",
+    "affiliateUrl": "https://sa.iherb.com/",
+    "url": "https://sa.iherb.com/",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "iherb-1797833776281-2",
+    "storeId": "iherb",
+    "store": {
+      "id": "iherb",
+      "name": "iHerb",
+      "logo": "/assets/stores/iherb/logo.svg"
+    },
+    "type": "deal",
+    "title": "Up to 50% Off iHerb Clearance Deals in Saudi Arabia",
+    "code": "",
+    "discount": "UP TO 50% OFF",
+    "description": "Clearance deals up to 50% off, verified live on iHerb Saudi Arabia. While stocks last.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://sa.iherb.com/",
+    "affiliateUrl": "https://sa.iherb.com/",
+    "url": "https://sa.iherb.com/"
+  },
+  {
+    "id": "iherb-1797833776281-3",
+    "storeId": "iherb",
+    "store": {
+      "id": "iherb",
+      "name": "iHerb",
+      "logo": "/assets/stores/iherb/logo.svg"
+    },
+    "type": "deal",
+    "title": "15% Off iHerb Immune Support Supplements",
+    "code": "",
+    "discount": "15% OFF",
+    "description": "Immune support supplements 15% off, verified live on iHerb Saudi Arabia. Selected items.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://sa.iherb.com/",
+    "affiliateUrl": "https://sa.iherb.com/",
+    "url": "https://sa.iherb.com/"
+  },
+  {
+    "id": "iherb-1797833776281-4",
+    "storeId": "iherb",
+    "store": {
+      "id": "iherb",
+      "name": "iHerb",
+      "logo": "/assets/stores/iherb/logo.svg"
+    },
+    "type": "deal",
+    "title": "Shop iHerb Beauty Deals in Saudi Arabia",
+    "code": "",
+    "discount": "SALE",
+    "description": "Beauty offers live on iHerb Saudi Arabia. Selected items, terms apply.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://sa.iherb.com/",
+    "affiliateUrl": "https://sa.iherb.com/",
+    "url": "https://sa.iherb.com/"
+  },
+  {
+    "id": "iherb-1797833776281-5",
+    "storeId": "iherb",
+    "store": {
+      "id": "iherb",
+      "name": "iHerb",
+      "logo": "/assets/stores/iherb/logo.svg"
+    },
+    "type": "deal",
+    "title": "Shop iHerb Grocery Deals in Saudi Arabia",
+    "code": "",
+    "discount": "SALE",
+    "description": "Grocery offers live on iHerb Saudi Arabia. Selected items, terms apply.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://sa.iherb.com/",
+    "affiliateUrl": "https://sa.iherb.com/",
+    "url": "https://sa.iherb.com/"
+  },
+  {
     "id": "trendyol-1797833504653-0",
     "storeId": "trendyol",
     "store": {
