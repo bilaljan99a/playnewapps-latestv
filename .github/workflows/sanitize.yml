@@ -15,10 +15,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - run: node scripts/sanitize-coupons.js && node scripts/content-images.js
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick && node --check assets/js/store-offers.js && node scripts/sanitize-coupons.js && node scripts/content-images.js
       - run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/coupons.json '*.html'
+          git add data/coupons.json data/banner-report.json '*.html' assets/stores
           git diff --cached --quiet || git commit -m 'Sanitize coupon titles/descriptions: hide codes behind Show Code'
           git push
