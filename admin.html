@@ -684,7 +684,7 @@ const FIELD_HELP={
 };
 function fieldHelp(name,label,opts){
   if(opts.help)return opts.help;
-  if(/slug/i.test(name)||/slug/i.test(label))return 'URL wala naam, example: noon-coupons';
+  if(/slug/i.test(name)||/slug/i.test(label))return 'URL wala naam, example: noon (page /noon-coupons bane ga, -coupons slug mein mat likhen)';
   if(/link|deeplink|url/i.test(name))return 'Format: https://.../?ulp=https://store-page';
   return '';
 }
