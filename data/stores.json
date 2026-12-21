@@ -7044,16 +7044,16 @@
     "coupons": [],
     "faqs": [
       {
-        "question": "ما هو كود خصم مفروشات الرقيب الحالي؟",
-        "answer": "كود الخصم الحالي هو FIRST100 ويمنح خصماً بقيمة 100 ريال سعودي وفق شروط وأحكام المتجر. انسخوا الكود من زر Show Code والصقوه في خانة كوبون الخصم قبل إتمام الدفع."
+        "question": "What is the current Al Rugaib Furniture coupon code?",
+        "answer": "The current coupon code is FIRST100 for SAR 100 off, subject to the store terms and conditions. Copy the code from the Show Code button and paste it in the coupon field before checkout."
       },
       {
-        "question": "كيف أحصل على الشحن المجاني من مفروشات الرقيب؟",
-        "answer": "يمكنكم الاستفادة من الشحن المجاني عند وصول قيمة الطلب إلى 1500 ريال سعودي أو أكثر، وذلك وفق شروط المتجر والمدن المشمولة في العرض."
+        "question": "How do I get free shipping from Al Rugaib Furniture?",
+        "answer": "You can enjoy free shipping when your order reaches SAR 1500 or more, subject to the store terms and the cities covered by the offer."
       },
       {
-        "question": "ماذا أفعل إذا لم يعمل كود الخصم؟",
-        "answer": "تأكدوا من كتابة الكود FIRST100 دون مسافات، ومن صلاحية العرض وشمول المنتجات المختارة والحد الأدنى للطلب، ثم أعيدوا المحاولة أو راجعوا أحدث العروض في هذه الصفحة."
+        "question": "What should I do if the coupon code does not work?",
+        "answer": "Check that you typed FIRST100 without spaces, that the offer is still valid, that your products are included and that you reached any minimum order value, then try again or check the latest offers on this page."
       }
     ],
     "logo": "/assets/stores/al-rugaib-furniture-coupons/logo.png",
