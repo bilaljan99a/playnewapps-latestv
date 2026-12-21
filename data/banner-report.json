@@ -1,31 +1,29 @@
 {
-  "date": "2026-12-21T08:39:42.691Z",
+  "date": "2026-12-21T08:52:18.816Z",
   "total": 102,
-  "done": 96,
-  "moved": 88,
+  "done": 95,
+  "moved": 90,
   "added": [
-    "al-rugaib-furniture-coupons",
-    "appygamer",
     "envato",
     "klook",
     "nordpass",
     "sunsky-online",
-    "temu",
-    "wondershare-filmora"
+    "temu"
   ],
   "sources": {
-    "al-rugaib-furniture-coupons": "app-store-ipad:Al Rugaib Furniture 1199x1600",
-    "appygamer": "app-store-ipad:Puzzle Page - Daily Games! 1199x1600",
     "envato": "app-store:Envato: Creative Asset Toolkit 736x1600",
     "klook": "app-store:Klook: Travel & Activities 900x1600",
     "nordpass": "app-store-ipad:NordPass: Password Manager 1200x1600",
     "sunsky-online": "app-store-ipad:SUNSKY - Wholesale & Dropship 1199x1600",
-    "temu": "app-store-ipad:Temu: Shop Like a Billionaire 1199x1600",
-    "wondershare-filmora": "app-store-ipad:Filmora: AI Video Editor&Maker 1199x1600"
+    "temu": "app-store-ipad:Temu: Shop Like a Billionaire 1199x1600"
   },
   "remaining": [
     {
       "store": "apk-files",
+      "reason": "no wide trusted banner found (0 candidates) | "
+    },
+    {
+      "store": "appygamer",
       "reason": "no wide trusted banner found (0 candidates) | "
     },
     {
