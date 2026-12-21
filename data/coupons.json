@@ -1,5 +1,139 @@
 [
   {
+    "id": "nice-one-1797834064877-0",
+    "storeId": "nice-one",
+    "store": {
+      "id": "nice-one",
+      "name": "Nice One",
+      "logo": "/assets/stores/nice-one/logo.svg"
+    },
+    "type": "code",
+    "title": "20% Off Your First Nice One Order in Saudi Arabia",
+    "code": "NEW20",
+    "discount": "20% OFF",
+    "description": "20% off your first order using the code behind the Show Code button, verified live on Nice One Saudi Arabia.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://niceonesa.com/en",
+    "affiliateUrl": "https://niceonesa.com/en",
+    "url": "https://niceonesa.com/en",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "nice-one-1797834064877-1",
+    "storeId": "nice-one",
+    "store": {
+      "id": "nice-one",
+      "name": "Nice One",
+      "logo": "/assets/stores/nice-one/logo.svg"
+    },
+    "type": "deal",
+    "title": "Up to 95% Off Nice One End of Year Top Deals",
+    "code": "",
+    "discount": "UP TO 95% OFF",
+    "description": "Huge offers up to 95% off in End of Year Top Deals, verified live on Nice One Saudi Arabia.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://niceonesa.com/en",
+    "affiliateUrl": "https://niceonesa.com/en",
+    "url": "https://niceonesa.com/en",
+    "expiryDate": "2026-12-31"
+  },
+  {
+    "id": "nice-one-1797834064877-2",
+    "storeId": "nice-one",
+    "store": {
+      "id": "nice-one",
+      "name": "Nice One",
+      "logo": "/assets/stores/nice-one/logo.svg"
+    },
+    "type": "deal",
+    "title": "Shop Nice One Makeup Deals in Saudi Arabia",
+    "code": "",
+    "discount": "SALE",
+    "description": "Makeup offers live on Nice One Saudi Arabia. Selected items, terms apply.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://niceonesa.com/en",
+    "affiliateUrl": "https://niceonesa.com/en",
+    "url": "https://niceonesa.com/en"
+  },
+  {
+    "id": "nice-one-1797834064877-3",
+    "storeId": "nice-one",
+    "store": {
+      "id": "nice-one",
+      "name": "Nice One",
+      "logo": "/assets/stores/nice-one/logo.svg"
+    },
+    "type": "deal",
+    "title": "Shop Nice One Perfume Deals in Saudi Arabia",
+    "code": "",
+    "discount": "SALE",
+    "description": "Perfume offers live on Nice One Saudi Arabia. Selected items, terms apply.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://niceonesa.com/en",
+    "affiliateUrl": "https://niceonesa.com/en",
+    "url": "https://niceonesa.com/en"
+  },
+  {
+    "id": "nice-one-1797834064877-4",
+    "storeId": "nice-one",
+    "store": {
+      "id": "nice-one",
+      "name": "Nice One",
+      "logo": "/assets/stores/nice-one/logo.svg"
+    },
+    "type": "deal",
+    "title": "Shop Nice One Health and Nutrition Deals",
+    "code": "",
+    "discount": "SALE",
+    "description": "Health and nutrition offers live on Nice One Saudi Arabia. Selected items.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://niceonesa.com/en",
+    "affiliateUrl": "https://niceonesa.com/en",
+    "url": "https://niceonesa.com/en"
+  },
+  {
+    "id": "nice-one-1797834064877-5",
+    "storeId": "nice-one",
+    "store": {
+      "id": "nice-one",
+      "name": "Nice One",
+      "logo": "/assets/stores/nice-one/logo.svg"
+    },
+    "type": "deal",
+    "title": "Split Payments with Tamara or Tabby at Nice One",
+    "code": "",
+    "discount": "PAY LATER",
+    "description": "Tamara and Tabby payment options are available for Nice One in Saudi Arabia. Eligibility and terms apply.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://niceonesa.com/en",
+    "affiliateUrl": "https://niceonesa.com/en",
+    "url": "https://niceonesa.com/en"
+  },
+  {
     "id": "iherb-1797833776280-0",
     "storeId": "iherb",
     "store": {
