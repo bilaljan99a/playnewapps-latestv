@@ -15907,8 +15907,8 @@
       "logo": "/assets/stores/eyewa/logo.svg"
     },
     "storeId": "eyewa",
-    "title": "Buy 1 Get 1 Free on Selected Eyewa Sunglasses with Code B1G1",
-    "description": "Use code B1G1 for Buy 1 Get 1 Free on selected BlackOut and 30Sundays sunglasses at Eyewa Saudi Arabia, as shown on the Eyewa homepage.",
+    "title": "Buy 1 Get 1 Free on Selected Eyewa Sunglasses in Saudi Arabia",
+    "description": "Buy 1 Get 1 Free on selected BlackOut and 30Sundays sunglasses at Eyewa Saudi Arabia using the code behind the Show Code button, as shown on the Eyewa homepage.",
     "code": "B1G1",
     "discount": "B1G1 FREE",
     "type": "code",
@@ -15917,12 +15917,13 @@
     "link": "https://dorinebeaumont.com/g/5brfq9vg0ib68b264a76b7da7466f8/?ulp=https://www.eyewa.com/sa-ar/",
     "affiliateUrl": "https://dorinebeaumont.com/g/5brfq9vg0ib68b264a76b7da7466f8/?ulp=https://www.eyewa.com/sa-ar/",
     "url": "https://dorinebeaumont.com/g/5brfq9vg0ib68b264a76b7da7466f8/?ulp=https://www.eyewa.com/sa-ar/",
-    "expiryDate": "",
     "status": "active",
     "position": 0,
-    "terms": "Selected ranges only. Enter code B1G1 at checkout.",
+    "terms": "Selected ranges only. Enter the code at checkout.",
     "verified": false,
-    "isTop": true
+    "isTop": true,
+    "image": "",
+    "isFeatured": true
   },
   {
     "id": "trendyol-free-shipping-on-trendyol-saudi-orders-over-sar-100",
