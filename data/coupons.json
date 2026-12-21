@@ -1,5 +1,105 @@
 [
   {
+    "id": "reebok-1797834922337-0",
+    "storeId": "reebok",
+    "store": {
+      "id": "reebok",
+      "name": "Reebok",
+      "logo": "/assets/stores/reebok/logo.svg"
+    },
+    "type": "deal",
+    "title": "Shop Reebok Men's Shoes Deals in Saudi Arabia",
+    "code": "",
+    "discount": "SALE",
+    "description": "Men's shoes offers live on Reebok Saudi Arabia. Selected items, terms apply.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://ficca2021.com/g/c03arsuvrub68b264a76f3199c6ed1/?ulp=https://www.reebok.sa/ar",
+    "affiliateUrl": "https://ficca2021.com/g/c03arsuvrub68b264a76f3199c6ed1/?ulp=https://www.reebok.sa/ar",
+    "url": "https://ficca2021.com/g/c03arsuvrub68b264a76f3199c6ed1/?ulp=https://www.reebok.sa/ar"
+  },
+  {
+    "id": "reebok-1797834922337-1",
+    "storeId": "reebok",
+    "store": {
+      "id": "reebok",
+      "name": "Reebok",
+      "logo": "/assets/stores/reebok/logo.svg"
+    },
+    "type": "deal",
+    "title": "Shop Reebok Women's Shoes Deals in Saudi Arabia",
+    "code": "",
+    "discount": "SALE",
+    "description": "Women's shoes offers live on Reebok Saudi Arabia. Selected items.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://ficca2021.com/g/c03arsuvrub68b264a76f3199c6ed1/?ulp=https://www.reebok.sa/ar",
+    "affiliateUrl": "https://ficca2021.com/g/c03arsuvrub68b264a76f3199c6ed1/?ulp=https://www.reebok.sa/ar",
+    "url": "https://ficca2021.com/g/c03arsuvrub68b264a76f3199c6ed1/?ulp=https://www.reebok.sa/ar"
+  },
+  {
+    "id": "reebok-1797834922337-2",
+    "storeId": "reebok",
+    "store": {
+      "id": "reebok",
+      "name": "Reebok",
+      "logo": "/assets/stores/reebok/logo.svg"
+    },
+    "type": "deal",
+    "title": "Shop Reebok Training and Gym Deals in Saudi Arabia",
+    "code": "",
+    "discount": "SALE",
+    "description": "Training and gym offers live on Reebok Saudi Arabia. Selected items.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://ficca2021.com/g/c03arsuvrub68b264a76f3199c6ed1/?ulp=https://www.reebok.sa/ar",
+    "affiliateUrl": "https://ficca2021.com/g/c03arsuvrub68b264a76f3199c6ed1/?ulp=https://www.reebok.sa/ar",
+    "url": "https://ficca2021.com/g/c03arsuvrub68b264a76f3199c6ed1/?ulp=https://www.reebok.sa/ar"
+  },
+  {
+    "id": "reebok-1797834922337-3",
+    "storeId": "reebok",
+    "store": {
+      "id": "reebok",
+      "name": "Reebok",
+      "logo": "/assets/stores/reebok/logo.svg"
+    },
+    "type": "deal",
+    "title": "Shop Reebok Clothing Deals in Saudi Arabia",
+    "code": "",
+    "discount": "SALE",
+    "description": "Clothing offers live on Reebok Saudi Arabia. Selected items.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://ficca2021.com/g/c03arsuvrub68b264a76f3199c6ed1/?ulp=https://www.reebok.sa/ar",
+    "affiliateUrl": "https://ficca2021.com/g/c03arsuvrub68b264a76f3199c6ed1/?ulp=https://www.reebok.sa/ar",
+    "url": "https://ficca2021.com/g/c03arsuvrub68b264a76f3199c6ed1/?ulp=https://www.reebok.sa/ar"
+  },
+  {
+    "id": "reebok-1797834922337-4",
+    "storeId": "reebok",
+    "store": {
+      "id": "reebok",
+      "name": "Reebok",
+      "logo": "/assets/stores/reebok/logo.svg"
+    },
+    "type": "deal",
+    "title": "Buy Now Pay Later with Tabby at Reebok Saudi Arabia",
+    "code": "",
+    "discount": "PAY LATER",
+    "description": "Tabby buy-now-pay-later is available for Reebok in Saudi Arabia. Eligibility and terms apply.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://ficca2021.com/g/c03arsuvrub68b264a76f3199c6ed1/?ulp=https://www.reebok.sa/ar",
+    "affiliateUrl": "https://ficca2021.com/g/c03arsuvrub68b264a76f3199c6ed1/?ulp=https://www.reebok.sa/ar",
+    "url": "https://ficca2021.com/g/c03arsuvrub68b264a76f3199c6ed1/?ulp=https://www.reebok.sa/ar"
+  },
+  {
     "id": "dkny-1797834744775-0",
     "storeId": "dkny",
     "store": {
