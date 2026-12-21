@@ -11,15 +11,14 @@
       "active": true
     },
     {
-      "link": "/shein-coupons",
-      "image": "/assets/images/banners/shein-saudi-banner.svg",
+      "image": "/assets/images/banners/shein-1797827279564.jpg",
       "logo": "/assets/stores/shein/logo.svg",
-      "tag": "Saudi Arabia",
       "headline": "عروض SHEIN",
       "sub": "Today's deals and sale prices",
+      "tag": "Saudi Arabia",
       "cta": "View Offers",
-      "active": true,
-      "position": 2
+      "link": "/shein-coupons",
+      "active": true
     },
     {
       "link": "/namshi-coupons",
