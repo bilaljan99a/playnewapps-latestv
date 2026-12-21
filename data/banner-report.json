@@ -1,22 +1,114 @@
 {
-  "date": "2026-12-21T07:59:17.791Z",
+  "date": "2026-12-21T08:02:57.780Z",
   "total": 102,
-  "done": 74,
+  "done": 77,
   "moved": 74,
-  "added": [],
-  "sources": {},
+  "added": [
+    "corsair"
+  ],
+  "sources": {
+    "corsair": "official:https://www.corsair.com 1200x630"
+  },
   "remaining": [
+    {
+      "store": "amazon-sa",
+      "reason": "no wide trusted banner found (63 candidates)"
+    },
     {
       "store": "apk-files",
       "reason": "no wide trusted banner found (48 candidates)"
+    },
+    {
+      "store": "appygamer",
+      "reason": "no wide trusted banner found (14 candidates)"
+    },
+    {
+      "store": "canva",
+      "reason": "no wide trusted banner found (19 candidates)"
     },
     {
       "store": "doctronic",
       "reason": "no wide trusted banner found (5 candidates)"
     },
     {
+      "store": "envato",
+      "reason": "no wide trusted banner found (23 candidates)"
+    },
+    {
+      "store": "eurowings",
+      "reason": "no wide trusted banner found (5 candidates)"
+    },
+    {
+      "store": "flyfi",
+      "reason": "no wide trusted banner found (12 candidates)"
+    },
+    {
+      "store": "forcedrop",
+      "reason": "no wide trusted banner found (12 candidates)"
+    },
+    {
+      "store": "hacoo",
+      "reason": "no wide trusted banner found (9 candidates)"
+    },
+    {
+      "store": "hidemyname-vpn",
+      "reason": "no wide trusted banner found (16 candidates)"
+    },
+    {
+      "store": "iherb",
+      "reason": "no wide trusted banner found (8 candidates)"
+    },
+    {
+      "store": "kicks-crew",
+      "reason": "no wide trusted banner found (8 candidates)"
+    },
+    {
+      "store": "klook",
+      "reason": "no wide trusted banner found (16 candidates)"
+    },
+    {
+      "store": "nazih",
+      "reason": "no wide trusted banner found (5 candidates)"
+    },
+    {
+      "store": "nordpass",
+      "reason": "no wide trusted banner found (18 candidates)"
+    },
+    {
+      "store": "nordvpn",
+      "reason": "no wide trusted banner found (12 candidates)"
+    },
+    {
+      "store": "planet-of-hotels",
+      "reason": "no wide trusted banner found (63 candidates)"
+    },
+    {
+      "store": "sanatoriums",
+      "reason": "no wide trusted banner found (0 candidates)"
+    },
+    {
+      "store": "sunsky-online",
+      "reason": "no wide trusted banner found (24 candidates)"
+    },
+    {
+      "store": "temu",
+      "reason": "no wide trusted banner found (12 candidates)"
+    },
+    {
+      "store": "the-luxury-closet",
+      "reason": "no wide trusted banner found (39 candidates)"
+    },
+    {
       "store": "top-of-the-results",
       "reason": "no wide trusted banner found (0 candidates)"
+    },
+    {
+      "store": "trendyol",
+      "reason": "no wide trusted banner found (14 candidates)"
+    },
+    {
+      "store": "wps-office",
+      "reason": "no wide trusted banner found (30 candidates)"
     }
   ]
 }
