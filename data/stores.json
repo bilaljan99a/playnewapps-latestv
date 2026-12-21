@@ -7075,5 +7075,29 @@
     "region": "Saudi Arabia",
     "featured": false,
     "isFeatured": false
+  },
+  {
+    "id": "lef-cosmetics",
+    "name": "LEF Cosmetics",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "https://cdn.shopify.com/s/files/1/0267/2587/5903/files/logo_886c4432-e62d-4a14-90a3-ce648cf41d9b.png?v=1771333005",
+    "website": "https://www.lefcosmetics.com/",
+    "storeUrl": "/lef-cosmetics-coupons",
+    "affiliateLink": "https://www.lefcosmetics.com/?ref=playnewapps",
+    "affiliateUrl": "https://www.lefcosmetics.com/?ref=playnewapps",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "about": "LEF Cosmetics is a beauty brand offering face makeup, lip makeup, nail polish and makeup brushes. Browse the current LEF Cosmetics offers on PlayNewApps and use Get Deal to shop selected products on sale directly on the official store.",
+    "shortDescription": "",
+    "network": "other",
+    "status": "active",
+    "seoTitle": "LEF Cosmetics Offers & Sale Deals (2026)",
+    "seoDescription": "Explore LEF Cosmetics offers on face makeup, lip makeup, nail polish and makeup brushes. Use Get Deal to shop selected products on sale.",
+    "focusKeyword": "LEF Cosmetics offers",
+    "featured": false,
+    "isFeatured": false
   }
 ]
