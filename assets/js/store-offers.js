@@ -24,7 +24,7 @@
     var d = String(discount || '').trim();
     if (!d) return 'DEAL';
     var m = d.match(/(\d+(?:\.\d+)?%|\d+(?:\.\d+)?\s*(?:SAR|SR|AED|USD)|\$\d+(?:\.\d+)?|BOGO)/i); if (!m && /free\s*(shipping|delivery)/i.test(d)) return 'FREE SHIPPING'; if (!m && /free/i.test(d)) return 'FREE';
-    return (m ? m[1] : d.slice(0, 14)).toUpperCase();
+    return m ? m[1].toUpperCase() : 'SALE';
   }
   // Discount tile font auto-fit: long words (FREE SHIPPING) shrink so text
   // never breaks mid-word (FREE / SHIP / PING).
