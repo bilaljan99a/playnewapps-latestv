@@ -1,5 +1,233 @@
 [
   {
+    "id": "noon-1797831983438-0",
+    "storeId": "noon",
+    "store": {
+      "id": "noon",
+      "name": "noon",
+      "logo": "/assets/stores/noon/logo.svg"
+    },
+    "type": "code",
+    "title": "15% Cashback on First Noon Order with Code FIRST15",
+    "code": "FIRST15",
+    "discount": "15% CASHBACK",
+    "description": "Verified live on noon Saudi: 15% cashback on your first order with code FIRST15, no minimum spend shown. Terms apply.",
+    "category": "Shopping",
+    "categories": [
+      "Shopping"
+    ],
+    "status": "active",
+    "link": "https://www.noon.com/saudi-en/",
+    "affiliateUrl": "https://www.noon.com/saudi-en/",
+    "url": "https://www.noon.com/saudi-en/",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "noon-1797831983438-1",
+    "storeId": "noon",
+    "store": {
+      "id": "noon",
+      "name": "noon",
+      "logo": "/assets/stores/noon/logo.svg"
+    },
+    "type": "deal",
+    "title": "Free Delivery on Noon Express Orders SAR 50+ with Noon One",
+    "code": "",
+    "discount": "FREE DELIVERY",
+    "description": "Free delivery on Express orders over SAR 50 with noon One, shown live on noon Saudi. Terms apply.",
+    "category": "Shopping",
+    "categories": [
+      "Shopping"
+    ],
+    "status": "active",
+    "link": "https://www.noon.com/saudi-en/",
+    "affiliateUrl": "https://www.noon.com/saudi-en/",
+    "url": "https://www.noon.com/saudi-en/",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "noon-1797831983438-2",
+    "storeId": "noon",
+    "store": {
+      "id": "noon",
+      "name": "noon",
+      "logo": "/assets/stores/noon/logo.svg"
+    },
+    "type": "deal",
+    "title": "Up to 6% Off Apple iPhone 17 Series at Noon Saudi",
+    "code": "",
+    "discount": "UP TO 6% OFF",
+    "description": "Live-checked on noon Saudi iPhone 17 page: selected iPhone 17 models up to 6% off. Prices and availability vary.",
+    "category": "Shopping",
+    "categories": [
+      "Shopping"
+    ],
+    "status": "active",
+    "link": "https://www.noon.com/saudi-en/apple-iphone-17/",
+    "affiliateUrl": "https://www.noon.com/saudi-en/apple-iphone-17/",
+    "url": "https://www.noon.com/saudi-en/apple-iphone-17/"
+  },
+  {
+    "id": "noon-1797831983438-3",
+    "storeId": "noon",
+    "store": {
+      "id": "noon",
+      "name": "noon",
+      "logo": "/assets/stores/noon/logo.svg"
+    },
+    "type": "deal",
+    "title": "Up to 60% Off Noon Electronics in Saudi Arabia",
+    "code": "",
+    "discount": "UP TO 60% OFF",
+    "description": "Year-end electronics deals live on noon Saudi, up to 60% off selected items. Terms apply.",
+    "category": "Shopping",
+    "categories": [
+      "Shopping"
+    ],
+    "status": "active",
+    "link": "https://www.noon.com/saudi-en/electronics/",
+    "affiliateUrl": "https://www.noon.com/saudi-en/electronics/",
+    "url": "https://www.noon.com/saudi-en/electronics/",
+    "expiryDate": "2026-12-31"
+  },
+  {
+    "id": "noon-1797831983438-4",
+    "storeId": "noon",
+    "store": {
+      "id": "noon",
+      "name": "noon",
+      "logo": "/assets/stores/noon/logo.svg"
+    },
+    "type": "deal",
+    "title": "Up to 75% Off Noon Women's Fashion in Saudi Arabia",
+    "code": "",
+    "discount": "UP TO 75% OFF",
+    "description": "Live noon Saudi women's fashion page advertises up to 75% off selected styles. Terms apply.",
+    "category": "Shopping",
+    "categories": [
+      "Shopping"
+    ],
+    "status": "active",
+    "link": "https://www.noon.com/saudi-en/fashion-women/",
+    "affiliateUrl": "https://www.noon.com/saudi-en/fashion-women/",
+    "url": "https://www.noon.com/saudi-en/fashion-women/",
+    "expiryDate": "2026-12-31"
+  },
+  {
+    "id": "noon-1797831983438-5",
+    "storeId": "noon",
+    "store": {
+      "id": "noon",
+      "name": "noon",
+      "logo": "/assets/stores/noon/logo.svg"
+    },
+    "type": "deal",
+    "title": "Up to 70% Off Noon Beauty and Fragrance Essentials",
+    "code": "",
+    "discount": "UP TO 70% OFF",
+    "description": "Winter beauty essentials up to 70% off, verified live on noon Saudi. Selected items, terms apply.",
+    "category": "Shopping",
+    "categories": [
+      "Shopping"
+    ],
+    "status": "active",
+    "link": "https://www.noon.com/saudi-en/beauty/",
+    "affiliateUrl": "https://www.noon.com/saudi-en/beauty/",
+    "url": "https://www.noon.com/saudi-en/beauty/",
+    "expiryDate": "2026-12-31"
+  },
+  {
+    "id": "noon-1797831983438-6",
+    "storeId": "noon",
+    "store": {
+      "id": "noon",
+      "name": "noon",
+      "logo": "/assets/stores/noon/logo.svg"
+    },
+    "type": "deal",
+    "title": "Up to 70% Off Noon Home and Kitchen in Saudi Arabia",
+    "code": "",
+    "discount": "UP TO 70% OFF",
+    "description": "Noon Saudi Home and Kitchen page advertises up to 70% off selected products. Terms apply.",
+    "category": "Shopping",
+    "categories": [
+      "Shopping"
+    ],
+    "status": "active",
+    "link": "https://www.noon.com/saudi-en/home-kitchen/",
+    "affiliateUrl": "https://www.noon.com/saudi-en/home-kitchen/",
+    "url": "https://www.noon.com/saudi-en/home-kitchen/",
+    "expiryDate": "2026-12-31"
+  },
+  {
+    "id": "noon-1797831983438-7",
+    "storeId": "noon",
+    "store": {
+      "id": "noon",
+      "name": "noon",
+      "logo": "/assets/stores/noon/logo.svg"
+    },
+    "type": "deal",
+    "title": "Up to SAR 200 Cashback on Noon Groceries in Saudi Arabia",
+    "code": "",
+    "discount": "SAR 200 CASHBACK",
+    "description": "Up to SAR 200 cashback on groceries, verified live on noon Saudi homepage. Terms apply.",
+    "category": "Shopping",
+    "categories": [
+      "Shopping"
+    ],
+    "status": "active",
+    "link": "https://www.noon.com/saudi-en/noon-supermarket/",
+    "affiliateUrl": "https://www.noon.com/saudi-en/noon-supermarket/",
+    "url": "https://www.noon.com/saudi-en/noon-supermarket/",
+    "expiryDate": "2026-12-31"
+  },
+  {
+    "id": "noon-1797831983438-8",
+    "storeId": "noon",
+    "store": {
+      "id": "noon",
+      "name": "noon",
+      "logo": "/assets/stores/noon/logo.svg"
+    },
+    "type": "deal",
+    "title": "10% Cashback Plus SAR 250 Instant Reward with SAB Noon Card",
+    "code": "",
+    "discount": "10% CASHBACK",
+    "description": "SAB noon card: 10% cashback in noon credits plus SAR 250 instant reward, shown live on noon Saudi. Terms apply.",
+    "category": "Shopping",
+    "categories": [
+      "Shopping"
+    ],
+    "status": "active",
+    "link": "https://www.noon.com/saudi-en/",
+    "affiliateUrl": "https://www.noon.com/saudi-en/",
+    "url": "https://www.noon.com/saudi-en/",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "noon-1797831983438-9",
+    "storeId": "noon",
+    "store": {
+      "id": "noon",
+      "name": "noon",
+      "logo": "/assets/stores/noon/logo.svg"
+    },
+    "type": "deal",
+    "title": "Pay in 4 Interest-Free Payments with Tabby or Tamara at Noon",
+    "code": "",
+    "discount": "PAY IN 4",
+    "description": "Tabby and Tamara buy-now-pay-later options are shown live on noon Saudi. Eligibility and terms apply.",
+    "category": "Shopping",
+    "categories": [
+      "Shopping"
+    ],
+    "status": "active",
+    "link": "https://www.noon.com/saudi-en/",
+    "affiliateUrl": "https://www.noon.com/saudi-en/",
+    "url": "https://www.noon.com/saudi-en/"
+  },
+  {
     "id": "al-rugaib-furniture-1797827092584",
     "storeId": "al-rugaib-furniture",
     "store": {
