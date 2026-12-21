@@ -20,7 +20,8 @@
     "link": "https://www.noon.com/saudi-en/",
     "affiliateUrl": "https://www.noon.com/saudi-en/",
     "url": "https://www.noon.com/saudi-en/",
-    "expiryDate": "2027-12-31"
+    "expiryDate": "2027-12-31",
+    "position": 1
   },
   {
     "id": "noon-1797831983438-1",
@@ -43,7 +44,8 @@
     "link": "https://www.noon.com/saudi-en/",
     "affiliateUrl": "https://www.noon.com/saudi-en/",
     "url": "https://www.noon.com/saudi-en/",
-    "expiryDate": "2027-12-31"
+    "expiryDate": "2027-12-31",
+    "position": 3
   },
   {
     "id": "noon-1797831983438-2",
@@ -65,7 +67,8 @@
     "status": "active",
     "link": "https://www.noon.com/saudi-en/apple-iphone-17/",
     "affiliateUrl": "https://www.noon.com/saudi-en/apple-iphone-17/",
-    "url": "https://www.noon.com/saudi-en/apple-iphone-17/"
+    "url": "https://www.noon.com/saudi-en/apple-iphone-17/",
+    "position": 4
   },
   {
     "id": "noon-1797831983438-3",
@@ -88,7 +91,8 @@
     "link": "https://www.noon.com/saudi-en/electronics/",
     "affiliateUrl": "https://www.noon.com/saudi-en/electronics/",
     "url": "https://www.noon.com/saudi-en/electronics/",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "position": 5
   },
   {
     "id": "noon-1797831983438-4",
@@ -111,7 +115,8 @@
     "link": "https://www.noon.com/saudi-en/fashion-women/",
     "affiliateUrl": "https://www.noon.com/saudi-en/fashion-women/",
     "url": "https://www.noon.com/saudi-en/fashion-women/",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "position": 6
   },
   {
     "id": "noon-1797831983438-5",
@@ -134,7 +139,8 @@
     "link": "https://www.noon.com/saudi-en/beauty/",
     "affiliateUrl": "https://www.noon.com/saudi-en/beauty/",
     "url": "https://www.noon.com/saudi-en/beauty/",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "position": 7
   },
   {
     "id": "noon-1797831983438-6",
@@ -157,7 +163,8 @@
     "link": "https://www.noon.com/saudi-en/home-kitchen/",
     "affiliateUrl": "https://www.noon.com/saudi-en/home-kitchen/",
     "url": "https://www.noon.com/saudi-en/home-kitchen/",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "position": 8
   },
   {
     "id": "noon-1797831983438-7",
@@ -180,7 +187,8 @@
     "link": "https://www.noon.com/saudi-en/noon-supermarket/",
     "affiliateUrl": "https://www.noon.com/saudi-en/noon-supermarket/",
     "url": "https://www.noon.com/saudi-en/noon-supermarket/",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "position": 9
   },
   {
     "id": "noon-1797831983438-8",
@@ -203,7 +211,8 @@
     "link": "https://www.noon.com/saudi-en/",
     "affiliateUrl": "https://www.noon.com/saudi-en/",
     "url": "https://www.noon.com/saudi-en/",
-    "expiryDate": "2027-12-31"
+    "expiryDate": "2027-12-31",
+    "position": 10
   },
   {
     "id": "noon-1797831983438-9",
@@ -225,7 +234,8 @@
     "status": "active",
     "link": "https://www.noon.com/saudi-en/",
     "affiliateUrl": "https://www.noon.com/saudi-en/",
-    "url": "https://www.noon.com/saudi-en/"
+    "url": "https://www.noon.com/saudi-en/",
+    "position": 11
   },
   {
     "id": "al-rugaib-furniture-1797827092584",
@@ -15624,7 +15634,7 @@
     "url": "https://www.noon.com/saudi-ar/",
     "expiryDate": "",
     "status": "active",
-    "position": 0,
+    "position": 2,
     "terms": "Trial once per mobile number. Then SAR 29.99/month; cancel before renewal. Check noon app for eligibility."
   },
   {
