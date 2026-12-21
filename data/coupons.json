@@ -766,7 +766,8 @@
     "link": "https://www.trendyol.com/en/sa",
     "affiliateUrl": "https://www.trendyol.com/en/sa",
     "url": "https://www.trendyol.com/en/sa",
-    "expiryDate": "2027-12-31"
+    "expiryDate": "2027-12-31",
+    "position": 1
   },
   {
     "id": "trendyol-1797833504653-1",
@@ -789,7 +790,8 @@
     "link": "https://www.trendyol.com/en/sa",
     "affiliateUrl": "https://www.trendyol.com/en/sa",
     "url": "https://www.trendyol.com/en/sa",
-    "expiryDate": "2026-12-31"
+    "expiryDate": "2026-12-31",
+    "position": 3
   },
   {
     "id": "trendyol-1797833504653-2",
@@ -811,7 +813,8 @@
     "status": "active",
     "link": "https://www.trendyol.com/en/sa",
     "affiliateUrl": "https://www.trendyol.com/en/sa",
-    "url": "https://www.trendyol.com/en/sa"
+    "url": "https://www.trendyol.com/en/sa",
+    "position": 4
   },
   {
     "id": "trendyol-1797833504653-3",
@@ -833,7 +836,8 @@
     "status": "active",
     "link": "https://www.trendyol.com/en/sa",
     "affiliateUrl": "https://www.trendyol.com/en/sa",
-    "url": "https://www.trendyol.com/en/sa"
+    "url": "https://www.trendyol.com/en/sa",
+    "position": 5
   },
   {
     "id": "trendyol-1797833504653-4",
@@ -855,7 +859,8 @@
     "status": "active",
     "link": "https://www.trendyol.com/en/sa",
     "affiliateUrl": "https://www.trendyol.com/en/sa",
-    "url": "https://www.trendyol.com/en/sa"
+    "url": "https://www.trendyol.com/en/sa",
+    "position": 6
   },
   {
     "id": "trendyol-1797833504653-5",
@@ -877,7 +882,8 @@
     "status": "active",
     "link": "https://www.trendyol.com/en/sa",
     "affiliateUrl": "https://www.trendyol.com/en/sa",
-    "url": "https://www.trendyol.com/en/sa"
+    "url": "https://www.trendyol.com/en/sa",
+    "position": 7
   },
   {
     "id": "trendyol-1797833504653-6",
@@ -899,7 +905,8 @@
     "status": "active",
     "link": "https://www.trendyol.com/en/sa",
     "affiliateUrl": "https://www.trendyol.com/en/sa",
-    "url": "https://www.trendyol.com/en/sa"
+    "url": "https://www.trendyol.com/en/sa",
+    "position": 8
   },
   {
     "id": "shein-1797833188223-0",
@@ -17073,7 +17080,7 @@
     "url": "https://www.trendyol.com/ar/sa",
     "expiryDate": "",
     "status": "active",
-    "position": 1,
+    "position": 2,
     "terms": "Free shipping over SAR 100; SAR 30 fee below.",
     "verified": false,
     "isTop": true
