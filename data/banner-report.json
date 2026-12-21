@@ -1,100 +1,58 @@
 {
-  "date": "2026-12-21T08:24:33.534Z",
+  "date": "2026-12-21T08:31:10.757Z",
   "total": 102,
-  "done": 81,
-  "moved": 76,
+  "done": 100,
+  "moved": 77,
   "added": [
-    "canva",
-    "temu"
+    "amazon-sa",
+    "apk-files",
+    "appygamer",
+    "doctronic",
+    "envato",
+    "flyfi",
+    "hacoo",
+    "hidemyname-vpn",
+    "iherb",
+    "kicks-crew",
+    "klook",
+    "nazih",
+    "nordpass",
+    "nordvpn",
+    "planet-of-hotels",
+    "sanatoriums",
+    "the-luxury-closet",
+    "trendyol",
+    "wps-office"
   ],
   "sources": {
-    "canva": "wikipedia:Canva 1920x720",
-    "temu": "wikimedia:File:Panorama - Temù (Foto Luca Giarelli).jpg 1024x682"
+    "amazon-sa": "app-store:Amazon - Shopping made easy 1600x900",
+    "apk-files": "app-store-ipad:Total files 1600x1199",
+    "appygamer": "app-store-ipad:Puzzle Page - Daily Games! 1199x1600",
+    "doctronic": "app-store:Doctronic 737x1600",
+    "envato": "app-store-ipad:Eden: Envato Sales Tracker 1200x1600",
+    "flyfi": "app-store-ipad:FlyFi App 1200x1600",
+    "hacoo": "app-store-ipad:Hacoo - Discovering &Inspiring 1200x1600",
+    "hidemyname-vpn": "app-store-ipad:hidemy.name VPN 1600x1199",
+    "iherb": "app-store-ipad:iHerb: Vitamins & Supplements 1199x1600",
+    "kicks-crew": "app-store:KICKS CREW: Shoes & Apparel 900x1600",
+    "klook": "wikimedia:File:Hans Rossbach (links) mit Kenny Clark und Bud Powell, circa 1960.jpg 1920x1335",
+    "nazih": "app-store:Nazih Beauty Store 900x1600",
+    "nordpass": "wikimedia:File:Dülmen, Kirchspiel, ehem. Munitionslager Visbeck, Bunker -- 2020 -- 8874 (bw).jpg 1920x1280",
+    "nordvpn": "app-store-ipad:NordVPN: VPN Fast & Secure 1199x1600",
+    "planet-of-hotels": "app-store-ipad:Motel 6: Book Hotels My6 Deals 1199x1600",
+    "sanatoriums": "wikimedia:File:Sanatorium Uetikon Com FC24-8707-0002.jpg 1920x1363",
+    "the-luxury-closet": "app-store-ipad:FARFETCH - Shop Luxury Fashion 1600x1199",
+    "trendyol": "app-store-ipad:Trendyol: Online Shopping 1199x1600",
+    "wps-office": "app-store-ipad:WPS Office-AI Doc, PDF, Sheet 1199x1600"
   },
   "remaining": [
-    {
-      "store": "amazon-sa",
-      "reason": "no wide trusted banner found (328 candidates) | app-store-ipad 576x768 118855, app-store-ipad 576x768 44147, app-store-ipad 576x768 114679, app-store 405x228 30412, app-store 405x228 23172, app-store 405x228 23077, app-store 405x228 26391, app-store 405x228 25490, app-store 405x228 23622, app-store 405x228 22287, app-store 392x696 62388, app-store 392x696 51131"
-    },
-    {
-      "store": "apk-files",
-      "reason": "no wide trusted banner found (25 candidates) | app-store-ipad 552x414 44100, app-store-ipad 552x414 40609, app-store-ipad 552x414 44972, app-store-ipad 552x414 43420, app-store-ipad 552x414 28305, app-store-ipad 552x414 48450, app-store-ipad 552x414 40672, app-store-ipad 552x414 43721, app-store-ipad 552x414 37675, app-store-ipad 552x414 38207, app-store 392x696 68981, app-store 392x696 45542"
-    },
-    {
-      "store": "appygamer",
-      "reason": "no wide trusted banner found (14 candidates) | app-store-ipad 360x480 65202, app-store-ipad 360x480 62019, app-store-ipad 360x480 72245, app-store-ipad 360x480 44980, app-store-ipad 360x480 37307, app-store-ipad 360x480 43103, app-store-ipad 360x480 45397, app-store 222x480 51753, app-store 222x480 43821, app-store 222x480 47435, app-store 222x480 31984, app-store 222x480 30437"
-    },
-    {
-      "store": "doctronic",
-      "reason": "no wide trusted banner found (5 candidates) | app-store 221x480 20098, app-store 221x480 31677, app-store 221x480 22172, app-store 221x480 35281, app-store 221x480 37968"
-    },
-    {
-      "store": "envato",
-      "reason": "no wide trusted banner found (23 candidates) | app-store 221x480 32009, app-store 221x480 28570, app-store 221x480 30017, app-store 221x480 37285, app-store 221x480 30802, app-store 221x480 29508, app-store 221x480 36430, app-store-ipad 360x480 39295, app-store-ipad 360x480 38668, app-store-ipad 360x480 37076, app-store-ipad 360x480 31564, app-store-ipad 360x480 43486"
-    },
-    {
-      "store": "flyfi",
-      "reason": "no wide trusted banner found (12 candidates) | app-store-ipad 360x480 31015, app-store-ipad 360x480 27614, app-store-ipad 360x480 41718, app-store-ipad 360x480 37539, app-store-ipad 360x480 33728, app-store-ipad 360x480 27493, app-store 221x480 33867, app-store 221x480 20650, app-store 221x480 30928, app-store 221x480 29596, app-store 221x480 32621, app-store 221x480 32801"
-    },
     {
       "store": "forcedrop",
       "reason": "no wide trusted banner found (12 candidates) | official 600x600 134572"
     },
     {
-      "store": "hacoo",
-      "reason": "no wide trusted banner found (9 candidates) | app-store-ipad 360x480 54084, app-store-ipad 360x480 38291, app-store-ipad 360x480 62969, app-store-ipad 360x480 19689, app-store 392x696 69838, app-store 392x696 73584, app-store 392x696 56798, app-store 392x696 52491, app-store 392x696 56855"
-    },
-    {
-      "store": "hidemyname-vpn",
-      "reason": "no wide trusted banner found (58 candidates) | app-store-ipad 360x270 18918, app-store-ipad 360x270 17437, app-store-ipad 360x270 20468, app-store-ipad 360x270 19266, app-store 392x696 173574, app-store 392x696 158729, app-store 392x696 169784, app-store 392x696 192329, app-store-ipad 360x480 32604, app-store-ipad 360x480 30459, app-store-ipad 360x480 23374, app-store-ipad 360x480 21337"
-    },
-    {
-      "store": "iherb",
-      "reason": "no wide trusted banner found (32 candidates) | app-store-ipad 360x480 49686, app-store-ipad 360x480 42201, app-store-ipad 360x480 43969, app-store 222x480 35264, app-store 222x480 34707, app-store 222x480 34106, wikimedia 491x632 208539, official-img 500x500 10575, official-img 658x988 54217, official-social 900x900 29419"
-    },
-    {
-      "store": "kicks-crew",
-      "reason": "no wide trusted banner found (8 candidates) | app-store 392x696 106982, app-store 392x696 85774, app-store 392x696 70688, app-store 392x696 34304, app-store 392x696 41366, app-store 392x696 36420, app-store 392x696 45914, app-store 392x696 44352"
-    },
-    {
-      "store": "klook",
-      "reason": "no wide trusted banner found (11 candidates) | app-store 392x696 189247, app-store 392x696 300081, app-store 392x696 316642, app-store 392x696 291433, app-store 392x696 287915, app-store 392x696 253173, official-social 900x900 39381"
-    },
-    {
-      "store": "nazih",
-      "reason": "no wide trusted banner found (5 candidates) | app-store 392x696 71647, app-store 392x696 53418, app-store 392x696 88424, app-store 392x696 57899, app-store 392x696 43279"
-    },
-    {
-      "store": "nordpass",
-      "reason": "no wide trusted banner found (18 candidates) | app-store-ipad 360x480 31113, app-store-ipad 360x480 29380, app-store-ipad 360x480 27684, app-store-ipad 360x480 27928, app-store-ipad 360x480 32853, app-store-ipad 360x480 32559, app-store-ipad 360x480 33733, app-store-ipad 360x480 34682, app-store-ipad 360x480 32486, app-store 221x480 25036, app-store 221x480 26026, app-store 221x480 23396"
-    },
-    {
-      "store": "nordvpn",
-      "reason": "no wide trusted banner found (12 candidates) | app-store-ipad 360x480 33311, app-store-ipad 360x480 31074, app-store-ipad 360x480 36569, app-store-ipad 360x480 26079, app-store-ipad 360x480 24618, app-store 221x480 34126, app-store 221x480 25132, app-store 221x480 27179, app-store 221x480 21705, app-store 221x480 24399, app-store 221x480 19210, app-store 221x480 22533"
-    },
-    {
-      "store": "planet-of-hotels",
-      "reason": "no wide trusted banner found (63 candidates) | app-store-ipad 360x480 17486, app-store-ipad 360x480 60677, app-store-ipad 360x480 59956, app-store-ipad 360x480 48275, app-store 222x480 51952, app-store 222x480 35808, app-store 222x480 41590, app-store 222x480 37479, app-store 222x480 35171, app-store 222x480 38125, app-store 222x480 36037, app-store 222x480 40031"
-    },
-    {
-      "store": "sanatoriums",
-      "reason": "no wide trusted banner found (0 candidates) | "
-    },
-    {
-      "store": "the-luxury-closet",
-      "reason": "no wide trusted banner found (39 candidates) | app-store 221x480 31958, app-store 221x480 38590, app-store 221x480 28033, app-store 221x480 23459, app-store 221x480 23995, app-store 221x480 35470, app-store-ipad 360x270 17051, app-store-ipad 360x270 18103, app-store-ipad 360x270 17971, app-store-ipad 360x270 20493, app-store 222x480 32104, app-store 222x480 45093"
-    },
-    {
       "store": "top-of-the-results",
       "reason": "no wide trusted banner found (0 candidates) | "
-    },
-    {
-      "store": "trendyol",
-      "reason": "no wide trusted banner found (16 candidates) | app-store-ipad 360x480 52363, app-store-ipad 360x480 36646, app-store-ipad 360x480 33282, app-store-ipad 360x480 37930, app-store-ipad 360x480 48852, app-store-ipad 360x480 39384, app-store-ipad 360x480 35547, app-store 221x480 42950, app-store 221x480 27640, app-store 221x480 26395, app-store 221x480 28987, app-store 221x480 36156"
-    },
-    {
-      "store": "wps-office",
-      "reason": "no wide trusted banner found (30 candidates) | app-store-ipad 360x480 43620, app-store-ipad 360x480 48648, app-store-ipad 360x480 43960, app-store-ipad 360x480 44430, app-store-ipad 360x480 44093, app-store-ipad 360x480 47560, app-store-ipad 360x480 48586, app-store-ipad 360x480 46865, app-store 221x480 36218, app-store 221x480 26463, app-store 221x480 29047, app-store 221x480 32668"
     }
   ]
 }

@@ -93,7 +93,7 @@
 <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
 <link rel="icon" type="image/png" sizes="96x96" href="/assets/images/favicon-96x96.png">
 <link rel="shortcut icon" href="/assets/images/favicon.ico">
-<script id="pna-slider-fix">(function(){function fix(){document.querySelectorAll("img").forEach(function(img){var s=(img.getAttribute("src")||"");if(!/banners?/|banner[-_]/i.test(s))return;var r=img.getBoundingClientRect();if(r.width<280)return;img.classList.add("pna-slider-img");var slide=img.closest("a,li,div");for(var i=0;i<5&&slide;i++){var sr=slide.getBoundingClientRect();if(sr.width>=r.width*0.9&&sr.height>=80){slide.classList.add("pna-slide");break}slide=slide.parentElement}var box=img.parentElement;for(var j=0;j<4&&box;j++){box.querySelectorAll("div").forEach(function(d){if(d.querySelector("img")&&/logo/i.test(d.innerHTML)&&d.getBoundingClientRect().width<420&&d.getBoundingClientRect().width>40)d.classList.add("pna-slider-caption")});box=box.parentElement}})}document.addEventListener("DOMContentLoaded",fix);window.addEventListener("load",fix);setTimeout(fix,800);setTimeout(fix,2500)})();</script></head>
+<script id="pna-slider-fix">(function(){function fix(){document.querySelectorAll("img").forEach(function(img){var s=(img.getAttribute("src")||"");if(!/banners?/|banner[-_]/i.test(s))return;var r=img.getBoundingClientRect();if(r.width<280)return;img.classList.add("pna-slider-img");var slide=img.closest("a,li,div");for(var i=0;i<5&&slide;i++){var sr=slide.getBoundingClientRect();if(sr.width>=r.width*0.9&&sr.height>=80){slide.classList.add("pna-slide");break}slide=slide.parentElement}var box=img.parentElement;for(var j=0;j<4&&box;j++){box.querySelectorAll("div").forEach(function(d){if(d.querySelector("img")&&/logo/i.test(d.innerHTML)&&d.getBoundingClientRect().width<420&&d.getBoundingClientRect().width>40)d.classList.add("pna-slider-caption")});box=box.parentElement}})}document.addEventListener("DOMContentLoaded",fix);window.addEventListener("load",fix);setTimeout(fix,800);setTimeout(fix,2500)})();</script><style id="pna-fix-v4">.pna-content-banner{width:100%;max-width:1200px;margin:18px auto;overflow:hidden;border-radius:14px;aspect-ratio:1600/533;background:#f3f4f6}.pna-content-banner img{width:100%;height:100%;object-fit:cover;display:block}</style></head>
 <body class="bg-slate-50 text-slate-800 font-sans antialiased min-h-screen flex flex-col justify-between">
 
     <!-- Header / Navbar -->
@@ -208,7 +208,8 @@
             <span class="text-[10px] sm:text-xs font-medium uppercase tracking-wider opacity-90">OFF</span>
           </div>
           <div class="flex-1">
-            <h2 class="text-base sm:text-lg font-bold text-slate-900 hover:text-indigo-600 transition-colors mb-1.5 leading-snug">
+            <figure class="pna-content-banner"><img src="/assets/stores/envato/banner.jpg" alt="بانر عروض Envato في السعودية" width="1600" height="533" loading="lazy"></figure>
+<h2 class="text-base sm:text-lg font-bold text-slate-900 hover:text-indigo-600 transition-colors mb-1.5 leading-snug">
               <a href="https://elements.envato.com/" target="_blank" rel="noopener noreferrer nofollow sponsored">50% Off Envato Elements for Students & Educators</a>
             </h2>
             <p class="text-xs sm:text-sm text-slate-600 leading-relaxed line-clamp-2">Get unlimited downloads of 16+ million creative assets including stock footage, music tracks, sound effects, fonts, and 3D models.</p>
