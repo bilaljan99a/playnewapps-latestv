@@ -7075,55 +7075,5 @@
     "region": "Saudi Arabia",
     "featured": false,
     "isFeatured": false
-  },
-  {
-    "id": "test-template-check",
-    "name": "Test Template Check",
-    "icon": "storefront",
-    "coupons": [],
-    "faqs": [],
-    "logo": "/assets/stores/test-template-check/logo.png",
-    "website": "https://example.com",
-    "storeUrl": "/test-template-check-coupons",
-    "affiliateLink": "",
-    "affiliateUrl": "",
-    "categories": [
-      "Saudi Arabia"
-    ],
-    "about": "Temporary test store created to verify the PlayNewApps store template, logo size, header, offers area and page rendering. This store will be deleted after verification.",
-    "shortDescription": "Temporary test store for template verification",
-    "network": "",
-    "status": "active",
-    "seoTitle": "Test Template Check Coupon Codes & Discount Offers (2026)",
-    "seoDescription": "Temporary test store for PlayNewApps template verification.",
-    "focusKeyword": "",
-    "region": "Saudi Arabia",
-    "featured": false,
-    "isFeatured": false
-  },
-  {
-    "id": "test-template-two",
-    "name": "Test Template Two",
-    "icon": "storefront",
-    "coupons": [],
-    "faqs": [],
-    "logo": "/assets/stores/test-template-two/logo.png",
-    "website": "https://example.com",
-    "storeUrl": "/test-template-two-coupons",
-    "affiliateLink": "",
-    "affiliateUrl": "",
-    "categories": [
-      "Saudi Arabia"
-    ],
-    "about": "Temporary test store to verify fixed template rendering, logo, header and offers area. Will be deleted after verification.",
-    "shortDescription": "Temporary template test",
-    "network": "",
-    "status": "active",
-    "seoTitle": "Test Template Two Coupon Codes & Discount Offers (2026)",
-    "seoDescription": "Temporary test store for template verification.",
-    "focusKeyword": "",
-    "region": "Saudi Arabia",
-    "featured": false,
-    "isFeatured": false
   }
 ]
