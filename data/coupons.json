@@ -1,5 +1,115 @@
 [
   {
+    "id": "lef-cosmetics-1797845704039-0",
+    "storeId": "lef-cosmetics",
+    "store": {
+      "id": "lef-cosmetics",
+      "name": "LEF Cosmetics",
+      "logo": "https://cdn.shopify.com/s/files/1/0267/2587/5903/files/logo_886c4432-e62d-4a14-90a3-ce648cf41d9b.png?v=1771333005"
+    },
+    "type": "deal",
+    "title": "Selected Products on Sale at LEF Cosmetics",
+    "code": "",
+    "discount": "SALE",
+    "description": "Shop selected LEF Cosmetics products on sale. No code needed; click Get Deal to shop on the official store.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://www.lefcosmetics.com/?ref=playnewapps",
+    "affiliateUrl": "https://www.lefcosmetics.com/?ref=playnewapps",
+    "url": "https://www.lefcosmetics.com/?ref=playnewapps"
+  },
+  {
+    "id": "lef-cosmetics-1797845704039-1",
+    "storeId": "lef-cosmetics",
+    "store": {
+      "id": "lef-cosmetics",
+      "name": "LEF Cosmetics",
+      "logo": "https://cdn.shopify.com/s/files/1/0267/2587/5903/files/logo_886c4432-e62d-4a14-90a3-ce648cf41d9b.png?v=1771333005"
+    },
+    "type": "deal",
+    "title": "Shop Face Makeup at LEF Cosmetics",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Browse face makeup at LEF Cosmetics. No code needed; click Get Deal to shop.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://www.lefcosmetics.com/?ref=playnewapps",
+    "affiliateUrl": "https://www.lefcosmetics.com/?ref=playnewapps",
+    "url": "https://www.lefcosmetics.com/?ref=playnewapps"
+  },
+  {
+    "id": "lef-cosmetics-1797845704039-2",
+    "storeId": "lef-cosmetics",
+    "store": {
+      "id": "lef-cosmetics",
+      "name": "LEF Cosmetics",
+      "logo": "https://cdn.shopify.com/s/files/1/0267/2587/5903/files/logo_886c4432-e62d-4a14-90a3-ce648cf41d9b.png?v=1771333005"
+    },
+    "type": "deal",
+    "title": "Shop Makeup Brushes at LEF Cosmetics",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Browse makeup brushes at LEF Cosmetics. No code needed; click Get Deal to shop.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://www.lefcosmetics.com/?ref=playnewapps",
+    "affiliateUrl": "https://www.lefcosmetics.com/?ref=playnewapps",
+    "url": "https://www.lefcosmetics.com/?ref=playnewapps"
+  },
+  {
+    "id": "lef-cosmetics-1797845704039-3",
+    "storeId": "lef-cosmetics",
+    "store": {
+      "id": "lef-cosmetics",
+      "name": "LEF Cosmetics",
+      "logo": "https://cdn.shopify.com/s/files/1/0267/2587/5903/files/logo_886c4432-e62d-4a14-90a3-ce648cf41d9b.png?v=1771333005"
+    },
+    "type": "deal",
+    "title": "Shop Nail Polish at LEF Cosmetics",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Browse nail polish shades at LEF Cosmetics. No code needed; click Get Deal to shop.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://www.lefcosmetics.com/?ref=playnewapps",
+    "affiliateUrl": "https://www.lefcosmetics.com/?ref=playnewapps",
+    "url": "https://www.lefcosmetics.com/?ref=playnewapps"
+  },
+  {
+    "id": "lef-cosmetics-1797845704039-4",
+    "storeId": "lef-cosmetics",
+    "store": {
+      "id": "lef-cosmetics",
+      "name": "LEF Cosmetics",
+      "logo": "https://cdn.shopify.com/s/files/1/0267/2587/5903/files/logo_886c4432-e62d-4a14-90a3-ce648cf41d9b.png?v=1771333005"
+    },
+    "type": "deal",
+    "title": "Shop Lip Makeup at LEF Cosmetics",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Browse lip makeup at LEF Cosmetics. No code needed; click Get Deal to shop.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://www.lefcosmetics.com/?ref=playnewapps",
+    "affiliateUrl": "https://www.lefcosmetics.com/?ref=playnewapps",
+    "url": "https://www.lefcosmetics.com/?ref=playnewapps"
+  },
+  {
     "id": "reebok-1797834922337-0",
     "storeId": "reebok",
     "store": {
