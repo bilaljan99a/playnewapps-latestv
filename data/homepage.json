@@ -21,15 +21,14 @@
       "active": true
     },
     {
-      "link": "/namshi-coupons",
-      "image": "/assets/images/banners/namshi-saudi-banner.svg",
+      "image": "/assets/images/banners/namshi-1797827347125.jpg",
       "logo": "/assets/stores/namshi/logo.svg",
-      "tag": "Saudi Arabia",
       "headline": "عروض Namshi",
       "sub": "First app order & free delivery offers",
+      "tag": "Saudi Arabia",
       "cta": "View Offers",
-      "active": true,
-      "position": 3
+      "link": "/namshi-coupons",
+      "active": true
     }
   ],
   "saudiStoreIds": [
