@@ -1,5 +1,118 @@
 [
   {
+    "id": "eyewa-1797832975993-0",
+    "storeId": "eyewa",
+    "store": {
+      "id": "eyewa",
+      "name": "Eyewa",
+      "logo": "/assets/stores/eyewa/logo.svg"
+    },
+    "type": "deal",
+    "title": "Up to 80% Off in Eyewa End of Year Sale Saudi Arabia",
+    "code": "",
+    "discount": "UP TO 80% OFF",
+    "description": "End of Year Sale up to 80% off selected items, verified live on Eyewa Saudi Arabia. Terms apply.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://dorinebeaumont.com/g/5brfq9vg0ib68b264a76b7da7466f8/?ulp=https://www.eyewa.com/sa-ar/",
+    "affiliateUrl": "https://dorinebeaumont.com/g/5brfq9vg0ib68b264a76b7da7466f8/?ulp=https://www.eyewa.com/sa-ar/",
+    "url": "https://dorinebeaumont.com/g/5brfq9vg0ib68b264a76b7da7466f8/?ulp=https://www.eyewa.com/sa-ar/",
+    "expiryDate": "2026-12-31"
+  },
+  {
+    "id": "eyewa-1797832975993-1",
+    "storeId": "eyewa",
+    "store": {
+      "id": "eyewa",
+      "name": "Eyewa",
+      "logo": "/assets/stores/eyewa/logo.svg"
+    },
+    "type": "deal",
+    "title": "Shop Eyewa Sunglasses Deals in Saudi Arabia",
+    "code": "",
+    "discount": "SALE",
+    "description": "Sunglasses offers live on Eyewa Saudi Arabia, including BlackOut and 30Sundays. Selected items.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://dorinebeaumont.com/g/5brfq9vg0ib68b264a76b7da7466f8/?ulp=https://www.eyewa.com/sa-ar/",
+    "affiliateUrl": "https://dorinebeaumont.com/g/5brfq9vg0ib68b264a76b7da7466f8/?ulp=https://www.eyewa.com/sa-ar/",
+    "url": "https://dorinebeaumont.com/g/5brfq9vg0ib68b264a76b7da7466f8/?ulp=https://www.eyewa.com/sa-ar/"
+  },
+  {
+    "id": "eyewa-1797832975993-2",
+    "storeId": "eyewa",
+    "store": {
+      "id": "eyewa",
+      "name": "Eyewa",
+      "logo": "/assets/stores/eyewa/logo.svg"
+    },
+    "type": "deal",
+    "title": "25% Off Selected Eyewa Colour Contact Lenses",
+    "code": "",
+    "discount": "25% OFF",
+    "description": "Selected Layala colour contact lenses 25% off, verified live on Eyewa Saudi Arabia.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://dorinebeaumont.com/g/5brfq9vg0ib68b264a76b7da7466f8/?ulp=https://www.eyewa.com/sa-ar/",
+    "affiliateUrl": "https://dorinebeaumont.com/g/5brfq9vg0ib68b264a76b7da7466f8/?ulp=https://www.eyewa.com/sa-ar/",
+    "url": "https://dorinebeaumont.com/g/5brfq9vg0ib68b264a76b7da7466f8/?ulp=https://www.eyewa.com/sa-ar/",
+    "expiryDate": "2026-12-31"
+  },
+  {
+    "id": "eyewa-1797832975993-3",
+    "storeId": "eyewa",
+    "store": {
+      "id": "eyewa",
+      "name": "Eyewa",
+      "logo": "/assets/stores/eyewa/logo.svg"
+    },
+    "type": "deal",
+    "title": "Free Eye Test and Click and Collect at 260+ Eyewa Stores",
+    "code": "",
+    "discount": "FREE EYE TEST",
+    "description": "Free eye test in store and click and collect from 260+ stores, shown live on Eyewa Saudi Arabia.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://dorinebeaumont.com/g/5brfq9vg0ib68b264a76b7da7466f8/?ulp=https://www.eyewa.com/sa-ar/",
+    "affiliateUrl": "https://dorinebeaumont.com/g/5brfq9vg0ib68b264a76b7da7466f8/?ulp=https://www.eyewa.com/sa-ar/",
+    "url": "https://dorinebeaumont.com/g/5brfq9vg0ib68b264a76b7da7466f8/?ulp=https://www.eyewa.com/sa-ar/",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "eyewa-1797832975993-4",
+    "storeId": "eyewa",
+    "store": {
+      "id": "eyewa",
+      "name": "Eyewa",
+      "logo": "/assets/stores/eyewa/logo.svg"
+    },
+    "type": "deal",
+    "title": "Pay in Instalments with Tabby at Eyewa Saudi Arabia",
+    "code": "",
+    "discount": "TABBY",
+    "description": "Tabby payment option is shown live on Eyewa Saudi Arabia. Eligibility and terms apply.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://dorinebeaumont.com/g/5brfq9vg0ib68b264a76b7da7466f8/?ulp=https://www.eyewa.com/sa-ar/",
+    "affiliateUrl": "https://dorinebeaumont.com/g/5brfq9vg0ib68b264a76b7da7466f8/?ulp=https://www.eyewa.com/sa-ar/",
+    "url": "https://dorinebeaumont.com/g/5brfq9vg0ib68b264a76b7da7466f8/?ulp=https://www.eyewa.com/sa-ar/"
+  },
+  {
     "id": "namshi-1797832406895-0",
     "storeId": "namshi",
     "store": {
