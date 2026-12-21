@@ -27,10 +27,11 @@
       "logo": "/assets/stores/shein/logo.svg",
       "headline": "عروض SHEIN",
       "sub": "Today's deals and sale prices",
-      "tag": "Saudi Arabia",
+      "tag": "SHEIN",
       "cta": "View Offers",
       "link": "/shein-coupons",
-      "active": true
+      "active": true,
+      "position": 3
     }
   ],
   "saudiStoreIds": [
