@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-21T08:52:18.816Z",
-  "total": 102,
+  "date": "2026-12-21T09:35:42.000Z",
+  "total": 103,
   "done": 95,
   "moved": 90,
   "added": [
@@ -29,6 +29,10 @@
     {
       "store": "forcedrop",
       "reason": "no wide trusted banner found (12 candidates) | official 600x600 134572"
+    },
+    {
+      "store": "lef-cosmetics",
+      "reason": "no wide trusted banner found (3 candidates) | official-social 900x900 32353"
     },
     {
       "store": "planet-of-hotels",
