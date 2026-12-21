@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-21T07:15:27.595Z",
+  "date": "2026-12-21T07:27:02.249Z",
   "total": 99,
-  "done": 62,
-  "saudiDone": 10,
+  "done": 76,
+  "saudiDone": 11,
   "saudiTotal": 16,
   "remaining": [
     {
@@ -18,23 +18,11 @@
       "reason": "official fetch failed: HTTP 403"
     },
     {
-      "store": "ounass",
-      "reason": "no wide official/existing banner found"
-    },
-    {
       "store": "temu",
-      "reason": "official fetch failed: Failed to parse URL from /temu-coupons"
+      "reason": "no wide official/existing banner found"
     },
     {
       "store": "trendyol",
-      "reason": "no wide official/existing banner found"
-    },
-    {
-      "store": "adguard",
-      "reason": "no wide official/existing banner found"
-    },
-    {
-      "store": "aomei",
       "reason": "no wide official/existing banner found"
     },
     {
@@ -42,16 +30,8 @@
       "reason": "official fetch failed: fetch failed"
     },
     {
-      "store": "box",
-      "reason": "official fetch failed: Failed to parse URL from /box-coupons"
-    },
-    {
       "store": "canva",
       "reason": "official fetch failed: HTTP 403"
-    },
-    {
-      "store": "cheapvuelos",
-      "reason": "no wide official/existing banner found"
     },
     {
       "store": "corsair",
@@ -74,10 +54,6 @@
       "reason": "no wide official/existing banner found"
     },
     {
-      "store": "godlike-host",
-      "reason": "no wide official/existing banner found"
-    },
-    {
       "store": "hacoo",
       "reason": "no wide official/existing banner found"
     },
@@ -87,10 +63,6 @@
     },
     {
       "store": "kicks-crew",
-      "reason": "official fetch failed: HTTP 403"
-    },
-    {
-      "store": "kkday",
       "reason": "official fetch failed: HTTP 403"
     },
     {
@@ -106,36 +78,12 @@
       "reason": "official fetch failed: HTTP 403"
     },
     {
-      "store": "notta-ai",
-      "reason": "no wide official/existing banner found"
-    },
-    {
-      "store": "placeit",
-      "reason": "no wide official/existing banner found"
-    },
-    {
       "store": "planet-of-hotels",
       "reason": "official fetch failed: HTTP 403"
     },
     {
-      "store": "planner5d",
-      "reason": "no wide official/existing banner found"
-    },
-    {
-      "store": "retouch4me",
-      "reason": "no wide official/existing banner found"
-    },
-    {
       "store": "sanatoriums",
       "reason": "official fetch failed: HTTP 403"
-    },
-    {
-      "store": "sitpack",
-      "reason": "no wide official/existing banner found"
-    },
-    {
-      "store": "star-conflict",
-      "reason": "no wide official/existing banner found"
     },
     {
       "store": "sunsky-online",
@@ -146,12 +94,8 @@
       "reason": "official fetch failed: HTTP 403"
     },
     {
-      "store": "walmart",
-      "reason": "no wide official/existing banner found"
-    },
-    {
       "store": "wps-office",
-      "reason": "official fetch failed: Failed to parse URL from /wps-office-coupons"
+      "reason": "official fetch failed: fetch failed"
     }
   ]
 }
