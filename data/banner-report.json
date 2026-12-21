@@ -1,9 +1,10 @@
 {
-  "date": "2026-12-21T09:35:42.000Z",
-  "total": 103,
-  "done": 95,
+  "date": "2026-12-21T09:41:52.133Z",
+  "total": 104,
+  "done": 96,
   "moved": 90,
   "added": [
+    "cade-cosmetics",
     "envato",
     "klook",
     "nordpass",
@@ -11,6 +12,7 @@
     "temu"
   ],
   "sources": {
+    "cade-cosmetics": "official-img:https://www.cadecosmetics.com/ 3840x1590",
     "envato": "app-store:Envato: Creative Asset Toolkit 736x1600",
     "klook": "app-store:Klook: Travel & Activities 900x1600",
     "nordpass": "app-store-ipad:NordPass: Password Manager 1200x1600",
