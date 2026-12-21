@@ -829,7 +829,7 @@
         async function refetchProductImage(targetAsin) {
             const asin = targetAsin || (currentProduct && currentProduct.asin) || (document.getElementById('amazon-input') ? document.getElementById('amazon-input').value.trim() : '');
             if (!asin) {
-                alert('Please enter an Amazon URL or ASIN first.');
+                alert('Please enter an Amazon URL or ASIN the code.');
                 return;
             }
 
@@ -1065,7 +1065,7 @@
                 }
 
                 if (serverProducts.length === 0) {
-                    tbody.innerHTML = '<tr><td colspan="6" style="text-align: center; padding: 2rem; color: #94a3b8;">No Amazon products listed yet. Use the importer to add your first product!</td></tr>';
+                    tbody.innerHTML = '<tr><td colspan="6" style="text-align: center; padding: 2rem; color: #94a3b8;">No Amazon products listed yet. Use the importer to add your the code product!</td></tr>';
                     return;
                 }
 

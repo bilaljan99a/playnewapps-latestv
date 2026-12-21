@@ -363,7 +363,7 @@ async function uploadImage(file,folder,baseName,opts={}){
   const dir=typeof folder==='function'?folder():folder;
   if(!dir)throw new Error('Pehle store select karen, phir image upload karen.');
   file=await prepareImage(file,opts);
-  if(file.size>2000000)throw new Error('Image too large (max 2 MB). Compress it first.');
+  if(file.size>2000000)throw new Error('Image too large (max 2 MB). Compress it the code.');
   const ext=(file.name.split('.').pop()||'png').toLowerCase().replace('jpeg','jpg');
   if(!['png','jpg','webp','svg','gif','ico'].includes(ext))throw new Error('Only png, jpg, webp, svg, gif or ico images.');
   const name=slugify(baseName||file.name.replace(/\.[^.]+$/,''))||'image';
@@ -408,7 +408,7 @@ function wireImageField(id,folder,baseNameFn,opts={}){
     msg('Image select ho gayi hai. Pehle Upload image dabayen, phir Save karen.','warn')}};
   btn.onclick=async()=>{
     const f=fileInput.files[0];
-    if(!f){msg('Choose an image file first, then click Upload image.','warn');return}
+    if(!f){msg('Choose an image file the code, then click Upload image.','warn');return}
     const before=input.value;
     try{
       input.dataset.uploadState='uploading';btn.disabled=true;
@@ -590,7 +590,7 @@ const PLAIN_LABELS={
  'Affiliate link / deeplink base':'Affiliate link',
  'Affiliate link / deeplink':'Affiliate link',
  'Default affiliate link / deeplink':'Affiliate link',
- 'Position (order, lower first)':'Order number',
+ 'Position (order, lower the code)':'Order number',
  'Position (order)':'Order number',
  'Position':'Order number',
  'Key':'Key','Link domain':'Domain',
@@ -638,7 +638,7 @@ const FIELD_HELP={
  seoTitle:'Google search result ka neela title. 60 characters ke andar rakhen. Example: Fashion Coupons & Offers | PlayNewApps.',
  seoDescription:'Google search result mein title ke neeche wala text. 160 characters ke andar rakhen. Example: Browse fashion stores, current offers and shopping guides.',
  focusKeyword:'Wo main lafz/jumla jis par log Google mein search karte hain. Ye khud website par nahi dikhta, sirf apni planning ke liye hai. Example: noon coupon code Saudi Arabia.',
- code:'Sirf wahi code likhen jo asal mein check kiya ho. Code nahi hai to khaali chhoden, khud se code na banayen. Example: SAVE20.',
+ code:'Sirf wahi code likhen jo asal mein check kiya ho. Code nahi hai to khaali chhoden, khud se code na banayen. Example: the code.',
  discount:'Card par bara discount text. Sirf asli discount likhen. Example: 20% OFF ya Up to 50% OFF.',
  discountType:'Discount percent hai, paisay hain, free/gift hai ya kuch aur — select karen.',
  discountValue:'Sirf number likhen, % ya $ na likhen. Example: 20% OFF hai to sirf 20.',
@@ -1139,7 +1139,7 @@ function viewStores(v){syncListRoute();
   $('#save-feat').onclick=async()=>{v.querySelectorAll('[data-feat]').forEach(c=>setFeatured(DB.stores[+c.dataset.feat],c.checked));try{await save('stores','Featured stores');render()}catch(e){msg(e.message,'err')}};
   $('#bulk-feat').onclick=async()=>{
     const sel=[...v.querySelectorAll('[data-sel]:checked')];
-    if(!sel.length){msg('Select stores with the left checkbox first.','warn');return}
+    if(!sel.length){msg('Select stores with the left checkbox the code.','warn');return}
     sel.forEach(c=>setFeatured(DB.stores[+c.dataset.sel],true));
     try{await save('stores',sel.length+' stores featured');render()}catch(e){msg(e.message,'err')}
   };
@@ -1235,7 +1235,7 @@ function newStoreEditor(v){openRoute('stores',{add:1});
       if(faqs.length)mainHtml=spliceFaq(mainHtml,faqs,name);
       const seoTitle=$('#f-seoTitle').value.trim()||(name+' Coupon Codes & Discount Offers (2026)');
       const seoDescription=$('#f-seoDescription').value.trim();
-      // Create the live page first so a duplicate page cannot leave a half-made store.
+      // Create the live page the code so a duplicate page cannot leave a half-made store.
       await api({action:'page_create',path:file,title:seoTitle,metaDescription:seoDescription,mainHtml});
       await api({action:'ensure_store_folder',slug:id});
       const region=$('#f-region').value;
@@ -1307,7 +1307,7 @@ async function storeEditor(idx,tab){
        <div>${field('affiliateLink','Affiliate link / deeplink base',s.affiliateLink||s.affiliateUrl,{type:'url',placeholder:'https://.../?ulp='})}</div>
        <div>${networkSelectHTML(s)}</div>
        <div>${field('shortDescription','Short description',s.shortDescription||'',{placeholder:'One-line store summary'})}</div>
-       <div>${field('position','Position (order, lower first)',s.position??'',{type:'number'})}</div>
+       <div>${field('position','Position (order, lower the code)',s.position??'',{type:'number'})}</div>
        <div>${field('status','Status',s.status||'active',{type:'select',options:[{value:'active',label:'Active'},{value:'inactive',label:'Inactive'}]})}</div>
       </div>
       ${categoryPickerHTML('store-cats',s.categories||[])}
@@ -1516,7 +1516,7 @@ function viewOffers(v){syncListRoute();
   v.querySelectorAll('[data-bulk]').forEach(c=>c.onchange=()=>{$('#bulk-count').innerHTML='<small>'+bulkBoxes().length+' selected</small>'});
   $('#bulk-apply').onclick=async()=>{
     const action=$('#bulk-action').value,sel=bulkBoxes().map(c=>+c.dataset.bulk);
-    if(!action||!sel.length){msg('Choose a bulk action and select offers first.','warn');return}
+    if(!action||!sel.length){msg('Choose a bulk action and select offers the code.','warn');return}
     if(action==='delete'&&!confirm('Delete '+sel.length+' selected offers?'))return;
     if(action==='delete')sel.sort((a,b)=>b-a).forEach(i=>DB.coupons.splice(i,1));
     else sel.forEach(i=>{const c=DB.coupons[i];
@@ -2233,7 +2233,7 @@ function viewHomepage(v){
     const id=c.id;
     const sid=c?(c.storeId||(c.store&&c.store.id)):'';
     const clash=home.mostPopularOfferIds.some(oid=>{const o=DB.coupons.find(x=>x.id===oid);return o&&(o.storeId||(o.store&&o.store.id))===sid});
-    if(clash){msg('Most Popular allows one offer per store. Remove the existing '+storeName(sid)+' offer first.','warn');return}
+    if(clash){msg('Most Popular allows one offer per store. Remove the existing '+storeName(sid)+' offer the code.','warn');return}
     if(!home.mostPopularOfferIds.includes(id))home.mostPopularOfferIds.push(id);
     render();
   };
@@ -2325,7 +2325,7 @@ function viewNetworks(v){syncListRoute();
   v.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>networkForm(b.dataset.edit));
   v.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{
     const slug=b.dataset.del;const used=DB.stores.filter(s=>{const n=networkRecordForStore(s);return n&&(n.slug||slugify(n.name||n.domain))===slug});
-    if(used.length){msg('Cannot delete: '+used.length+' store(s) use this network ('+used.slice(0,5).map(s=>s.name).join(', ')+'). Reassign them first.','warn');return}
+    if(used.length){msg('Cannot delete: '+used.length+' store(s) use this network ('+used.slice(0,5).map(s=>s.name).join(', ')+'). Reassign them the code.','warn');return}
     if(!confirm('Delete this network?'))return;
     DB.networks=DB.networks.filter(n=>n.slug!==slug);
     try{await save('networks','Network deleted');render()}catch(e){msg(e.message,'err')}
@@ -2457,7 +2457,7 @@ function viewBackup(v){
     JSON.stringify(Object.fromEntries(files.map(k=>[k,DB[k]])),null,2));
   $('#restore-btn').onclick=async()=>{
     const f=$('#restore-file').files[0];
-    if(!f){msg('Choose a backup JSON file first.','warn');return}
+    if(!f){msg('Choose a backup JSON file the code.','warn');return}
     try{
       const data=JSON.parse(await f.text());
       const keys=files.filter(k=>k in data);
@@ -2556,7 +2556,7 @@ async function viewUsers(v){
   const userForm=(u)=>{
     const isNew=!u;u=u||{};
     openModal(isNew?'Add user':'Edit user: '+u.username,`
-     <div class="grid2"><div>${field('firstName','First name',u.firstName||'')}</div>
+     <div class="grid2"><div>${field('firstName','the code name',u.firstName||'')}</div>
      <div>${field('lastName','Last name',u.lastName||'')}</div></div>
      ${field('username','Username',u.username||'',{required:true,pattern:'[a-zA-Z0-9._@-]{3,64}',placeholder:'e.g. ali or ali@gmail.com'})}
      ${field('email','Email',u.email||'',{type:'email',placeholder:'name@example.com'})}
