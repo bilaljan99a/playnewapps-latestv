@@ -1,5 +1,115 @@
 [
   {
+    "id": "cade-cosmetics-1797846081017-0",
+    "storeId": "cade-cosmetics",
+    "store": {
+      "id": "cade-cosmetics",
+      "name": "Cade Cosmetics",
+      "logo": "https://www.cadecosmetics.com/cdn/shop/files/cade_white_100x.svg?v=1755541682"
+    },
+    "type": "deal",
+    "title": "Skincare Sale at Cade Cosmetics",
+    "code": "",
+    "discount": "SALE",
+    "description": "Shop skincare on sale at Cade Cosmetics. No code needed; click Get Deal to shop.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://www.cadecosmetics.com/collections/skincare?ref=playnewapps",
+    "affiliateUrl": "https://www.cadecosmetics.com/collections/skincare?ref=playnewapps",
+    "url": "https://www.cadecosmetics.com/collections/skincare?ref=playnewapps"
+  },
+  {
+    "id": "cade-cosmetics-1797846081017-1",
+    "storeId": "cade-cosmetics",
+    "store": {
+      "id": "cade-cosmetics",
+      "name": "Cade Cosmetics",
+      "logo": "https://www.cadecosmetics.com/cdn/shop/files/cade_white_100x.svg?v=1755541682"
+    },
+    "type": "deal",
+    "title": "Shop Korean Beauty at Cade Cosmetics",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Browse Korean beauty picks at Cade Cosmetics. No code needed; click Get Deal to shop.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://www.cadecosmetics.com/collections/korean-beauty?ref=playnewapps",
+    "affiliateUrl": "https://www.cadecosmetics.com/collections/korean-beauty?ref=playnewapps",
+    "url": "https://www.cadecosmetics.com/collections/korean-beauty?ref=playnewapps"
+  },
+  {
+    "id": "cade-cosmetics-1797846081017-2",
+    "storeId": "cade-cosmetics",
+    "store": {
+      "id": "cade-cosmetics",
+      "name": "Cade Cosmetics",
+      "logo": "https://www.cadecosmetics.com/cdn/shop/files/cade_white_100x.svg?v=1755541682"
+    },
+    "type": "deal",
+    "title": "Shop Beauty Bundles at Cade Cosmetics",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Browse beauty bundles at Cade Cosmetics. No code needed; click Get Deal to shop.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://www.cadecosmetics.com/collections/bundles?ref=playnewapps",
+    "affiliateUrl": "https://www.cadecosmetics.com/collections/bundles?ref=playnewapps",
+    "url": "https://www.cadecosmetics.com/collections/bundles?ref=playnewapps"
+  },
+  {
+    "id": "cade-cosmetics-1797846081017-3",
+    "storeId": "cade-cosmetics",
+    "store": {
+      "id": "cade-cosmetics",
+      "name": "Cade Cosmetics",
+      "logo": "https://www.cadecosmetics.com/cdn/shop/files/cade_white_100x.svg?v=1755541682"
+    },
+    "type": "deal",
+    "title": "Pay with Tabby or Tamara at Cade Cosmetics",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Shop at Cade Cosmetics with Tabby or Tamara payment options. Click Get Deal to shop.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://www.cadecosmetics.com/?ref=playnewapps",
+    "affiliateUrl": "https://www.cadecosmetics.com/?ref=playnewapps",
+    "url": "https://www.cadecosmetics.com/?ref=playnewapps"
+  },
+  {
+    "id": "cade-cosmetics-1797846081017-4",
+    "storeId": "cade-cosmetics",
+    "store": {
+      "id": "cade-cosmetics",
+      "name": "Cade Cosmetics",
+      "logo": "https://www.cadecosmetics.com/cdn/shop/files/cade_white_100x.svg?v=1755541682"
+    },
+    "type": "deal",
+    "title": "Saudi Delivery in 2-5 Days at Cade Cosmetics",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Cade Cosmetics delivery in Saudi Arabia in 2-5 days. Click Get Deal to shop.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://www.cadecosmetics.com/?ref=playnewapps",
+    "affiliateUrl": "https://www.cadecosmetics.com/?ref=playnewapps",
+    "url": "https://www.cadecosmetics.com/?ref=playnewapps"
+  },
+  {
     "id": "lef-cosmetics-1797845704039-0",
     "storeId": "lef-cosmetics",
     "store": {
