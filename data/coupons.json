@@ -148,10 +148,10 @@
       "logo": "/assets/stores/noon/logo.svg"
     },
     "type": "code",
-    "title": "15% Cashback on First Noon Order with Code FIRST15",
+    "title": "15% Cashback on Your First Noon Order in Saudi Arabia",
     "code": "FIRST15",
     "discount": "15% CASHBACK",
-    "description": "Verified live on noon Saudi: 15% cashback on your first order with code FIRST15, no minimum spend shown. Terms apply.",
+    "description": "Verified live on noon Saudi: 15% cashback on your first order using the code behind the Show Code button, no minimum spend shown. Terms apply.",
     "category": "Shopping",
     "categories": [
       "Shopping"
@@ -161,7 +161,11 @@
     "affiliateUrl": "https://www.noon.com/saudi-en/",
     "url": "https://www.noon.com/saudi-en/",
     "expiryDate": "2027-12-31",
-    "position": 1
+    "position": 1,
+    "terms": "",
+    "image": "",
+    "featured": false,
+    "isFeatured": false
   },
   {
     "id": "noon-1797831983438-1",
