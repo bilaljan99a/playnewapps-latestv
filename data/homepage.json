@@ -60,6 +60,19 @@
       "link": "/the-luxury-closet-coupons",
       "active": true,
       "position": 5
+    },
+    {
+      "image": "/assets/stores/aliexpress/slider-20261221.jpg",
+      "logo": "",
+      "storeName": "AliExpress",
+      "offerText": "Up to 80% Off",
+      "headline": "AliExpress",
+      "sub": "Up to 80% Off",
+      "tag": "AliExpress",
+      "cta": "View Offers",
+      "link": "/aliexpress-coupons",
+      "active": true,
+      "position": 6
     }
   ],
   "saudiStoreIds": [
