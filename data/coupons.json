@@ -1740,7 +1740,7 @@
     "store": {
       "id": "al-rugaib-furniture",
       "name": "Al Rugaib Furniture",
-      "logo": "/assets/stores/al-rugaib-furniture-coupons/logo.png"
+      "logo": "/assets/stores/al-rugaib-furniture/logo.png"
     },
     "type": "deal",
     "title": "Free Shipping on Orders of SAR 1500 or More",
@@ -1764,7 +1764,7 @@
     "store": {
       "id": "al-rugaib-furniture",
       "name": "Al Rugaib Furniture",
-      "logo": "/assets/stores/al-rugaib-furniture-coupons/logo.png"
+      "logo": "/assets/stores/al-rugaib-furniture/logo.png"
     },
     "type": "code",
     "title": "SAR 100 Off with Al Rugaib Furniture Coupon Code",
