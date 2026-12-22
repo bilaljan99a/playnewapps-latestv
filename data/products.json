@@ -1,5 +1,27 @@
 [
   {
+    "id": "amazon-b0b6gkhryz",
+    "title": "Ring Indoor Camera (2nd Gen) by Amazon | Plug-In Pet and Kids Indoor Security Camera | 1080p HD, Two-Way Talk, Wifi, Privacy Cover, DIY | alternative to CCTV | 30-day free Ring Subscription trial",
+    "description": "",
+    "category": "Amazon Products",
+    "categorySlug": "amazon-products",
+    "store": "Amazon",
+    "merchantName": "Amazon",
+    "salePrice": "SAR 79",
+    "originalPrice": "",
+    "discount": "",
+    "image": "https://m.media-amazon.com/images/I/61L9EE-BgvL._AC_SL1001_.jpg",
+    "affiliateUrl": "https://www.amazon.sa/dp/B0B6GKHRYZ?tag=playnewapps-20",
+    "status": "active",
+    "featured": false,
+    "isFeatured": false,
+    "asin": "B0B6GKHRYZ",
+    "source": "amazon",
+    "rating": "4.1",
+    "updatedAt": "2026-12-22T06:38:10.909Z",
+    "position": 1
+  },
+  {
     "id": "amazon-b0f4qw53zq",
     "title": "Efomao Big and Tall Office Chair 180kg, Executive Office Chair,Light Black",
     "description": "",
