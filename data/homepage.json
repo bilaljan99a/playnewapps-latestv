@@ -34,6 +34,19 @@
       "link": "/shein-coupons",
       "active": true,
       "position": 3
+    },
+    {
+      "image": "/assets/stores/lef-cosmetics/banner.jpg",
+      "logo": "",
+      "storeName": "LEF Cosmetics",
+      "offerText": "Makeup & Beauty Offers",
+      "headline": "LEF Cosmetics",
+      "sub": "Makeup & Beauty Offers",
+      "tag": "LEF Cosmetics",
+      "cta": "View Offers",
+      "link": "/lef-cosmetics-coupons",
+      "active": true,
+      "position": 4
     }
   ],
   "saudiStoreIds": [
