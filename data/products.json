@@ -1,5 +1,27 @@
 [
   {
+    "id": "amazon-b0f4qw53zq",
+    "title": "Efomao Big and Tall Office Chair 180kg, Executive Office Chair,Light Black",
+    "description": "",
+    "category": "Amazon Products",
+    "categorySlug": "amazon-products",
+    "store": "Amazon",
+    "merchantName": "Amazon",
+    "salePrice": "SAR 914",
+    "originalPrice": "",
+    "discount": "",
+    "image": "https://m.media-amazon.com/images/I/71p2iMt9gFL._AC_SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.sa/dp/B0F4QW53ZQ?tag=playnewapps-20",
+    "status": "active",
+    "featured": false,
+    "isFeatured": false,
+    "asin": "B0F4QW53ZQ",
+    "source": "amazon",
+    "rating": "3.8",
+    "updatedAt": "2026-12-22T06:38:07.155Z",
+    "position": 1
+  },
+  {
     "id": "amazon-b0ctcvwv87",
     "title": "NEEWER Heavy Duty Light Stand, Metal 11.15ft/3.4m Adjustable Photography Tripod C Stand with Boom Arm Built in Spring Cushion 1/4\" Screw for Studio LED Light, DSLR Camera, Max Load: 22lb/10kg, Black",
     "description": "",
