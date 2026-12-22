@@ -97,3 +97,8 @@ body:has(> script[data-store]) article.deal-card:has(button):not(.pna-admin-offe
 /* Footer/disclosure must not hide under the chat bubble */
 footer{padding-bottom:120px!important}
 .pna-launcher-tooltip{display:none!important}
+
+/* Store guide text justified (Bilal 22 Dec, Al Rugaib) + FAQ boxes like iHerb */
+.pna-guide p { text-align: justify; text-justify: inter-word; }
+#faq-section p { text-align: justify; text-justify: inter-word; }
+div.faq-item { padding: 16px 20px; margin-bottom: 12px; background: #fff; border-radius: 12px; }

@@ -2103,16 +2103,17 @@ function slideForm(n){if(n==null)openRoute('slider',{add:1});else openRoute('sli
   openModal(n==null?'Add slide':'Edit slide',`
    ${field('headline','Title / headline',b.headline||b.title||'',{placeholder:'Only real offer text'})}
    ${imageFieldHTML('slide-img','Slide image',b.image||'',true,'Size: 1600x600 best hai.')}
-   ${imageFieldHTML('slide-logo','Logo pill image',b.logo||'',false,LOGO_HELP)}
+   ${field('storeName','Store name box',b.storeName||b.tag||'',{placeholder:'e.g. LEF Cosmetics'})}
+   ${field('offerText','Offer text box',b.offerText||b.sub||'',{placeholder:'e.g. Makeup & Beauty Offers'})}
    ${field('sub','Sub text',b.sub||'')}
    <div class="grid2"><div>${field('tag','Tag',b.tag||'')}</div>
    <div>${field('cta','CTA button text',b.cta||'Shop Deals')}</div>
    <div>${field('position','Position',b.position??(n==null?home.banners.length+1:n+1),{type:'number'})}</div></div>
-   ${field('link','Link',b.link||'',{placeholder:'/noon-coupons'})}
+   ${field('link','Store page link (box click)',b.link||'',{placeholder:'/noon-coupons'})}
    ${field('active','Active',b.active!==false,{type:'checkbox'})}`,
   async fd=>{
     const get=k=>String(fd.get(k)||'').trim();
-    const rec={image:$('#slide-img').value.trim(),logo:$('#slide-logo').value.trim(),headline:get('headline'),
+    const rec={image:$('#slide-img').value.trim(),logo:b.logo||'',storeName:get('storeName'),offerText:get('offerText'),headline:get('headline'),
       sub:get('sub'),tag:get('tag'),cta:get('cta')||'Shop Deals',link:get('link'),active:!!fd.get('active'),
       position:Number(get('position'))||home.banners.length+1};
     if(n==null)home.banners.push(rec);else home.banners[n]=rec;
@@ -2120,8 +2121,7 @@ function slideForm(n){if(n==null)openRoute('slider',{add:1});else openRoute('sli
     await save('homepage','Slide saved');render();
   },'Save slide',true);
   wireImageField('slide-img','banners',()=>slugify($('#f-headline').value||'slide')+'-'+Date.now(),{maxDim:1920});
-  wireImageField('slide-logo','banners',()=>'slide-logo',{square:500});
-}
+  }
 
 /* ---------- Homepage ---------- */
 function viewHomepage(v){
@@ -2252,7 +2252,7 @@ function viewHomepage(v){
      ${field('sub','Sub text',b.sub||'')}
      <div class="grid2"><div>${field('tag','Tag',b.tag||'',{placeholder:'e.g. Ramadan Sale'})}</div>
      <div>${field('cta','Button text',b.cta||'Shop Deals')}</div></div>
-     ${field('link','Link',b.link||'',{placeholder:'/noon-coupons'})}
+     ${field('link','Store page link (box click)',b.link||'',{placeholder:'/noon-coupons'})}
      ${field('active','Active on homepage',b.active!==false,{type:'checkbox'})}`,
     async fd=>{
       const get=k=>String(fd.get(k)||'').trim();
