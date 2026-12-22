@@ -1,5 +1,27 @@
 [
   {
+    "id": "amazon-b08hmwzbxc",
+    "title": "Anker Soundcore Q30 Hybrid Active Noise Cancelling Headphones Bluetooth with Multiple Modes, Hi-Res Sound Bluetooth Headphones, Custom EQ via App, 50H Playtime, Multipoint Connection",
+    "description": "",
+    "category": "Amazon Products",
+    "categorySlug": "amazon-products",
+    "store": "Amazon",
+    "merchantName": "Amazon",
+    "salePrice": "SAR 169",
+    "originalPrice": "",
+    "discount": "",
+    "image": "https://m.media-amazon.com/images/I/61K3Y0MZMpL._AC_SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.sa/dp/B08HMWZBXC?tag=playnewapps-20",
+    "status": "active",
+    "featured": false,
+    "isFeatured": false,
+    "asin": "B08HMWZBXC",
+    "source": "amazon",
+    "rating": "4.0",
+    "updatedAt": "2026-12-22T06:34:52.027Z",
+    "position": 1
+  },
+  {
     "id": "amazon-b0hkwvw42x",
     "title": "Cecotec Cremmaet Stretta Superautomatic Coffee Maker",
     "description": "",
