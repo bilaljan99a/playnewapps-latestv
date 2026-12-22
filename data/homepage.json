@@ -73,6 +73,19 @@
       "link": "/aliexpress-coupons",
       "active": true,
       "position": 6
+    },
+    {
+      "image": "/assets/stores/wondershare/slider-20261222.jpg",
+      "logo": "",
+      "storeName": "Wondershare",
+      "offerText": "Save Up to 60%",
+      "headline": "Wondershare",
+      "sub": "Save Up to 60%",
+      "tag": "Wondershare",
+      "cta": "View Offers",
+      "link": "/wondershare-filmora-coupons",
+      "active": true,
+      "position": 7
     }
   ],
   "saudiStoreIds": [
