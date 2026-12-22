@@ -1740,7 +1740,7 @@
     "store": {
       "id": "al-rugaib-furniture",
       "name": "Al Rugaib Furniture",
-      "logo": "/assets/stores/al-rugaib-furniture/logo.png"
+      "logo": "/assets/stores/al-rugaib-furniture-coupons/logo.png?v=20261222"
     },
     "type": "deal",
     "title": "Free Shipping on Orders of SAR 1500 or More",
@@ -1764,7 +1764,7 @@
     "store": {
       "id": "al-rugaib-furniture",
       "name": "Al Rugaib Furniture",
-      "logo": "/assets/stores/al-rugaib-furniture/logo.png"
+      "logo": "/assets/stores/al-rugaib-furniture-coupons/logo.png?v=20261222"
     },
     "type": "code",
     "title": "SAR 100 Off with Al Rugaib Furniture Coupon Code",
@@ -1781,6 +1781,198 @@
     "featured": true,
     "isFeatured": true,
     "position": 1
+  },
+  {
+    "id": "al-rugaib-furniture-20261222-03",
+    "storeId": "al-rugaib-furniture",
+    "store": {
+      "id": "al-rugaib-furniture",
+      "name": "Al Rugaib Furniture",
+      "logo": "/assets/stores/al-rugaib-furniture-coupons/logo.png?v=20261222"
+    },
+    "type": "deal",
+    "title": "Mega Sale at Al Rugaib Furniture",
+    "description": "Shop the Mega Sale collection at Al Rugaib Furniture in Saudi Arabia and check the latest furniture prices and offers on the store website.",
+    "code": "",
+    "discount": "SALE",
+    "link": "https://www.alrugaibfurniture.com/collections/mega-sale-nov?ref=dvujsifj",
+    "affiliateUrl": "https://www.alrugaibfurniture.com/collections/mega-sale-nov?ref=dvujsifj",
+    "url": "https://www.alrugaibfurniture.com/collections/mega-sale-nov?ref=dvujsifj",
+    "category": "Home & Kitchen",
+    "terms": "Prices and availability are shown on the Al Rugaib Furniture website and may change. Subject to store terms and conditions.",
+    "status": "active",
+    "image": "",
+    "featured": false,
+    "isFeatured": false,
+    "position": 3
+  },
+  {
+    "id": "al-rugaib-furniture-20261222-04",
+    "storeId": "al-rugaib-furniture",
+    "store": {
+      "id": "al-rugaib-furniture",
+      "name": "Al Rugaib Furniture",
+      "logo": "/assets/stores/al-rugaib-furniture-coupons/logo.png?v=20261222"
+    },
+    "type": "deal",
+    "title": "Online Exclusives at Al Rugaib Furniture",
+    "description": "Shop online exclusive furniture and home decor at Al Rugaib Furniture in Saudi Arabia.",
+    "code": "",
+    "discount": "DEAL",
+    "link": "https://www.alrugaibfurniture.com/collections/online-exclusives?ref=dvujsifj",
+    "affiliateUrl": "https://www.alrugaibfurniture.com/collections/online-exclusives?ref=dvujsifj",
+    "url": "https://www.alrugaibfurniture.com/collections/online-exclusives?ref=dvujsifj",
+    "category": "Home & Kitchen",
+    "terms": "Prices and availability are shown on the Al Rugaib Furniture website and may change. Subject to store terms and conditions.",
+    "status": "active",
+    "image": "",
+    "featured": false,
+    "isFeatured": false,
+    "position": 4
+  },
+  {
+    "id": "al-rugaib-furniture-20261222-05",
+    "storeId": "al-rugaib-furniture",
+    "store": {
+      "id": "al-rugaib-furniture",
+      "name": "Al Rugaib Furniture",
+      "logo": "/assets/stores/al-rugaib-furniture-coupons/logo.png?v=20261222"
+    },
+    "type": "deal",
+    "title": "Living Room Sets at Al Rugaib Furniture",
+    "description": "Shop living room sets, sofas and seating at Al Rugaib Furniture with delivery across Saudi Arabia.",
+    "code": "",
+    "discount": "DEAL",
+    "link": "https://www.alrugaibfurniture.com/collections/living-room-sets?ref=dvujsifj",
+    "affiliateUrl": "https://www.alrugaibfurniture.com/collections/living-room-sets?ref=dvujsifj",
+    "url": "https://www.alrugaibfurniture.com/collections/living-room-sets?ref=dvujsifj",
+    "category": "Home & Kitchen",
+    "terms": "Prices and availability are shown on the Al Rugaib Furniture website and may change. Subject to store terms and conditions.",
+    "status": "active",
+    "image": "",
+    "featured": false,
+    "isFeatured": false,
+    "position": 5
+  },
+  {
+    "id": "al-rugaib-furniture-20261222-06",
+    "storeId": "al-rugaib-furniture",
+    "store": {
+      "id": "al-rugaib-furniture",
+      "name": "Al Rugaib Furniture",
+      "logo": "/assets/stores/al-rugaib-furniture-coupons/logo.png?v=20261222"
+    },
+    "type": "deal",
+    "title": "Bedroom Sets at Al Rugaib Furniture",
+    "description": "Shop bedroom sets, beds and wardrobes at Al Rugaib Furniture in Saudi Arabia.",
+    "code": "",
+    "discount": "DEAL",
+    "link": "https://www.alrugaibfurniture.com/collections/bedroom-sets?ref=dvujsifj",
+    "affiliateUrl": "https://www.alrugaibfurniture.com/collections/bedroom-sets?ref=dvujsifj",
+    "url": "https://www.alrugaibfurniture.com/collections/bedroom-sets?ref=dvujsifj",
+    "category": "Home & Kitchen",
+    "terms": "Prices and availability are shown on the Al Rugaib Furniture website and may change. Subject to store terms and conditions.",
+    "status": "active",
+    "image": "",
+    "featured": false,
+    "isFeatured": false,
+    "position": 6
+  },
+  {
+    "id": "al-rugaib-furniture-20261222-07",
+    "storeId": "al-rugaib-furniture",
+    "store": {
+      "id": "al-rugaib-furniture",
+      "name": "Al Rugaib Furniture",
+      "logo": "/assets/stores/al-rugaib-furniture-coupons/logo.png?v=20261222"
+    },
+    "type": "deal",
+    "title": "Dining Room Sets at Al Rugaib Furniture",
+    "description": "Shop dining room sets, dining tables and chairs at Al Rugaib Furniture in Saudi Arabia.",
+    "code": "",
+    "discount": "DEAL",
+    "link": "https://www.alrugaibfurniture.com/collections/dining-room-sets?ref=dvujsifj",
+    "affiliateUrl": "https://www.alrugaibfurniture.com/collections/dining-room-sets?ref=dvujsifj",
+    "url": "https://www.alrugaibfurniture.com/collections/dining-room-sets?ref=dvujsifj",
+    "category": "Home & Kitchen",
+    "terms": "Prices and availability are shown on the Al Rugaib Furniture website and may change. Subject to store terms and conditions.",
+    "status": "active",
+    "image": "",
+    "featured": false,
+    "isFeatured": false,
+    "position": 7
+  },
+  {
+    "id": "al-rugaib-furniture-20261222-08",
+    "storeId": "al-rugaib-furniture",
+    "store": {
+      "id": "al-rugaib-furniture",
+      "name": "Al Rugaib Furniture",
+      "logo": "/assets/stores/al-rugaib-furniture-coupons/logo.png?v=20261222"
+    },
+    "type": "deal",
+    "title": "Sofas and Loveseats at Al Rugaib Furniture",
+    "description": "Shop sofas and loveseats at Al Rugaib Furniture in Saudi Arabia.",
+    "code": "",
+    "discount": "DEAL",
+    "link": "https://www.alrugaibfurniture.com/collections/sofas-and-loveseats?ref=dvujsifj",
+    "affiliateUrl": "https://www.alrugaibfurniture.com/collections/sofas-and-loveseats?ref=dvujsifj",
+    "url": "https://www.alrugaibfurniture.com/collections/sofas-and-loveseats?ref=dvujsifj",
+    "category": "Home & Kitchen",
+    "terms": "Prices and availability are shown on the Al Rugaib Furniture website and may change. Subject to store terms and conditions.",
+    "status": "active",
+    "image": "",
+    "featured": false,
+    "isFeatured": false,
+    "position": 8
+  },
+  {
+    "id": "al-rugaib-furniture-20261222-09",
+    "storeId": "al-rugaib-furniture",
+    "store": {
+      "id": "al-rugaib-furniture",
+      "name": "Al Rugaib Furniture",
+      "logo": "/assets/stores/al-rugaib-furniture-coupons/logo.png?v=20261222"
+    },
+    "type": "deal",
+    "title": "Outdoor Furniture at Al Rugaib Furniture",
+    "description": "Shop outdoor furniture, outdoor sofas, tables and chairs at Al Rugaib Furniture in Saudi Arabia.",
+    "code": "",
+    "discount": "DEAL",
+    "link": "https://www.alrugaibfurniture.com/collections/outdoor?ref=dvujsifj",
+    "affiliateUrl": "https://www.alrugaibfurniture.com/collections/outdoor?ref=dvujsifj",
+    "url": "https://www.alrugaibfurniture.com/collections/outdoor?ref=dvujsifj",
+    "category": "Home & Kitchen",
+    "terms": "Prices and availability are shown on the Al Rugaib Furniture website and may change. Subject to store terms and conditions.",
+    "status": "active",
+    "image": "",
+    "featured": false,
+    "isFeatured": false,
+    "position": 9
+  },
+  {
+    "id": "al-rugaib-furniture-20261222-10",
+    "storeId": "al-rugaib-furniture",
+    "store": {
+      "id": "al-rugaib-furniture",
+      "name": "Al Rugaib Furniture",
+      "logo": "/assets/stores/al-rugaib-furniture-coupons/logo.png?v=20261222"
+    },
+    "type": "deal",
+    "title": "Office Desks at Al Rugaib Furniture",
+    "description": "Shop office desks and home office furniture at Al Rugaib Furniture in Saudi Arabia.",
+    "code": "",
+    "discount": "DEAL",
+    "link": "https://www.alrugaibfurniture.com/collections/office-desks?ref=dvujsifj",
+    "affiliateUrl": "https://www.alrugaibfurniture.com/collections/office-desks?ref=dvujsifj",
+    "url": "https://www.alrugaibfurniture.com/collections/office-desks?ref=dvujsifj",
+    "category": "Home & Kitchen",
+    "terms": "Prices and availability are shown on the Al Rugaib Furniture website and may change. Subject to store terms and conditions.",
+    "status": "active",
+    "image": "",
+    "featured": false,
+    "isFeatured": false,
+    "position": 10
   },
   {
     "id": "nordpass-2yr-premium-56",

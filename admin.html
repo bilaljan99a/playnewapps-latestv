@@ -335,7 +335,7 @@ function networkSelectHTML(store){
 }
 
 /* ---------- image upload ---------- */
-const LOGO_HELP='Size: 500x500 square. PNG ya SVG, transparent ya white background. Bari image khud 500x500 mein fit ho jayegi, khinchegi nahi.';
+const LOGO_HELP='Logo PNG ya SVG, transparent ya white background. Wide logo bhi chalega, aspect kharab nahi hoga, bari image khud chhoti ho jayegi.';
 async function prepareImage(file,opts={}){
   const ext=(file.name.split('.').pop()||'png').toLowerCase().replace('jpeg','jpg');
   if(['svg','gif','ico'].includes(ext)||!window.createImageBitmap)return file;
@@ -352,10 +352,10 @@ async function prepareImage(file,opts={}){
       canvas.width=Math.round(w*scale);canvas.height=Math.round(h*scale);
       canvas.getContext('2d').drawImage(bmp,0,0,canvas.width,canvas.height);
     }
-    const type=opts.square?'image/png':'image/webp';
+    const type=(opts.square||opts.png)?'image/png':'image/webp';
     const blob=await new Promise(r=>canvas.toBlob(r,type,0.9));
     if(!blob)return file;
-    const name=file.name.replace(/\.[^.]+$/,'')+(opts.square?'.png':'.webp');
+    const name=file.name.replace(/\.[^.]+$/,'')+((opts.square||opts.png)?'.png':'.webp');
     return new File([blob],name,{type});
   }catch{return file}
 }
@@ -1213,7 +1213,7 @@ function newStoreEditor(v){openRoute('stores',{add:1});
   $('#back').onclick=()=>go('stores');
   $('#cancel-new-store').onclick=()=>go('stores');
   const catPicker=wireCategoryPicker('new-store-cats',[]);
-  wireImageField('new-logo',()=>{const id=$('#f-id').value.trim()||slugify($('#f-name').value);return id?'stores/'+id:''},()=>'logo',{square:500});
+  wireImageField('new-logo',()=>{const id=$('#f-id').value.trim()||slugify($('#f-name').value);return id?'stores/'+id:''},()=>'logo',{maxDim:800,png:true});
   const getContent=wireEditor('new-store-content',()=>{const id=$('#f-id').value.trim()||slugify($('#f-name').value);return id?'stores/'+id:''},()=>'content');
   const getFaqs=wireFaqBuilder('new-store-faqs');
   wireCounts([['seoTitle',60],['seoDescription',160]]);
@@ -1356,7 +1356,7 @@ async function storeEditor(idx,tab){
       <p class="sub">Logo upload karen ya URL paste karen. Upload ke baad URL neeche aayega, Copy karke upar laga sakte hain, phir Save logo dabayen.</p>
       ${imageFieldHTML('logo','Logo image',s.logo||'',false,LOGO_HELP)}
       <div class="row"><button class="btn" id="save-logo">Save logo</button></div></div>`;
-      wireImageField('logo',()=>'stores/'+(s.id||slugify(s.name)),()=>'logo',{square:500});
+      wireImageField('logo',()=>'stores/'+(s.id||slugify(s.name)),()=>'logo',{maxDim:800,png:true});
       $('#save-logo').onclick=async()=>{
         if(isNew){msg('Store pehle se save hai, logo yahan se change karen.','warn');return}
         s.logo=$('#logo').value.trim();
@@ -2110,6 +2110,7 @@ function viewAmazon(v){
   </table></div></div>`;
   const renderDrafts=()=>{
     $('#amz-drafts').innerHTML=amzDrafts.map((d,i)=>`<div class="panel" style="margin-top:10px">
+      ${d.warning?`<p style="color:#b45309;margin:0 0 8px">${esc(d.warning)}</p>`:''}
       <div style="display:flex;gap:12px;flex-wrap:wrap">
       ${d.image?`<img src="${esc(d.image)}" alt="" style="width:110px;height:110px;object-fit:contain">`:''}
       <div style="flex:1;min-width:240px">
@@ -2590,7 +2591,7 @@ function viewSettings(v){
   </table></div>
   <div class="panel"><h3>Panel rules</h3>
   <p>Only real, checked coupon codes, discounts and expiry dates. No invented success percentages, ratings or verified/tested claims. Gambling, loan/credit, dating, adult and insurance offers are never published. Added users can manage stores, offers, categories, blog, products and homepage; only admins can manage users and redirects.</p></div>`;
-  wireImageField('set-logo','site',()=>'logo',{square:500});
+  wireImageField('set-logo','site',()=>'logo',{maxDim:800,png:true});
   wireImageField('set-favicon','site',()=>'favicon',{square:512});
   $('#save-settings').onclick=async()=>{
     DB.settings={siteTitle:$('#f-siteTitle').value.trim(),tagline:$('#f-tagline').value.trim(),

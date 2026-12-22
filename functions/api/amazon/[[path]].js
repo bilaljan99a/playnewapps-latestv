@@ -103,30 +103,40 @@ function meta(html, prop) {
   const m = html.match(re) || html.match(re2);
   return m ? decodeEntities(m[1]) : '';
 }
-async function fetchAmazon(env, input) {
-  const asin = extractAsin(input);
-  if (!asin) throw new Error('Amazon link ya ASIN samajh nahi aaya. Product page ka link paste karen (…/dp/XXXXXXXXXX).');
-  const market = marketplaceOf(input, env.AMAZON_MARKETPLACE || 'com');
-  const tag = env.AMAZON_ASSOCIATE_TAG || 'playnewapps-20';
-  const url = `https://www.amazon.${market}/dp/${asin}`;
-  const r = await fetch(url, {
-    headers: {
-      'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36',
-      'Accept-Language': 'en-US,en;q=0.9'
-    },
-    redirect: 'follow'
-  });
-  if (!r.ok) throw new Error('Amazon page nahi khula (HTTP ' + r.status + '). Thodi der baad try karen ya title/price khud likh kar save karen.');
-  const html = await r.text();
-  if (/captcha|Enter the characters you see below/i.test(html) && !meta(html, 'og:title')) {
-    throw new Error('Amazon ne captcha laga diya hai. Thodi der baad try karen, ya title/price/image khud likh kar save karen — ASIN mil gaya hai: ' + asin);
-  }
+async function fetchWithTimeout(url, ms = 9000) {
+  const ctl = new AbortController();
+  const timer = setTimeout(() => ctl.abort(), ms);
+  try {
+    return await fetch(url, {
+      headers: {
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36',
+        'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8',
+        'Accept-Language': 'en-US,en;q=0.9,ar;q=0.8',
+        'Upgrade-Insecure-Requests': '1'
+      },
+      redirect: 'follow',
+      signal: ctl.signal
+    });
+  } finally { clearTimeout(timer); }
+}
+function parseAmazonHtml(html, asin, market, tag, url) {
+  if (/captcha|Enter the characters you see below|Type the characters you see/i.test(html) && !meta(html, 'og:title')) return null;
   let title = meta(html, 'og:title');
   if (!title) {
     const t = html.match(/<span[^>]+id=["']productTitle["'][^>]*>([\s\S]*?)<\/span>/i);
     if (t) title = decodeEntities(t[1].replace(/<[^>]+>/g, ''));
   }
+  if (!title) {
+    const t = html.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
+    if (t) title = decodeEntities(t[1].replace(/<[^>]+>/g, ''));
+    title = title
+      .replace(/\s*:\s*Buy Online.*$/i, '')
+      .replace(/\s*[-|:]\s*Amazon\.[a-z.]+.*$/i, '')
+      .replace(/\s*:\s*Amazon\.[a-z.]+.*$/i, '').trim();
+    if (/^amazon(\.[a-z.]+)?$/i.test(title)) title = '';
+  }
   title = title.replace(/\s*:\s*Amazon\.[a-z.]+.*$/i, '').trim();
+  if (!title) return null;
   let image = meta(html, 'og:image');
   if (!image) {
     const im = html.match(/"hiRes"\s*:\s*"(https:[^"]+)"/) || html.match(/"large"\s*:\s*"(https:[^"]+)"/);
@@ -139,7 +149,6 @@ async function fetchAmazon(env, input) {
   if (pm) price = decodeEntities(pm[1]).replace(/[^0-9.,]/g, '');
   const cur = market === 'sa' ? 'SAR ' : market === 'ae' ? 'AED ' : '$';
   const ratingM = html.match(/([\d.]+) out of 5 stars/i);
-  if (!title) throw new Error('Amazon se title nahi mila (page block ho sakta hai). ASIN: ' + asin + ' — title khud likh kar save kar sakte hain.');
   return {
     asin, title,
     image: image || '',
@@ -148,6 +157,52 @@ async function fetchAmazon(env, input) {
     marketplace: market,
     affiliateUrl: url + '?tag=' + encodeURIComponent(tag),
     productUrl: url
+  };
+}
+async function fetchAmazon(env, input) {
+  let asin = extractAsin(input);
+  // Short links (a.co / amzn.*) pehle resolve karen
+  if (!asin && /^https?:\/\//i.test(String(input || '').trim())) {
+    try {
+      const r = await fetchWithTimeout(String(input).trim(), 8000);
+      asin = extractAsin(r.url || '');
+      if (asin && !marketplaceOf(input, '')) input = r.url;
+    } catch {}
+  }
+  if (!asin) {
+    const e = new Error('Amazon link ya ASIN samajh nahi aaya. Product page ka link paste karen (…/dp/XXXXXXXXXX).');
+    e.statusCode = 400; throw e;
+  }
+  const market = marketplaceOf(input, env.AMAZON_MARKETPLACE || 'sa');
+  const tag = env.AMAZON_ASSOCIATE_TAG || 'playnewapps-20';
+  const url = `https://www.amazon.${market}/dp/${asin}`;
+  // Amazon aksar server IP par captcha/block lagata hai ya jawab latka deta hai —
+  // timeout ke saath 3 mukhtalif URL try karen, phir bhi na mile to 502 ki jagah
+  // manual draft wapas karen taake admin title/price likh kar save kar sake.
+  const tries = [
+    `https://www.amazon.${market}/-/en/dp/${asin}?language=en_AE`,
+    url,
+    `https://www.amazon.${market}/gp/product/${asin}`
+  ];
+  let lastErr = '';
+  for (const u of tries) {
+    try {
+      const r = await fetchWithTimeout(u, 9000);
+      if (!r.ok) { lastErr = 'HTTP ' + r.status; continue; }
+      const html = await r.text();
+      const product = parseAmazonHtml(html, asin, market, tag, url);
+      if (product) return product;
+      lastErr = 'captcha/block';
+    } catch (err) {
+      lastErr = err && err.name === 'AbortError' ? 'timeout' : String(err && err.message || err);
+    }
+  }
+  return {
+    asin, title: '', image: '', salePrice: '', rating: '',
+    marketplace: market,
+    affiliateUrl: url + '?tag=' + encodeURIComponent(tag),
+    productUrl: url,
+    warning: 'Amazon ne server ko block/captcha diya (' + lastErr + '), is liye title/price auto nahi aaya. Neeche title, price aur image khud likh kar Save kar den — ASIN aur affiliate link tayyar hai.'
   };
 }
 function slugify(s) {
@@ -231,6 +286,6 @@ export async function onRequest(context) {
     }
     return json({ ok: false, error: 'Unknown Amazon action: ' + path }, 404);
   } catch (err) {
-    return json({ ok: false, error: String(err && err.message || err) }, 502);
+    return json({ ok: false, error: String(err && err.message || err) }, err && err.statusCode ? err.statusCode : 502);
   }
 }
