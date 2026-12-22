@@ -22,7 +22,9 @@
       "cta": "View Offers",
       "link": "/namshi-coupons",
       "active": true,
-      "position": 3
+      "position": 3,
+      "storeName": "Namshi",
+      "offerText": "First app order & free delivery offers"
     },
     {
       "image": "/assets/stores/shein/slider-20261221.jpg",
@@ -33,7 +35,9 @@
       "cta": "View Offers",
       "link": "/shein-coupons",
       "active": true,
-      "position": 3
+      "position": 3,
+      "storeName": "SHEIN",
+      "offerText": "Today's deals and sale prices"
     },
     {
       "image": "/assets/stores/lef-cosmetics/banner.jpg",

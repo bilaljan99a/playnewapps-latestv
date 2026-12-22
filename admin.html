@@ -573,6 +573,7 @@ function openModal(title,html,onSubmit,submitLabel,wide){
     try{await onSubmit(new FormData(e.target));closeModal()}catch(err){msg(err.message,'err')}
   };
 }
+function askConfirm(text){return new Promise(res=>{const bg=$('#modal-bg'),m=$('#modal');m.className='modal';m.innerHTML='<h3>Confirm</h3><p style="margin:10px 0 16px">'+esc(text)+'</p><div class="row"><button class="btn danger" type="button" id="ask-yes">Yes, delete</button><button class="btn alt" type="button" id="ask-no">Cancel</button></div>';bg.style.display='flex';const done=v=>{closeModal();res(v)};$('#ask-yes').onclick=()=>done(true);$('#ask-no').onclick=()=>done(false)})}
 function closeModal(){$('#modal-bg').style.display='none';$('#modal').innerHTML=''}
 $('#modal-bg').addEventListener('click',e=>{if(e.target.id==='modal-bg')closeModal()});
 const PLAIN_LABELS={
@@ -1096,9 +1097,9 @@ function viewStores(v){syncListRoute();
    <select id="fnetwork"><option value="">All networks</option>${(DB.networks||[]).map(n=>`<option value="${esc(n.slug||n.name)}" ${storeNetwork===(n.slug||n.name)?'selected':''}>${esc(n.name||n.slug)}</option>`).join('')}</select>
    <select id="fstatus"><option value="">All statuses</option><option value="active" ${storeStatus==='active'?'selected':''}>Active</option><option value="inactive" ${storeStatus==='inactive'?'selected':''}>Inactive</option></select>
    <span class="spacer"></span>
-   <button class="btn alt" id="bulk-feat">Feature selected</button>
+   <select id="store-bulk-action" style="width:auto;margin:0"><option value="">Bulk action</option><option value="feature">Feature selected</option><option value="activate">Activate selected</option><option value="deactivate">Deactivate selected</option><option value="delete">Delete selected</option></select><button class="btn alt" id="bulk-apply-stores">Apply</button><span id="store-bulk-count"><small>Select stores</small></span>
    <button class="btn" id="add-store">+ New Store</button></div>
-  <div style="overflow:auto"><table><tr><th></th><th>Logo</th><th>Store</th><th>Network</th><th>Coupons</th><th>Categories</th><th>Region</th><th>Affiliate link</th><th>Pos</th><th>Status</th><th>Featured</th><th>Actions</th></tr>
+  <div style="overflow:auto"><table><tr><th><input type="checkbox" id="sel-all-stores" title="Select all on this page"></th><th>Logo</th><th>Store</th><th>Network</th><th>Coupons</th><th>Categories</th><th>Region</th><th>Affiliate link</th><th>Pos</th><th>Status</th><th>Featured</th><th>Actions</th></tr>
   ${page.map(({s,i})=>`<tr data-drag-row="stores|${i}">
    <td><input type="checkbox" data-sel="${i}"></td>
    <td>${s.logo?`<img class="logo" src="${esc(s.logo)}" alt="" onerror="this.style.display='none'">`:''}</td>
@@ -1137,17 +1138,23 @@ function viewStores(v){syncListRoute();
   });
   $('#prev').onclick=()=>{storePage--;render()};$('#next').onclick=()=>{storePage++;render()};
   $('#save-feat').onclick=async()=>{v.querySelectorAll('[data-feat]').forEach(c=>setFeatured(DB.stores[+c.dataset.feat],c.checked));try{await save('stores','Featured stores');render()}catch(e){msg(e.message,'err')}};
-  $('#bulk-feat').onclick=async()=>{
-    const sel=[...v.querySelectorAll('[data-sel]:checked')];
-    if(!sel.length){msg('Select stores with the left checkbox the code.','warn');return}
-    sel.forEach(c=>setFeatured(DB.stores[+c.dataset.sel],true));
-    try{await save('stores',sel.length+' stores featured');render()}catch(e){msg(e.message,'err')}
+  const storeSel=()=>[...v.querySelectorAll('[data-sel]:checked')];
+  const updStoreCount=()=>{$('#store-bulk-count').innerHTML='<small>'+storeSel().length+' selected</small>'};
+  v.querySelectorAll('[data-sel]').forEach(c=>c.onchange=updStoreCount);
+  const sa=$('#sel-all-stores');if(sa)sa.onchange=()=>{v.querySelectorAll('[data-sel]').forEach(c=>c.checked=sa.checked);updStoreCount()};
+  $('#bulk-apply-stores').onclick=async()=>{
+    const action=$('#store-bulk-action').value,sel=storeSel().map(c=>+c.dataset.sel);
+    if(!action||!sel.length){msg('Choose a bulk action and select stores.','warn');return}
+    if(action==='delete'&&!await askConfirm('Delete '+sel.length+' selected stores from the directory? Their page files and offers stay.'))return;
+    if(action==='delete')sel.sort((a,b)=>b-a).forEach(i=>DB.stores.splice(i,1));
+    else sel.forEach(i=>{const s=DB.stores[i];if(action==='feature')setFeatured(s,true);if(action==='activate')s.status='active';if(action==='deactivate')s.status='inactive'});
+    try{await save('stores','Bulk action: '+action+' ('+sel.length+' stores)');renderNav();render()}catch(e){msg(e.message,'err')}
   };
   $('#add-store').onclick=()=>storeEditor(null);
   v.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>storeEditor(+b.dataset.edit));
   v.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{
     const s=DB.stores[+b.dataset.del];
-    if(!confirm('Delete store "'+s.name+'" from the directory? Its page file and offers stay.'))return;
+    if(!await askConfirm('Delete store "'+s.name+'" from the directory? Its page file and offers stay.'))return;
     DB.stores.splice(+b.dataset.del,1);
     try{await save('stores','Store deleted');renderNav();render()}catch(e){msg(e.message,'err')}
   });
@@ -1442,7 +1449,7 @@ async function storeEditor(idx,tab){
       $('#add-multiple').onclick=()=>multipleCouponsForm(s.id);
       body.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>offerForm(+b.dataset.edit,s.id,()=>storeEditor(idx)));
       body.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{
-        if(!confirm('Delete this offer?'))return;
+        if(!await askConfirm('Delete this offer?'))return;
         DB.coupons.splice(+b.dataset.del,1);
         try{await save('coupons','Offer deleted');renderNav();storeEditor(idx)}catch(e){msg(e.message,'err')}
       });
@@ -1486,7 +1493,7 @@ function viewOffers(v){syncListRoute();
   <div class="bulkbar" style="margin-bottom:12px"><b>Bulk actions:</b>
    <select id="bulk-action"><option value="">Choose action</option><option value="feature">Feature selected</option><option value="unfeature">Unfeature selected</option><option value="activate">Activate selected</option><option value="deactivate">Deactivate selected</option><option value="delete">Delete selected</option></select>
    <button class="btn alt small" id="bulk-apply">Apply</button><span id="bulk-count"><small>Select offers with checkboxes</small></span></div>
-  <div style="overflow:auto"><table><tr><th></th><th>Store</th><th>Title</th><th>Code</th><th>Discount</th><th>Type</th><th>Expiry</th><th>Pos</th><th>Status</th><th>Featured</th><th>Actions</th></tr>
+  <div style="overflow:auto"><table><tr><th><input type="checkbox" id="sel-all-offers" title="Select all on this page"></th><th>Store</th><th>Title</th><th>Code</th><th>Discount</th><th>Type</th><th>Expiry</th><th>Pos</th><th>Status</th><th>Featured</th><th>Actions</th></tr>
   ${page.map(({c,i})=>{const sid=c.storeId||(c.store&&c.store.id)||'';const st=DB.stores.find(x=>x.id===sid);return `<tr data-drag-row="offers|${i}">
    <td><input type="checkbox" data-bulk="${i}"></td>
    <td>${st&&st.logo?`<img class="logo" src="${esc(st.logo)}" alt="" onerror="this.style.display='none'"> `:''}<b>${esc(storeName(sid)||sid)}</b></td>
@@ -1513,11 +1520,11 @@ function viewOffers(v){syncListRoute();
   $('#prev').onclick=()=>{offerPage--;render()};$('#next').onclick=()=>{offerPage++;render()};
   $('#save-feat').onclick=async()=>{v.querySelectorAll('[data-feat]').forEach(c=>setFeatured(DB.coupons[+c.dataset.feat],c.checked));try{await save('coupons','Featured offers');render()}catch(e){msg(e.message,'err')}};
   const bulkBoxes=()=>[...v.querySelectorAll('[data-bulk]:checked')];
-  v.querySelectorAll('[data-bulk]').forEach(c=>c.onchange=()=>{$('#bulk-count').innerHTML='<small>'+bulkBoxes().length+' selected</small>'});
+  v.querySelectorAll('[data-bulk]').forEach(c=>c.onchange=()=>{$('#bulk-count').innerHTML='<small>'+bulkBoxes().length+' selected</small>'});const oa=$('#sel-all-offers');if(oa)oa.onchange=()=>{v.querySelectorAll('[data-bulk]').forEach(c=>c.checked=oa.checked);$('#bulk-count').innerHTML='<small>'+bulkBoxes().length+' selected</small>'};
   $('#bulk-apply').onclick=async()=>{
     const action=$('#bulk-action').value,sel=bulkBoxes().map(c=>+c.dataset.bulk);
     if(!action||!sel.length){msg('Choose a bulk action and select offers the code.','warn');return}
-    if(action==='delete'&&!confirm('Delete '+sel.length+' selected offers?'))return;
+    if(action==='delete'&&!await askConfirm('Delete '+sel.length+' selected offers?'))return;
     if(action==='delete')sel.sort((a,b)=>b-a).forEach(i=>DB.coupons.splice(i,1));
     else sel.forEach(i=>{const c=DB.coupons[i];
       if(action==='feature')setFeatured(c,true);
@@ -1537,7 +1544,7 @@ function viewOffers(v){syncListRoute();
     try{await save('coupons','Offer duplicated');renderNav();render()}catch(e){msg(e.message,'err')}
   });
   v.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{
-    if(!confirm('Delete this offer?'))return;
+    if(!await askConfirm('Delete this offer?'))return;
     DB.coupons.splice(+b.dataset.del,1);
     try{await save('coupons','Offer deleted');renderNav();render()}catch(e){msg(e.message,'err')}
   });
@@ -1704,7 +1711,7 @@ function viewCats(v){syncListRoute();
   v.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>catForm(b.dataset.edit));
   v.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{
     const rec=DB.categories[+b.dataset.del];
-    if(!confirm('Category "'+rec.name+'" delete karen? Ye tamam stores se bhi hat jayegi.'))return;
+    if(!await askConfirm('Category "'+rec.name+'" delete karen? Ye tamam stores se bhi hat jayegi.'))return;
     DB.categories.splice(+b.dataset.del,1);
     DB.stores.forEach(s=>{s.categories=(s.categories||[]).filter(c=>c!==rec.name)});
     try{await save('categories','Category deleted: '+rec.name);await save('stores','Category removed from stores: '+rec.name);renderNav();render()}catch(e){msg(e.message,'err')}
@@ -1779,7 +1786,7 @@ function viewTypes(v){
   });
   v.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{
     const key=b.dataset.del;
-    if(!confirm('Delete this coupon type? Its offers become SALE.'))return;
+    if(!await askConfirm('Delete this coupon type? Its offers become SALE.'))return;
     let n=0;DB.coupons.forEach(c=>{if(typeKey(c.type)===key){c.type='sale';n++}});
     DB.couponTypes=DB.couponTypes.filter(t=>t.key!==key);
     try{await save('couponTypes','Coupon type deleted');if(n)await save('coupons',n+' offers moved to SALE');render()}catch(e){msg(e.message,'err')}
@@ -1898,7 +1905,7 @@ function viewBlog(v){syncListRoute();
   $('#add-blog-top').onclick=()=>blogEditor(null);
   v.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>blogEditor(+b.dataset.edit));
   v.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{
-    if(!confirm('Delete this blog post from the listing? The page file stays.'))return;
+    if(!await askConfirm('Delete this blog post from the listing? The page file stays.'))return;
     DB.blogs.splice(+b.dataset.del,1);
     try{await save('blogs','Blog post deleted');renderNav();render()}catch(e){msg(e.message,'err')}
   });
@@ -2035,7 +2042,7 @@ function viewProducts(v){syncListRoute();
   $('#add-prod').onclick=()=>prodForm(null);
   v.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>prodForm(+b.dataset.edit));
   v.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{
-    if(!confirm('Delete this product?'))return;
+    if(!await askConfirm('Delete this product?'))return;
     DB.products.splice(+b.dataset.del,1);
     try{await save('products','Product deleted');renderNav();render()}catch(e){msg(e.message,'err')}
   });
@@ -2088,7 +2095,7 @@ function viewSlider(v){
   $('#add-slide').onclick=()=>slideForm(null);
   v.querySelectorAll('[data-slide-edit]').forEach(b=>b.onclick=()=>slideForm(+b.dataset.slideEdit));
   v.querySelectorAll('[data-slide-del]').forEach(b=>b.onclick=async()=>{
-    if(!confirm('Delete this slide?'))return;
+    if(!await askConfirm('Delete this slide?'))return;
     home.banners.splice(+b.dataset.slideDel,1);
     try{await save('homepage','Slide deleted');render()}catch(e){msg(e.message,'err')}
   });
@@ -2239,8 +2246,8 @@ function viewHomepage(v){
   };
   $('#add-banner').onclick=()=>bannerForm(null);
   v.querySelectorAll('[data-bedit]').forEach(b=>b.onclick=()=>bannerForm(+b.dataset.bedit));
-  v.querySelectorAll('[data-bdel]').forEach(b=>b.onclick=()=>{
-    if(!confirm('Delete this banner?'))return;
+  v.querySelectorAll('[data-bdel]').forEach(b=>b.onclick=async()=>{
+    if(!await askConfirm('Delete this banner?'))return;
     home.banners.splice(+b.dataset.bdel,1);render();
   });
   function bannerForm(n){
@@ -2326,7 +2333,7 @@ function viewNetworks(v){syncListRoute();
   v.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{
     const slug=b.dataset.del;const used=DB.stores.filter(s=>{const n=networkRecordForStore(s);return n&&(n.slug||slugify(n.name||n.domain))===slug});
     if(used.length){msg('Cannot delete: '+used.length+' store(s) use this network ('+used.slice(0,5).map(s=>s.name).join(', ')+'). Reassign them the code.','warn');return}
-    if(!confirm('Delete this network?'))return;
+    if(!await askConfirm('Delete this network?'))return;
     DB.networks=DB.networks.filter(n=>n.slug!==slug);
     try{await save('networks','Network deleted');render()}catch(e){msg(e.message,'err')}
   });
@@ -2462,7 +2469,7 @@ function viewBackup(v){
       const data=JSON.parse(await f.text());
       const keys=files.filter(k=>k in data);
       if(!keys.length)throw new Error('No known data sections in this backup file.');
-      if(!confirm('Restore these sections? '+keys.join(', ')+'\nThis replaces current data and saves to GitHub.'))return;
+      if(!await askConfirm('Restore these sections? '+keys.join(', ')+'\nThis replaces current data and saves to GitHub.'))return;
       for(const k of keys){DB[k]=data[k];await save(k,'Restored '+k)}
       renderNav();render();
       msg('Backup restored: '+keys.join(', ')+'. Live after deploy.');
@@ -2582,7 +2589,7 @@ async function viewUsers(v){
   $('#add-user').onclick=()=>userForm(null);
   v.querySelectorAll('[data-edit-user]').forEach(b=>b.onclick=()=>userForm(USERS.users.find(u=>u.username===b.dataset.editUser)));
   v.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{
-    if(!confirm('Delete user "'+b.dataset.del+'"? They will no longer be able to sign in.'))return;
+    if(!await askConfirm('Delete user "'+b.dataset.del+'"? They will no longer be able to sign in.'))return;
     try{await api({action:'users_delete',username:b.dataset.del});msg('User deleted.');render()}catch(e){msg(e.message,'err')}
   });
   v.querySelectorAll('[data-role]').forEach(b=>b.onclick=async()=>{
