@@ -2238,7 +2238,17 @@ function viewHomepage(v){
   home.banners=home.banners||[];home.saudiStoreIds=home.saudiStoreIds||[];
   home.featuredStoreIds=home.featuredStoreIds||[];home.mostPopularOfferIds=home.mostPopularOfferIds||[];
   home.popularCategories=home.popularCategories||[];
-  home.sections=Object.assign({slider:true,saudi:true,featured:true,mostPopular:true,popularCategories:true},home.sections||{});
+  home.sections=Object.assign({hero:true,slider:true,trendingStores:true,saudi:true,brandBanners:true,reviews:true,topOffers:true,featured:true,trendingProducts:true,mostPopular:true,popularCategories:true,guide:true,newsletter:true},home.sections||{});
+  home.hero=Object.assign({title:'Coupon Codes & Deals',subtitle:'Real offers from Saudi and global stores.',searchPlaceholder:'Search stores or coupons...'},home.hero||{});
+  home.titles=Object.assign({trendingStores:'Trending Stores',saudi:'Saudi Arabia Stores & Offers',reviews:'Latest Reviews',topOffers:'Top Coupon Offers',featured:'Featured Partner Stores',trendingProducts:'Trending Products & Hot Deals',mostPopular:'Top Software Deals & Coupons',popularCategories:'Popular Categories',guide:'The Definitive Guide to Coupon Codes, Software Deals & In-Depth Tech Reviews',newsletter:'Never Miss a Deal or Review!'},home.titles||{});
+  home.counts=Object.assign({trendingStores:12,reviews:12,topOffers:8,trendingProducts:8},home.counts||{});
+  home.trendingStoreIds=home.trendingStoreIds||[];home.topOfferIds=home.topOfferIds||[];
+  home.trendingProductIds=home.trendingProductIds||[];home.reviewSlugs=home.reviewSlugs||[];
+  home.trendingTabs=home.trendingTabs||['All','Saudi Arabia','Fashion','Beauty & Personal Care','Electronics','Travel','Software & Apps','VPN & Security'];
+  home.newsletter=Object.assign({text:'Subscribe to our newsletter for weekly updates on the best apps, games, and software discounts.',button:'Subscribe'},home.newsletter||{});
+  const SECTION_LABELS={hero:'Hero (title + search)',slider:'Slider / banners',trendingStores:'Trending Stores',saudi:'Saudi Arabia stores',brandBanners:'Saudi banner cards',reviews:'Latest Reviews',topOffers:'Top Coupon Offers',featured:'Featured Partner Stores',trendingProducts:'Trending Products & Hot Deals',mostPopular:'Top Software Deals (Most Popular)',popularCategories:'Popular Categories',guide:'Guide content (neeche wala lamba content)',newsletter:'Newsletter box'};
+  home.sectionOrder=(home.sectionOrder||[]).filter(k=>SECTION_LABELS[k]);
+  Object.keys(SECTION_LABELS).forEach(k=>{if(!home.sectionOrder.includes(k))home.sectionOrder.push(k)});
   DB.homepage=home;
   const storeOptions=sel=>DB.stores.map(s=>`<option value="${esc(s.id)}" ${sel===s.id?'selected':''}>${esc(s.name)}</option>`).join('');
   const listHTML=(ids,kind)=>ids.map((id,n)=>{
@@ -2248,7 +2258,7 @@ function viewHomepage(v){
     <button class="btn alt small" data-move="${kind}:${n}:1" ${n===ids.length-1?'disabled':''}>↓</button>
     <button class="btn alt small" data-remove="${kind}:${n}">Remove</button></td></tr>`}).join('')
     ||'<tr><td colspan="3">None selected.</td></tr>';
-  v.innerHTML=`<h2>Homepage</h2><p class="sub">These control the live homepage: hero banners, Saudi Arabia stores, Featured Partner Stores and Most Popular offers. Save publishes to the homepage data file.</p>
+  v.innerHTML=`<h2>Homepage</h2><p class="sub">Homepage ke SAB sections yahan se manage hote hain: hero, slider, Trending Stores, Saudi stores, Reviews, Top Coupon Offers, Featured stores, Trending Products, Top Software Deals, Popular Categories, Guide aur Newsletter. Neeche Save homepage dabayen.</p>
 
   <div class="panel"><div class="toolbar"><h3 style="margin:0">Hero banners / slider (${home.banners.length})</h3>
   <span class="spacer"></span><button class="btn" id="add-banner">+ Add banner</button></div>
@@ -2297,14 +2307,66 @@ function viewHomepage(v){
   <datalist id="popcat-list">${allCategoryNames().map(c=>`<option value="${esc(c)}"></option>`).join('')}</datalist>
   <button class="btn alt small" id="add-popcat-btn">Add category</button></div></div>
 
-  <div class="panel"><h3>Homepage sections show / hide</h3><p><small>Tick wala section homepage par dikhega, untick wala chhup jayega. Data delete nahi hota. Change ke baad neeche Save homepage dabayen.</small></p>
-  <div class="checkgrid">
-   <label><input type="checkbox" data-section="slider" ${home.sections.slider?'checked':''}> Slider / banners</label>
-   <label><input type="checkbox" data-section="saudi" ${home.sections.saudi?'checked':''}> Saudi Arabia stores</label>
-   <label><input type="checkbox" data-section="featured" ${home.sections.featured?'checked':''}> Featured Partner Stores</label>
-   <label><input type="checkbox" data-section="mostPopular" ${home.sections.mostPopular?'checked':''}> Most Popular offers</label>
-   <label><input type="checkbox" data-section="popularCategories" ${home.sections.popularCategories?'checked':''}> Popular Categories</label>
-  </div></div>
+  <div class="panel"><h3>Hero (title + search)</h3>
+  <div class="grid2"><div><label>Hero title</label><input id="hp-hero-title" value="${esc(home.hero.title)}"></div>
+  <div><label>Search placeholder</label><input id="hp-hero-search" value="${esc(home.hero.searchPlaceholder)}"></div></div>
+  <label>Hero subtitle</label><input id="hp-hero-subtitle" value="${esc(home.hero.subtitle)}"></div>
+
+  <div class="panel"><h3>Trending Stores (${home.trendingStoreIds.length?home.trendingStoreIds.length+' manual':'automatic'})</h3>
+  <p><small>List khaali ho to automatic: zyada offers walay stores pehle, category tabs ke saath. Manual list add karen to sirf yehi stores isi order mein dikhenge aur tabs hide ho jayenge.</small></p>
+  <table><tr><th>#</th><th>Store</th><th>Order</th></tr>${listHTML(home.trendingStoreIds,'trendingStoreIds')}</table>
+  <div class="row" style="margin-top:10px">${storeSearchInputHTML('add-trending','Trending store search karen')}
+  <button class="btn alt small" id="add-trending-btn">Add to Trending</button></div>
+  <div class="grid2" style="margin-top:10px"><div><label>Kitne stores dikhen (automatic)</label><input id="hp-count-trending" type="number" min="1" max="48" value="${home.counts.trendingStores}"></div>
+  <div><label>Category tabs (comma se alag)</label><input id="hp-trending-tabs" value="${esc(home.trendingTabs.join(', '))}"></div></div></div>
+
+  <div class="panel"><h3>Top Coupon Offers (${home.topOfferIds.length?home.topOfferIds.length+' manual':'automatic'})</h3>
+  <p><small>List khaali ho to automatic featured offers. Manual add karen to sirf yehi offers isi order mein.</small></p>
+  <table><tr><th>#</th><th>Offer</th><th>Store</th><th>Order</th></tr>
+  ${home.topOfferIds.map((id,n)=>{const c=DB.coupons.find(x=>x.id===id);const sid=c?(c.storeId||(c.store&&c.store.id)):'';return `<tr><td>${n+1}</td>
+  <td>${esc(c?c.title:id)}</td><td>${esc(storeName(sid)||sid)}</td>
+  <td style="white-space:nowrap"><button class="btn alt small" data-move="topOfferIds:${n}:-1" ${n===0?'disabled':''}>↑</button>
+  <button class="btn alt small" data-move="topOfferIds:${n}:1" ${n===home.topOfferIds.length-1?'disabled':''}>↓</button>
+  <button class="btn alt small" data-remove="topOfferIds:${n}">Remove</button></td></tr>`}).join('')||'<tr><td colspan="4">Automatic (featured offers).</td></tr>'}
+  </table>
+  <div class="row" style="margin-top:10px"><input id="add-topoffer" list="add-topoffer-list" placeholder="Offer search karen — store ya offer naam" autocomplete="off" style="width:auto;margin:0;min-width:340px">
+  <datalist id="add-topoffer-list">${DB.coupons.map(c=>`<option value="${esc(storeName(c.storeId||(c.store&&c.store.id))+' — '+(c.title||''))}"></option>`).join('')}</datalist>
+  <button class="btn alt small" id="add-topoffer-btn">Add offer</button></div>
+  <label>Kitne offers dikhen (automatic)</label><input id="hp-count-topoffers" type="number" min="1" max="24" value="${home.counts.topOffers}" style="max-width:160px"></div>
+
+  <div class="panel"><h3>Trending Products &amp; Hot Deals (${home.trendingProductIds.length?home.trendingProductIds.length+' manual':'automatic'})</h3>
+  <p><small>List khaali ho to automatic products. Manual add karen to sirf yehi products isi order mein. Naya product pehle Products / Amazon Auto-List se add karen.</small></p>
+  <table><tr><th>#</th><th>Product</th><th>Order</th></tr>
+  ${home.trendingProductIds.map((id,n)=>{const pr=(DB.products||[]).find(x=>x.id===id);return `<tr><td>${n+1}</td>
+  <td>${esc(pr?pr.title:id)}</td>
+  <td style="white-space:nowrap"><button class="btn alt small" data-move="trendingProductIds:${n}:-1" ${n===0?'disabled':''}>↑</button>
+  <button class="btn alt small" data-move="trendingProductIds:${n}:1" ${n===home.trendingProductIds.length-1?'disabled':''}>↓</button>
+  <button class="btn alt small" data-remove="trendingProductIds:${n}">Remove</button></td></tr>`}).join('')||'<tr><td colspan="3">Automatic.</td></tr>'}
+  </table>
+  <div class="row" style="margin-top:10px"><input id="add-trendprod" list="add-trendprod-list" placeholder="Product search karen" autocomplete="off" style="width:auto;margin:0;min-width:340px">
+  <datalist id="add-trendprod-list">${(DB.products||[]).map(pr=>`<option value="${esc(pr.title||'')}"></option>`).join('')}</datalist>
+  <button class="btn alt small" id="add-trendprod-btn">Add product</button></div>
+  <label>Kitne products dikhen (automatic)</label><input id="hp-count-products" type="number" min="1" max="24" value="${home.counts.trendingProducts}" style="max-width:160px"></div>
+
+  <div class="panel"><h3>Latest Reviews</h3>
+  <p><small>Review slugs ek line mein ek likhen (example: canva-review) to sirf yehi reviews isi order mein dikhenge. Khaali chhoren to sab reviews automatic.</small></p>
+  <textarea id="hp-review-slugs" rows="4" placeholder="canva-review&#10;avast-antivirus-review">${esc(home.reviewSlugs.join('\n'))}</textarea>
+  <label>Kitne reviews dikhen (automatic)</label><input id="hp-count-reviews" type="number" min="1" max="24" value="${home.counts.reviews}" style="max-width:160px"></div>
+
+  <div class="panel"><h3>Section titles</h3><p><small>Har section ka heading yahan se badlen. English mein likhen, Arabic khud translate hoga.</small></p>
+  <div class="grid2">${Object.keys(home.titles).map(k=>`<div><label>${esc(SECTION_LABELS[k]||k)}</label><input data-hp-title="${k}" value="${esc(home.titles[k])}"></div>`).join('')}</div></div>
+
+  <div class="panel"><h3>Newsletter box</h3>
+  <label>Text</label><input id="hp-news-text" value="${esc(home.newsletter.text)}">
+  <label>Button text</label><input id="hp-news-button" value="${esc(home.newsletter.button)}" style="max-width:220px"></div>
+
+  <div class="panel"><h3>Homepage sections — order + show / hide</h3><p><small>↑ ↓ se section upar/neeche karen. Tick wala section homepage par dikhega, untick wala chhup jayega. Data delete nahi hota. Change ke baad neeche Save homepage dabayen.</small></p>
+  <table><tr><th>#</th><th>Section</th><th>Show</th><th>Order</th></tr>
+  ${home.sectionOrder.map((k,n)=>`<tr><td>${n+1}</td><td><b>${esc(SECTION_LABELS[k])}</b></td>
+  <td><input type="checkbox" data-section="${k}" ${home.sections[k]?'checked':''}></td>
+  <td style="white-space:nowrap"><button class="btn alt small" data-secmove="${n}:-1" ${n===0?'disabled':''}>↑</button>
+  <button class="btn alt small" data-secmove="${n}:1" ${n===home.sectionOrder.length-1?'disabled':''}>↓</button></td></tr>`).join('')}
+  </table></div>
 
   <div class="row"><button class="btn" id="save-home">Save homepage</button></div>`;
   v.querySelectorAll('[data-catmove]').forEach(b=>b.onclick=()=>{
@@ -2318,6 +2380,12 @@ function viewHomepage(v){
     if(!home.popularCategories.includes(c))home.popularCategories.push(c);render()};
   const saveHome=async()=>{
     v.querySelectorAll('[data-section]').forEach(c=>home.sections[c.dataset.section]=c.checked);
+    home.hero={title:$('#hp-hero-title').value.trim(),subtitle:$('#hp-hero-subtitle').value.trim(),searchPlaceholder:$('#hp-hero-search').value.trim()};
+    home.newsletter={text:$('#hp-news-text').value.trim(),button:$('#hp-news-button').value.trim()||'Subscribe'};
+    v.querySelectorAll('[data-hp-title]').forEach(i=>home.titles[i.dataset.hpTitle]=i.value.trim());
+    home.counts={trendingStores:+$('#hp-count-trending').value||12,reviews:+$('#hp-count-reviews').value||12,topOffers:+$('#hp-count-topoffers').value||8,trendingProducts:+$('#hp-count-products').value||8};
+    home.trendingTabs=$('#hp-trending-tabs').value.split(',').map(x=>x.trim()).filter(Boolean);
+    home.reviewSlugs=$('#hp-review-slugs').value.split(/\s+/).map(x=>x.trim().replace(/^\//,'')).filter(Boolean);
     try{await save('homepage','Homepage saved');render()}catch(e){msg(e.message,'err')}
   };
   $('#save-home').onclick=saveHome;
@@ -2346,6 +2414,20 @@ function viewHomepage(v){
     if(!home.mostPopularOfferIds.includes(id))home.mostPopularOfferIds.push(id);
     render();
   };
+  v.querySelectorAll('[data-secmove]').forEach(b=>b.onclick=()=>{
+    const [n,dir]=b.dataset.secmove.split(':');const i=+n,j=i+ +dir;
+    if(j<0||j>=home.sectionOrder.length)return;
+    [home.sectionOrder[i],home.sectionOrder[j]]=[home.sectionOrder[j],home.sectionOrder[i]];render();
+  });
+  $('#add-trending-btn').onclick=()=>{const id=storeIdFromName($('#add-trending').value);if(!id){msg('Store list mein se select karen.','warn');return}if(!home.trendingStoreIds.includes(id))home.trendingStoreIds.push(id);render()};
+  $('#add-topoffer-btn').onclick=()=>{const label=$('#add-topoffer').value.trim();
+    const c=DB.coupons.find(x=>(storeName(x.storeId||(x.store&&x.store.id))+' — '+(x.title||''))===label);
+    if(!c){msg('Offer list mein se select karen.','warn');return}
+    if(!home.topOfferIds.includes(c.id))home.topOfferIds.push(c.id);render()};
+  $('#add-trendprod-btn').onclick=()=>{const label=$('#add-trendprod').value.trim();
+    const pr=(DB.products||[]).find(x=>(x.title||'')===label);
+    if(!pr){msg('Product list mein se select karen.','warn');return}
+    if(!home.trendingProductIds.includes(pr.id))home.trendingProductIds.push(pr.id);render()};
   $('#add-banner').onclick=()=>bannerForm(null);
   v.querySelectorAll('[data-bedit]').forEach(b=>b.onclick=()=>bannerForm(+b.dataset.bedit));
   v.querySelectorAll('[data-bdel]').forEach(b=>b.onclick=async()=>{
@@ -2357,6 +2439,8 @@ function viewHomepage(v){
     openModal(n==null?'Add banner':'Edit banner',`
      ${imageFieldHTML('banner-img','Banner image',b.image||'',true,'Size: 1600x600 best hai.')}
      ${imageFieldHTML('banner-logo','Logo pill image',b.logo||'',false,LOGO_HELP)}
+     ${field('storeName','Store name box',b.storeName||b.tag||'',{placeholder:'e.g. noon'})}
+     ${field('offerText','Offer text box',b.offerText||b.sub||'',{placeholder:'e.g. 15% Cashback on Your First Order'})}
      ${field('headline','Headline',b.headline||'',{placeholder:'e.g. UP TO 60% OFF — only if real'})}
      ${field('sub','Sub text',b.sub||'')}
      <div class="grid2"><div>${field('tag','Tag',b.tag||'',{placeholder:'e.g. Ramadan Sale'})}</div>
@@ -2366,8 +2450,9 @@ function viewHomepage(v){
     async fd=>{
       const get=k=>String(fd.get(k)||'').trim();
       const rec={image:$('#banner-img').value.trim(),logo:$('#banner-logo').value.trim(),
+        storeName:get('storeName'),offerText:get('offerText'),
         headline:get('headline'),sub:get('sub'),tag:get('tag'),cta:get('cta')||'Shop Deals',
-        link:get('link'),active:!!fd.get('active')};
+        link:get('link'),active:!!fd.get('active'),position:(b.position||n+1||home.banners.length+1)};
       if(n==null)home.banners.push(rec);else home.banners[n]=rec;
       await save('homepage','Banner saved');render();
     },'Save banner',true);

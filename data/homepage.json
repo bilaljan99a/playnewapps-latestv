@@ -168,6 +168,70 @@
     "saudi": true,
     "featured": true,
     "mostPopular": true,
-    "popularCategories": true
-  }
+    "popularCategories": true,
+    "hero": true,
+    "trendingStores": true,
+    "brandBanners": true,
+    "reviews": true,
+    "topOffers": true,
+    "trendingProducts": true,
+    "guide": true,
+    "newsletter": true
+  },
+  "hero": {
+    "title": "Coupon Codes & Deals",
+    "subtitle": "Real offers from Saudi and global stores.",
+    "searchPlaceholder": "Search stores or coupons..."
+  },
+  "titles": {
+    "trendingStores": "Trending Stores",
+    "saudi": "Saudi Arabia Stores & Offers",
+    "reviews": "Latest Reviews",
+    "topOffers": "Top Coupon Offers",
+    "featured": "Featured Partner Stores",
+    "trendingProducts": "Trending Products & Hot Deals",
+    "mostPopular": "Top Software Deals & Coupons",
+    "popularCategories": "Popular Categories",
+    "guide": "The Definitive Guide to Coupon Codes, Software Deals & In-Depth Tech Reviews",
+    "newsletter": "Never Miss a Deal or Review!"
+  },
+  "counts": {
+    "trendingStores": 12,
+    "reviews": 12,
+    "topOffers": 8,
+    "trendingProducts": 8
+  },
+  "trendingStoreIds": [],
+  "trendingTabs": [
+    "All",
+    "Saudi Arabia",
+    "Fashion",
+    "Beauty & Personal Care",
+    "Electronics",
+    "Travel",
+    "Software & Apps",
+    "VPN & Security"
+  ],
+  "topOfferIds": [],
+  "trendingProductIds": [],
+  "reviewSlugs": [],
+  "newsletter": {
+    "text": "Subscribe to our newsletter for weekly updates on the best apps, games, and software discounts.",
+    "button": "Subscribe"
+  },
+  "sectionOrder": [
+    "hero",
+    "slider",
+    "trendingStores",
+    "saudi",
+    "brandBanners",
+    "reviews",
+    "topOffers",
+    "featured",
+    "trendingProducts",
+    "mostPopular",
+    "popularCategories",
+    "guide",
+    "newsletter"
+  ]
 }
