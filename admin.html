@@ -2109,7 +2109,13 @@ function viewAmazon(v){
     ||'<tr><td colspan="6">Abhi koi Amazon product nahi. Upar link paste karke pehla add karen.</td></tr>'}
   </table></div></div>`;
   const renderDrafts=()=>{
-    $('#amz-drafts').innerHTML=amzDrafts.map((d,i)=>`<div class="panel" style="margin-top:10px">
+    const saveAllBar=amzDrafts.length?`<div class="panel" style="margin-top:10px;display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+      <b>${amzDrafts.length} product tayyar hain</b>
+      <button class="btn" id="amz-save-all">Ek click — Sab add karen (${amzDrafts.length})</button>
+      <button class="btn alt" id="amz-drop-all">Sab hata den</button>
+      <small>Title/price check karke ek click mein sab list ho jayenge, ek ek Save nahi karna parega.</small>
+      </div>`:'';
+    $('#amz-drafts').innerHTML=saveAllBar+amzDrafts.map((d,i)=>`<div class="panel" style="margin-top:10px">
       ${d.warning?`<p style="color:#b45309;margin:0 0 8px">${esc(d.warning)}</p>`:''}
       <div style="display:flex;gap:12px;flex-wrap:wrap">
       ${d.image?`<img src="${esc(d.image)}" alt="" style="width:110px;height:110px;object-fit:contain">`:''}
@@ -2133,6 +2139,25 @@ function viewAmazon(v){
       }catch(e){msg(e.message,'err')}
     });
     v.querySelectorAll('[data-amz-drop]').forEach(b=>b.onclick=()=>{amzDrafts.splice(+b.dataset.amzDrop,1);renderDrafts()});
+    const saveAllBtn=$('#amz-save-all');
+    if(saveAllBtn)saveAllBtn.onclick=async()=>{
+      if(!amzDrafts.length)return;
+      saveAllBtn.disabled=true;saveAllBtn.textContent='Sab add ho rahe hain...';
+      try{
+        const products=amzDrafts.map((d,i)=>({...d,title:$('#amz-t-'+i).value,salePrice:$('#amz-p-'+i).value,
+          category:$('#amz-c-'+i).value,image:$('#amz-im-'+i).value}));
+        const res=await amzApi('bulk-save',{products});
+        const n=(res.products||products).length;
+        amzDrafts=[];
+        msg(n+' product ek click mein list ho gaye. Commit '+String(res.commit||'').slice(0,7)+'. Live site ek minute mein update hogi.');
+        await loadFile('products');renderNav();render();
+      }catch(e){msg(e.message,'err');saveAllBtn.disabled=false;renderDrafts()}
+    };
+    const dropAllBtn=$('#amz-drop-all');
+    if(dropAllBtn)dropAllBtn.onclick=async()=>{
+      if(!await askConfirm('Sab '+amzDrafts.length+' draft hata dun?'))return;
+      amzDrafts=[];renderDrafts();
+    };
   };
   renderDrafts();
   $('#amz-fetch').onclick=async()=>{
@@ -2145,7 +2170,7 @@ function viewAmazon(v){
       catch(e){errs.push(e.message)}
     }
     renderDrafts();
-    msg(ok?ok+' product aa gaya — check karke Save karen.'+(errs.length?' Kuch nahi aaye: '+errs.join(' | '):'')
+    msg(ok?ok+' product aa gaya — check karke upar "Ek click — Sab add karen" dabayen, ya ek ek Save karen.'+(errs.length?' Kuch nahi aaye: '+errs.join(' | '):'')
           :'Koi product nahi aaya: '+errs.join(' | '),ok?'ok':'err');
   };
   v.querySelectorAll('[data-amz-del]').forEach(b=>b.onclick=async()=>{
