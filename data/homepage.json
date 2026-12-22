@@ -47,6 +47,19 @@
       "link": "/lef-cosmetics-coupons",
       "active": true,
       "position": 4
+    },
+    {
+      "image": "/assets/stores/the-luxury-closet/banner.jpg",
+      "logo": "",
+      "storeName": "The Luxury Closet",
+      "offerText": "Luxury Brands Offers",
+      "headline": "The Luxury Closet",
+      "sub": "Luxury Brands Offers",
+      "tag": "The Luxury Closet",
+      "cta": "View Offers",
+      "link": "/the-luxury-closet-coupons",
+      "active": true,
+      "position": 5
     }
   ],
   "saudiStoreIds": [
