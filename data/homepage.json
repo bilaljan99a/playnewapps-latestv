@@ -86,6 +86,19 @@
       "link": "/wondershare-filmora-coupons",
       "active": true,
       "position": 7
+    },
+    {
+      "image": "/assets/stores/lenovo/slider-20261222.jpg",
+      "logo": "",
+      "storeName": "Lenovo",
+      "offerText": "ThinkPad & Legion Offers",
+      "headline": "Lenovo",
+      "sub": "ThinkPad & Legion Offers",
+      "tag": "Lenovo",
+      "cta": "View Offers",
+      "link": "/lenovo-coupons",
+      "active": true,
+      "position": 8
     }
   ],
   "saudiStoreIds": [
