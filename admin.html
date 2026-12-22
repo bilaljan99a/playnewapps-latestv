@@ -1054,6 +1054,81 @@ document.addEventListener('pointercancel',e=>{
  const state=dragState;dragState=null;endDragVisual(state);
 });
 
+/* Homepage lists drag & drop: wahi ⠿ handle jo Offers/Stores mein hai,
+   lekin yahan order sirf list mein badalta hai — Save homepage dabane par
+   live hota hai (↑ ↓ arrows jaisa hi). Typed-but-unsaved inputs render
+   ke baad wapas bhar diye jate hain taake hero/title edits na uren. */
+function hpHandle(kind,n){
+ return `<span class="drag-handle" data-hp-drag="${kind}|${n}" title="Is handle ko pakar kar upar/neeche drag karen" aria-label="Drag karke order badlen">⠿</span>`;
+}
+let hpDrag=null;
+function hpSnapshotInputs(){
+ const snap={};
+ document.querySelectorAll('#view input[id],#view textarea[id],#view [data-hp-title],#view [data-section]').forEach(el=>{
+   const k=el.id||('title:'+el.dataset.hpTitle)||('section:'+el.dataset.section);
+   snap[k]=el.type==='checkbox'?el.checked:el.value;
+ });
+ return snap;
+}
+function hpRestoreInputs(snap){
+ document.querySelectorAll('#view input[id],#view textarea[id],#view [data-hp-title],#view [data-section]').forEach(el=>{
+   const k=el.id||('title:'+el.dataset.hpTitle)||('section:'+el.dataset.section);
+   if(!(k in snap))return;
+   if(el.type==='checkbox')el.checked=snap[k];else el.value=snap[k];
+ });
+}
+document.addEventListener('pointerdown',e=>{
+ const h=e.target.closest&&e.target.closest('[data-hp-drag]');if(!h)return;
+ if(e.pointerType==='mouse'&&e.button!==0)return;
+ const row=h.closest('tr');if(!row)return;
+ const [kind,rawIdx]=h.dataset.hpDrag.split('|');
+ hpDrag={kind,idx:Number(rawIdx),row,startY:e.clientY,active:false,targetRow:null,after:false,pointerId:e.pointerId};
+ e.preventDefault();
+});
+document.addEventListener('pointermove',e=>{
+ if(!hpDrag||e.pointerId!==hpDrag.pointerId)return;
+ if(!hpDrag.active){
+   if(Math.abs(e.clientY-hpDrag.startY)<5)return;
+   hpDrag.active=true;
+   hpDrag.row.classList.add('dragging');
+   document.body.classList.add('dragging-row');
+ }
+ e.preventDefault();
+ if(e.clientY<70)window.scrollBy(0,-14);
+ else if(e.clientY>window.innerHeight-70)window.scrollBy(0,14);
+ const el=document.elementFromPoint(e.clientX,e.clientY);
+ const row=el&&el.closest&&el.closest('tr[data-hp-drag-row]');
+ clearDropMarks();hpDrag.targetRow=null;
+ if(!row)return;
+ const [kind]=row.dataset.hpDragRow.split('|');
+ if(kind!==hpDrag.kind)return;
+ const rect=row.getBoundingClientRect();
+ const after=e.clientY>rect.top+rect.height/2;
+ hpDrag.targetRow=row;hpDrag.after=after;
+ row.classList.add(after?'drop-below':'drop-above');
+});
+document.addEventListener('pointerup',e=>{
+ if(!hpDrag||e.pointerId!==hpDrag.pointerId)return;
+ const state=hpDrag;hpDrag=null;endDragVisual(state);
+ if(!state.active||!state.targetRow)return;
+ const [kind,rawIdx]=state.targetRow.dataset.hpDragRow.split('|');
+ if(kind!==state.kind)return;
+ const home=DB.homepage||{};const arr=home[kind];
+ if(!Array.isArray(arr))return;
+ let to=Number(rawIdx)+(state.after?1:0);
+ if(state.idx<to)to-=1; // source removal shifts target up
+ to=Math.max(0,Math.min(arr.length-1,to));
+ if(to===state.idx)return;
+ const snap=hpSnapshotInputs();
+ const [item]=arr.splice(state.idx,1);arr.splice(to,0,item);
+ if(kind==='banners')arr.forEach((b,n)=>b.position=n+1);
+ render();hpRestoreInputs(snap);
+});
+document.addEventListener('pointercancel',e=>{
+ if(!hpDrag||e.pointerId!==hpDrag.pointerId)return;
+ const state=hpDrag;hpDrag=null;endDragVisual(state);
+});
+
 /* ---------- Stores list ---------- */
 let storeQ='',storePage=0,storeRegion='',storeCat='',storeFilter='',storeNetwork='',storeStatus='';
 function allCategoryNames(){
@@ -2253,17 +2328,17 @@ function viewHomepage(v){
   const storeOptions=sel=>DB.stores.map(s=>`<option value="${esc(s.id)}" ${sel===s.id?'selected':''}>${esc(s.name)}</option>`).join('');
   const listHTML=(ids,kind)=>ids.map((id,n)=>{
     const s=DB.stores.find(x=>x.id===id);
-    return `<tr><td>${n+1}</td><td>${s&&s.logo?`<img class="logo" src="${esc(s.logo)}" alt="" onerror="this.style.display='none'"> `:''}<b>${esc(s?s.name:id)}</b></td>
+    return `<tr data-hp-drag-row="${kind}|${n}"><td style="white-space:nowrap">${hpHandle(kind,n)} ${n+1}</td><td>${s&&s.logo?`<img class="logo" src="${esc(s.logo)}" alt="" onerror="this.style.display='none'"> `:''}<b>${esc(s?s.name:id)}</b></td>
     <td style="white-space:nowrap"><button class="btn alt small" data-move="${kind}:${n}:-1" ${n===0?'disabled':''}>↑</button>
     <button class="btn alt small" data-move="${kind}:${n}:1" ${n===ids.length-1?'disabled':''}>↓</button>
     <button class="btn alt small" data-remove="${kind}:${n}">Remove</button></td></tr>`}).join('')
     ||'<tr><td colspan="3">None selected.</td></tr>';
-  v.innerHTML=`<h2>Homepage</h2><p class="sub">Homepage ke SAB sections yahan se manage hote hain: hero, slider, Trending Stores, Saudi stores, Reviews, Top Coupon Offers, Featured stores, Trending Products, Top Software Deals, Popular Categories, Guide aur Newsletter. Neeche Save homepage dabayen.</p>
+  v.innerHTML=`<h2>Homepage</h2><p class="sub">Homepage ke SAB sections yahan se manage hote hain: hero, slider, Trending Stores, Saudi stores, Reviews, Top Coupon Offers, Featured stores, Trending Products, Top Software Deals, Popular Categories, Guide aur Newsletter. Har list mein <b>⠿</b> handle pakar kar drag karke order badlen (↑ ↓ bhi hain), phir neeche Save homepage dabayen.</p>
 
   <div class="panel"><div class="toolbar"><h3 style="margin:0">Hero banners / slider (${home.banners.length})</h3>
   <span class="spacer"></span><button class="btn" id="add-banner">+ Add banner</button></div>
   <table><tr><th>Image</th><th>Headline</th><th>Link</th><th>Active</th><th>Order</th><th>Actions</th></tr>
-  ${home.banners.map((b,n)=>`<tr><td>${b.image?`<img class="logo" style="width:96px;height:54px;object-fit:cover" src="${esc(b.image)}" alt="" onerror="this.style.display='none'">`:''}</td>
+  ${home.banners.map((b,n)=>`<tr data-hp-drag-row="banners|${n}"><td style="white-space:nowrap">${hpHandle('banners',n)} ${b.image?`<img class="logo" style="width:96px;height:54px;object-fit:cover" src="${esc(b.image)}" alt="" onerror="this.style.display='none'">`:''}</td>
   <td><b>${esc(b.headline||'')}</b><br><small>${esc(b.sub||'')} · ${esc(b.tag||'')}</small></td><td>${esc(b.link||'')}</td>
   <td>${b.active===false?'<span class="pill red">off</span>':'<span class="pill green">on</span>'}</td>
   <td style="white-space:nowrap"><button class="btn alt small" data-bmove="${n}:-1" ${n===0?'disabled':''}>↑</button>
@@ -2272,7 +2347,7 @@ function viewHomepage(v){
   <button class="btn danger small" data-bdel="${n}">Delete</button></td></tr>`).join('')||'<tr><td colspan="6">No banners.</td></tr>'}
   </table></div>
 
-  <div class="panel"><h3>Saudi Arabia stores (${home.saudiStoreIds.length})</h3><p><small>Ye stores homepage ke Saudi Arabia section mein isi order mein dikhte hain. Store add karte waqt Region Saudi Arabia select karne se store yahan khud aa jata hai.</small></p>
+  <div class="panel"><h3>Saudi Arabia stores (${home.saudiStoreIds.length})</h3><p><small>Ye stores homepage ke Saudi Arabia section mein isi order mein dikhte hain. Order badalne ke liye <b>⠿</b> handle pakar kar drag karen, phir Save homepage dabayen. Store add karte waqt Region Saudi Arabia select karne se store yahan khud aa jata hai.</small></p>
   <table><tr><th>#</th><th>Store</th><th>Order</th></tr>${listHTML(home.saudiStoreIds,'saudiStoreIds')}</table>
   <div class="row" style="margin-top:10px">${storeSearchInputHTML('add-saudi','Saudi store search karen')}
   <button class="btn alt small" id="add-saudi-btn">Add to Saudi section</button></div></div>
@@ -2284,7 +2359,7 @@ function viewHomepage(v){
 
   <div class="panel"><h3>Most Popular offers — one per store (${home.mostPopularOfferIds.length})</h3><p><small>Homepage ki Most Popular list. Har store ka sirf ek offer rakha jata hai taake list mein variety rahe.</small></p>
   <table><tr><th>#</th><th>Offer</th><th>Store</th><th>Order</th></tr>
-  ${home.mostPopularOfferIds.map((id,n)=>{const c=DB.coupons.find(x=>x.id===id);const sid=c?(c.storeId||(c.store&&c.store.id)):'';return `<tr><td>${n+1}</td>
+  ${home.mostPopularOfferIds.map((id,n)=>{const c=DB.coupons.find(x=>x.id===id);const sid=c?(c.storeId||(c.store&&c.store.id)):'';return `<tr data-hp-drag-row="mostPopularOfferIds|${n}"><td style="white-space:nowrap">${hpHandle('mostPopularOfferIds',n)} ${n+1}</td>
   <td>${esc(c?c.title:id)}</td><td>${esc(storeName(sid)||sid)}</td>
   <td style="white-space:nowrap"><button class="btn alt small" data-move="mostPopularOfferIds:${n}:-1" ${n===0?'disabled':''}>↑</button>
   <button class="btn alt small" data-move="mostPopularOfferIds:${n}:1" ${n===home.mostPopularOfferIds.length-1?'disabled':''}>↓</button>
@@ -2297,7 +2372,7 @@ function viewHomepage(v){
 
   <div class="panel"><h3>Popular Categories (${home.popularCategories.length})</h3>
   <table><tr><th>#</th><th>Category</th><th>Order</th></tr>
-  ${home.popularCategories.map((name,n)=>`<tr><td>${n+1}</td><td><b>${esc(name)}</b></td>
+  ${home.popularCategories.map((name,n)=>`<tr data-hp-drag-row="popularCategories|${n}"><td style="white-space:nowrap">${hpHandle('popularCategories',n)} ${n+1}</td><td><b>${esc(name)}</b></td>
   <td style="white-space:nowrap"><button class="btn alt small" data-catmove="${n}:-1" ${n===0?'disabled':''}>↑</button>
   <button class="btn alt small" data-catmove="${n}:1" ${n===home.popularCategories.length-1?'disabled':''}>↓</button>
   <button class="btn alt small" data-catremove="${n}">Remove</button></td></tr>`).join('')||'<tr><td colspan="3">None selected; static homepage categories stay.</td></tr>'}
@@ -2323,7 +2398,7 @@ function viewHomepage(v){
   <div class="panel"><h3>Top Coupon Offers (${home.topOfferIds.length?home.topOfferIds.length+' manual':'automatic'})</h3>
   <p><small>List khaali ho to automatic featured offers. Manual add karen to sirf yehi offers isi order mein.</small></p>
   <table><tr><th>#</th><th>Offer</th><th>Store</th><th>Order</th></tr>
-  ${home.topOfferIds.map((id,n)=>{const c=DB.coupons.find(x=>x.id===id);const sid=c?(c.storeId||(c.store&&c.store.id)):'';return `<tr><td>${n+1}</td>
+  ${home.topOfferIds.map((id,n)=>{const c=DB.coupons.find(x=>x.id===id);const sid=c?(c.storeId||(c.store&&c.store.id)):'';return `<tr data-hp-drag-row="topOfferIds|${n}"><td style="white-space:nowrap">${hpHandle('topOfferIds',n)} ${n+1}</td>
   <td>${esc(c?c.title:id)}</td><td>${esc(storeName(sid)||sid)}</td>
   <td style="white-space:nowrap"><button class="btn alt small" data-move="topOfferIds:${n}:-1" ${n===0?'disabled':''}>↑</button>
   <button class="btn alt small" data-move="topOfferIds:${n}:1" ${n===home.topOfferIds.length-1?'disabled':''}>↓</button>
@@ -2337,7 +2412,7 @@ function viewHomepage(v){
   <div class="panel"><h3>Trending Products &amp; Hot Deals (${home.trendingProductIds.length?home.trendingProductIds.length+' manual':'automatic'})</h3>
   <p><small>List khaali ho to automatic products. Manual add karen to sirf yehi products isi order mein. Naya product pehle Products / Amazon Auto-List se add karen.</small></p>
   <table><tr><th>#</th><th>Product</th><th>Order</th></tr>
-  ${home.trendingProductIds.map((id,n)=>{const pr=(DB.products||[]).find(x=>x.id===id);return `<tr><td>${n+1}</td>
+  ${home.trendingProductIds.map((id,n)=>{const pr=(DB.products||[]).find(x=>x.id===id);return `<tr data-hp-drag-row="trendingProductIds|${n}"><td style="white-space:nowrap">${hpHandle('trendingProductIds',n)} ${n+1}</td>
   <td>${esc(pr?pr.title:id)}</td>
   <td style="white-space:nowrap"><button class="btn alt small" data-move="trendingProductIds:${n}:-1" ${n===0?'disabled':''}>↑</button>
   <button class="btn alt small" data-move="trendingProductIds:${n}:1" ${n===home.trendingProductIds.length-1?'disabled':''}>↓</button>
@@ -2360,9 +2435,9 @@ function viewHomepage(v){
   <label>Text</label><input id="hp-news-text" value="${esc(home.newsletter.text)}">
   <label>Button text</label><input id="hp-news-button" value="${esc(home.newsletter.button)}" style="max-width:220px"></div>
 
-  <div class="panel"><h3>Homepage sections — order + show / hide</h3><p><small>↑ ↓ se section upar/neeche karen. Tick wala section homepage par dikhega, untick wala chhup jayega. Data delete nahi hota. Change ke baad neeche Save homepage dabayen.</small></p>
+  <div class="panel"><h3>Homepage sections — order + show / hide</h3><p><small><b>⠿</b> handle drag karke ya ↑ ↓ se section upar/neeche karen. Tick wala section homepage par dikhega, untick wala chhup jayega. Data delete nahi hota. Change ke baad neeche Save homepage dabayen.</small></p>
   <table><tr><th>#</th><th>Section</th><th>Show</th><th>Order</th></tr>
-  ${home.sectionOrder.map((k,n)=>`<tr><td>${n+1}</td><td><b>${esc(SECTION_LABELS[k])}</b></td>
+  ${home.sectionOrder.map((k,n)=>`<tr data-hp-drag-row="sectionOrder|${n}"><td style="white-space:nowrap">${hpHandle('sectionOrder',n)} ${n+1}</td><td><b>${esc(SECTION_LABELS[k])}</b></td>
   <td><input type="checkbox" data-section="${k}" ${home.sections[k]?'checked':''}></td>
   <td style="white-space:nowrap"><button class="btn alt small" data-secmove="${n}:-1" ${n===0?'disabled':''}>↑</button>
   <button class="btn alt small" data-secmove="${n}:1" ${n===home.sectionOrder.length-1?'disabled':''}>↓</button></td></tr>`).join('')}
@@ -2386,6 +2461,7 @@ function viewHomepage(v){
     home.counts={trendingStores:+$('#hp-count-trending').value||12,reviews:+$('#hp-count-reviews').value||12,topOffers:+$('#hp-count-topoffers').value||8,trendingProducts:+$('#hp-count-products').value||8};
     home.trendingTabs=$('#hp-trending-tabs').value.split(',').map(x=>x.trim()).filter(Boolean);
     home.reviewSlugs=$('#hp-review-slugs').value.split(/\s+/).map(x=>x.trim().replace(/^\//,'')).filter(Boolean);
+    home.banners.forEach((b,n)=>b.position=n+1);
     try{await save('homepage','Homepage saved');render()}catch(e){msg(e.message,'err')}
   };
   $('#save-home').onclick=saveHome;
@@ -2399,7 +2475,8 @@ function viewHomepage(v){
   v.querySelectorAll('[data-bmove]').forEach(b=>b.onclick=()=>{
     const [n,dir]=b.dataset.bmove.split(':');const i=+n,j=i+ +dir;
     if(j<0||j>=home.banners.length)return;
-    [home.banners[i],home.banners[j]]=[home.banners[j],home.banners[i]];render();
+    [home.banners[i],home.banners[j]]=[home.banners[j],home.banners[i]];
+    home.banners.forEach((b,n)=>b.position=n+1);render();
   });
   $('#add-saudi-btn').onclick=()=>{const id=storeIdFromName($('#add-saudi').value);if(!id){msg('Store list mein se select karen — naam type karke matching store par click karen.','warn');return}if(!home.saudiStoreIds.includes(id))home.saudiStoreIds.push(id);render()};
   $('#add-feat-btn').onclick=()=>{const id=storeIdFromName($('#add-feat').value);if(!id){msg('Store list mein se select karen — naam type karke matching store par click karen.','warn');return}if(!home.featuredStoreIds.includes(id))home.featuredStoreIds.push(id);render()};
