@@ -23,8 +23,14 @@
   function heroText(discount) {
     var d = String(discount || '').trim();
     if (!d) return 'DEAL';
-    var m = d.match(/(\d+(?:\.\d+)?%|\d+(?:\.\d+)?\s*(?:SAR|SR|AED|USD)|\$\d+(?:\.\d+)?|BOGO)/i); if (!m && /free\s*(shipping|delivery)/i.test(d)) return 'FREE SHIPPING'; if (!m && /free/i.test(d)) return 'FREE';
-    return m ? m[1].toUpperCase() : 'SALE';
+    if (/free\s*(shipping|delivery)/i.test(d)) return 'FREE SHIPPING';
+    if (/best\s*price/i.test(d)) return 'BEST PRICE';
+    if (/low\s*price|lowest/i.test(d)) return 'LOW PRICE';
+    var m = d.match(/(\d+(?:\.\d+)?%|\d+(?:\.\d+)?\s*(?:SAR|SR|AED|USD)|\$\d+(?:\.\d+)?|BOGO)/i);
+    if (m) return m[1].toUpperCase();
+    if (/sale/i.test(d)) return 'SALE';
+    if (/free/i.test(d)) return 'FREE';
+    return 'DEAL';
   }
   // Discount tile font auto-fit: long words (FREE SHIPPING) shrink so text
   // never breaks mid-word (FREE / SHIP / PING).
@@ -48,8 +54,8 @@
       '.pna-offer-main{display:flex;align-items:center;gap:20px}' +
       '.pna-offer-logo{width:128px;min-height:76px;flex-shrink:0;border:1px solid #eef2f7;border-radius:10px;display:flex;align-items:center;justify-content:center;padding:10px;box-sizing:border-box;background:#fff}' +
       '.pna-offer-logo img{max-width:100%;max-height:56px;object-fit:contain}' +
-      '.pna-offer-tile{width:96px;min-height:76px;flex-shrink:0;background:#14213d;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:8px;box-sizing:border-box;overflow:hidden}' +
-      '.pna-offer-tile b{font-weight:800;line-height:1.15;word-break:keep-all;overflow-wrap:normal;hyphens:none}' +
+      '.pna-offer-tile{width:112px;min-width:112px;min-height:84px;flex-shrink:0;background:#14213d;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:10px 6px;box-sizing:border-box;overflow:visible}' +
+      '.pna-offer-tile b{font-weight:800;line-height:1.2;letter-spacing:.2px;word-break:keep-all;overflow-wrap:normal;hyphens:none}' +
       '.pna-offer-body{flex:1;min-width:0}' +
       '.pna-offer-title{font-size:18px;font-weight:600;color:#0f172a;line-height:1.35;margin:0 0 4px}' +
       '.pna-offer-title a{color:inherit;text-decoration:none}' +
@@ -83,7 +89,7 @@
       '@media(max-width:640px){html,body{overflow-x:hidden}img,table{max-width:100%}.pna-offer-main{gap:12px}.pna-offer-title{font-size:16px}}' +
       '.pna-expired-head{font-size:20px;font-weight:600;color:#4b5565;margin:32px 0 16px}' +
       '.pna-expired{opacity:.55;filter:grayscale(.4)}' +
-      '@media(max-width:640px){.pna-offer{padding:16px}.pna-offer-main{flex-wrap:wrap}.pna-offer-logo{width:96px;min-height:60px}.pna-offer-tile{width:84px;min-height:64px}' +
+      '@media(max-width:640px){.pna-offer{padding:16px}.pna-offer-main{flex-wrap:wrap}.pna-offer-logo{width:96px;min-height:60px}.pna-offer-tile{width:98px;min-width:98px;min-height:76px;padding:8px 5px}' +
       '.pna-offer-action{width:100%;margin-top:14px}.pna-offer-action .code-reveal-wrapper{width:100%}.pna-offer-action .hidden-code-mask{flex:1}' +
       '.pna-offer-action .pna-get-deal{width:100%;justify-content:center;box-sizing:border-box}.pna-offer-sort{margin-inline-start:0}}';
     document.head.appendChild(st);
@@ -107,7 +113,7 @@
     var hero = heroText((c.discount||'')+' '+(c.title||'')+' '+(c.type||''));
     var left = false && storeLogo
       ? '<div class="pna-offer-logo"><img src="' + esc(storeLogo) + '" alt="" loading="lazy"></div>'
-      : '<div class="pna-offer-tile"><b style="font-size:' + tileFont(hero) + 'px">' + esc(hero) + '</b>' +
+      : '<div class="pna-offer-tile"><b style="font-size:' + tileFont(hero) + 'px">' + esc(hero).replace(/ /g,'<br>') + '</b>' +
           (/OFF/i.test(c.discount || '') && !/OFF/i.test(hero) ? '<span style="font-size:11px;font-weight:600;letter-spacing:1px">OFF</span>' : '') + '</div>';
     return '<article class="deal-card pna-admin-offer pna-offer">' +
       '<div class="pna-offer-main">' + left +
