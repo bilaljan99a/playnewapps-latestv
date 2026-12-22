@@ -304,6 +304,22 @@
 <link rel="shortcut icon" href="/assets/images/favicon.ico">
 </head>
 <body>
+<script>
+/* Amazon Auto-List is an admin-only tool: no admin login, no tool. */
+(function(){
+  var t='';try{t=sessionStorage.getItem('pna_admin_token')||''}catch(e){}
+  if(!t){location.replace('/admin?page=amazon-auto-list');return}
+  var origFetch=window.fetch;
+  window.fetch=function(url,opts){
+    opts=opts||{};
+    if(typeof url==='string'&&url.indexOf('/api/amazon/')===0){
+      opts.headers=Object.assign({},opts.headers||{},{'Authorization':'Bearer '+t});
+    }
+    return origFetch(url,opts);
+  };
+})();
+</script>
+
 
     <!-- Simple Top Header -->
     <header class="header" id="header">

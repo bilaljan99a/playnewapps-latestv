@@ -706,7 +706,7 @@ function wireCounts(pairs){pairs.forEach(([name,limit])=>charCount('f-'+name,lim
 
 /* ---------- URL routing: /admin?page=stores&edit=edrawsoft&tab=content ---------- */
 const PAGE_SLUGS={dash:'dashboard',stores:'stores',offers:'offers',cats:'categories',types:'coupon-types',
- blog:'blog',products:'products',slider:'slider',homepage:'homepage',networks:'networks',
+ blog:'blog',products:'products',amazon:'amazon-auto-list',slider:'slider',homepage:'homepage',networks:'networks',
  redirects:'redirects','activity':'activity-log',backup:'backup',settings:'settings',users:'users'};
 const SLUG_VIEWS=Object.fromEntries(Object.entries(PAGE_SLUGS).map(([v,slug])=>[slug,v]));
 let applyingRoute=false;
@@ -800,7 +800,7 @@ window.addEventListener('popstate',()=>{if(ME)applyRoute()});
 const NAV=[
  ['dash','▦','Dashboard'],['stores','·','Stores'],['offers','·','Offers & Coupons'],
  ['cats','·','Categories'],['types','·','Coupon Types'],['blog','·','Blog'],
- ['products','·','Products'],['slider','·','Slider'],['homepage','·','Homepage'],['networks','·','Networks'],
+ ['products','·','Products'],['amazon','·','Amazon Auto-List'],['slider','·','Slider'],['homepage','·','Homepage'],['networks','·','Networks'],
  ['redirects','·','Redirects'],['activity','·','Activity Log'],['backup','·','Backup'],
  ['settings','·','Settings'],['users','·','Users & Access']
 ];
@@ -2079,6 +2079,82 @@ function prodForm(idx){if(idx==null)openRoute('products',{add:1});else openRoute
   wireImageField('prod-img','products',()=>slugify($('#f-title').value),{square:800});
 }
 
+/* ---------- Amazon Auto-List (password-protected admin tool) ---------- */
+let amzDrafts=[];
+async function amzApi(path,body){
+  const r=await fetch('/api/amazon/'+path,{method:body?'POST':'GET',
+    headers:{'Content-Type':'application/json','Authorization':'Bearer '+token},
+    body:body?JSON.stringify(body):undefined});
+  const d=await r.json().catch(()=>({}));
+  if(!r.ok)throw new Error(d.error||('Server error '+r.status));
+  return d;
+}
+function viewAmazon(v){
+  const mine=DB.products.filter(p=>p.source==='amazon'||p.asin);
+  v.innerHTML=`<h2>Amazon Auto-List</h2>
+  <p class="sub">Amazon product ka link ya ASIN paste karen — title, price aur image auto aa jayega. Check karke save karen, product Products mein list ho jayega. Ye tool sirf admin login ke andar hai.</p>
+  <div class="panel"><div class="toolbar">
+    <input id="amz-url" placeholder="Amazon link ya ASIN paste karen, ek line mein ek (bulk bhi chalega)" style="flex:1;min-width:260px">
+    <button class="btn" id="amz-fetch">Fetch product</button>
+  </div>
+  <textarea id="amz-bulk" rows="3" placeholder="Bulk: har line mein ek Amazon link / ASIN" style="width:100%"></textarea>
+  <div id="amz-drafts"></div></div>
+  <div class="panel"><h3>Amazon products (${mine.length})</h3>
+  <div style="overflow:auto"><table><tr><th>Image</th><th>Product</th><th>ASIN</th><th>Price</th><th>Status</th><th>Actions</th></tr>
+  ${mine.map(p=>`<tr><td>${p.image?`<img class="logo" src="${esc(p.image)}" alt="" onerror="this.style.display='none'">`:''}</td>
+    <td><b>${esc(p.title||'')}</b></td><td>${esc(p.asin||'')}</td><td>${esc(p.salePrice||'')}</td>
+    <td>${p.status==='inactive'?'<span class="pill red">inactive</span>':'<span class="pill green">active</span>'}</td>
+    <td style="white-space:nowrap"><a class="btn alt small" href="${esc(p.affiliateUrl||'#')}" target="_blank" rel="noopener">Amazon</a>
+    <button class="btn danger small" data-amz-del="${esc(p.asin||p.id||'')}">Delete</button></td></tr>`).join('')
+    ||'<tr><td colspan="6">Abhi koi Amazon product nahi. Upar link paste karke pehla add karen.</td></tr>'}
+  </table></div></div>`;
+  const renderDrafts=()=>{
+    $('#amz-drafts').innerHTML=amzDrafts.map((d,i)=>`<div class="panel" style="margin-top:10px">
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+      ${d.image?`<img src="${esc(d.image)}" alt="" style="width:110px;height:110px;object-fit:contain">`:''}
+      <div style="flex:1;min-width:240px">
+      <label>Title</label><input id="amz-t-${i}" value="${esc(d.title||'')}" style="width:100%">
+      <div class="grid2"><div><label>Price (jo Amazon par hai, wahi likhen)</label><input id="amz-p-${i}" value="${esc(d.salePrice||'')}"></div>
+      <div><label>Category</label><input id="amz-c-${i}" value="${esc(d.category||'Amazon Products')}"></div></div>
+      <label>Image URL</label><input id="amz-im-${i}" value="${esc(d.image||'')}" style="width:100%">
+      <small>ASIN: ${esc(d.asin||'')} · Link: ${esc(d.affiliateUrl||'')}</small><br>
+      <button class="btn" data-amz-save="${i}">Save &amp; list product</button>
+      <button class="btn alt" data-amz-drop="${i}">Hata den</button>
+      </div></div></div>`).join('');
+    v.querySelectorAll('[data-amz-save]').forEach(b=>b.onclick=async()=>{
+      const i=+b.dataset.amzSave,d=amzDrafts[i];
+      try{
+        const res=await amzApi('save',{product:{...d,title:$('#amz-t-'+i).value,salePrice:$('#amz-p-'+i).value,
+          category:$('#amz-c-'+i).value,image:$('#amz-im-'+i).value}});
+        amzDrafts.splice(i,1);
+        msg('Amazon product list ho gaya. Commit '+String(res.commit||'').slice(0,7)+'. Live site ek minute mein update hogi.');
+        await loadFile('products');renderNav();render();
+      }catch(e){msg(e.message,'err')}
+    });
+    v.querySelectorAll('[data-amz-drop]').forEach(b=>b.onclick=()=>{amzDrafts.splice(+b.dataset.amzDrop,1);renderDrafts()});
+  };
+  renderDrafts();
+  $('#amz-fetch').onclick=async()=>{
+    const lines=[...($('#amz-url').value+'\n'+$('#amz-bulk').value).split('\n')].map(s=>s.trim()).filter(Boolean);
+    if(!lines.length){msg('Pehle Amazon link ya ASIN paste karen.','err');return}
+    msg('Amazon se product la raha hun...','warn');
+    let ok=0;const errs=[];
+    for(const line of lines){
+      try{const d=await amzApi('fetch',{url:line});amzDrafts.unshift(d.product);ok++}
+      catch(e){errs.push(e.message)}
+    }
+    renderDrafts();
+    msg(ok?ok+' product aa gaya — check karke Save karen.'+(errs.length?' Kuch nahi aaye: '+errs.join(' | '):'')
+          :'Koi product nahi aaya: '+errs.join(' | '),ok?'ok':'err');
+  };
+  v.querySelectorAll('[data-amz-del]').forEach(b=>b.onclick=async()=>{
+    if(!await askConfirm('Delete this Amazon product?'))return;
+    try{await amzApi('delete',{asin:b.dataset.amzDel,id:b.dataset.amzDel});
+      await loadFile('products');renderNav();render();msg('Amazon product delete ho gaya.')}
+    catch(e){msg(e.message,'err')}
+  });
+}
+
 /* ---------- Slider ---------- */
 function viewSlider(v){
   const home=DB.homepage||{};home.banners=home.banners||[];DB.homepage=home;
@@ -2605,7 +2681,7 @@ async function viewUsers(v){
 
 /* ---------- render + init ---------- */
 const VIEWS={dash:viewDash,stores:viewStores,offers:viewOffers,cats:viewCats,types:viewTypes,
-  blog:viewBlog,products:viewProducts,slider:viewSlider,homepage:viewHomepage,networks:viewNetworks,
+  blog:viewBlog,products:viewProducts,amazon:viewAmazon,slider:viewSlider,homepage:viewHomepage,networks:viewNetworks,
   redirects:viewRedirects,activity:viewActivity,backup:viewBackup,settings:viewSettings,users:viewUsers};
 let pnaDepth=0;const _pushRoute=pushRoute;pushRoute=function(v,p,r){if(!r)pnaDepth++;_pushRoute(v,p,r)};
 document.addEventListener('click',e=>{if(e.target&&e.target.id==='pna-back'){if(pnaDepth>0){pnaDepth--;history.back()}else go('dash')}});
