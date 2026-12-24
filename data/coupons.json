@@ -4075,13 +4075,17 @@
   },
   {
     "id": "tlc-shoes-apparel-sale",
-    "store": "the-luxury-closet",
+    "store": {
+      "id": "the-luxury-closet",
+      "name": "The Luxury Closet",
+      "logo": "/assets/stores/the-luxury-closet/logo.svg"
+    },
     "storeId": "the-luxury-closet",
     "title": "Up to 85% OFF Designer Shoes & Runway Apparel",
     "description": "Step out in authentic Christian Louboutin red soles, Gucci sneakers, Manolo Blahnik pumps, and luxury runway dresses with price cuts reaching 85% off.",
-    "code": "SHOES85",
+    "code": "",
     "discount": "85% OFF",
-    "type": "code",
+    "type": "deal",
     "category": "Fashion",
     "verified": true,
     "featured": false,
@@ -4090,8 +4094,10 @@
     "affiliateUrl": "https://ad.admitad.com/g/quh26xvvn8b68b264a764413e8fc1b/?ulp=https://theluxurycloset.com/women/shoes",
     "url": "https://ad.admitad.com/g/quh26xvvn8b68b264a764413e8fc1b/?ulp=https://theluxurycloset.com/women/shoes",
     "expiryDate": "2026-12-31",
-    "status": "Active",
-    "terms": "Cleaned, sanitized, and authenticated prior to shipment."
+    "status": "active",
+    "terms": "Cleaned, sanitized, and authenticated prior to shipment.",
+    "image": "",
+    "isFeatured": false
   },
   {
     "id": "tlc-free-worldwide-shipping",
