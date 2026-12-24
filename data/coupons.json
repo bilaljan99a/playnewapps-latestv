@@ -1,5 +1,235 @@
 [
   {
+    "id": "stc-tv-1798103952432-0",
+    "storeId": "stc-tv",
+    "store": {
+      "id": "stc-tv",
+      "name": "STC TV",
+      "logo": "https://play-lh.googleusercontent.com/T5vayRn8AmY9A2eA-cUw-0yasMlupLqYDYctf6DJsVYVeoRWOW6uPVsz_m0mu-8t4DQKhMUhp1KAZGHx3MT1kcI=s0-br30"
+    },
+    "type": "deal",
+    "title": "stc tv Basic Subscription Free for a Limited Time",
+    "code": "",
+    "discount": "FREE",
+    "description": "Basic free limited-time on stc KSA, Full HD, up to 4 devices, 2 simultaneous, limited movies, series and premium channels.",
+    "category": "Entertainment",
+    "categories": [
+      "Entertainment"
+    ],
+    "status": "active",
+    "link": "https://www.stc.com.sa/en/personal/lifestyle/stctv.html",
+    "affiliateUrl": "https://www.stc.com.sa/en/personal/lifestyle/stctv.html",
+    "url": "https://www.stc.com.sa/en/personal/lifestyle/stctv.html",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "stc-tv-1798103952432-1",
+    "storeId": "stc-tv",
+    "store": {
+      "id": "stc-tv",
+      "name": "STC TV",
+      "logo": "https://play-lh.googleusercontent.com/T5vayRn8AmY9A2eA-cUw-0yasMlupLqYDYctf6DJsVYVeoRWOW6uPVsz_m0mu-8t4DQKhMUhp1KAZGHx3MT1kcI=s0-br30"
+    },
+    "type": "deal",
+    "title": "stc tv Premium Free for Eligible Postpaid and Tamayouz Customers",
+    "code": "",
+    "discount": "FREE",
+    "description": "Premium free for eligible higher postpaid and Tamayouz customers; eligibility checked by your stc plan. Sign in with your mobile number if eligible.",
+    "category": "Entertainment",
+    "categories": [
+      "Entertainment"
+    ],
+    "status": "active",
+    "link": "https://www.stc.com.sa/en/personal/lifestyle/stctv.html",
+    "affiliateUrl": "https://www.stc.com.sa/en/personal/lifestyle/stctv.html",
+    "url": "https://www.stc.com.sa/en/personal/lifestyle/stctv.html",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "stc-tv-1798103952432-2",
+    "storeId": "stc-tv",
+    "store": {
+      "id": "stc-tv",
+      "name": "STC TV",
+      "logo": "https://play-lh.googleusercontent.com/T5vayRn8AmY9A2eA-cUw-0yasMlupLqYDYctf6DJsVYVeoRWOW6uPVsz_m0mu-8t4DQKhMUhp1KAZGHx3MT1kcI=s0-br30"
+    },
+    "type": "deal",
+    "title": "stc tv Premium Special Offer SAR 15 per Month",
+    "code": "",
+    "discount": "SAR 15/MONTH",
+    "description": "Other customers get Premium SAR 15/month limited time: 4K compatible, 4 simultaneous, 14-day replay, offline viewing and casting.",
+    "category": "Entertainment",
+    "categories": [
+      "Entertainment"
+    ],
+    "status": "active",
+    "link": "https://www.stc.com.sa/en/personal/lifestyle/stctv.html",
+    "affiliateUrl": "https://www.stc.com.sa/en/personal/lifestyle/stctv.html",
+    "url": "https://www.stc.com.sa/en/personal/lifestyle/stctv.html",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "stc-tv-1798103952432-3",
+    "storeId": "stc-tv",
+    "store": {
+      "id": "stc-tv",
+      "name": "STC TV",
+      "logo": "https://play-lh.googleusercontent.com/T5vayRn8AmY9A2eA-cUw-0yasMlupLqYDYctf6DJsVYVeoRWOW6uPVsz_m0mu-8t4DQKhMUhp1KAZGHx3MT1kcI=s0-br30"
+    },
+    "type": "deal",
+    "title": "stc tv Premium Free Trial, Then SAR 14.99 per Month in the App",
+    "code": "",
+    "discount": "FREE TRIAL",
+    "description": "Saudi App Store limited-time Premium free trial, then SAR 14.99/month via iTunes billing, auto-renewing unless turned off 24 hours before period end.",
+    "category": "Entertainment",
+    "categories": [
+      "Entertainment"
+    ],
+    "status": "active",
+    "link": "https://apps.apple.com/sa/app/stc-tv/id1315586892",
+    "affiliateUrl": "https://apps.apple.com/sa/app/stc-tv/id1315586892",
+    "url": "https://apps.apple.com/sa/app/stc-tv/id1315586892",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "stc-tv-1798103952432-4",
+    "storeId": "stc-tv",
+    "store": {
+      "id": "stc-tv",
+      "name": "STC TV",
+      "logo": "https://play-lh.googleusercontent.com/T5vayRn8AmY9A2eA-cUw-0yasMlupLqYDYctf6DJsVYVeoRWOW6uPVsz_m0mu-8t4DQKhMUhp1KAZGHx3MT1kcI=s0-br30"
+    },
+    "type": "deal",
+    "title": "stc tv Premium Monthly Subscription SAR 15.00 In-App",
+    "code": "",
+    "discount": "SAR 15.00",
+    "description": "Premium Monthly listed SAR 15.00 among Saudi App Store in-app purchases; confirm your Apple account price at purchase.",
+    "category": "Entertainment",
+    "categories": [
+      "Entertainment"
+    ],
+    "status": "active",
+    "link": "https://apps.apple.com/sa/app/stc-tv/id1315586892",
+    "affiliateUrl": "https://apps.apple.com/sa/app/stc-tv/id1315586892",
+    "url": "https://apps.apple.com/sa/app/stc-tv/id1315586892",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "stc-tv-1798103952432-5",
+    "storeId": "stc-tv",
+    "store": {
+      "id": "stc-tv",
+      "name": "STC TV",
+      "logo": "https://play-lh.googleusercontent.com/T5vayRn8AmY9A2eA-cUw-0yasMlupLqYDYctf6DJsVYVeoRWOW6uPVsz_m0mu-8t4DQKhMUhp1KAZGHx3MT1kcI=s0-br30"
+    },
+    "type": "deal",
+    "title": "stc tv Monthly Subscription SAR 32.99 In-App",
+    "code": "",
+    "discount": "SAR 32.99",
+    "description": "Separate Monthly Subscription in-app purchase SAR 32.99; read in-app package details before buying this tier.",
+    "category": "Entertainment",
+    "categories": [
+      "Entertainment"
+    ],
+    "status": "active",
+    "link": "https://apps.apple.com/sa/app/stc-tv/id1315586892",
+    "affiliateUrl": "https://apps.apple.com/sa/app/stc-tv/id1315586892",
+    "url": "https://apps.apple.com/sa/app/stc-tv/id1315586892",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "stc-tv-1798103952432-6",
+    "storeId": "stc-tv",
+    "store": {
+      "id": "stc-tv",
+      "name": "STC TV",
+      "logo": "https://play-lh.googleusercontent.com/T5vayRn8AmY9A2eA-cUw-0yasMlupLqYDYctf6DJsVYVeoRWOW6uPVsz_m0mu-8t4DQKhMUhp1KAZGHx3MT1kcI=s0-br30"
+    },
+    "type": "deal",
+    "title": "stc tv 48 Hours of Access from SAR 14.99",
+    "code": "",
+    "discount": "48 HOURS",
+    "description": "Short-access in-app purchases SAR 14.99 / 21.99 / 77.99 for different content; check which content each unlocks in the app.",
+    "category": "Entertainment",
+    "categories": [
+      "Entertainment"
+    ],
+    "status": "active",
+    "link": "https://apps.apple.com/sa/app/stc-tv/id1315586892",
+    "affiliateUrl": "https://apps.apple.com/sa/app/stc-tv/id1315586892",
+    "url": "https://apps.apple.com/sa/app/stc-tv/id1315586892",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "stc-tv-1798103952432-7",
+    "storeId": "stc-tv",
+    "store": {
+      "id": "stc-tv",
+      "name": "STC TV",
+      "logo": "https://play-lh.googleusercontent.com/T5vayRn8AmY9A2eA-cUw-0yasMlupLqYDYctf6DJsVYVeoRWOW6uPVsz_m0mu-8t4DQKhMUhp1KAZGHx3MT1kcI=s0-br30"
+    },
+    "type": "deal",
+    "title": "Ring of Fire Access SAR 79.99 in the stc tv App",
+    "code": "",
+    "discount": "SAR 79.99",
+    "description": "Ring of Fire listed SAR 79.99 in Saudi App Store in-app purchases; confirm event date and viewing window in the app.",
+    "category": "Entertainment",
+    "categories": [
+      "Entertainment"
+    ],
+    "status": "active",
+    "link": "https://apps.apple.com/sa/app/stc-tv/id1315586892",
+    "affiliateUrl": "https://apps.apple.com/sa/app/stc-tv/id1315586892",
+    "url": "https://apps.apple.com/sa/app/stc-tv/id1315586892",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "stc-tv-1798103952432-8",
+    "storeId": "stc-tv",
+    "store": {
+      "id": "stc-tv",
+      "name": "STC TV",
+      "logo": "https://play-lh.googleusercontent.com/T5vayRn8AmY9A2eA-cUw-0yasMlupLqYDYctf6DJsVYVeoRWOW6uPVsz_m0mu-8t4DQKhMUhp1KAZGHx3MT1kcI=s0-br30"
+    },
+    "type": "deal",
+    "title": "STC TV 3.0 Box SAR 249, 50% Off SAR 499, VAT Included",
+    "code": "",
+    "discount": "50% OFF",
+    "description": "Official stc store: Android TV, Wi-Fi 6, Dolby Vision/HDR, SAR 249 was SAR 499 including 15% VAT.",
+    "category": "Entertainment",
+    "categories": [
+      "Entertainment"
+    ],
+    "status": "active",
+    "link": "https://www.stc.com.sa/content/stc-public-store/sa/en/public-store-landing-page/product-list/product-detail.html?&productId=PRS1121237&categoryId=TVsandEntertainment",
+    "affiliateUrl": "https://www.stc.com.sa/content/stc-public-store/sa/en/public-store-landing-page/product-list/product-detail.html?&productId=PRS1121237&categoryId=TVsandEntertainment",
+    "url": "https://www.stc.com.sa/content/stc-public-store/sa/en/public-store-landing-page/product-list/product-detail.html?&productId=PRS1121237&categoryId=TVsandEntertainment",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "stc-tv-1798103952432-9",
+    "storeId": "stc-tv",
+    "store": {
+      "id": "stc-tv",
+      "name": "STC TV",
+      "logo": "https://play-lh.googleusercontent.com/T5vayRn8AmY9A2eA-cUw-0yasMlupLqYDYctf6DJsVYVeoRWOW6uPVsz_m0mu-8t4DQKhMUhp1KAZGHx3MT1kcI=s0-br30"
+    },
+    "type": "deal",
+    "title": "Selected Baity Packages Include Complimentary Streaming",
+    "code": "",
+    "discount": "BUNDLE",
+    "description": "Selected Baity packages include complimentary Netflix, MBC Shahid, Disney+, Thmanyah Premium and OSN+ per stc KSA; check your exact Baity plan.",
+    "category": "Entertainment",
+    "categories": [
+      "Entertainment"
+    ],
+    "status": "active",
+    "link": "https://www.stc.com.sa/en/personal/lifestyle/stctv.html",
+    "affiliateUrl": "https://www.stc.com.sa/en/personal/lifestyle/stctv.html",
+    "url": "https://www.stc.com.sa/en/personal/lifestyle/stctv.html",
+    "expiryDate": "2027-12-31"
+  },
+  {
     "id": "tod-1798103244162-0",
     "storeId": "tod",
     "store": {
