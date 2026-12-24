@@ -31,28 +31,7 @@
       "Use EdrawMax Online's free tier to collaborate and test features directly in your browser before committing to a desktop license.",
       "Enterprises and teams with 5+ seats can request volume quote discounts saving 25% or more on multi-user licenses."
     ],
-    "faqs": [
-      {
-        "question": "How do I apply a promo code on Edrawsoft?",
-        "answer": "Select your desired software (EdrawMax, EdrawMind, or the All-in-One Bundle) on Edrawsoft.com and proceed to checkout. On the order review page, locate the \"I have a coupon\" or \"Discount Code\" checkbox, paste your code revealed on PlayNewApps, and click \"Apply\" to see your instant savings reflected before payment."
-      },
-      {
-        "question": "Can EdrawMax replace Microsoft Visio?",
-        "answer": "Yes. EdrawMax is widely considered the leading Visio alternative. It natively imports and exports .vsd and .vsdx files, features over 15,000 professional vector symbols across 280+ diagram categories, and costs a fraction of Microsoft Visio's recurring subscription fees."
-      },
-      {
-        "question": "What is the best Edrawsoft discount available today?",
-        "answer": "The best deal is the All-Platform Perpetual Bundle which saves up to 60% off combined standalone pricing, plus exclusive 20% off promo code valid on select software packages."
-      },
-      {
-        "question": "Does Edrawsoft offer a money-back guarantee?",
-        "answer": "Yes, Wondershare Edrawsoft offers an official 30-day money-back guarantee on software purchases, ensuring complete peace of mind."
-      },
-      {
-        "question": "Is Edrawsoft available on Mac and Linux?",
-        "answer": "Yes. Edrawsoft provides native desktop applications for Windows, macOS (including Apple Silicon M1/M2/M3/M4 chips), Linux, as well as a fully-featured cloud browser web app."
-      }
-    ],
+    "faqs": [],
     "coupons": [
       {
         "id": "edraw-bundle-60",
