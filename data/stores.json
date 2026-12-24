@@ -7206,5 +7206,30 @@
     "region": "Saudi Arabia",
     "featured": false,
     "isFeatured": false
+  },
+  {
+    "id": "option-b",
+    "name": "Option B",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "https://cdn.salla.sa/mqrGa/Fkei7wQcWpgKHYZXsDxCrqPhJ0ILbCPWmuKI9CHN.png",
+    "website": "https://option-b.shop/ar",
+    "storeUrl": "/option-b-coupons",
+    "affiliateLink": "https://option-b.shop/ar",
+    "affiliateUrl": "https://option-b.shop/ar",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "about": "Option B (متجر عطور اوبشن بي) is a Saudi fragrance label offering perfumes inspired by famous international scents at everyday SAR prices, plus all-over sprays, musk, makeup and gift sets, sold online at option-b.shop and through branches in the Kingdom.",
+    "shortDescription": "Option B is a Saudi perfume and beauty store selling inspired fragrances, all-over body and hair sprays, musk, makeup and gift collections, with delivery across Saudi Arabia, cash on delivery and Tabby/Tamara instalments.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "Option B Coupon Code Saudi Arabia | PlayNewApps",
+    "seoDescription": "Shop Option B Saudi Arabia inspired perfumes, all-over sprays, musk, makeup and gift sets. SAR deals, COD, mada, Tabby and Tamara, delivery across KSA.",
+    "focusKeyword": "Option B coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false
   }
 ]
