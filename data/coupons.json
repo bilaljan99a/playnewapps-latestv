@@ -20,7 +20,8 @@
     "link": "https://www.apple.com/sa-en-edu/store",
     "affiliateUrl": "https://www.apple.com/sa-en-edu/store",
     "url": "https://www.apple.com/sa-en-edu/store",
-    "expiryDate": "2027-12-31"
+    "expiryDate": "2027-12-31",
+    "position": 1
   },
   {
     "id": "apple-1798096962059-1",
@@ -43,7 +44,8 @@
     "link": "https://www.apple.com/sa-en-edu/store",
     "affiliateUrl": "https://www.apple.com/sa-en-edu/store",
     "url": "https://www.apple.com/sa-en-edu/store",
-    "expiryDate": "2027-12-31"
+    "expiryDate": "2027-12-31",
+    "position": 2
   },
   {
     "id": "apple-1798096962059-2",
@@ -66,7 +68,8 @@
     "link": "https://www.apple.com/sa-en/shop/buy-iphone",
     "affiliateUrl": "https://www.apple.com/sa-en/shop/buy-iphone",
     "url": "https://www.apple.com/sa-en/shop/buy-iphone",
-    "expiryDate": "2027-12-31"
+    "expiryDate": "2027-12-31",
+    "position": 3
   },
   {
     "id": "apple-1798096962059-3",
@@ -89,7 +92,8 @@
     "link": "https://www.apple.com/sa-en/shop/buy-iphone",
     "affiliateUrl": "https://www.apple.com/sa-en/shop/buy-iphone",
     "url": "https://www.apple.com/sa-en/shop/buy-iphone",
-    "expiryDate": "2027-12-31"
+    "expiryDate": "2027-12-31",
+    "position": 4
   },
   {
     "id": "apple-1798096962059-4",
@@ -112,7 +116,8 @@
     "link": "https://www.apple.com/sa-en/store",
     "affiliateUrl": "https://www.apple.com/sa-en/store",
     "url": "https://www.apple.com/sa-en/store",
-    "expiryDate": "2027-12-31"
+    "expiryDate": "2027-12-31",
+    "position": 5
   },
   {
     "id": "apple-1798096962059-5",
@@ -135,7 +140,8 @@
     "link": "https://www.apple.com/sa-en/shop/buy-iphone",
     "affiliateUrl": "https://www.apple.com/sa-en/shop/buy-iphone",
     "url": "https://www.apple.com/sa-en/shop/buy-iphone",
-    "expiryDate": "2027-12-31"
+    "expiryDate": "2027-12-31",
+    "position": 6
   },
   {
     "id": "apple-1798096962059-6",
@@ -158,7 +164,8 @@
     "link": "https://www.apple.com/sa-en/store",
     "affiliateUrl": "https://www.apple.com/sa-en/store",
     "url": "https://www.apple.com/sa-en/store",
-    "expiryDate": "2027-12-31"
+    "expiryDate": "2027-12-31",
+    "position": 8
   },
   {
     "id": "apple-1798096383457-0",
@@ -181,7 +188,8 @@
     "link": "https://www.apple.com/sa-en/store",
     "affiliateUrl": "https://www.apple.com/sa-en/store",
     "url": "https://www.apple.com/sa-en/store",
-    "expiryDate": "2027-12-31"
+    "expiryDate": "2027-12-31",
+    "position": 7
   },
   {
     "id": "cade-cosmetics-1797846081017-0",
