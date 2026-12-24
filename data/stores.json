@@ -7238,7 +7238,7 @@
     "icon": "storefront",
     "coupons": [],
     "faqs": [],
-    "logo": "/assets/images/brands/default-store.svg",
+    "logo": "https://www.allbirds.com.au/cdn/shop/files/allbirds-logo.svg?v=1715865810&width=500",
     "website": "https://allbirds.sa/",
     "storeUrl": "/allbirds-coupons",
     "affiliateLink": "https://allbirds.sa/",
