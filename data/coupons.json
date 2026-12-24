@@ -1,5 +1,28 @@
 [
   {
+    "id": "apple-1798096383457-0",
+    "storeId": "apple",
+    "store": {
+      "id": "apple",
+      "name": "Apple",
+      "logo": "https://cdn.afterdawn.fi/v3/news/600x400/apple-official-logo-ONLYUSETHISONELOL.jpg"
+    },
+    "type": "deal",
+    "title": "Free Standard Shipping on All Online Orders",
+    "code": "",
+    "discount": "FREE SHIPPING",
+    "description": "Apple Saudi states standard shipping is free for all online orders; delivery estimate shown at checkout.",
+    "category": "Electronics",
+    "categories": [
+      "Electronics"
+    ],
+    "status": "active",
+    "link": "https://www.apple.com/sa-en/store",
+    "affiliateUrl": "https://www.apple.com/sa-en/store",
+    "url": "https://www.apple.com/sa-en/store",
+    "expiryDate": "2027-12-31"
+  },
+  {
     "id": "cade-cosmetics-1797846081017-0",
     "storeId": "cade-cosmetics",
     "store": {
