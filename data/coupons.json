@@ -4049,13 +4049,17 @@
   },
   {
     "id": "tlc-fine-jewelry-75",
-    "store": "the-luxury-closet",
+    "store": {
+      "id": "the-luxury-closet",
+      "name": "The Luxury Closet",
+      "logo": "/assets/stores/the-luxury-closet/logo.svg"
+    },
     "storeId": "the-luxury-closet",
     "title": "Up to 75% OFF Fine Jewelry (Cartier Love, Van Cleef & Tiffany)",
     "description": "Discover authenticated gold, diamond, and platinum fine jewelry from Cartier, Van Cleef & Arpels, Bvlgari, and Tiffany & Co. at up to 75% off retail prices.",
-    "code": "JEWELRY75",
+    "code": "",
     "discount": "75% OFF",
-    "type": "code",
+    "type": "deal",
     "category": "Jewelry & Watches",
     "verified": true,
     "featured": false,
@@ -4064,8 +4068,10 @@
     "affiliateUrl": "https://ad.admitad.com/g/quh26xvvn8b68b264a764413e8fc1b/?ulp=https://theluxurycloset.com/jewelry",
     "url": "https://ad.admitad.com/g/quh26xvvn8b68b264a764413e8fc1b/?ulp=https://theluxurycloset.com/jewelry",
     "expiryDate": "2026-12-31",
-    "status": "Active",
-    "terms": "Discounts automatically reflected in catalog. Certified gold karat and gemstone grading."
+    "status": "active",
+    "terms": "Discounts automatically reflected in catalog. Certified gold karat and gemstone grading.",
+    "image": "",
+    "isFeatured": false
   },
   {
     "id": "tlc-shoes-apparel-sale",
