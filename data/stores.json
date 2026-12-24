@@ -7257,5 +7257,31 @@
     "region": "Saudi Arabia",
     "featured": false,
     "isFeatured": false
+  },
+  {
+    "id": "playstation-store",
+    "name": "PlayStation Store",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/images/brands/default-store.svg",
+    "website": "https://store.playstation.com/en-sa/pages/subscriptions",
+    "storeUrl": "/playstation-store-coupons",
+    "affiliateLink": "https://store.playstation.com/en-sa/pages/subscriptions",
+    "affiliateUrl": "https://store.playstation.com/en-sa/pages/subscriptions",
+    "categories": [
+      "Gaming",
+      "Entertainment"
+    ],
+    "about": "PlayStation Store is Sony's official digital storefront for PS5 and PS4 games, downloadable content, bundles and subscriptions. Saudi accounts shop in Saudi riyals, with PlayStation Plus Essential, Extra and Deluxe memberships, monthly games, a large Game Catalogue and member-exclusive discounts.",
+    "shortDescription": "The official PlayStation Store for Saudi Arabia sells PS5 and PS4 games, add-ons and PlayStation Plus memberships in SAR, delivered digitally to your account.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "PlayStation Store Coupon Code Saudi | PS Plus Deals",
+    "seoDescription": "PlayStation Store coupon code and deals in Saudi Arabia: PS Plus Essential, Extra and Deluxe prices in SAR, game deals, monthly games and exclusive discounts.",
+    "focusKeyword": "PlayStation Store coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false
   }
 ]
