@@ -1,5 +1,166 @@
 [
   {
+    "id": "apple-1798096962059-0",
+    "storeId": "apple",
+    "store": {
+      "id": "apple",
+      "name": "Apple",
+      "logo": "https://cdn.afterdawn.fi/v3/news/600x400/apple-official-logo-ONLYUSETHISONELOL.jpg"
+    },
+    "type": "deal",
+    "title": "Education Pricing for Students & Educators",
+    "code": "",
+    "discount": "STUDENT DEAL",
+    "description": "Higher-education students, their parents, teachers and staff save on Mac and iPad with Apple education pricing in the Education Store.",
+    "category": "Electronics",
+    "categories": [
+      "Electronics"
+    ],
+    "status": "active",
+    "link": "https://www.apple.com/sa-en-edu/store",
+    "affiliateUrl": "https://www.apple.com/sa-en-edu/store",
+    "url": "https://www.apple.com/sa-en-edu/store",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "apple-1798096962059-1",
+    "storeId": "apple",
+    "store": {
+      "id": "apple",
+      "name": "Apple",
+      "logo": "https://cdn.afterdawn.fi/v3/news/600x400/apple-official-logo-ONLYUSETHISONELOL.jpg"
+    },
+    "type": "deal",
+    "title": "Save Up to 10% on AppleCare+ for Mac or iPad (Education)",
+    "code": "",
+    "discount": "UP TO 10% OFF",
+    "description": "Eligible students and educators save up to 10% on AppleCare+ protection for Mac or iPad, as shown in Education Store.",
+    "category": "Electronics",
+    "categories": [
+      "Electronics"
+    ],
+    "status": "active",
+    "link": "https://www.apple.com/sa-en-edu/store",
+    "affiliateUrl": "https://www.apple.com/sa-en-edu/store",
+    "url": "https://www.apple.com/sa-en-edu/store",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "apple-1798096962059-2",
+    "storeId": "apple",
+    "store": {
+      "id": "apple",
+      "name": "Apple",
+      "logo": "https://cdn.afterdawn.fi/v3/news/600x400/apple-official-logo-ONLYUSETHISONELOL.jpg"
+    },
+    "type": "deal",
+    "title": "Pay in Up to 24 Payments with Tamara",
+    "code": "",
+    "discount": "TAMARA",
+    "description": "Pay for favourite products in up to 24 payments with Tamara instalments for qualifying customers; terms at checkout.",
+    "category": "Electronics",
+    "categories": [
+      "Electronics"
+    ],
+    "status": "active",
+    "link": "https://www.apple.com/sa-en/shop/buy-iphone",
+    "affiliateUrl": "https://www.apple.com/sa-en/shop/buy-iphone",
+    "url": "https://www.apple.com/sa-en/shop/buy-iphone",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "apple-1798096962059-3",
+    "storeId": "apple",
+    "store": {
+      "id": "apple",
+      "name": "Apple",
+      "logo": "https://cdn.afterdawn.fi/v3/news/600x400/apple-official-logo-ONLYUSETHISONELOL.jpg"
+    },
+    "type": "deal",
+    "title": "Apple Trade In — Credit Toward a New Device",
+    "code": "",
+    "discount": "TRADE IN",
+    "description": "Trade in current device for credit toward a new one; values depend on device condition and model. Ineligible devices recycled free.",
+    "category": "Electronics",
+    "categories": [
+      "Electronics"
+    ],
+    "status": "active",
+    "link": "https://www.apple.com/sa-en/shop/buy-iphone",
+    "affiliateUrl": "https://www.apple.com/sa-en/shop/buy-iphone",
+    "url": "https://www.apple.com/sa-en/shop/buy-iphone",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "apple-1798096962059-4",
+    "storeId": "apple",
+    "store": {
+      "id": "apple",
+      "name": "Apple",
+      "logo": "https://cdn.afterdawn.fi/v3/news/600x400/apple-official-logo-ONLYUSETHISONELOL.jpg"
+    },
+    "type": "deal",
+    "title": "Free Engraving in Arabic & English",
+    "code": "",
+    "discount": "FREE ENGRAVING",
+    "description": "Personalise AirPods, Apple Pencil, AirTag and more with text, emoji and numbers in Arabic or English at no extra cost.",
+    "category": "Electronics",
+    "categories": [
+      "Electronics"
+    ],
+    "status": "active",
+    "link": "https://www.apple.com/sa-en/store",
+    "affiliateUrl": "https://www.apple.com/sa-en/store",
+    "url": "https://www.apple.com/sa-en/store",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "apple-1798096962059-5",
+    "storeId": "apple",
+    "store": {
+      "id": "apple",
+      "name": "Apple",
+      "logo": "https://cdn.afterdawn.fi/v3/news/600x400/apple-official-logo-ONLYUSETHISONELOL.jpg"
+    },
+    "type": "deal",
+    "title": "3 Months of Apple Fitness+ Free with iPhone",
+    "code": "",
+    "discount": "FREE TRIAL",
+    "description": "Buy-iPhone page showed 3 months of Apple Fitness+ free when you buy an iPhone; footnote terms apply.",
+    "category": "Electronics",
+    "categories": [
+      "Electronics"
+    ],
+    "status": "active",
+    "link": "https://www.apple.com/sa-en/shop/buy-iphone",
+    "affiliateUrl": "https://www.apple.com/sa-en/shop/buy-iphone",
+    "url": "https://www.apple.com/sa-en/shop/buy-iphone",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "apple-1798096962059-6",
+    "storeId": "apple",
+    "store": {
+      "id": "apple",
+      "name": "Apple",
+      "logo": "https://cdn.afterdawn.fi/v3/news/600x400/apple-official-logo-ONLYUSETHISONELOL.jpg"
+    },
+    "type": "deal",
+    "title": "Free Personal Setup with a Specialist",
+    "code": "",
+    "discount": "FREE SETUP",
+    "description": "Free online one-to-one Personal Setup session for data transfer and features when buying directly from Apple.",
+    "category": "Electronics",
+    "categories": [
+      "Electronics"
+    ],
+    "status": "active",
+    "link": "https://www.apple.com/sa-en/store",
+    "affiliateUrl": "https://www.apple.com/sa-en/store",
+    "url": "https://www.apple.com/sa-en/store",
+    "expiryDate": "2027-12-31"
+  },
+  {
     "id": "apple-1798096383457-0",
     "storeId": "apple",
     "store": {
