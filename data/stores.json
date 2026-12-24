@@ -7283,5 +7283,31 @@
     "region": "Saudi Arabia",
     "featured": false,
     "isFeatured": false
+  },
+  {
+    "id": "webook",
+    "name": "webook",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/images/brands/default-store.svg",
+    "website": "https://webook.com/en/SA",
+    "storeUrl": "/webook-coupons",
+    "affiliateLink": "https://webook.com/en/SA",
+    "affiliateUrl": "https://webook.com/en/SA",
+    "categories": [
+      "Entertainment",
+      "Travel"
+    ],
+    "about": "webook.com is a Saudi entertainment, travel and lifestyle booking platform for event tickets, experiences, restaurants, flights and hotels across the Kingdom.",
+    "shortDescription": "Official Saudi tickets for concerts, sports, theatre and experiences on webook, with current SAR prices and booking guidance for Riyadh, Jeddah and beyond.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "webook Coupon Code & Saudi Event Tickets | PlayNewApps",
+    "seoDescription": "Find webook coupon code updates and official Saudi event tickets — Riyadh Season concerts, sports, theatre and experiences from SAR 15. Book on webook.com.",
+    "focusKeyword": "webook coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false
   }
 ]
