@@ -1,5 +1,166 @@
 [
   {
+    "id": "anghami-1798102567998-0",
+    "storeId": "anghami",
+    "store": {
+      "id": "anghami",
+      "name": "Anghami",
+      "logo": "https://cdnweb.anghami.com/web/assets/img/new-anghami-logos/anghami-plus-logo.png"
+    },
+    "type": "deal",
+    "title": "Anghami Plus Monthly via stc SAR 20.70, First Month Free for New Subscribers",
+    "code": "",
+    "discount": "DEAL",
+    "description": "New stc monthly subscribers get one month free trial as listed by stc KSA; monthly SAR 20.70 VAT inclusive after trial terms. Ad-free music, downloads, lyrics.",
+    "category": "Entertainment",
+    "categories": [
+      "Entertainment"
+    ],
+    "status": "active",
+    "link": "https://www.stc.com.sa/en/personal/lifestyle/direct-billing/anghami.html",
+    "affiliateUrl": "https://www.stc.com.sa/en/personal/lifestyle/direct-billing/anghami.html",
+    "url": "https://www.stc.com.sa/en/personal/lifestyle/direct-billing/anghami.html",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "anghami-1798102567998-1",
+    "storeId": "anghami",
+    "store": {
+      "id": "anghami",
+      "name": "Anghami",
+      "logo": "https://cdnweb.anghami.com/web/assets/img/new-anghami-logos/anghami-plus-logo.png"
+    },
+    "type": "deal",
+    "title": "Anghami Plus Weekly via stc SAR 5.75",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Weekly Anghami Plus through stc KSA at SAR 5.75 VAT inclusive, billed via your stc line after phone and OTP confirmation.",
+    "category": "Entertainment",
+    "categories": [
+      "Entertainment"
+    ],
+    "status": "active",
+    "link": "https://www.stc.com.sa/en/personal/lifestyle/direct-billing/anghami.html",
+    "affiliateUrl": "https://www.stc.com.sa/en/personal/lifestyle/direct-billing/anghami.html",
+    "url": "https://www.stc.com.sa/en/personal/lifestyle/direct-billing/anghami.html",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "anghami-1798102567998-2",
+    "storeId": "anghami",
+    "store": {
+      "id": "anghami",
+      "name": "Anghami",
+      "logo": "https://cdnweb.anghami.com/web/assets/img/new-anghami-logos/anghami-plus-logo.png"
+    },
+    "type": "deal",
+    "title": "Get 1 Month Anghami Plus Free",
+    "code": "",
+    "discount": "FREE TRIAL",
+    "description": "Official Plus page promotes one month Plus free for eligible new subscribers; eligibility and renewal price shown before you confirm.",
+    "category": "Entertainment",
+    "categories": [
+      "Entertainment"
+    ],
+    "status": "active",
+    "link": "https://www.anghami.com/plus",
+    "affiliateUrl": "https://www.anghami.com/plus",
+    "url": "https://www.anghami.com/plus",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "anghami-1798102567998-3",
+    "storeId": "anghami",
+    "store": {
+      "id": "anghami",
+      "name": "Anghami",
+      "logo": "https://cdnweb.anghami.com/web/assets/img/new-anghami-logos/anghami-plus-logo.png"
+    },
+    "type": "deal",
+    "title": "Anghami Student Plan 50% Off",
+    "code": "",
+    "discount": "50% OFF",
+    "description": "Students receive 50% discount after identity verification, per Anghami Help Center. Pay via App Store, Google Play or credit card.",
+    "category": "Entertainment",
+    "categories": [
+      "Entertainment"
+    ],
+    "status": "active",
+    "link": "https://support.anghami.com/hc/en-us/articles/360000567168-Overview-of-Anghami-Subscription-Plans",
+    "affiliateUrl": "https://support.anghami.com/hc/en-us/articles/360000567168-Overview-of-Anghami-Subscription-Plans",
+    "url": "https://support.anghami.com/hc/en-us/articles/360000567168-Overview-of-Anghami-Subscription-Plans",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "anghami-1798102567998-4",
+    "storeId": "anghami",
+    "store": {
+      "id": "anghami",
+      "name": "Anghami",
+      "logo": "https://cdnweb.anghami.com/web/assets/img/new-anghami-logos/anghami-plus-logo.png"
+    },
+    "type": "deal",
+    "title": "Anghami Family Plan — 6 Plus Accounts, One Plan",
+    "code": "",
+    "discount": "DEAL",
+    "description": "You and up to five others each get your own Plus account for one discounted price. Price shown at checkout in Saudi Arabia.",
+    "category": "Entertainment",
+    "categories": [
+      "Entertainment"
+    ],
+    "status": "active",
+    "link": "https://www.anghami.com/",
+    "affiliateUrl": "https://www.anghami.com/",
+    "url": "https://www.anghami.com/",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "anghami-1798102567998-5",
+    "storeId": "anghami",
+    "store": {
+      "id": "anghami",
+      "name": "Anghami",
+      "logo": "https://cdnweb.anghami.com/web/assets/img/new-anghami-logos/anghami-plus-logo.png"
+    },
+    "type": "deal",
+    "title": "Anghami Plus Gift Cards",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Send Anghami Plus as a gift from the official Plus page. Denominations shown on the official page.",
+    "category": "Entertainment",
+    "categories": [
+      "Entertainment"
+    ],
+    "status": "active",
+    "link": "https://www.anghami.com/plus",
+    "affiliateUrl": "https://www.anghami.com/plus",
+    "url": "https://www.anghami.com/plus",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "anghami-1798102567998-6",
+    "storeId": "anghami",
+    "store": {
+      "id": "anghami",
+      "name": "Anghami",
+      "logo": "https://cdnweb.anghami.com/web/assets/img/new-anghami-logos/anghami-plus-logo.png"
+    },
+    "type": "deal",
+    "title": "Anghami Free — Play Millions of Songs",
+    "code": "",
+    "discount": "FREE",
+    "description": "Start free with Arabic and international music and podcasts, then upgrade to Plus for downloads, no ads, lyrics and high audio quality.",
+    "category": "Entertainment",
+    "categories": [
+      "Entertainment"
+    ],
+    "status": "active",
+    "link": "https://www.anghami.com/",
+    "affiliateUrl": "https://www.anghami.com/",
+    "url": "https://www.anghami.com/",
+    "expiryDate": "2027-12-31"
+  },
+  {
     "id": "webook-1798101947470-0",
     "storeId": "webook",
     "store": {
