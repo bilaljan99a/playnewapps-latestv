@@ -4127,13 +4127,17 @@
   },
   {
     "id": "tlc-consign-sell-payout",
-    "store": "the-luxury-closet",
+    "store": {
+      "id": "the-luxury-closet",
+      "name": "The Luxury Closet",
+      "logo": "/assets/stores/the-luxury-closet/logo.svg"
+    },
     "storeId": "the-luxury-closet",
     "title": "Sell or Consign Your Luxury Bags & Watches: Up to 85% Payout",
     "description": "Monetize your luxury wardrobe with The Luxury Closet. Receive free doorstep courier pickup, professional catalog photography, and payouts up to 85% when your item sells.",
-    "code": "SELLTLC85",
+    "code": "",
     "discount": "SELL & EARN",
-    "type": "code",
+    "type": "deal",
     "category": "Shopping",
     "verified": true,
     "featured": false,
@@ -4142,8 +4146,10 @@
     "affiliateUrl": "https://ad.admitad.com/g/quh26xvvn8b68b264a764413e8fc1b/?ulp=https://theluxurycloset.com/sell",
     "url": "https://ad.admitad.com/g/quh26xvvn8b68b264a764413e8fc1b/?ulp=https://theluxurycloset.com/sell",
     "expiryDate": "2026-12-31",
-    "status": "Active",
-    "terms": "Competitive tiered commission model. Direct bank transfer or store credit payout options."
+    "status": "active",
+    "terms": "Competitive tiered commission model. Direct bank transfer or store credit payout options.",
+    "image": "",
+    "isFeatured": false
   },
   {
     "id": "kkday-admitadnew10-sitewide",
