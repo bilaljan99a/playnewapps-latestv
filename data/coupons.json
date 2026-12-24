@@ -3997,13 +3997,17 @@
   },
   {
     "id": "tlc-handbags-sale-80",
-    "store": "the-luxury-closet",
+    "store": {
+      "id": "the-luxury-closet",
+      "name": "The Luxury Closet",
+      "logo": "/assets/stores/the-luxury-closet/logo.svg"
+    },
     "storeId": "the-luxury-closet",
     "title": "Up to 80% OFF Pre-Owned Designer Handbags (Chanel, LV, Hermès)",
     "description": "Shop iconic authentic luxury handbags with discounts reaching up to 80% off original retail. Discover Hermès Birkin & Kelly, Chanel Classic Flap, Louis Vuitton Neverfull, and Dior Saddle bags.",
-    "code": "HANDBAGS80",
+    "code": "",
     "discount": "80% OFF",
-    "type": "code",
+    "type": "deal",
     "category": "Fashion",
     "verified": true,
     "featured": true,
@@ -4012,8 +4016,10 @@
     "affiliateUrl": "https://ad.admitad.com/g/quh26xvvn8b68b264a764413e8fc1b/?ulp=https://theluxurycloset.com/women/handbags",
     "url": "https://ad.admitad.com/g/quh26xvvn8b68b264a764413e8fc1b/?ulp=https://theluxurycloset.com/women/handbags",
     "expiryDate": "2026-12-31",
-    "status": "Active",
-    "terms": "No promo code required. Prices marked down directly on authentic in-stock luxury handbags."
+    "status": "active",
+    "terms": "No promo code required. Prices marked down directly on authentic in-stock luxury handbags.",
+    "image": "",
+    "isFeatured": true
   },
   {
     "id": "tlc-watches-sale-70",
