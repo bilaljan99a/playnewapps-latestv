@@ -7309,5 +7309,30 @@
     "region": "Saudi Arabia",
     "featured": false,
     "isFeatured": false
+  },
+  {
+    "id": "anghami",
+    "name": "Anghami",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "https://cdnweb.anghami.com/web/assets/img/new-anghami-logos/anghami-plus-logo.png",
+    "website": "https://www.anghami.com/plus",
+    "storeUrl": "/anghami-coupons",
+    "affiliateLink": "https://www.anghami.com/plus",
+    "affiliateUrl": "https://www.anghami.com/plus",
+    "categories": [
+      "Entertainment"
+    ],
+    "about": "Anghami is a Middle East music and podcast streaming service with Arabic and international catalogues, playlists, Live Radio and Plus offline listening.",
+    "shortDescription": "Anghami Plus in Saudi Arabia — stc SAR pricing, free trial, student and family plans, gift cards and ad-free Arabic and international music.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "Anghami Coupon Code & Plus Plans Saudi | PlayNewApps",
+    "seoDescription": "Anghami coupon code guide for Saudi Arabia: Plus via stc SAR 20.70/month with free first month for new users, student 50% off and family plan details.",
+    "focusKeyword": "Anghami coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false
   }
 ]
