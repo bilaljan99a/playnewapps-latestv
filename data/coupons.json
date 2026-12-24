@@ -1,5 +1,189 @@
 [
   {
+    "id": "american-eagle-1798098477229-0",
+    "storeId": "american-eagle",
+    "store": {
+      "id": "american-eagle",
+      "name": "American Eagle",
+      "logo": "https://www.americaneagle.com.sa/icons/american-eagle-logo.svg"
+    },
+    "type": "deal",
+    "title": "End of Season Sale — Up to 75% Off",
+    "code": "",
+    "discount": "UP TO 75% OFF",
+    "description": "Official Saudi homepage End of Season Sale with up to 75% off selected styles; sizes sell fast.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.americaneagle.com.sa/en/",
+    "affiliateUrl": "https://www.americaneagle.com.sa/en/",
+    "url": "https://www.americaneagle.com.sa/en/",
+    "expiryDate": "2027-01-31"
+  },
+  {
+    "id": "american-eagle-1798098477229-1",
+    "storeId": "american-eagle",
+    "store": {
+      "id": "american-eagle",
+      "name": "American Eagle",
+      "logo": "https://www.americaneagle.com.sa/icons/american-eagle-logo.svg"
+    },
+    "type": "deal",
+    "title": "Free Delivery on Orders Above SAR 175",
+    "code": "",
+    "discount": "FREE DELIVERY",
+    "description": "Standard delivery free above the threshold shown on the official Saudi store; confirm fee and threshold at checkout.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.americaneagle.com.sa/en/",
+    "affiliateUrl": "https://www.americaneagle.com.sa/en/",
+    "url": "https://www.americaneagle.com.sa/en/",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "american-eagle-1798098477229-2",
+    "storeId": "american-eagle",
+    "store": {
+      "id": "american-eagle",
+      "name": "American Eagle",
+      "logo": "https://www.americaneagle.com.sa/icons/american-eagle-logo.svg"
+    },
+    "type": "deal",
+    "title": "Click & Collect in Saudi Stores",
+    "code": "",
+    "discount": "CLICK & COLLECT",
+    "description": "Order online and collect from Saudi mall stores; see store locator for participating locations and timing.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://locations.americaneagle.com.sa/jeddah/tahlia-street",
+    "affiliateUrl": "https://locations.americaneagle.com.sa/jeddah/tahlia-street",
+    "url": "https://locations.americaneagle.com.sa/jeddah/tahlia-street",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "american-eagle-1798098477229-3",
+    "storeId": "american-eagle",
+    "store": {
+      "id": "american-eagle",
+      "name": "American Eagle",
+      "logo": "https://www.americaneagle.com.sa/icons/american-eagle-logo.svg"
+    },
+    "type": "deal",
+    "title": "Buy Now, Pay Later — Interest-Free Instalments",
+    "code": "",
+    "discount": "TABBY / TAMARA",
+    "description": "Divide your purchase into interest-free instalments with Buy Now, Pay Later for eligible shoppers.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://locations.americaneagle.com.sa/jeddah/tahlia-street",
+    "affiliateUrl": "https://locations.americaneagle.com.sa/jeddah/tahlia-street",
+    "url": "https://locations.americaneagle.com.sa/jeddah/tahlia-street",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "american-eagle-1798098477229-4",
+    "storeId": "american-eagle",
+    "store": {
+      "id": "american-eagle",
+      "name": "American Eagle",
+      "logo": "https://www.americaneagle.com.sa/icons/american-eagle-logo.svg"
+    },
+    "type": "deal",
+    "title": "Join AURA Loyalty — Member Benefits",
+    "code": "",
+    "discount": "LOYALTY",
+    "description": "Join AURA as a member via the official store pages for member benefits.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://locations.americaneagle.com.sa/jeddah/tahlia-street",
+    "affiliateUrl": "https://locations.americaneagle.com.sa/jeddah/tahlia-street",
+    "url": "https://locations.americaneagle.com.sa/jeddah/tahlia-street",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "american-eagle-1798098477229-5",
+    "storeId": "american-eagle",
+    "store": {
+      "id": "american-eagle",
+      "name": "American Eagle",
+      "logo": "https://www.americaneagle.com.sa/icons/american-eagle-logo.svg"
+    },
+    "type": "deal",
+    "title": "Women's New Arrivals & Denim Fits",
+    "code": "",
+    "discount": "NEW IN",
+    "description": "Must-have denim fits of the season for her and him, plus women's jeans, t-shirts and sweatshirts.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.americaneagle.com.sa/en/",
+    "affiliateUrl": "https://www.americaneagle.com.sa/en/",
+    "url": "https://www.americaneagle.com.sa/en/",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "american-eagle-1798098477229-6",
+    "storeId": "american-eagle",
+    "store": {
+      "id": "american-eagle",
+      "name": "American Eagle",
+      "logo": "https://www.americaneagle.com.sa/icons/american-eagle-logo.svg"
+    },
+    "type": "deal",
+    "title": "Aerie Comfort Basics",
+    "code": "",
+    "discount": "SHOP AERIE",
+    "description": "Aerie bras, underwear, loungewear and pyjamas sold alongside American Eagle in Saudi Arabia.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://locations.americaneagle.com.sa/jeddah/tahlia-street",
+    "affiliateUrl": "https://locations.americaneagle.com.sa/jeddah/tahlia-street",
+    "url": "https://locations.americaneagle.com.sa/jeddah/tahlia-street",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "american-eagle-1798098477229-7",
+    "storeId": "american-eagle",
+    "store": {
+      "id": "american-eagle",
+      "name": "American Eagle",
+      "logo": "https://www.americaneagle.com.sa/icons/american-eagle-logo.svg"
+    },
+    "type": "deal",
+    "title": "14-Day In-Store Returns",
+    "code": "",
+    "discount": "EASY RETURNS",
+    "description": "Return in store within 14 days in original condition and packaging with your invoice.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://locations.americaneagle.com.sa/jeddah/tahlia-street",
+    "affiliateUrl": "https://locations.americaneagle.com.sa/jeddah/tahlia-street",
+    "url": "https://locations.americaneagle.com.sa/jeddah/tahlia-street",
+    "expiryDate": "2027-12-31"
+  },
+  {
     "id": "adidas-1798097611382-0",
     "storeId": "adidas",
     "store": {
