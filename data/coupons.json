@@ -1,5 +1,189 @@
 [
   {
+    "id": "tod-1798103244162-0",
+    "storeId": "tod",
+    "store": {
+      "id": "tod",
+      "name": "TOD",
+      "logo": "https://play-lh.googleusercontent.com/EdBs3J5g9ViQvuhMrpVXYs9OhQRIU0LGXKvrbvNDzFiT7B5bHI1YQUupV0Le7WduQ3NPtX2fXGi6x2fBJmROO10=s0-br30"
+    },
+    "type": "deal",
+    "title": "TOD Mobile Monthly Package for Live Sport and Entertainment",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Live Champions League, Premier League, La Liga, Bundesliga, Formula 1, NBA and tennis plus movies, series, kids and 30+ beIN channels on one mobile or tablet. Saudi price shown in your TOD account.",
+    "category": "Entertainment",
+    "categories": [
+      "Entertainment"
+    ],
+    "status": "active",
+    "link": "https://tod.tv",
+    "affiliateUrl": "https://tod.tv",
+    "url": "https://tod.tv",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "tod-1798103244162-1",
+    "storeId": "tod",
+    "store": {
+      "id": "tod",
+      "name": "TOD",
+      "logo": "https://play-lh.googleusercontent.com/EdBs3J5g9ViQvuhMrpVXYs9OhQRIU0LGXKvrbvNDzFiT7B5bHI1YQUupV0Le7WduQ3NPtX2fXGi6x2fBJmROO10=s0-br30"
+    },
+    "type": "deal",
+    "title": "TOD Mobile Yearly Package — Monthly and Yearly Plans Available",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Mobile package on a yearly plan for all-season viewing on phone or tablet. Compare yearly total with monthly inside your Saudi account.",
+    "category": "Entertainment",
+    "categories": [
+      "Entertainment"
+    ],
+    "status": "active",
+    "link": "https://tod.tv",
+    "affiliateUrl": "https://tod.tv",
+    "url": "https://tod.tv",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "tod-1798103244162-2",
+    "storeId": "tod",
+    "store": {
+      "id": "tod",
+      "name": "TOD",
+      "logo": "https://play-lh.googleusercontent.com/EdBs3J5g9ViQvuhMrpVXYs9OhQRIU0LGXKvrbvNDzFiT7B5bHI1YQUupV0Le7WduQ3NPtX2fXGi6x2fBJmROO10=s0-br30"
+    },
+    "type": "deal",
+    "title": "TOD Full HD Package on Up to Two Devices",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Full HD on up to two devices simultaneously, live European football, F1, NBA, tennis, films, series, kids, TOD Originals and 30+ beIN channels.",
+    "category": "Entertainment",
+    "categories": [
+      "Entertainment"
+    ],
+    "status": "active",
+    "link": "https://tod.tv",
+    "affiliateUrl": "https://tod.tv",
+    "url": "https://tod.tv",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "tod-1798103244162-3",
+    "storeId": "tod",
+    "store": {
+      "id": "tod",
+      "name": "TOD",
+      "logo": "https://play-lh.googleusercontent.com/EdBs3J5g9ViQvuhMrpVXYs9OhQRIU0LGXKvrbvNDzFiT7B5bHI1YQUupV0Le7WduQ3NPtX2fXGi6x2fBJmROO10=s0-br30"
+    },
+    "type": "deal",
+    "title": "TOD Full HD Yearly Package for the Full Football Season",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Yearly Full HD for league and Champions League football plus movies and series in one subscription. Saudi price in your account.",
+    "category": "Entertainment",
+    "categories": [
+      "Entertainment"
+    ],
+    "status": "active",
+    "link": "https://tod.tv",
+    "affiliateUrl": "https://tod.tv",
+    "url": "https://tod.tv",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "tod-1798103244162-4",
+    "storeId": "tod",
+    "store": {
+      "id": "tod",
+      "name": "TOD",
+      "logo": "https://play-lh.googleusercontent.com/EdBs3J5g9ViQvuhMrpVXYs9OhQRIU0LGXKvrbvNDzFiT7B5bHI1YQUupV0Le7WduQ3NPtX2fXGi6x2fBJmROO10=s0-br30"
+    },
+    "type": "deal",
+    "title": "TOD 4K Ultra HD Package on Up to Two Devices",
+    "code": "",
+    "discount": "4K DEAL",
+    "description": "4K Ultra HD on up to two supported devices for live sport and entertainment where content and device support 4K.",
+    "category": "Entertainment",
+    "categories": [
+      "Entertainment"
+    ],
+    "status": "active",
+    "link": "https://tod.tv",
+    "affiliateUrl": "https://tod.tv",
+    "url": "https://tod.tv",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "tod-1798103244162-5",
+    "storeId": "tod",
+    "store": {
+      "id": "tod",
+      "name": "TOD",
+      "logo": "https://play-lh.googleusercontent.com/EdBs3J5g9ViQvuhMrpVXYs9OhQRIU0LGXKvrbvNDzFiT7B5bHI1YQUupV0Le7WduQ3NPtX2fXGi6x2fBJmROO10=s0-br30"
+    },
+    "type": "deal",
+    "title": "TOD 4K Yearly Package with TOD 360 Replays and Live Stats",
+    "code": "",
+    "discount": "4K DEAL",
+    "description": "Yearly 4K with TOD 360 instant replays, live stats and interactive timelines on selected content, plus offline downloads for entertainment.",
+    "category": "Entertainment",
+    "categories": [
+      "Entertainment"
+    ],
+    "status": "active",
+    "link": "https://tod.tv",
+    "affiliateUrl": "https://tod.tv",
+    "url": "https://tod.tv",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "tod-1798103244162-6",
+    "storeId": "tod",
+    "store": {
+      "id": "tod",
+      "name": "TOD",
+      "logo": "https://play-lh.googleusercontent.com/EdBs3J5g9ViQvuhMrpVXYs9OhQRIU0LGXKvrbvNDzFiT7B5bHI1YQUupV0Le7WduQ3NPtX2fXGi6x2fBJmROO10=s0-br30"
+    },
+    "type": "deal",
+    "title": "Free TOD App Download on the Saudi App Store",
+    "code": "",
+    "discount": "FREE APP",
+    "description": "Download TOD by beIN free on the Saudi App Store and subscribe inside the app or on tod.tv.",
+    "category": "Entertainment",
+    "categories": [
+      "Entertainment"
+    ],
+    "status": "active",
+    "link": "https://apps.apple.com/sa/app/tod-by-bein/id1585841527",
+    "affiliateUrl": "https://apps.apple.com/sa/app/tod-by-bein/id1585841527",
+    "url": "https://apps.apple.com/sa/app/tod-by-bein/id1585841527",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "tod-1798103244162-7",
+    "storeId": "tod",
+    "store": {
+      "id": "tod",
+      "name": "TOD",
+      "logo": "https://play-lh.googleusercontent.com/EdBs3J5g9ViQvuhMrpVXYs9OhQRIU0LGXKvrbvNDzFiT7B5bHI1YQUupV0Le7WduQ3NPtX2fXGi6x2fBJmROO10=s0-br30"
+    },
+    "type": "deal",
+    "title": "Ad-Free TOD Subscription with No Contract",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Ad-free streaming without a contract. Auto-renews unless cancelled before next payment date; access to end of paid period.",
+    "category": "Entertainment",
+    "categories": [
+      "Entertainment"
+    ],
+    "status": "active",
+    "link": "https://tod.tv",
+    "affiliateUrl": "https://tod.tv",
+    "url": "https://tod.tv",
+    "expiryDate": "2027-12-31"
+  },
+  {
     "id": "anghami-1798102567998-0",
     "storeId": "anghami",
     "store": {
