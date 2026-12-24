@@ -1,5 +1,189 @@
 [
   {
+    "id": "allbirds-1798100281613-0",
+    "storeId": "allbirds",
+    "store": {
+      "id": "allbirds",
+      "name": "Allbirds",
+      "logo": "/assets/images/brands/default-store.svg"
+    },
+    "type": "deal",
+    "title": "Free Delivery on Orders Over SAR 250 at Allbirds Saudi Arabia",
+    "code": "",
+    "discount": "FREE DELIVERY",
+    "description": "Standard delivery is free once your allbirds.sa basket passes the free-delivery threshold shown at checkout; smaller orders pay the standard fee. Check the final delivery line before paying.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://allbirds.sa/",
+    "affiliateUrl": "https://allbirds.sa/",
+    "url": "https://allbirds.sa/",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "allbirds-1798100281613-1",
+    "storeId": "allbirds",
+    "store": {
+      "id": "allbirds",
+      "name": "Allbirds",
+      "logo": "/assets/images/brands/default-store.svg"
+    },
+    "type": "deal",
+    "title": "Allbirds Sale — Selected Men's and Women's Shoes Reduced",
+    "code": "",
+    "discount": "SALE",
+    "description": "Shop reduced Allbirds styles for men and women, including everyday sneakers, slip-ons and flats, while sizes last. Sale prices shown on each product page in SAR.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://allbirds.sa/",
+    "affiliateUrl": "https://allbirds.sa/",
+    "url": "https://allbirds.sa/",
+    "expiryDate": "2027-01-31"
+  },
+  {
+    "id": "allbirds-1798100281613-2",
+    "storeId": "allbirds",
+    "store": {
+      "id": "allbirds",
+      "name": "Allbirds",
+      "logo": "/assets/images/brands/default-store.svg"
+    },
+    "type": "deal",
+    "title": "Split Your Payment in 4 with Tabby at Allbirds",
+    "code": "",
+    "discount": "TABBY",
+    "description": "Pay in 4 equal Tabby instalments with no additional cost, as shown on the official Allbirds Saudi payments page. Eligibility confirmed at checkout.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://allbirds.sa/pages/payments",
+    "affiliateUrl": "https://allbirds.sa/pages/payments",
+    "url": "https://allbirds.sa/pages/payments",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "allbirds-1798100281613-3",
+    "storeId": "allbirds",
+    "store": {
+      "id": "allbirds",
+      "name": "Allbirds",
+      "logo": "/assets/images/brands/default-store.svg"
+    },
+    "type": "deal",
+    "title": "Free Click & Collect from Allbirds Saudi Stores",
+    "code": "",
+    "discount": "FREE PICKUP",
+    "description": "Order online and collect free from a participating Saudi store, Riyadh Nakheel Mall and Dammam Westfield Mall listed. Usually ready within about 48 hours.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://allbirds.sa/",
+    "affiliateUrl": "https://allbirds.sa/",
+    "url": "https://allbirds.sa/",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "allbirds-1798100281613-4",
+    "storeId": "allbirds",
+    "store": {
+      "id": "allbirds",
+      "name": "Allbirds",
+      "logo": "/assets/images/brands/default-store.svg"
+    },
+    "type": "deal",
+    "title": "Men's Everyday Sneakers — Wool Runner and Tree Runner Styles",
+    "code": "",
+    "discount": "SHOP MEN",
+    "description": "Men's Allbirds sneakers in merino wool and eucalyptus tree fibre for all-day comfort, SAR prices and size guidance on every product page.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://allbirds.sa/",
+    "affiliateUrl": "https://allbirds.sa/",
+    "url": "https://allbirds.sa/",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "allbirds-1798100281613-5",
+    "storeId": "allbirds",
+    "store": {
+      "id": "allbirds",
+      "name": "Allbirds",
+      "logo": "/assets/images/brands/default-store.svg"
+    },
+    "type": "deal",
+    "title": "Women's Flats, Slip-Ons and Sneakers at Allbirds Saudi Arabia",
+    "code": "",
+    "discount": "SHOP WOMEN",
+    "description": "Women's Allbirds flats, slip-ons and lightweight sneakers for work, travel and daily walks, delivered across Saudi Arabia.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://allbirds.sa/",
+    "affiliateUrl": "https://allbirds.sa/",
+    "url": "https://allbirds.sa/",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "allbirds-1798100281613-6",
+    "storeId": "allbirds",
+    "store": {
+      "id": "allbirds",
+      "name": "Allbirds",
+      "logo": "/assets/images/brands/default-store.svg"
+    },
+    "type": "deal",
+    "title": "Pay by Mada, Visa or MasterCard at Allbirds",
+    "code": "",
+    "discount": "MADA",
+    "description": "Allbirds Saudi Arabia accepts Mada, Visa and MasterCard with encrypted checkout, plus Tabby instalments for eligible orders.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://allbirds.sa/pages/payments",
+    "affiliateUrl": "https://allbirds.sa/pages/payments",
+    "url": "https://allbirds.sa/pages/payments",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "allbirds-1798100281613-7",
+    "storeId": "allbirds",
+    "store": {
+      "id": "allbirds",
+      "name": "Allbirds",
+      "logo": "/assets/images/brands/default-store.svg"
+    },
+    "type": "deal",
+    "title": "14-Day Returns on Unworn Allbirds Shoes in Saudi Arabia",
+    "code": "",
+    "discount": "14-DAY RETURNS",
+    "description": "Return unworn items in original condition within 14 days of the invoice date, in store or by arranged doorstep pickup; terms and fees in the returns policy.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://allbirds.sa/",
+    "affiliateUrl": "https://allbirds.sa/",
+    "url": "https://allbirds.sa/",
+    "expiryDate": "2027-12-31"
+  },
+  {
     "id": "option-b-1798099425538-0",
     "storeId": "option-b",
     "store": {
