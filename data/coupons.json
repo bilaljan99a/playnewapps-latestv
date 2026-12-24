@@ -3945,13 +3945,17 @@
   },
   {
     "id": "tlc-new10-first-purchase",
-    "store": "the-luxury-closet",
+    "store": {
+      "id": "the-luxury-closet",
+      "name": "The Luxury Closet",
+      "logo": "/assets/stores/the-luxury-closet/logo.svg"
+    },
     "storeId": "the-luxury-closet",
     "title": "Enjoy 10% OFF Up to $250 on Your 1st Purchase",
     "description": "Save 10% on your very first order at The Luxury Closet with discount. Maximum discount savings of $250 on authenticated designer bags, watches, fine jewelry, and luxury apparel.",
-    "code": "NEW10",
+    "code": "",
     "discount": "10% OFF",
-    "type": "code",
+    "type": "deal",
     "category": "Shopping",
     "verified": true,
     "featured": true,
@@ -3960,8 +3964,10 @@
     "affiliateUrl": "https://ad.admitad.com/g/quh26xvvn8b68b264a764413e8fc1b/?ulp=https://theluxurycloset.com",
     "url": "https://ad.admitad.com/g/quh26xvvn8b68b264a764413e8fc1b/?ulp=https://theluxurycloset.com",
     "expiryDate": "2026-12-31",
-    "status": "Active",
-    "terms": "Valid for new customer accounts on qualifying luxury items. Max discount up to $250. Enter code coupon code at checkout."
+    "status": "active",
+    "terms": "Valid for new customer accounts on qualifying luxury items. Max discount up to $250. Enter code coupon code at checkout.",
+    "image": "",
+    "isFeatured": true
   },
   {
     "id": "tlc-au10-australia-exclusive",
