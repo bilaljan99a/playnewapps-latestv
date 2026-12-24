@@ -17078,9 +17078,9 @@
     "storeId": "edrawsoft",
     "title": "Up to 40% OFF Student & Educator Academic Discount",
     "description": "Verified university students, college attendees, school teachers, and academic faculty receive 40% off EdrawMax and EdrawMind licenses. Verification is processed via academic (.edu) email address or student ID documentation.",
-    "code": "EDU40",
+    "code": "",
     "discount": "40% OFF",
-    "type": "code",
+    "type": "deal",
     "category": "Design & Creative",
     "featured": false,
     "isFeatured": false,
@@ -17089,7 +17089,9 @@
     "url": "https://naiawork.com/g/a0exmi3bfqb68b264a7671cd9bc0ec/",
     "status": "active",
     "position": 3,
-    "source": "page-migration-2026-12-19"
+    "source": "page-migration-2026-12-19",
+    "terms": "",
+    "image": ""
   },
   {
     "id": "edrawsoft-edrawmax-edrawmind-official-free-downloa-c34d7f",
