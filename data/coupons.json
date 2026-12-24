@@ -1,5 +1,166 @@
 [
   {
+    "id": "webook-1798101947470-0",
+    "storeId": "webook",
+    "store": {
+      "id": "webook",
+      "name": "webook",
+      "logo": "/assets/images/brands/default-store.svg"
+    },
+    "type": "deal",
+    "title": "Ahlam Concert Riyadh Season Tickets from SAR 395",
+    "code": "",
+    "discount": "TICKETS",
+    "description": "Ahlam live at Abu Bakr Salem Stage, Riyadh, 25 Dec 2026, gates 7 PM, show 10 PM, ages 15+. Official tickets on webook.",
+    "category": "Entertainment",
+    "categories": [
+      "Entertainment"
+    ],
+    "status": "active",
+    "link": "https://webook.com/en/SA/riyadh/music-events/events/ahlam-concert-rs27-tickets-373632",
+    "affiliateUrl": "https://webook.com/en/SA/riyadh/music-events/events/ahlam-concert-rs27-tickets-373632",
+    "url": "https://webook.com/en/SA/riyadh/music-events/events/ahlam-concert-rs27-tickets-373632",
+    "expiryDate": "2026-12-25"
+  },
+  {
+    "id": "webook-1798101947470-1",
+    "storeId": "webook",
+    "store": {
+      "id": "webook",
+      "name": "webook",
+      "logo": "/assets/images/brands/default-store.svg"
+    },
+    "type": "deal",
+    "title": "Al Ommda Play Boulevard City Tickets from SAR 90",
+    "code": "",
+    "discount": "TICKETS",
+    "description": "Kareem Abdel Aziz comedy play at Bakr Al-Sheddi Theatre, Boulevard City, Riyadh, 24 Dec 2026–3 Jan 2027, show 9–11 PM.",
+    "category": "Entertainment",
+    "categories": [
+      "Entertainment"
+    ],
+    "status": "active",
+    "link": "https://webook.com/en/SA/riyadh/theater-and-performing-arts/events/alommda-play-rs27-tickets-837333",
+    "affiliateUrl": "https://webook.com/en/SA/riyadh/theater-and-performing-arts/events/alommda-play-rs27-tickets-837333",
+    "url": "https://webook.com/en/SA/riyadh/theater-and-performing-arts/events/alommda-play-rs27-tickets-837333",
+    "expiryDate": "2027-01-03"
+  },
+  {
+    "id": "webook-1798101947470-2",
+    "storeId": "webook",
+    "store": {
+      "id": "webook",
+      "name": "webook",
+      "logo": "/assets/images/brands/default-store.svg"
+    },
+    "type": "deal",
+    "title": "Ministry of Education Cup Horse Racing from SAR 15, Under-12s Free",
+    "code": "",
+    "discount": "TICKETS",
+    "description": "Riyadh Racing Season at Jockey Club of Saudi Arabia, 25 Dec 2026 from 3:30 PM. General admission SAR 15; children under 12 free as listed.",
+    "category": "Entertainment",
+    "categories": [
+      "Entertainment"
+    ],
+    "status": "active",
+    "link": "https://webook.com/en/SA/riyadh/sports-event/events/riyadh-season-26-27-20",
+    "affiliateUrl": "https://webook.com/en/SA/riyadh/sports-event/events/riyadh-season-26-27-20",
+    "url": "https://webook.com/en/SA/riyadh/sports-event/events/riyadh-season-26-27-20",
+    "expiryDate": "2026-12-25"
+  },
+  {
+    "id": "webook-1798101947470-3",
+    "storeId": "webook",
+    "store": {
+      "id": "webook",
+      "name": "webook",
+      "logo": "/assets/images/brands/default-store.svg"
+    },
+    "type": "deal",
+    "title": "6 Kings Slam Riyadh Tickets from SAR 200",
+    "code": "",
+    "discount": "TICKETS",
+    "description": "Alcaraz, Djokovic, Zverev, Ruud, Medvedev and Musetti at The Venue, Riyadh, 27–30 Dec 2026, gates 5:30 PM, matches 7:30 PM, ages 5+.",
+    "category": "Entertainment",
+    "categories": [
+      "Entertainment"
+    ],
+    "status": "active",
+    "link": "https://webook.com/en/SA/riyadh/sports-event/events/six-kings-slam-rs27-tickets",
+    "affiliateUrl": "https://webook.com/en/SA/riyadh/sports-event/events/six-kings-slam-rs27-tickets",
+    "url": "https://webook.com/en/SA/riyadh/sports-event/events/six-kings-slam-rs27-tickets",
+    "expiryDate": "2026-12-30"
+  },
+  {
+    "id": "webook-1798101947470-4",
+    "storeId": "webook",
+    "store": {
+      "id": "webook",
+      "name": "webook",
+      "logo": "/assets/images/brands/default-store.svg"
+    },
+    "type": "deal",
+    "title": "Al Dirah Comedy Nights Tickets SAR 65.70",
+    "code": "",
+    "discount": "TICKETS",
+    "description": "Mussab Nasr and MC Abood Arabic stand-up at Al-Deera Theater, Riyadh, 25 Dec 2026 9 PM, ages 18+.",
+    "category": "Entertainment",
+    "categories": [
+      "Entertainment"
+    ],
+    "status": "active",
+    "link": "https://webook.com/en/SA/riyadh/theater-and-performing-arts/events/mussab-nasr-and-mc-abood-in-al-dirah-comedy-nights-tickets-292929",
+    "affiliateUrl": "https://webook.com/en/SA/riyadh/theater-and-performing-arts/events/mussab-nasr-and-mc-abood-in-al-dirah-comedy-nights-tickets-292929",
+    "url": "https://webook.com/en/SA/riyadh/theater-and-performing-arts/events/mussab-nasr-and-mc-abood-in-al-dirah-comedy-nights-tickets-292929",
+    "expiryDate": "2026-12-25"
+  },
+  {
+    "id": "webook-1798101947470-5",
+    "storeId": "webook",
+    "store": {
+      "id": "webook",
+      "name": "webook",
+      "logo": "/assets/images/brands/default-store.svg"
+    },
+    "type": "deal",
+    "title": "Avindar Winter Riyadh — Kids Free Sun–Tue",
+    "code": "",
+    "discount": "FREE",
+    "description": "Winter destination at Princess Nourah University, Riyadh, 22 Dec 2026–31 Jan 2027; kids ticket free Sun–Tue as listed, other days priced.",
+    "category": "Entertainment",
+    "categories": [
+      "Entertainment"
+    ],
+    "status": "active",
+    "link": "https://webook.com/en/SA/riyadh/experience/events/avindar-winter-alfandir-pie-for-catering-1",
+    "affiliateUrl": "https://webook.com/en/SA/riyadh/experience/events/avindar-winter-alfandir-pie-for-catering-1",
+    "url": "https://webook.com/en/SA/riyadh/experience/events/avindar-winter-alfandir-pie-for-catering-1",
+    "expiryDate": "2027-01-31"
+  },
+  {
+    "id": "webook-1798101947470-6",
+    "storeId": "webook",
+    "store": {
+      "id": "webook",
+      "name": "webook",
+      "logo": "/assets/images/brands/default-store.svg"
+    },
+    "type": "deal",
+    "title": "webook Subscription Plans — Early and Extra Tickets",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Official subscription plans (Fun free tier, Riyadh Season, Gold, Diamond, Black) for extra tickets, premium access and exclusive events. Prices on official page.",
+    "category": "Entertainment",
+    "categories": [
+      "Entertainment"
+    ],
+    "status": "active",
+    "link": "https://webook.com/subscriptions",
+    "affiliateUrl": "https://webook.com/subscriptions",
+    "url": "https://webook.com/subscriptions",
+    "expiryDate": "2027-12-31"
+  },
+  {
     "id": "playstation-store-1798100931476-0",
     "storeId": "playstation-store",
     "store": {
