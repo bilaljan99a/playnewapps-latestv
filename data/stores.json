@@ -7334,5 +7334,30 @@
     "region": "Saudi Arabia",
     "featured": false,
     "isFeatured": false
+  },
+  {
+    "id": "tod",
+    "name": "TOD",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "https://play-lh.googleusercontent.com/EdBs3J5g9ViQvuhMrpVXYs9OhQRIU0LGXKvrbvNDzFiT7B5bHI1YQUupV0Le7WduQ3NPtX2fXGi6x2fBJmROO10=s0-br30",
+    "website": "https://tod.tv",
+    "storeUrl": "/tod-coupons",
+    "affiliateLink": "https://tod.tv",
+    "affiliateUrl": "https://tod.tv",
+    "categories": [
+      "Entertainment"
+    ],
+    "about": "TOD is beIN's MENA streaming platform combining live sports rights with films, Arabic/Turkish/international series, TOD Originals, kids' programmes and live channels, on phone, tablet, computer and TV.",
+    "shortDescription": "TOD by beIN streaming in Saudi Arabia — live sport, movies, series and kids' content in Mobile, Full HD and 4K packages.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "TOD Coupon Code & Saudi Subscription Deals 2026",
+    "seoDescription": "TOD coupon code guide for Saudi Arabia: Mobile, Full HD and 4K packages, live Premier League and Champions League, devices, payment and cancellation.",
+    "focusKeyword": "TOD coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false
   }
 ]
