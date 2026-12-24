@@ -925,7 +925,7 @@
     "store": {
       "id": "allbirds",
       "name": "Allbirds",
-      "logo": "https://www.allbirds.com.au/cdn/shop/files/allbirds-logo.svg?v=1715865810&width=500"
+      "logo": "/assets/stores/allbirds/logo.svg"
     },
     "type": "deal",
     "title": "Free Delivery on Orders Over SAR 250 at Allbirds Saudi Arabia",
@@ -948,7 +948,7 @@
     "store": {
       "id": "allbirds",
       "name": "Allbirds",
-      "logo": "https://www.allbirds.com.au/cdn/shop/files/allbirds-logo.svg?v=1715865810&width=500"
+      "logo": "/assets/stores/allbirds/logo.svg"
     },
     "type": "deal",
     "title": "Allbirds Sale — Selected Men's and Women's Shoes Reduced",
@@ -971,7 +971,7 @@
     "store": {
       "id": "allbirds",
       "name": "Allbirds",
-      "logo": "https://www.allbirds.com.au/cdn/shop/files/allbirds-logo.svg?v=1715865810&width=500"
+      "logo": "/assets/stores/allbirds/logo.svg"
     },
     "type": "deal",
     "title": "Split Your Payment in 4 with Tabby at Allbirds",
@@ -994,7 +994,7 @@
     "store": {
       "id": "allbirds",
       "name": "Allbirds",
-      "logo": "https://www.allbirds.com.au/cdn/shop/files/allbirds-logo.svg?v=1715865810&width=500"
+      "logo": "/assets/stores/allbirds/logo.svg"
     },
     "type": "deal",
     "title": "Free Click & Collect from Allbirds Saudi Stores",
@@ -1017,7 +1017,7 @@
     "store": {
       "id": "allbirds",
       "name": "Allbirds",
-      "logo": "https://www.allbirds.com.au/cdn/shop/files/allbirds-logo.svg?v=1715865810&width=500"
+      "logo": "/assets/stores/allbirds/logo.svg"
     },
     "type": "deal",
     "title": "Men's Everyday Sneakers — Wool Runner and Tree Runner Styles",
@@ -1040,7 +1040,7 @@
     "store": {
       "id": "allbirds",
       "name": "Allbirds",
-      "logo": "https://www.allbirds.com.au/cdn/shop/files/allbirds-logo.svg?v=1715865810&width=500"
+      "logo": "/assets/stores/allbirds/logo.svg"
     },
     "type": "deal",
     "title": "Women's Flats, Slip-Ons and Sneakers at Allbirds Saudi Arabia",
@@ -1063,7 +1063,7 @@
     "store": {
       "id": "allbirds",
       "name": "Allbirds",
-      "logo": "https://www.allbirds.com.au/cdn/shop/files/allbirds-logo.svg?v=1715865810&width=500"
+      "logo": "/assets/stores/allbirds/logo.svg"
     },
     "type": "deal",
     "title": "Pay by Mada, Visa or MasterCard at Allbirds",
@@ -1086,7 +1086,7 @@
     "store": {
       "id": "allbirds",
       "name": "Allbirds",
-      "logo": "https://www.allbirds.com.au/cdn/shop/files/allbirds-logo.svg?v=1715865810&width=500"
+      "logo": "/assets/stores/allbirds/logo.svg"
     },
     "type": "deal",
     "title": "14-Day Returns on Unworn Allbirds Shoes in Saudi Arabia",
