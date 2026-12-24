@@ -7181,5 +7181,30 @@
     "region": "Saudi Arabia",
     "featured": false,
     "isFeatured": false
+  },
+  {
+    "id": "american-eagle",
+    "name": "American Eagle",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "https://www.americaneagle.com.sa/icons/american-eagle-logo.svg",
+    "website": "https://www.americaneagle.com.sa/en/",
+    "storeUrl": "/american-eagle-coupons",
+    "affiliateLink": "https://www.americaneagle.com.sa/en/",
+    "affiliateUrl": "https://www.americaneagle.com.sa/en/",
+    "categories": [
+      "Fashion"
+    ],
+    "about": "American Eagle is a US fashion brand founded in 1977, known for jeans and everyday clothing for women and men, plus Aerie comfort basics. In Saudi Arabia it sells online at americaneagle.com.sa and through mall stores in Riyadh, Jeddah, Dammam, Al Khobar, Abha and more.",
+    "shortDescription": "American Eagle Saudi Arabia — jeans, women's and men's clothing and Aerie comfort basics, with seasonal sales up to 75% off, Click & Collect in Saudi malls and interest-free Tabby/Tamara instalments.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "American Eagle Coupon Code Saudi Arabia | PlayNewApps",
+    "seoDescription": "Shop American Eagle Saudi Arabia jeans, women's and men's fashion and Aerie. End of Season Sale up to 75% off, free delivery offers and Tabby/Tamara.",
+    "focusKeyword": "American Eagle coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false
   }
 ]
