@@ -184,15 +184,18 @@
         if (img && seen.indexOf(img) === -1) { seen.push(img); img.src = storeLogo; }
       };
       document.querySelectorAll('[data-store-logo], .store-logo-box img, .store-top-header-card img, .store-hero-logo').forEach(mark);
-      var h1 = document.querySelector('h1');
-      var node = h1;
-      for (var i = 0; node && i < 5; i++, node = node.parentElement) {
-        var img = node.querySelector && node.querySelector('img:not(.dropdown-item-logo):not(.logo-img)');
-        if (img && !/PlayNewApps/.test(img.alt || '')) { mark(img); break; }
+      // Logo sirf store-top header mein: content banner/figure image ko
+      // kabhi logo se replace na karo (Bilal, 24 Dec 2026).
+      var heroSec = document.querySelector('.pna-store-top, .store-top-header-card, .store-logo-box');
+      if (!heroSec) { var hh = document.querySelector('h1'); heroSec = hh && hh.closest('section'); }
+      if (heroSec && !heroSec.querySelector('.pna-guide, article')) {
+        var himg = heroSec.querySelector('img:not(.dropdown-item-logo):not(.logo-img)');
+        if (himg && !/PlayNewApps/.test(himg.alt || '') && !himg.closest('figure')) mark(himg);
       }
       document.querySelectorAll('img').forEach(function (img) {
         var alt = (img.alt || '').toLowerCase();
         if (img.classList.contains('dropdown-item-logo') || img.classList.contains('logo-img')) return;
+        if (img.closest('figure') || img.closest('.pna-content-banner') || img.closest('.pna-guide')) return;
         if (st && alt && alt.indexOf(String(st.name || '').toLowerCase()) !== -1 && alt.indexOf('logo') !== -1 &&
             img.getBoundingClientRect().top < 900) mark(img);
       });
