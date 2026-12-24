@@ -7231,5 +7231,31 @@
     "region": "Saudi Arabia",
     "featured": false,
     "isFeatured": false
+  },
+  {
+    "id": "allbirds",
+    "name": "Allbirds",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/images/brands/default-store.svg",
+    "website": "https://allbirds.sa/",
+    "storeUrl": "/allbirds-coupons",
+    "affiliateLink": "https://allbirds.sa/",
+    "affiliateUrl": "https://allbirds.sa/",
+    "categories": [
+      "Fashion",
+      "Sports & Fitness"
+    ],
+    "about": "Allbirds makes everyday sneakers, slip-ons, running shoes, flats and slippers from natural materials such as merino wool, eucalyptus tree fibre and sugarcane-based foam. In Saudi Arabia the official store is allbirds.sa, operated in the Gulf by Al Yasra, with delivery across the Kingdom and stores in Riyadh and Dammam.",
+    "shortDescription": "Comfortable men's and women's shoes made from merino wool and eucalyptus tree fibre, sold in Saudi Arabia at allbirds.sa with SAR pricing, Tabby instalments and Click & Collect.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "Allbirds Coupon Code Saudi Arabia | Deals & Sale",
+    "seoDescription": "Allbirds coupon code and deals for Saudi Arabia: sale shoes, free delivery offers, Tabby instalments, Click & Collect and 14-day returns at allbirds.sa.",
+    "focusKeyword": "Allbirds coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false
   }
 ]
