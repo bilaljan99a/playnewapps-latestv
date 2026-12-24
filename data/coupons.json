@@ -17151,9 +17151,9 @@
     "storeId": "edrawsoft",
     "title": "Free AI Diagram Tokens with Edraw.AI & EdrawMind Active Plans",
     "description": "Subscribe to any Edraw plan to automatically receive complimentary monthly AI credits. Use them for instantaneous prompt-to-flowchart generation, automatic mind map expansion, SWOT analysis synthesis, and intelligent timeline formatting.",
-    "code": "AIBONUS",
+    "code": "",
     "discount": "FREE AI TOKENS",
-    "type": "code",
+    "type": "deal",
     "category": "Design & Creative",
     "featured": false,
     "isFeatured": false,
@@ -17162,7 +17162,9 @@
     "url": "https://naiawork.com/g/a0exmi3bfqb68b264a7671cd9bc0ec/",
     "status": "active",
     "position": 6,
-    "source": "page-migration-2026-12-19"
+    "source": "page-migration-2026-12-19",
+    "terms": "",
+    "image": ""
   },
   {
     "id": "metrobrazil-25-direct-discount-on-all-products-sitew-7906f1",
