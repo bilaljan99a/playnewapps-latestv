@@ -4023,13 +4023,17 @@
   },
   {
     "id": "tlc-watches-sale-70",
-    "store": "the-luxury-closet",
+    "store": {
+      "id": "the-luxury-closet",
+      "name": "The Luxury Closet",
+      "logo": "/assets/stores/the-luxury-closet/logo.svg"
+    },
     "storeId": "the-luxury-closet",
     "title": "Up to 70% OFF Certified Pre-Owned Luxury Watches (Rolex, Cartier, Omega)",
     "description": "Explore certified authentic Swiss timepieces from Rolex, Cartier, Omega, Patek Philippe, and Breitling with instant savings up to 70% off MSRP. Master watchmaker tested with authenticity certificate.",
-    "code": "WATCHES70",
+    "code": "",
     "discount": "70% OFF",
-    "type": "code",
+    "type": "deal",
     "category": "Jewelry & Watches",
     "verified": true,
     "featured": true,
@@ -4038,8 +4042,10 @@
     "affiliateUrl": "https://ad.admitad.com/g/quh26xvvn8b68b264a764413e8fc1b/?ulp=https://theluxurycloset.com/watches",
     "url": "https://ad.admitad.com/g/quh26xvvn8b68b264a764413e8fc1b/?ulp=https://theluxurycloset.com/watches",
     "expiryDate": "2026-12-31",
-    "status": "Active",
-    "terms": "Includes complimentary watchmaker inspection, movement testing, and 100% authenticity guarantee."
+    "status": "active",
+    "terms": "Includes complimentary watchmaker inspection, movement testing, and 100% authenticity guarantee.",
+    "image": "",
+    "isFeatured": true
   },
   {
     "id": "tlc-fine-jewelry-75",
