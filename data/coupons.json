@@ -3971,13 +3971,17 @@
   },
   {
     "id": "tlc-au10-australia-exclusive",
-    "store": "the-luxury-closet",
+    "store": {
+      "id": "the-luxury-closet",
+      "name": "The Luxury Closet",
+      "logo": "/assets/stores/the-luxury-closet/logo.svg"
+    },
     "storeId": "the-luxury-closet",
     "title": "10% OFF Orders Delivered to Australia (Max $60 Discount)",
     "description": "Exclusive discount for Australian shoppers: Get 10% off your order with discount at checkout. Capped at a maximum discount of $60 on authentic pre-owned designer luxury.",
-    "code": "AU10",
+    "code": "",
     "discount": "10% OFF",
-    "type": "code",
+    "type": "deal",
     "category": "Shopping",
     "verified": true,
     "featured": true,
@@ -3986,8 +3990,10 @@
     "affiliateUrl": "https://ad.admitad.com/g/quh26xvvn8b68b264a764413e8fc1b/?ulp=https://theluxurycloset.com",
     "url": "https://ad.admitad.com/g/quh26xvvn8b68b264a764413e8fc1b/?ulp=https://theluxurycloset.com",
     "expiryDate": "2026-12-31",
-    "status": "Active",
-    "terms": "Requires delivery address in Australia. Max discount $60. Enter code coupon code at checkout."
+    "status": "active",
+    "terms": "Requires delivery address in Australia. Max discount $60. Enter code coupon code at checkout.",
+    "image": "",
+    "isFeatured": true
   },
   {
     "id": "tlc-handbags-sale-80",
