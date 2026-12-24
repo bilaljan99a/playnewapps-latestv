@@ -17053,9 +17053,9 @@
     "storeId": "edrawsoft",
     "title": "Exclusive 20% OFF Sitewide on All Edraw Software & Licenses",
     "description": "Apply this verified discount voucher at checkout on Edrawsoft.com to save an extra 20% off individual annual licenses, perpetual desktop licenses, or multi-seat business plans for EdrawMax, EdrawMind, or EdrawProj.",
-    "code": "EDRAW20",
+    "code": "",
     "discount": "20% OFF",
-    "type": "code",
+    "type": "deal",
     "category": "Design & Creative",
     "featured": false,
     "isFeatured": false,
@@ -17064,7 +17064,9 @@
     "url": "https://naiawork.com/g/a0exmi3bfqb68b264a7671cd9bc0ec/",
     "status": "active",
     "position": 2,
-    "source": "page-migration-2026-12-19"
+    "source": "page-migration-2026-12-19",
+    "terms": "",
+    "image": ""
   },
   {
     "id": "edraw-edu-40",
