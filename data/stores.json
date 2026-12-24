@@ -7128,5 +7128,32 @@
     "focusKeyword": "Cade Cosmetics offers",
     "featured": false,
     "isFeatured": false
+  },
+  {
+    "id": "apple",
+    "name": "Apple",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "https://cdn.afterdawn.fi/v3/news/600x400/apple-official-logo-ONLYUSETHISONELOL.jpg",
+    "website": "https://www.apple.com/sa-en/store",
+    "storeUrl": "/apple-coupons",
+    "affiliateLink": "https://www.apple.com/sa-en/store",
+    "affiliateUrl": "https://www.apple.com/sa-en/store",
+    "categories": [
+      "Electronics",
+      "Mobile Phones & Accessories",
+      "Computers & Technology"
+    ],
+    "about": "Apple launched its Saudi online store in July 2025 with Arabic support, free engraving in Arabic and English, Tamara instalments, Apple Trade In and education pricing for students and educators across the Kingdom.",
+    "shortDescription": "Apple Store online Saudi Arabia — iPhone, Mac, iPad, Watch and AirPods with free standard shipping, education pricing, Tamara instalments and trade-in.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "Apple Coupon Code Saudi Arabia | Offers & Deals",
+    "seoDescription": "Apple Saudi Arabia offers: free shipping, education pricing, Tamara instalments, trade-in and free Arabic engraving. Check latest Apple deals.",
+    "focusKeyword": "Apple coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false
   }
 ]
