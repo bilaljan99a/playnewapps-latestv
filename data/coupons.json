@@ -4101,13 +4101,17 @@
   },
   {
     "id": "tlc-free-worldwide-shipping",
-    "store": "the-luxury-closet",
+    "store": {
+      "id": "the-luxury-closet",
+      "name": "The Luxury Closet",
+      "logo": "/assets/stores/the-luxury-closet/logo.svg"
+    },
     "storeId": "the-luxury-closet",
     "title": "Free Insured Express International Delivery on Orders Over $1,000",
     "description": "Enjoy complimentary expedited worldwide shipping with full transit insurance on luxury orders exceeding $1,000 threshold via DHL Express.",
-    "code": "FREESHIP1000",
+    "code": "",
     "discount": "FREE SHIPPING",
-    "type": "code",
+    "type": "deal",
     "category": "Shopping",
     "verified": true,
     "featured": false,
@@ -4116,8 +4120,10 @@
     "affiliateUrl": "https://ad.admitad.com/g/quh26xvvn8b68b264a764413e8fc1b/?ulp=https://theluxurycloset.com",
     "url": "https://ad.admitad.com/g/quh26xvvn8b68b264a764413e8fc1b/?ulp=https://theluxurycloset.com",
     "expiryDate": "2026-12-31",
-    "status": "Active",
-    "terms": "Applies automatically at checkout on orders totaling $1,000 or more after discounts."
+    "status": "active",
+    "terms": "Applies automatically at checkout on orders totaling $1,000 or more after discounts.",
+    "image": "",
+    "isFeatured": false
   },
   {
     "id": "tlc-consign-sell-payout",
