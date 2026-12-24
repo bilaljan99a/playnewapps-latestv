@@ -1,5 +1,166 @@
 [
   {
+    "id": "option-b-1798099425538-0",
+    "storeId": "option-b",
+    "store": {
+      "id": "option-b",
+      "name": "Option B",
+      "logo": "https://cdn.salla.sa/mqrGa/Fkei7wQcWpgKHYZXsDxCrqPhJ0ILbCPWmuKI9CHN.png"
+    },
+    "type": "deal",
+    "title": "All-Over Body & Hair Sprays — SAR 77.39 (was SAR 107.83)",
+    "code": "",
+    "discount": "28% OFF",
+    "description": "15+ scents, 100ml, reduced on the official category page checked 24 Dec 2026.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://option-b.shop/ar/-/c231937644",
+    "affiliateUrl": "https://option-b.shop/ar/-/c231937644",
+    "url": "https://option-b.shop/ar/-/c231937644",
+    "expiryDate": "2027-01-31"
+  },
+  {
+    "id": "option-b-1798099425538-1",
+    "storeId": "option-b",
+    "store": {
+      "id": "option-b",
+      "name": "Option B",
+      "logo": "https://cdn.salla.sa/mqrGa/Fkei7wQcWpgKHYZXsDxCrqPhJ0ILbCPWmuKI9CHN.png"
+    },
+    "type": "deal",
+    "title": "New Arrivals at Option B",
+    "code": "",
+    "discount": "NEW IN",
+    "description": "Latest perfumes and beauty arrivals on the official Saudi store.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://option-b.shop/ar/category/YWgeGZ",
+    "affiliateUrl": "https://option-b.shop/ar/category/YWgeGZ",
+    "url": "https://option-b.shop/ar/category/YWgeGZ",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "option-b-1798099425538-2",
+    "storeId": "option-b",
+    "store": {
+      "id": "option-b",
+      "name": "Option B",
+      "logo": "https://cdn.salla.sa/mqrGa/Fkei7wQcWpgKHYZXsDxCrqPhJ0ILbCPWmuKI9CHN.png"
+    },
+    "type": "deal",
+    "title": "Collections & Gift Sets",
+    "code": "",
+    "discount": "GIFT SETS",
+    "description": "Curated perfume collections and gifts for Eid and special occasions.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://option-b.shop/ar",
+    "affiliateUrl": "https://option-b.shop/ar",
+    "url": "https://option-b.shop/ar",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "option-b-1798099425538-3",
+    "storeId": "option-b",
+    "store": {
+      "id": "option-b",
+      "name": "Option B",
+      "logo": "https://cdn.salla.sa/mqrGa/Fkei7wQcWpgKHYZXsDxCrqPhJ0ILbCPWmuKI9CHN.png"
+    },
+    "type": "deal",
+    "title": "Niche Perfumes Collection",
+    "code": "",
+    "discount": "NICHE",
+    "description": "Niche-inspired fragrances section on the official homepage.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://option-b.shop/ar",
+    "affiliateUrl": "https://option-b.shop/ar",
+    "url": "https://option-b.shop/ar",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "option-b-1798099425538-4",
+    "storeId": "option-b",
+    "store": {
+      "id": "option-b",
+      "name": "Option B",
+      "logo": "https://cdn.salla.sa/mqrGa/Fkei7wQcWpgKHYZXsDxCrqPhJ0ILbCPWmuKI9CHN.png"
+    },
+    "type": "deal",
+    "title": "Option B Picks — Store Favourites",
+    "code": "",
+    "discount": "BEST PICKS",
+    "description": "Store-curated selection of popular perfumes and beauty picks.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://option-b.shop/ar",
+    "affiliateUrl": "https://option-b.shop/ar",
+    "url": "https://option-b.shop/ar",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "option-b-1798099425538-5",
+    "storeId": "option-b",
+    "store": {
+      "id": "option-b",
+      "name": "Option B",
+      "logo": "https://cdn.salla.sa/mqrGa/Fkei7wQcWpgKHYZXsDxCrqPhJ0ILbCPWmuKI9CHN.png"
+    },
+    "type": "deal",
+    "title": "Pay in Instalments with Tabby / Tamara",
+    "code": "",
+    "discount": "TABBY / TAMARA",
+    "description": "Split your perfume order into instalments with Tabby or Tamara if eligible, alongside cards and mada.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://option-b.shop/ar",
+    "affiliateUrl": "https://option-b.shop/ar",
+    "url": "https://option-b.shop/ar",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "option-b-1798099425538-6",
+    "storeId": "option-b",
+    "store": {
+      "id": "option-b",
+      "name": "Option B",
+      "logo": "https://cdn.salla.sa/mqrGa/Fkei7wQcWpgKHYZXsDxCrqPhJ0ILbCPWmuKI9CHN.png"
+    },
+    "type": "deal",
+    "title": "Cash on Delivery Available",
+    "code": "",
+    "discount": "COD",
+    "description": "Cash on delivery listed among payment methods; a service fee may apply.",
+    "category": "Beauty & Personal Care",
+    "categories": [
+      "Beauty & Personal Care"
+    ],
+    "status": "active",
+    "link": "https://option-b.shop/ar",
+    "affiliateUrl": "https://option-b.shop/ar",
+    "url": "https://option-b.shop/ar",
+    "expiryDate": "2027-12-31"
+  },
+  {
     "id": "american-eagle-1798098477229-0",
     "storeId": "american-eagle",
     "store": {
