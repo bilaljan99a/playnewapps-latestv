@@ -7155,5 +7155,31 @@
     "region": "Saudi Arabia",
     "featured": false,
     "isFeatured": false
+  },
+  {
+    "id": "adidas",
+    "name": "adidas",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "https://preview.thenewsmarket.com/Previews/ADID/StillAssets/960x540/520872_v7.png",
+    "website": "https://www.adidas.sa/en",
+    "storeUrl": "/adidas-coupons",
+    "affiliateLink": "https://www.adidas.sa/en",
+    "affiliateUrl": "https://www.adidas.sa/en",
+    "categories": [
+      "Fashion",
+      "Sports & Fitness"
+    ],
+    "about": "adidas Saudi Arabia sells authentic Originals and performance sportswear in SAR, with adiClub membership rewards, Tabby instalments, next-day Riyadh delivery on shown terms and 30-day free returns.",
+    "shortDescription": "adidas official Saudi store — Originals, running, football and training shoes and clothing for men, women and kids, with sale styles, free delivery over SAR 299 and Tabby.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "adidas Coupon Code Saudi Arabia | Sale & Offers",
+    "seoDescription": "adidas Saudi Arabia sale, free delivery over SAR 299, Tabby instalments, adiClub rewards and 30-day free returns. Shop Samba, Ultraboost & more.",
+    "focusKeyword": "adidas coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false
   }
 ]
