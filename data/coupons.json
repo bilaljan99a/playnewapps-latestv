@@ -1,5 +1,189 @@
 [
   {
+    "id": "adidas-1798097611382-0",
+    "storeId": "adidas",
+    "store": {
+      "id": "adidas",
+      "name": "adidas",
+      "logo": "https://preview.thenewsmarket.com/Previews/ADID/StillAssets/960x540/520872_v7.png"
+    },
+    "type": "deal",
+    "title": "adidas Sale — Selected Styles Reduced",
+    "code": "",
+    "discount": "SALE",
+    "description": "Selected Originals, Running, Football and Sportswear styles reduced in SAR; check the sale page for current styles and sizes.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.adidas.sa/en/sale",
+    "affiliateUrl": "https://www.adidas.sa/en/sale",
+    "url": "https://www.adidas.sa/en/sale",
+    "expiryDate": "2027-01-31"
+  },
+  {
+    "id": "adidas-1798097611382-1",
+    "storeId": "adidas",
+    "store": {
+      "id": "adidas",
+      "name": "adidas",
+      "logo": "https://preview.thenewsmarket.com/Previews/ADID/StillAssets/960x540/520872_v7.png"
+    },
+    "type": "deal",
+    "title": "Men's Sale Shoes & Clothing",
+    "code": "",
+    "discount": "SALE",
+    "description": "Discounted men's shoes and clothing including Originals and Running styles with original vs sale SAR prices shown.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.adidas.com/sa/en/men",
+    "affiliateUrl": "https://www.adidas.com/sa/en/men",
+    "url": "https://www.adidas.com/sa/en/men",
+    "expiryDate": "2027-01-31"
+  },
+  {
+    "id": "adidas-1798097611382-2",
+    "storeId": "adidas",
+    "store": {
+      "id": "adidas",
+      "name": "adidas",
+      "logo": "https://preview.thenewsmarket.com/Previews/ADID/StillAssets/960x540/520872_v7.png"
+    },
+    "type": "deal",
+    "title": "Ultraboost 1.0 Shoes Now SAR 464.50 (Was SAR 929)",
+    "code": "",
+    "discount": "-50%",
+    "description": "Product page showed Ultraboost 1.0 at SAR 464.50, original SAR 929.00 (-50%); sizes and stock change.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.adidas.sa/en/ultraboost-1.0-shoes/JQ0830.html",
+    "affiliateUrl": "https://www.adidas.sa/en/ultraboost-1.0-shoes/JQ0830.html",
+    "url": "https://www.adidas.sa/en/ultraboost-1.0-shoes/JQ0830.html",
+    "expiryDate": "2027-01-31"
+  },
+  {
+    "id": "adidas-1798097611382-3",
+    "storeId": "adidas",
+    "store": {
+      "id": "adidas",
+      "name": "adidas",
+      "logo": "https://preview.thenewsmarket.com/Previews/ADID/StillAssets/960x540/520872_v7.png"
+    },
+    "type": "deal",
+    "title": "Free Delivery on Orders Over SAR 299",
+    "code": "",
+    "discount": "FREE SHIPPING",
+    "description": "Free delivery over SAR 299; next-day in Riyadh, 3-5 days in other areas as shown on product pages.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.adidas.sa/en/help-page.html",
+    "affiliateUrl": "https://www.adidas.sa/en/help-page.html",
+    "url": "https://www.adidas.sa/en/help-page.html",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "adidas-1798097611382-4",
+    "storeId": "adidas",
+    "store": {
+      "id": "adidas",
+      "name": "adidas",
+      "logo": "https://preview.thenewsmarket.com/Previews/ADID/StillAssets/960x540/520872_v7.png"
+    },
+    "type": "deal",
+    "title": "Hassle-Free 30-Day Free Returns",
+    "code": "",
+    "discount": "FREE RETURNS",
+    "description": "Return within 30 days of delivery, free if in original state and packaging; footwear original box and tags, apparel tags intact.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.adidas.sa/en/help-page.html",
+    "affiliateUrl": "https://www.adidas.sa/en/help-page.html",
+    "url": "https://www.adidas.sa/en/help-page.html",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "adidas-1798097611382-5",
+    "storeId": "adidas",
+    "store": {
+      "id": "adidas",
+      "name": "adidas",
+      "logo": "https://preview.thenewsmarket.com/Previews/ADID/StillAssets/960x540/520872_v7.png"
+    },
+    "type": "deal",
+    "title": "Pay in 4 Instalments with Tabby",
+    "code": "",
+    "discount": "TABBY",
+    "description": "Select Tabby at checkout, four monthly instalments, register once with Saudi ID, email and phone; first instalment paid immediately.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.adidas.sa/en/help-page.html",
+    "affiliateUrl": "https://www.adidas.sa/en/help-page.html",
+    "url": "https://www.adidas.sa/en/help-page.html",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "adidas-1798097611382-6",
+    "storeId": "adidas",
+    "store": {
+      "id": "adidas",
+      "name": "adidas",
+      "logo": "https://preview.thenewsmarket.com/Previews/ADID/StillAssets/960x540/520872_v7.png"
+    },
+    "type": "deal",
+    "title": "Join adiClub Free — Member Sales & Rewards",
+    "code": "",
+    "discount": "ADICLUB",
+    "description": "Free membership with points on purchases, members-only sales, exclusives and birthday or early-access rewards by level.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.adidas.sa/en/adiclubnewsletter.html",
+    "affiliateUrl": "https://www.adidas.sa/en/adiclubnewsletter.html",
+    "url": "https://www.adidas.sa/en/adiclubnewsletter.html",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "adidas-1798097611382-7",
+    "storeId": "adidas",
+    "store": {
+      "id": "adidas",
+      "name": "adidas",
+      "logo": "https://preview.thenewsmarket.com/Previews/ADID/StillAssets/960x540/520872_v7.png"
+    },
+    "type": "deal",
+    "title": "adidas Newsletter — Welcome Gift & Early News",
+    "code": "",
+    "discount": "NEWSLETTER",
+    "description": "Sign up for personalised news on events, promotions and releases and receive a welcome gift per the newsletter page.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.adidas.sa/en/adiclubnewsletter.html",
+    "affiliateUrl": "https://www.adidas.sa/en/adiclubnewsletter.html",
+    "url": "https://www.adidas.sa/en/adiclubnewsletter.html",
+    "expiryDate": "2027-12-31"
+  },
+  {
     "id": "apple-1798096962059-0",
     "storeId": "apple",
     "store": {
