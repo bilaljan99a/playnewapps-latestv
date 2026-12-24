@@ -17126,9 +17126,9 @@
     "storeId": "edrawsoft",
     "title": "25% OFF Team & Business Multi-User Licensing (5+ Seats)",
     "description": "Scale engineering and design productivity across your organization. Multi-seat team licenses starting at 5 seats include central admin console management, shared cloud template repositories, role-based access controls, and a 25% tiered enterprise discount.",
-    "code": "TEAM25",
+    "code": "",
     "discount": "25% OFF",
-    "type": "code",
+    "type": "deal",
     "category": "Design & Creative",
     "featured": false,
     "isFeatured": false,
@@ -17137,7 +17137,9 @@
     "url": "https://naiawork.com/g/a0exmi3bfqb68b264a7671cd9bc0ec/",
     "status": "active",
     "position": 5,
-    "source": "page-migration-2026-12-19"
+    "source": "page-migration-2026-12-19",
+    "terms": "",
+    "image": ""
   },
   {
     "id": "edraw-ai-bonus",
