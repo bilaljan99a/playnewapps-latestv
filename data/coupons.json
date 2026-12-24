@@ -1,5 +1,189 @@
 [
   {
+    "id": "playstation-store-1798100931476-0",
+    "storeId": "playstation-store",
+    "store": {
+      "id": "playstation-store",
+      "name": "PlayStation Store",
+      "logo": "/assets/images/brands/default-store.svg"
+    },
+    "type": "deal",
+    "title": "PlayStation Plus Essential from SAR 33.99 a Month in Saudi Arabia",
+    "code": "",
+    "discount": "SAR 33.99",
+    "description": "Essential includes monthly games, online multiplayer, exclusive discounts, cloud storage and Share Play. Plans SAR 33.99 / 85.99 / 243.99 for 1, 3 and 12 months; continues until cancelled.",
+    "category": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "status": "active",
+    "link": "https://playstation.com/en-sa/ps-plus/",
+    "affiliateUrl": "https://playstation.com/en-sa/ps-plus/",
+    "url": "https://playstation.com/en-sa/ps-plus/",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "playstation-store-1798100931477-1",
+    "storeId": "playstation-store",
+    "store": {
+      "id": "playstation-store",
+      "name": "PlayStation Store",
+      "logo": "/assets/images/brands/default-store.svg"
+    },
+    "type": "deal",
+    "title": "PlayStation Plus Extra from SAR 49.99 a Month with Game Catalogue",
+    "code": "",
+    "discount": "SAR 49.99",
+    "description": "Extra adds the Game Catalogue of hundreds of PS5 and PS4 games plus Ubisoft+ Classics. Plans SAR 49.99 / 141.99 / 399.99 for 1, 3 and 12 months.",
+    "category": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "status": "active",
+    "link": "https://playstation.com/en-sa/ps-plus/",
+    "affiliateUrl": "https://playstation.com/en-sa/ps-plus/",
+    "url": "https://playstation.com/en-sa/ps-plus/",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "playstation-store-1798100931477-2",
+    "storeId": "playstation-store",
+    "store": {
+      "id": "playstation-store",
+      "name": "PlayStation Store",
+      "logo": "/assets/images/brands/default-store.svg"
+    },
+    "type": "deal",
+    "title": "PlayStation Plus Deluxe from SAR 59.99 — Best Value 12 Months SAR 469.99",
+    "code": "",
+    "discount": "SAR 469.99/YEAR",
+    "description": "Deluxe is the top Saudi tier with Classics Catalogue and game trials. 12 months SAR 469.99 shown as best value; 1 and 3 months SAR 59.99 and SAR 164.99.",
+    "category": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "status": "active",
+    "link": "https://playstation.com/en-sa/ps-plus/",
+    "affiliateUrl": "https://playstation.com/en-sa/ps-plus/",
+    "url": "https://playstation.com/en-sa/ps-plus/",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "playstation-store-1798100931477-3",
+    "storeId": "playstation-store",
+    "store": {
+      "id": "playstation-store",
+      "name": "PlayStation Store",
+      "logo": "/assets/images/brands/default-store.svg"
+    },
+    "type": "deal",
+    "title": "PS Plus Members Get Exclusive PlayStation Store Discounts",
+    "code": "",
+    "discount": "MEMBERS ONLY",
+    "description": "Every tier includes exclusive discounts on select games, add-ons and pre-orders in the Saudi store.",
+    "category": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "status": "active",
+    "link": "https://playstation.com/en-sa/ps-plus/",
+    "affiliateUrl": "https://playstation.com/en-sa/ps-plus/",
+    "url": "https://playstation.com/en-sa/ps-plus/",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "playstation-store-1798100931477-4",
+    "storeId": "playstation-store",
+    "store": {
+      "id": "playstation-store",
+      "name": "PlayStation Store",
+      "logo": "/assets/images/brands/default-store.svg"
+    },
+    "type": "deal",
+    "title": "Monthly Games Included with Every PlayStation Plus Plan",
+    "code": "",
+    "discount": "MONTHLY GAMES",
+    "description": "Claim new monthly games at no extra cost and build your library while membership stays active, on all tiers.",
+    "category": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "status": "active",
+    "link": "https://www.playstation.com/en-sa/ps-plus/games",
+    "affiliateUrl": "https://www.playstation.com/en-sa/ps-plus/games",
+    "url": "https://www.playstation.com/en-sa/ps-plus/games",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "playstation-store-1798100931477-5",
+    "storeId": "playstation-store",
+    "store": {
+      "id": "playstation-store",
+      "name": "PlayStation Store",
+      "logo": "/assets/images/brands/default-store.svg"
+    },
+    "type": "deal",
+    "title": "Hundreds of Games in the PlayStation Plus Game Catalogue",
+    "code": "",
+    "discount": "GAME CATALOGUE",
+    "description": "Extra and Deluxe members can download and play hundreds of current and classic games from the on-demand Game Catalogue.",
+    "category": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "status": "active",
+    "link": "https://www.playstation.com/en-sa/ps-plus/games",
+    "affiliateUrl": "https://www.playstation.com/en-sa/ps-plus/games",
+    "url": "https://www.playstation.com/en-sa/ps-plus/games",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "playstation-store-1798100931477-6",
+    "storeId": "playstation-store",
+    "store": {
+      "id": "playstation-store",
+      "name": "PlayStation Store",
+      "logo": "/assets/images/brands/default-store.svg"
+    },
+    "type": "deal",
+    "title": "Shop PlayStation Store Deals and Subscriptions in SAR",
+    "code": "",
+    "discount": "DEALS",
+    "description": "Browse official Saudi deals, collections and subscriptions including EA Play, Ubisoft+ Classics and GTA+, priced in SAR.",
+    "category": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "status": "active",
+    "link": "https://store.playstation.com/en-sa/pages/subscriptions",
+    "affiliateUrl": "https://store.playstation.com/en-sa/pages/subscriptions",
+    "url": "https://store.playstation.com/en-sa/pages/subscriptions",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "playstation-store-1798100931477-7",
+    "storeId": "playstation-store",
+    "store": {
+      "id": "playstation-store",
+      "name": "PlayStation Store",
+      "logo": "/assets/images/brands/default-store.svg"
+    },
+    "type": "deal",
+    "title": "Free-to-Play Games on PlayStation Store Saudi Arabia",
+    "code": "",
+    "discount": "FREE",
+    "description": "Download free-to-play titles and claim exclusive PS Plus content packs for selected games; most free-to-play games do not require PS Plus for online play.",
+    "category": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "status": "active",
+    "link": "https://store.playstation.com/en-sa/pages/subscriptions",
+    "affiliateUrl": "https://store.playstation.com/en-sa/pages/subscriptions",
+    "url": "https://store.playstation.com/en-sa/pages/subscriptions",
+    "expiryDate": "2027-12-31"
+  },
+  {
     "id": "allbirds-1798100281613-0",
     "storeId": "allbirds",
     "store": {
