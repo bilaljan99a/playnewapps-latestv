@@ -419,7 +419,7 @@
     "store": {
       "id": "anghami",
       "name": "Anghami",
-      "logo": "https://cdnweb.anghami.com/web/assets/img/new-anghami-logos/anghami-plus-logo.png"
+      "logo": "/assets/stores/anghami/logo.png"
     },
     "type": "deal",
     "title": "Anghami Plus Monthly via stc SAR 20.70, First Month Free for New Subscribers",
@@ -442,7 +442,7 @@
     "store": {
       "id": "anghami",
       "name": "Anghami",
-      "logo": "https://cdnweb.anghami.com/web/assets/img/new-anghami-logos/anghami-plus-logo.png"
+      "logo": "/assets/stores/anghami/logo.png"
     },
     "type": "deal",
     "title": "Anghami Plus Weekly via stc SAR 5.75",
@@ -465,7 +465,7 @@
     "store": {
       "id": "anghami",
       "name": "Anghami",
-      "logo": "https://cdnweb.anghami.com/web/assets/img/new-anghami-logos/anghami-plus-logo.png"
+      "logo": "/assets/stores/anghami/logo.png"
     },
     "type": "deal",
     "title": "Get 1 Month Anghami Plus Free",
@@ -488,7 +488,7 @@
     "store": {
       "id": "anghami",
       "name": "Anghami",
-      "logo": "https://cdnweb.anghami.com/web/assets/img/new-anghami-logos/anghami-plus-logo.png"
+      "logo": "/assets/stores/anghami/logo.png"
     },
     "type": "deal",
     "title": "Anghami Student Plan 50% Off",
@@ -511,7 +511,7 @@
     "store": {
       "id": "anghami",
       "name": "Anghami",
-      "logo": "https://cdnweb.anghami.com/web/assets/img/new-anghami-logos/anghami-plus-logo.png"
+      "logo": "/assets/stores/anghami/logo.png"
     },
     "type": "deal",
     "title": "Anghami Family Plan — 6 Plus Accounts, One Plan",
@@ -534,7 +534,7 @@
     "store": {
       "id": "anghami",
       "name": "Anghami",
-      "logo": "https://cdnweb.anghami.com/web/assets/img/new-anghami-logos/anghami-plus-logo.png"
+      "logo": "/assets/stores/anghami/logo.png"
     },
     "type": "deal",
     "title": "Anghami Plus Gift Cards",
@@ -557,7 +557,7 @@
     "store": {
       "id": "anghami",
       "name": "Anghami",
-      "logo": "https://cdnweb.anghami.com/web/assets/img/new-anghami-logos/anghami-plus-logo.png"
+      "logo": "/assets/stores/anghami/logo.png"
     },
     "type": "deal",
     "title": "Anghami Free — Play Millions of Songs",
