@@ -7359,5 +7359,30 @@
     "region": "Saudi Arabia",
     "featured": false,
     "isFeatured": false
+  },
+  {
+    "id": "stc-tv",
+    "name": "STC TV",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "https://play-lh.googleusercontent.com/T5vayRn8AmY9A2eA-cUw-0yasMlupLqYDYctf6DJsVYVeoRWOW6uPVsz_m0mu-8t4DQKhMUhp1KAZGHx3MT1kcI=s0-br30",
+    "website": "https://www.stc.com.sa/en/personal/lifestyle/stctv.html",
+    "storeUrl": "/stc-tv-coupons",
+    "affiliateLink": "https://www.stc.com.sa/en/personal/lifestyle/stctv.html",
+    "affiliateUrl": "https://www.stc.com.sa/en/personal/lifestyle/stctv.html",
+    "categories": [
+      "Entertainment"
+    ],
+    "about": "stc tv is Saudi Telecom Company's entertainment streaming platform for films, series, documentaries, kids' programmes, sports and live TV channels, on mobile, web, Smart TV and the stc tv Home box.",
+    "shortDescription": "stc tv streaming in Saudi Arabia — movies, series, kids, documentaries, sports and live channels, with free Basic and Premium from SAR 15/month.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "STC TV Coupon Code & Saudi Premium Deals 2026",
+    "seoDescription": "STC TV coupon code guide for Saudi Arabia: free Basic, Premium SAR 15/month, free trial, Baity bundles, STC TV 3.0 box, devices and cancellation.",
+    "focusKeyword": "STC TV coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false
   }
 ]
