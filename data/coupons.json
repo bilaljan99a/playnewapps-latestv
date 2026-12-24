@@ -1638,7 +1638,7 @@
     "store": {
       "id": "apple",
       "name": "Apple",
-      "logo": "https://cdn.afterdawn.fi/v3/news/600x400/apple-official-logo-ONLYUSETHISONELOL.jpg"
+      "logo": "/assets/stores/apple/logo.jpg"
     },
     "type": "deal",
     "title": "Education Pricing for Students & Educators",
@@ -1662,7 +1662,7 @@
     "store": {
       "id": "apple",
       "name": "Apple",
-      "logo": "https://cdn.afterdawn.fi/v3/news/600x400/apple-official-logo-ONLYUSETHISONELOL.jpg"
+      "logo": "/assets/stores/apple/logo.jpg"
     },
     "type": "deal",
     "title": "Save Up to 10% on AppleCare+ for Mac or iPad (Education)",
@@ -1686,7 +1686,7 @@
     "store": {
       "id": "apple",
       "name": "Apple",
-      "logo": "https://cdn.afterdawn.fi/v3/news/600x400/apple-official-logo-ONLYUSETHISONELOL.jpg"
+      "logo": "/assets/stores/apple/logo.jpg"
     },
     "type": "deal",
     "title": "Pay in Up to 24 Payments with Tamara",
@@ -1710,7 +1710,7 @@
     "store": {
       "id": "apple",
       "name": "Apple",
-      "logo": "https://cdn.afterdawn.fi/v3/news/600x400/apple-official-logo-ONLYUSETHISONELOL.jpg"
+      "logo": "/assets/stores/apple/logo.jpg"
     },
     "type": "deal",
     "title": "Apple Trade In — Credit Toward a New Device",
@@ -1734,7 +1734,7 @@
     "store": {
       "id": "apple",
       "name": "Apple",
-      "logo": "https://cdn.afterdawn.fi/v3/news/600x400/apple-official-logo-ONLYUSETHISONELOL.jpg"
+      "logo": "/assets/stores/apple/logo.jpg"
     },
     "type": "deal",
     "title": "Free Engraving in Arabic & English",
@@ -1758,7 +1758,7 @@
     "store": {
       "id": "apple",
       "name": "Apple",
-      "logo": "https://cdn.afterdawn.fi/v3/news/600x400/apple-official-logo-ONLYUSETHISONELOL.jpg"
+      "logo": "/assets/stores/apple/logo.jpg"
     },
     "type": "deal",
     "title": "3 Months of Apple Fitness+ Free with iPhone",
@@ -1782,7 +1782,7 @@
     "store": {
       "id": "apple",
       "name": "Apple",
-      "logo": "https://cdn.afterdawn.fi/v3/news/600x400/apple-official-logo-ONLYUSETHISONELOL.jpg"
+      "logo": "/assets/stores/apple/logo.jpg"
     },
     "type": "deal",
     "title": "Free Personal Setup with a Specialist",
@@ -1806,7 +1806,7 @@
     "store": {
       "id": "apple",
       "name": "Apple",
-      "logo": "https://cdn.afterdawn.fi/v3/news/600x400/apple-official-logo-ONLYUSETHISONELOL.jpg"
+      "logo": "/assets/stores/apple/logo.jpg"
     },
     "type": "deal",
     "title": "Free Standard Shipping on All Online Orders",
