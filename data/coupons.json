@@ -1,5 +1,173 @@
 [
   {
+    "id": "air-india-1798186721911-0",
+    "storeId": "air-india",
+    "store": {
+      "id": "air-india",
+      "name": "Air India",
+      "logo": "/assets/stores/air-india/logo.png"
+    },
+    "type": "deal",
+    "title": "Free Date Change on Eligible Bookings",
+    "code": "",
+    "discount": "FREE DATE CHANGE",
+    "description": "Free date change on eligible Air India bookings until 31 December 2026. Terms apply, check the official Air India website.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.airindia.com",
+    "affiliateUrl": "https://www.airindia.com",
+    "url": "https://www.airindia.com",
+    "expiryDate": "2026-12-31"
+  },
+  {
+    "id": "air-india-1798186721911-1",
+    "storeId": "air-india",
+    "store": {
+      "id": "air-india",
+      "name": "Air India",
+      "logo": "/assets/stores/air-india/logo.png"
+    },
+    "type": "deal",
+    "title": "Maharaja Club Members Save up to 15%",
+    "code": "",
+    "discount": "UP TO 15% OFF",
+    "description": "Maharaja Club members may save up to 15% on eligible Air India bookings. Terms apply, check the official website.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.airindia.com",
+    "affiliateUrl": "https://www.airindia.com",
+    "url": "https://www.airindia.com",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "air-india-1798186721911-2",
+    "storeId": "air-india",
+    "store": {
+      "id": "air-india",
+      "name": "Air India",
+      "logo": "/assets/stores/air-india/logo.png"
+    },
+    "type": "deal",
+    "title": "50% Off Convenience Fee for Members",
+    "code": "",
+    "discount": "50% OFF FEE",
+    "description": "Maharaja Club members may get 50% off the convenience fee on eligible bookings. Terms apply, check the official website.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.airindia.com",
+    "affiliateUrl": "https://www.airindia.com",
+    "url": "https://www.airindia.com",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "air-india-1798186721911-3",
+    "storeId": "air-india",
+    "store": {
+      "id": "air-india",
+      "name": "Air India",
+      "logo": "/assets/stores/air-india/logo.png"
+    },
+    "type": "deal",
+    "title": "Student Discount 10%",
+    "code": "",
+    "discount": "10% OFF",
+    "description": "Students may get 10% off eligible Air India fares. Terms apply, check eligibility on the official website.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.airindia.com",
+    "affiliateUrl": "https://www.airindia.com",
+    "url": "https://www.airindia.com",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "air-india-1798186721911-4",
+    "storeId": "air-india",
+    "store": {
+      "id": "air-india",
+      "name": "Air India",
+      "logo": "/assets/stores/air-india/logo.png"
+    },
+    "type": "deal",
+    "title": "Senior Citizen Savings up to 25%",
+    "code": "",
+    "discount": "UP TO 25% OFF",
+    "description": "Senior citizens may save up to 25% on eligible Air India fares. Terms apply, check the official website.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.airindia.com",
+    "affiliateUrl": "https://www.airindia.com",
+    "url": "https://www.airindia.com",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "air-india-1798186721911-5",
+    "storeId": "air-india",
+    "store": {
+      "id": "air-india",
+      "name": "Air India",
+      "logo": "/assets/stores/air-india/logo.png"
+    },
+    "type": "deal",
+    "title": "Premium Economy Savings up to 30%",
+    "code": "",
+    "discount": "UP TO 30% OFF",
+    "description": "Save up to 30% on eligible Air India Premium Economy fares. Terms apply, check the official website.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.airindia.com",
+    "affiliateUrl": "https://www.airindia.com",
+    "url": "https://www.airindia.com",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "air-india-1798186721911-6",
+    "storeId": "air-india",
+    "store": {
+      "id": "air-india",
+      "name": "Air India",
+      "logo": "/assets/stores/air-india/logo.png"
+    },
+    "type": "deal",
+    "title": "Children and Infant Fare Benefits",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Children and infant fare benefits on eligible Air India bookings. Terms apply, check the official website.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.airindia.com",
+    "affiliateUrl": "https://www.airindia.com",
+    "url": "https://www.airindia.com",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "air-india-1798186721911-7",
+    "storeId": "air-india",
+    "store": {
+      "id": "air-india",
+      "name": "Air India",
+      "logo": "/assets/stores/air-india/logo.png"
+    },
+    "type": "deal",
+    "title": "Saudi Arabia to India Fares",
+    "code": "",
+    "discount": "SAUDI-INDIA FARES",
+    "description": "Check Air India fares from Saudi Arabia to India and confirm the live schedule before booking. Terms apply.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.airindia.com",
+    "affiliateUrl": "https://www.airindia.com",
+    "url": "https://www.airindia.com",
+    "expiryDate": "2027-12-31"
+  },
+  {
     "id": "extra-1798185427515-0",
     "storeId": "extra",
     "store": {
