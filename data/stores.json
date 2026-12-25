@@ -7442,5 +7442,55 @@
     "region": "Saudi Arabia",
     "featured": false,
     "isFeatured": false
+  },
+  {
+    "id": "air-india",
+    "name": "Air India",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [
+      {
+        "question": "Is Air India currently operating flights from Saudi Arabia?",
+        "answer": "Schedules can change and news reports in December 2026 indicated Saudi flights were suspended until 31 December 2026. Always check the live schedule on airindia.com before booking."
+      },
+      {
+        "question": "What fare types does Air India offer?",
+        "answer": "Air India fare types include Value, Classic and Flex, with baggage and change flexibility depending on fare, cabin and route. Check terms on the official website."
+      },
+      {
+        "question": "Do Maharaja Club members get Air India discounts?",
+        "answer": "Members may save up to 15% and get 50% off the convenience fee on eligible bookings. Terms apply, so check the official Air India website."
+      },
+      {
+        "question": "Is there an Air India student or senior citizen discount?",
+        "answer": "Students may get 10% off and senior citizens may save up to 25% on eligible fares. Terms apply, so check eligibility on airindia.com."
+      },
+      {
+        "question": "How can I pay for Air India tickets?",
+        "answer": "Pay by card, online banking or wallet options offered on the official Air India website. Cash on delivery, Tabby and Tamara are not offered."
+      },
+      {
+        "question": "Can I change or cancel my Air India booking?",
+        "answer": "Change and cancellation rules depend on fare type and route. Flex fares are more flexible; check your ticket conditions on the official website."
+      }
+    ],
+    "logo": "/assets/stores/air-india/logo.png",
+    "website": "https://www.airindia.com",
+    "storeUrl": "/air-india-coupons",
+    "affiliateLink": "https://www.airindia.com",
+    "affiliateUrl": "https://www.airindia.com",
+    "categories": [
+      "Travel"
+    ],
+    "about": "Air India flights from Saudi Arabia (Riyadh, Jeddah, Dammam) to India including Delhi, Mumbai, Hyderabad, Chennai, Kochi and Bengaluru.",
+    "shortDescription": "Air India flights from Saudi Arabia (Riyadh, Jeddah, Dammam) to India including Delhi, Mumbai, Hyderabad, Chennai, Kochi and Bengaluru.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "Air India Coupon Code & Offers Saudi Arabia (2026)",
+    "seoDescription": "Find Air India coupon code guidance, fare types, Maharaja Club offers and Saudi Arabia to India flight booking tips. Check schedules officially.",
+    "focusKeyword": "Air India coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false
   }
 ]
