@@ -5938,13 +5938,17 @@
   },
   {
     "id": "kkday-admitadnew10-sitewide",
-    "store": "kkday",
+    "store": {
+      "id": "kkday",
+      "name": "KKday",
+      "logo": "/assets/stores/kkday/logo.svg"
+    },
     "storeId": "kkday",
-    "title": "10% OFF Sitewide Coupon — No Minimum Spend (Capped at )",
-    "description": "Save 10% on your next travel experience, attraction ticket, private day tour, or eSIM booking with no minimum purchase requirement (maximum discount ).",
-    "code": "ADMITADNEW10",
+    "title": "10% OFF Sitewide Deal — No Minimum Spend (Capped at USD 5)",
+    "description": "Save 10% on eligible travel experiences, attraction tickets, day tours or eSIM bookings with no minimum spend, capped at USD 5. Check terms on official KKday pages before booking.",
+    "code": "",
     "discount": "10% OFF",
-    "type": "code",
+    "type": "deal",
     "category": "Shopping",
     "verified": true,
     "featured": true,
@@ -5953,8 +5957,10 @@
     "affiliateUrl": "https://rcpsj.com/g/sbdob37fx1b68b264a765053cbfa2e/?ulp=https://www.kkday.com/en-us",
     "url": "https://rcpsj.com/g/sbdob37fx1b68b264a765053cbfa2e/?ulp=https://www.kkday.com/en-us",
     "expiryDate": "2026-12-31",
-    "status": "Active",
-    "terms": "Valid on qualifying travel activities, tours, attraction tickets, and eSIM bookings. No minimum spend required. Maximum discount capped at . One use per customer account on kkday.com."
+    "status": "active",
+    "terms": "Eligible bookings only. No minimum spend, maximum saving USD 5. Check official KKday terms before booking.",
+    "image": "",
+    "isFeatured": true
   },
   {
     "id": "kkday-flash-deals-50",
