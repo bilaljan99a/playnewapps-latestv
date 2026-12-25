@@ -7494,7 +7494,7 @@
     "isFeatured": false
   },
   {
-    "id": "ezhire-sa",
+    "id": "ezhire",
     "name": "eZhire",
     "icon": "storefront",
     "coupons": [],
@@ -7526,7 +7526,7 @@
     ],
     "logo": "/assets/stores/ezhire/logo.png",
     "website": "https://www.ezhire.sa",
-    "storeUrl": "/ezhire-sa-coupons",
+    "storeUrl": "/ezhire-coupons",
     "affiliateLink": "https://www.ezhire.sa",
     "affiliateUrl": "https://www.ezhire.sa",
     "categories": [
