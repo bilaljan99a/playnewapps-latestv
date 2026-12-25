@@ -7543,5 +7543,56 @@
     "region": "Saudi Arabia",
     "featured": false,
     "isFeatured": false
+  },
+  {
+    "id": "hp",
+    "name": "HP",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [
+      {
+        "question": "Does HP Saudi Arabia offer free delivery?",
+        "answer": "Yes, free delivery on orders of SAR 200 or more; below that the delivery fee is SAR 30. Next-day and Riyadh same-day before 12pm may be available."
+      },
+      {
+        "question": "What payment methods does HP Saudi Arabia accept?",
+        "answer": "Visa, Mastercard, mada and Tabby are accepted. Cash on delivery and Tamara should not be assumed."
+      },
+      {
+        "question": "What is HP Saudi Arabia's return policy?",
+        "answer": "Returns within 7 days for unopened-box items, with a SAR 30 return fee, subject to official conditions."
+      },
+      {
+        "question": "How do I contact HP Saudi Arabia?",
+        "answer": "Call +966 11 520 5391 or email ksa.store.postsales@hp.com with your order number."
+      },
+      {
+        "question": "Are HP laptop discounts limited-time in Saudi Arabia?",
+        "answer": "Yes, prices and offers can change. Check the official HP Saudi store for the current price before ordering."
+      },
+      {
+        "question": "Which HP laptop is best for students in Saudi Arabia?",
+        "answer": "HP Laptop 14 and 15 models are popular for study. Compare processor, memory, storage and battery on the official store."
+      }
+    ],
+    "logo": "/assets/stores/hp/logo.jpg",
+    "website": "https://www.hp.com/sa-en",
+    "storeUrl": "/hp-coupons",
+    "affiliateLink": "https://www.hp.com/sa-en",
+    "affiliateUrl": "https://www.hp.com/sa-en",
+    "categories": [
+      "Electronics",
+      "Computers & Technology"
+    ],
+    "about": "HP Saudi Arabia online store for laptops, desktops, printers, monitors and accessories with delivery across the Kingdom.",
+    "shortDescription": "HP Saudi Arabia online store for laptops, desktops, printers, monitors and accessories with delivery across the Kingdom.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "HP Coupon Code & Offers Saudi Arabia (2026)",
+    "seoDescription": "Find HP coupon code guidance, laptop and printer offers, free delivery over SAR 200, payment and returns at HP Saudi Arabia.",
+    "focusKeyword": "HP coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false
   }
 ]
