@@ -5984,12 +5984,16 @@
   },
   {
     "id": "kkday-esim-connectivity",
-    "store": "kkday",
+    "store": {
+      "id": "kkday",
+      "name": "KKday",
+      "logo": "/assets/stores/kkday/logo.svg"
+    },
     "storeId": "kkday",
-    "title": "Unlimited High-Speed Travel eSIMs & Pocket WiFi from .99",
+    "title": "Unlimited Travel eSIMs & Pocket WiFi Deals",
     "description": "Stay seamlessly connected in Japan, Korea, Taiwan, Southeast Asia, Europe, and the USA with instant QR-code eSIM activation.",
     "code": "",
-    "discount": "From .99",
+    "discount": "eSIM DEALS",
     "type": "deal",
     "category": "Travel",
     "verified": true,
@@ -5999,8 +6003,10 @@
     "affiliateUrl": "https://rcpsj.com/g/sbdob37fx1b68b264a765053cbfa2e/?ulp=https://www.kkday.com/en-us",
     "url": "https://rcpsj.com/g/sbdob37fx1b68b264a765053cbfa2e/?ulp=https://www.kkday.com/en-us",
     "expiryDate": "2026-12-31",
-    "status": "Active",
-    "terms": "Valid on selected international destination eSIM profiles. Requires an eSIM-compatible unlocked smartphone device."
+    "status": "active",
+    "terms": "Valid on selected international destination eSIM profiles. Requires an eSIM-compatible unlocked smartphone device.",
+    "image": "",
+    "isFeatured": false
   },
   {
     "id": "kkday-theme-park-passes",
