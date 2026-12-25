@@ -7596,7 +7596,7 @@
     "isFeatured": false
   },
   {
-    "id": "netflix-stream",
+    "id": "netflix",
     "name": "Netflix",
     "icon": "storefront",
     "coupons": [],
@@ -7628,7 +7628,7 @@
     ],
     "logo": "/assets/images/brands/default-store.svg",
     "website": "https://www.netflix.com/sa-en",
-    "storeUrl": "/netflix-stream-coupons",
+    "storeUrl": "/netflix-coupons",
     "affiliateLink": "https://www.netflix.com/sa-en",
     "affiliateUrl": "https://www.netflix.com/sa-en",
     "categories": [
