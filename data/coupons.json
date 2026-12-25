@@ -6090,13 +6090,17 @@
   },
   {
     "id": "woodestic-crokinole-50-off",
-    "store": "woodestic",
+    "store": {
+      "id": "woodestic",
+      "name": "Woodestic",
+      "logo": "/assets/stores/woodestic/logo.svg"
+    },
     "storeId": "woodestic",
-    "title": "0 OFF Crokinole Tournament & Exclusive Bronze Board Sets",
-    "description": "Save 0 on handcrafted Crokinole Tournament Bronze and Exclusive Bronze sets complete with competition discs and scoring trays.",
-    "code": "CROKINOLE50",
-    "discount": "0 OFF",
-    "type": "code",
+    "title": "USD 50 OFF Crokinole Tournament Board Sets",
+    "description": "Save USD 50 on eligible handcrafted Crokinole Tournament Bronze and Exclusive Bronze sets. Check terms on official Woodestic site.",
+    "code": "",
+    "discount": "USD 50 OFF",
+    "type": "deal",
     "category": "Sports & Fitness",
     "verified": true,
     "featured": true,
@@ -6105,8 +6109,10 @@
     "affiliateUrl": "https://naiawork.com/g/do86ucnzhxb68b264a76c586cc6aee/?ulp=https://woodestic.com/shop/woodestic-crokinole-tournament-bronze-set/",
     "url": "https://naiawork.com/g/do86ucnzhxb68b264a76c586cc6aee/?ulp=https://woodestic.com/shop/woodestic-crokinole-tournament-bronze-set/",
     "expiryDate": "2026-12-31",
-    "status": "Active",
-    "terms": "Applies to Tournament Bronze, Tournament Silver, and Exclusive Crokinole sets."
+    "status": "active",
+    "terms": "Applies to Tournament Bronze, Tournament Silver, and Exclusive Crokinole sets.",
+    "image": "",
+    "isFeatured": true
   },
   {
     "id": "woodestic-carrom-40-off",
