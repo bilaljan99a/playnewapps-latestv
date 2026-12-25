@@ -7644,5 +7644,55 @@
     "region": "Saudi Arabia",
     "featured": false,
     "isFeatured": false
+  },
+  {
+    "id": "osn-plus",
+    "name": "OSN+",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [
+      {
+        "question": "What plans does OSN+ offer in Saudi Arabia?",
+        "answer": "Standard supports 2 streams. Premium adds 4K, Dolby Atmos on supported titles and 4 streams. Confirm the current price on osnplus.com before subscribing."
+      },
+      {
+        "question": "Does OSN+ include HBO and Paramount+?",
+        "answer": "Yes, OSN+ highlights HBO Originals and Paramount+ movies and series, alongside Arabic and Turkish content. Catalogue availability can change."
+      },
+      {
+        "question": "Can I download OSN+ shows for offline viewing?",
+        "answer": "Yes, offline downloads are available subject to title and device limits. Check the OSN+ Help Center for current rules."
+      },
+      {
+        "question": "Which devices support OSN+?",
+        "answer": "Samsung and LG TVs, Android TV, Apple TV, PlayStation 5, Chromecast, mobile and web, subject to the current Help Center device list."
+      },
+      {
+        "question": "How do I cancel OSN+?",
+        "answer": "Cancellation depends on your billing route: App Store, Google Play, operator billing such as stc, or direct OSN+ account settings."
+      },
+      {
+        "question": "Does OSN+ have kids profiles?",
+        "answer": "Yes, OSN+ offers kids profiles and parental controls to help families manage children's viewing."
+      }
+    ],
+    "logo": "/assets/stores/osn-plus/logo.svg",
+    "website": "https://osnplus.com",
+    "storeUrl": "/osn-plus-coupons",
+    "affiliateLink": "https://osnplus.com",
+    "affiliateUrl": "https://osnplus.com",
+    "categories": [
+      "Entertainment"
+    ],
+    "about": "OSN+ streaming in Saudi Arabia with HBO and Paramount+ series and movies, Arabic and Turkish content, kids profiles and offline downloads.",
+    "shortDescription": "OSN+ streaming in Saudi Arabia with HBO, Paramount+, Arabic and Turkish content.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "OSN+ Coupon Code & Plans Saudi Arabia (2026)",
+    "seoDescription": "OSN+ Saudi Arabia plans: Standard 2 streams, Premium 4K Dolby Atmos 4 streams, HBO, Paramount+, downloads and kids profiles. Check official terms.",
+    "focusKeyword": "OSN+ coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false
   }
 ]
