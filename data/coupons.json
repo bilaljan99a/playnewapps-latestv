@@ -6064,13 +6064,17 @@
   },
   {
     "id": "woodestic-wood10-sitewide",
-    "store": "woodestic",
+    "store": {
+      "id": "woodestic",
+      "name": "Woodestic",
+      "logo": "/assets/stores/woodestic/logo.svg"
+    },
     "storeId": "woodestic",
     "title": "10% OFF Sitewide on All Handcrafted Wooden Boards & Games",
     "description": "Enjoy an instant 10% discount across all handcrafted Crokinole boards, Carrom sets, Shuffleboard, and tournament accessories at checkout.",
-    "code": "WOOD10",
+    "code": "",
     "discount": "10% OFF",
-    "type": "code",
+    "type": "deal",
     "category": "Shopping",
     "verified": true,
     "featured": true,
@@ -6079,8 +6083,10 @@
     "affiliateUrl": "https://naiawork.com/g/do86ucnzhxb68b264a76c586cc6aee/?ulp=https://woodestic.com",
     "url": "https://naiawork.com/g/do86ucnzhxb68b264a76c586cc6aee/?ulp=https://woodestic.com",
     "expiryDate": "2026-12-31",
-    "status": "Active",
-    "terms": "Valid sitewide on all qualifying handcrafted game sets and accessories. Enter code at checkout on woodestic.com."
+    "status": "active",
+    "terms": "Eligible handcrafted game sets and accessories. Check current price and terms on official Woodestic site before ordering.",
+    "image": "",
+    "isFeatured": true
   },
   {
     "id": "woodestic-crokinole-50-off",
