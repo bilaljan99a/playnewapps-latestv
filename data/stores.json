@@ -7594,5 +7594,55 @@
     "region": "Saudi Arabia",
     "featured": false,
     "isFeatured": false
+  },
+  {
+    "id": "netflix-stream",
+    "name": "Netflix",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [
+      {
+        "question": "How much is Netflix in Saudi Arabia?",
+        "answer": "Verified on the official Netflix Help Center Saudi page on 25 December 2026: Basic SAR 35/month, Standard SAR 49/month and Premium SAR 71/month. Check netflix.com for the current price before subscribing."
+      },
+      {
+        "question": "Are Netflix Saudi Arabia plans ad-free?",
+        "answer": "Yes. The official Saudi plans page describes Basic, Standard and Premium as unlimited ad-free movies, TV shows and games."
+      },
+      {
+        "question": "How much is an extra member?",
+        "answer": "The official Saudi page listed an extra member at SAR 18 per month each, where the option is available on Standard or Premium."
+      },
+      {
+        "question": "Can I cancel Netflix anytime?",
+        "answer": "Netflix states you can change your plan or cancel at any time, with access until the end of the current billing period."
+      },
+      {
+        "question": "Is there a yearly or student Netflix plan in Saudi Arabia?",
+        "answer": "Netflix states there are no annual, multi-month or lifetime plans. The Saudi options listed were monthly Basic, Standard and Premium plans."
+      },
+      {
+        "question": "Which devices can I watch Netflix on?",
+        "answer": "Smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players, phones, tablets and computers, subject to device support."
+      }
+    ],
+    "logo": "/assets/images/brands/default-store.svg",
+    "website": "https://www.netflix.com/sa-en",
+    "storeUrl": "/netflix-stream-coupons",
+    "affiliateLink": "https://www.netflix.com/sa-en",
+    "affiliateUrl": "https://www.netflix.com/sa-en",
+    "categories": [
+      "Entertainment"
+    ],
+    "about": "Netflix Saudi Arabia streaming plans in SAR with ad-free movies, TV shows and games on TV, mobile, tablet and computer.",
+    "shortDescription": "Netflix Saudi Arabia streaming plans in SAR with ad-free movies, TV shows and games.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "Netflix Coupon Code & Plans Saudi Arabia (2026)",
+    "seoDescription": "Netflix Saudi Arabia plans verified: Basic SAR 35, Standard SAR 49, Premium SAR 71, extra member SAR 18. Ad-free streaming, downloads and cancel anytime.",
+    "focusKeyword": "Netflix coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false
   }
 ]
