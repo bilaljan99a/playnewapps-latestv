@@ -1,5 +1,173 @@
 [
   {
+    "id": "budget-saudi-1798194974060-0",
+    "storeId": "budget-saudi",
+    "store": {
+      "id": "budget-saudi",
+      "name": "Budget Saudi",
+      "logo": "/assets/stores/budget-saudi/logo.png"
+    },
+    "type": "deal",
+    "title": "WAFI Long-Term Rental 1-12 Months",
+    "code": "",
+    "discount": "UP TO 25% OFF",
+    "description": "WAFI long-term rental 1-12 months, up to 25% off eligible plans. Check terms on official Budget Saudi site.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.budgetsaudi.com",
+    "affiliateUrl": "https://www.budgetsaudi.com",
+    "url": "https://www.budgetsaudi.com",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "budget-saudi-1798194974060-1",
+    "storeId": "budget-saudi",
+    "store": {
+      "id": "budget-saudi",
+      "name": "Budget Saudi",
+      "logo": "/assets/stores/budget-saudi/logo.png"
+    },
+    "type": "deal",
+    "title": "AlUla Visitors Offer",
+    "code": "",
+    "discount": "12% OFF",
+    "description": "AlUla visitors offer 12% off, eligibility and terms apply. Check official Budget Saudi pages.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.budgetsaudi.com",
+    "affiliateUrl": "https://www.budgetsaudi.com",
+    "url": "https://www.budgetsaudi.com",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "budget-saudi-1798194974060-2",
+    "storeId": "budget-saudi",
+    "store": {
+      "id": "budget-saudi",
+      "name": "Budget Saudi",
+      "logo": "/assets/stores/budget-saudi/logo.png"
+    },
+    "type": "deal",
+    "title": "Unlimited Kilometres Campaign",
+    "code": "",
+    "discount": "UNLIMITED KM",
+    "description": "Unlimited kilometres campaign, terms check required on official Budget Saudi site before booking.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.budgetsaudi.com",
+    "affiliateUrl": "https://www.budgetsaudi.com",
+    "url": "https://www.budgetsaudi.com",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "budget-saudi-1798194974060-3",
+    "storeId": "budget-saudi",
+    "store": {
+      "id": "budget-saudi",
+      "name": "Budget Saudi",
+      "logo": "/assets/stores/budget-saudi/logo.png"
+    },
+    "type": "deal",
+    "title": "Al Rajhi Employees Offer",
+    "code": "",
+    "discount": "15% OFF",
+    "description": "For Al Rajhi employees only, 15% off subject to eligibility proof and offer terms.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.budgetsaudi.com",
+    "affiliateUrl": "https://www.budgetsaudi.com",
+    "url": "https://www.budgetsaudi.com",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "budget-saudi-1798194974060-4",
+    "storeId": "budget-saudi",
+    "store": {
+      "id": "budget-saudi",
+      "name": "Budget Saudi",
+      "logo": "/assets/stores/budget-saudi/logo.png"
+    },
+    "type": "deal",
+    "title": "Ministry of Health Employees Offer",
+    "code": "",
+    "discount": "18% OFF",
+    "description": "For Ministry of Health employees only, 18% off subject to eligibility proof and offer terms.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.budgetsaudi.com",
+    "affiliateUrl": "https://www.budgetsaudi.com",
+    "url": "https://www.budgetsaudi.com",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "budget-saudi-1798194974060-5",
+    "storeId": "budget-saudi",
+    "store": {
+      "id": "budget-saudi",
+      "name": "Budget Saudi",
+      "logo": "/assets/stores/budget-saudi/logo.png"
+    },
+    "type": "deal",
+    "title": "Loyalty Points and Member Discounts up to 12%",
+    "code": "",
+    "discount": "LOYALTY",
+    "description": "Loyalty points and member discounts up to 12%. Check programme terms officially.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.budgetsaudi.com",
+    "affiliateUrl": "https://www.budgetsaudi.com",
+    "url": "https://www.budgetsaudi.com",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "budget-saudi-1798194974060-6",
+    "storeId": "budget-saudi",
+    "store": {
+      "id": "budget-saudi",
+      "name": "Budget Saudi",
+      "logo": "/assets/stores/budget-saudi/logo.png"
+    },
+    "type": "deal",
+    "title": "Intercity Car with Driver",
+    "code": "",
+    "discount": "CAR WITH DRIVER",
+    "description": "Intercity car with driver service. Check routes, prices and terms on official Budget Saudi site.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.budgetsaudi.com",
+    "affiliateUrl": "https://www.budgetsaudi.com",
+    "url": "https://www.budgetsaudi.com",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "budget-saudi-1798194974060-7",
+    "storeId": "budget-saudi",
+    "store": {
+      "id": "budget-saudi",
+      "name": "Budget Saudi",
+      "logo": "/assets/stores/budget-saudi/logo.png"
+    },
+    "type": "deal",
+    "title": "Corporate Leasing Plans",
+    "code": "",
+    "discount": "CORPORATE",
+    "description": "Corporate leasing plans for businesses. Contact Budget Saudi for fleet terms and pricing.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.budgetsaudi.com",
+    "affiliateUrl": "https://www.budgetsaudi.com",
+    "url": "https://www.budgetsaudi.com",
+    "expiryDate": "2027-12-31"
+  },
+  {
     "id": "pet-oasis-1798193753705-0",
     "storeId": "pet-oasis",
     "store": {
