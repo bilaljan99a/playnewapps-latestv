@@ -6122,13 +6122,17 @@
   },
   {
     "id": "woodestic-carrom-40-off",
-    "store": "woodestic",
+    "store": {
+      "id": "woodestic",
+      "name": "Woodestic",
+      "logo": "/assets/stores/woodestic/logo.svg"
+    },
     "storeId": "woodestic",
-    "title": "0 OFF Handcrafted Cherry & Ebony Carrom Sets",
-    "description": "Claim 0 savings on regulation-grade Woodestic Carrom boards featuring high-rebound hardwood rails and mirror surface glide.",
-    "code": "CARROM40",
-    "discount": "0 OFF",
-    "type": "code",
+    "title": "USD 40 OFF Handcrafted Carrom Sets",
+    "description": "Save USD 40 on handcrafted Woodestic Carrom sets. Check the current price and terms on the official Woodestic website before ordering.",
+    "code": "",
+    "discount": "USD 40 OFF",
+    "type": "deal",
     "category": "Sports & Fitness",
     "verified": true,
     "featured": true,
@@ -6137,8 +6141,10 @@
     "affiliateUrl": "https://naiawork.com/g/do86ucnzhxb68b264a76c586cc6aee/?ulp=https://woodestic.com/shop/woodestic-carrom/",
     "url": "https://naiawork.com/g/do86ucnzhxb68b264a76c586cc6aee/?ulp=https://woodestic.com/shop/woodestic-carrom/",
     "expiryDate": "2026-12-31",
-    "status": "Active",
-    "terms": "Valid on full Carrom sets including striker, carrom men, and powder."
+    "status": "active",
+    "terms": "Valid on full Carrom sets including striker, carrom men, and powder.",
+    "image": "",
+    "isFeatured": true
   },
   {
     "id": "woodestic-free-gliss-gift",
