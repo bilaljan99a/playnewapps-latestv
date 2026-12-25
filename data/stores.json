@@ -7796,7 +7796,7 @@
     "isFeatured": false
   },
   {
-    "id": "budget-car-rental-ksa",
+    "id": "budget-saudi",
     "name": "Budget Saudi",
     "icon": "storefront",
     "coupons": [],
@@ -7828,7 +7828,7 @@
     ],
     "logo": "/assets/stores/budget-saudi/logo.png",
     "website": "https://www.budgetsaudi.com",
-    "storeUrl": "/budget-car-rental-ksa-coupons",
+    "storeUrl": "/budget-saudi-coupons",
     "affiliateLink": "https://www.budgetsaudi.com",
     "affiliateUrl": "https://www.budgetsaudi.com",
     "categories": [
