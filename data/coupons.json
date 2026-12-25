@@ -1,5 +1,215 @@
 [
   {
+    "id": "extra-1798185427515-0",
+    "storeId": "extra",
+    "store": {
+      "id": "extra",
+      "name": "eXtra",
+      "logo": "/assets/stores/extra/logo.svg"
+    },
+    "type": "code",
+    "title": "Extra Saving on Mobiles with Code at Checkout",
+    "code": "EXTRA20",
+    "discount": "CODE DEAL",
+    "description": "Shop eligible mobiles at eXtra Saudi Arabia and apply the code at checkout for extra saving on selected products.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.extra.com/en-sa/search?text=mobile+phones",
+    "affiliateUrl": "https://www.extra.com/en-sa/search?text=mobile+phones",
+    "url": "https://www.extra.com/en-sa/search?text=mobile+phones",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "extra-1798185427515-1",
+    "storeId": "extra",
+    "store": {
+      "id": "extra",
+      "name": "eXtra",
+      "logo": "/assets/stores/extra/logo.svg"
+    },
+    "type": "deal",
+    "title": "Online Exclusive Deals",
+    "code": "",
+    "discount": "ONLINE EXCLUSIVE",
+    "description": "Shop online exclusive electronics deals available only on the eXtra Saudi Arabia website.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.extra.com/en-sa/online-exclusive-offers",
+    "affiliateUrl": "https://www.extra.com/en-sa/online-exclusive-offers",
+    "url": "https://www.extra.com/en-sa/online-exclusive-offers",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "extra-1798185427515-2",
+    "storeId": "extra",
+    "store": {
+      "id": "extra",
+      "name": "eXtra",
+      "logo": "/assets/stores/extra/logo.svg"
+    },
+    "type": "deal",
+    "title": "Clearance Offers",
+    "code": "",
+    "discount": "CLEARANCE",
+    "description": "Shop clearance electronics and appliances at eXtra Saudi Arabia while stock lasts.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.extra.com/en-sa/search?text=clearance",
+    "affiliateUrl": "https://www.extra.com/en-sa/search?text=clearance",
+    "url": "https://www.extra.com/en-sa/search?text=clearance",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "extra-1798185427515-3",
+    "storeId": "extra",
+    "store": {
+      "id": "extra",
+      "name": "eXtra",
+      "logo": "/assets/stores/extra/logo.svg"
+    },
+    "type": "deal",
+    "title": "Last Piece Deals",
+    "code": "",
+    "discount": "LAST PIECE",
+    "description": "Shop last piece deals at eXtra Saudi Arabia on final-stock electronics before they sell out.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.extra.com/en-sa/last-piece-offers",
+    "affiliateUrl": "https://www.extra.com/en-sa/last-piece-offers",
+    "url": "https://www.extra.com/en-sa/last-piece-offers",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "extra-1798185427515-4",
+    "storeId": "extra",
+    "store": {
+      "id": "extra",
+      "name": "eXtra",
+      "logo": "/assets/stores/extra/logo.svg"
+    },
+    "type": "deal",
+    "title": "Free Gift Offers on Selected Products",
+    "code": "",
+    "discount": "FREE GIFT",
+    "description": "Get a free gift with selected products at eXtra Saudi Arabia, subject to official offer terms.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.extra.com/en-sa",
+    "affiliateUrl": "https://www.extra.com/en-sa",
+    "url": "https://www.extra.com/en-sa",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "extra-1798185427515-5",
+    "storeId": "extra",
+    "store": {
+      "id": "extra",
+      "name": "eXtra",
+      "logo": "/assets/stores/extra/logo.svg"
+    },
+    "type": "deal",
+    "title": "alrajhi Bank Offer",
+    "code": "",
+    "discount": "BANK OFFER",
+    "description": "Pay with an eligible alrajhi Bank card at eXtra Saudi Arabia and enjoy the bank offer, subject to terms.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.extra.com/en-sa",
+    "affiliateUrl": "https://www.extra.com/en-sa",
+    "url": "https://www.extra.com/en-sa",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "extra-1798185427515-6",
+    "storeId": "extra",
+    "store": {
+      "id": "extra",
+      "name": "eXtra",
+      "logo": "/assets/stores/extra/logo.svg"
+    },
+    "type": "deal",
+    "title": "Pay in 10 Splits with Tabby",
+    "code": "",
+    "discount": "TABBY",
+    "description": "Pay in 10 splits with Tabby on eligible products at eXtra Saudi Arabia, subject to approval.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.extra.com/en-sa",
+    "affiliateUrl": "https://www.extra.com/en-sa",
+    "url": "https://www.extra.com/en-sa",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "extra-1798185427515-7",
+    "storeId": "extra",
+    "store": {
+      "id": "extra",
+      "name": "eXtra",
+      "logo": "/assets/stores/extra/logo.svg"
+    },
+    "type": "deal",
+    "title": "Up to 36 Monthly Payments",
+    "code": "",
+    "discount": "INSTALMENTS",
+    "description": "Spread the cost with up to 36 monthly payments on eligible products at eXtra Saudi Arabia.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.extra.com/en-sa",
+    "affiliateUrl": "https://www.extra.com/en-sa",
+    "url": "https://www.extra.com/en-sa",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "extra-1798185427515-8",
+    "storeId": "extra",
+    "store": {
+      "id": "extra",
+      "name": "eXtra",
+      "logo": "/assets/stores/extra/logo.svg"
+    },
+    "type": "deal",
+    "title": "Jood Credit Up to 15%",
+    "code": "",
+    "discount": "UP TO 15% BACK",
+    "description": "Get Jood credit up to 15% back on eligible purchases at eXtra Saudi Arabia, subject to official terms.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.extra.com/en-sa",
+    "affiliateUrl": "https://www.extra.com/en-sa",
+    "url": "https://www.extra.com/en-sa",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "extra-1798185427515-9",
+    "storeId": "extra",
+    "store": {
+      "id": "extra",
+      "name": "eXtra",
+      "logo": "/assets/stores/extra/logo.svg"
+    },
+    "type": "deal",
+    "title": "Collect from Store",
+    "code": "",
+    "discount": "FREE PICKUP",
+    "description": "Order online and collect from an eXtra store in Saudi Arabia on eligible orders.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.extra.com/en-sa",
+    "affiliateUrl": "https://www.extra.com/en-sa",
+    "url": "https://www.extra.com/en-sa",
+    "expiryDate": "2027-12-31"
+  },
+  {
     "id": "hm-1798183784896-0",
     "storeId": "hm",
     "store": {
