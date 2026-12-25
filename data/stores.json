@@ -7390,5 +7390,57 @@
     "region": "Saudi Arabia",
     "featured": false,
     "isFeatured": false
+  },
+  {
+    "id": "extra",
+    "name": "eXtra",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [
+      {
+        "question": "How do I use an eXtra code at checkout in Saudi Arabia?",
+        "answer": "Choose a product marked as eligible for a code on the official eXtra website, go to checkout, enter the code exactly as shown and confirm the total changes before paying."
+      },
+      {
+        "question": "What delivery fees does eXtra Saudi Arabia charge?",
+        "answer": "Small-item courier delivery is SAR 25, large-appliance delivery is SAR 49 or SAR 99, express is SAR 30 or SAR 199, eXtra Now in Riyadh is SAR 35 and RedBox is SAR 15."
+      },
+      {
+        "question": "Can I pay in instalments at eXtra Saudi Arabia?",
+        "answer": "Yes. Tamara offers 2 to 24 payments from SAR 200, Tabby and Baseeta are available on eligible products, and monthly plans of up to 36 payments may apply, subject to approval."
+      },
+      {
+        "question": "What is eXtra's return policy in Saudi Arabia?",
+        "answer": "Returns are accepted within 14 days for website purchases and 7 days for showroom purchases, subject to the official conditions."
+      },
+      {
+        "question": "How can I contact eXtra Saudi Arabia?",
+        "answer": "Call 920004123 or 8001240900, or use WhatsApp support from 7am to 11pm."
+      },
+      {
+        "question": "Can I collect my eXtra order from a store?",
+        "answer": "Yes, collect from store is available on eligible orders. Choose the store at checkout and wait for confirmation before travelling."
+      }
+    ],
+    "logo": "/assets/stores/extra/logo.svg",
+    "website": "https://www.extra.com/en-sa",
+    "storeUrl": "/extra-sa-coupons",
+    "affiliateLink": "https://www.extra.com/en-sa",
+    "affiliateUrl": "https://www.extra.com/en-sa",
+    "categories": [
+      "Electronics",
+      "Mobile Phones & Accessories",
+      "Home & Kitchen"
+    ],
+    "about": "eXtra Saudi Arabia electronics retailer with 51 stores, online shopping, courier and large-appliance delivery, express, eXtra Now in Riyadh, RedBox and collect from store.",
+    "shortDescription": "eXtra Saudi Arabia electronics retailer with 51 stores, online shopping, courier and large-appliance delivery, express, eXtra Now in Riyadh, RedBox and collect from store.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "eXtra Coupon Code & Offers Saudi Arabia (2026)",
+    "seoDescription": "Find eXtra coupon code guidance, online exclusive deals, instalments, delivery fees, payment and returns for eXtra Saudi Arabia.",
+    "focusKeyword": "eXtra coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false
   }
 ]
