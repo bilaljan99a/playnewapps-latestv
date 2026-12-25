@@ -1,5 +1,215 @@
 [
   {
+    "id": "hp-1798188884856-0",
+    "storeId": "hp",
+    "store": {
+      "id": "hp",
+      "name": "HP",
+      "logo": "/assets/stores/hp/logo.jpg"
+    },
+    "type": "deal",
+    "title": "31% Off HP Laptop 14 SAR 2,599",
+    "code": "",
+    "discount": "31% OFF",
+    "description": "HP Laptop 14 at SAR 2,599 with 31% off. Check price and offer on the official HP Saudi store; may be limited-time.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.hp.com/sa-en",
+    "affiliateUrl": "https://www.hp.com/sa-en",
+    "url": "https://www.hp.com/sa-en",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "hp-1798188884856-1",
+    "storeId": "hp",
+    "store": {
+      "id": "hp",
+      "name": "HP",
+      "logo": "/assets/stores/hp/logo.jpg"
+    },
+    "type": "deal",
+    "title": "30% Off HP Laptop 15 SAR 3,349",
+    "code": "",
+    "discount": "30% OFF",
+    "description": "HP Laptop 15 at SAR 3,349 with 30% off. Check price and offer on the official HP Saudi store; may be limited-time.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.hp.com/sa-en",
+    "affiliateUrl": "https://www.hp.com/sa-en",
+    "url": "https://www.hp.com/sa-en",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "hp-1798188884856-2",
+    "storeId": "hp",
+    "store": {
+      "id": "hp",
+      "name": "HP",
+      "logo": "/assets/stores/hp/logo.jpg"
+    },
+    "type": "deal",
+    "title": "27% Off HP Laptop 15 SAR 3,099",
+    "code": "",
+    "discount": "27% OFF",
+    "description": "HP Laptop 15 at SAR 3,099 with 27% off. Check price and offer on the official HP Saudi store; may be limited-time.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.hp.com/sa-en",
+    "affiliateUrl": "https://www.hp.com/sa-en",
+    "url": "https://www.hp.com/sa-en",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "hp-1798188884856-3",
+    "storeId": "hp",
+    "store": {
+      "id": "hp",
+      "name": "HP",
+      "logo": "/assets/stores/hp/logo.jpg"
+    },
+    "type": "deal",
+    "title": "25% Off HP Laptop 15 SAR 2,599",
+    "code": "",
+    "discount": "25% OFF",
+    "description": "HP Laptop 15 at SAR 2,599 with 25% off. Check price and offer on the official HP Saudi store; may be limited-time.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.hp.com/sa-en",
+    "affiliateUrl": "https://www.hp.com/sa-en",
+    "url": "https://www.hp.com/sa-en",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "hp-1798188884856-4",
+    "storeId": "hp",
+    "store": {
+      "id": "hp",
+      "name": "HP",
+      "logo": "/assets/stores/hp/logo.jpg"
+    },
+    "type": "deal",
+    "title": "20% Off HP Laptop 15 SAR 3,349",
+    "code": "",
+    "discount": "20% OFF",
+    "description": "HP Laptop 15 at SAR 3,349 with 20% off. Check price and offer on the official HP Saudi store; may be limited-time.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.hp.com/sa-en",
+    "affiliateUrl": "https://www.hp.com/sa-en",
+    "url": "https://www.hp.com/sa-en",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "hp-1798188884856-5",
+    "storeId": "hp",
+    "store": {
+      "id": "hp",
+      "name": "HP",
+      "logo": "/assets/stores/hp/logo.jpg"
+    },
+    "type": "deal",
+    "title": "8% Off Victus 15 Gaming Laptop SAR 6,399",
+    "code": "",
+    "discount": "8% OFF",
+    "description": "Victus 15 Gaming Laptop at SAR 6,399 with 8% off. Check price on the official HP Saudi store; may be limited-time.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.hp.com/sa-en",
+    "affiliateUrl": "https://www.hp.com/sa-en",
+    "url": "https://www.hp.com/sa-en",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "hp-1798188884856-6",
+    "storeId": "hp",
+    "store": {
+      "id": "hp",
+      "name": "HP",
+      "logo": "/assets/stores/hp/logo.jpg"
+    },
+    "type": "deal",
+    "title": "25% Off OMEN 24 Monitor SAR 599",
+    "code": "",
+    "discount": "25% OFF",
+    "description": "OMEN 24 Monitor at SAR 599 with 25% off. Check price on the official HP Saudi store; may be limited-time.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.hp.com/sa-en",
+    "affiliateUrl": "https://www.hp.com/sa-en",
+    "url": "https://www.hp.com/sa-en",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "hp-1798188884856-7",
+    "storeId": "hp",
+    "store": {
+      "id": "hp",
+      "name": "HP",
+      "logo": "/assets/stores/hp/logo.jpg"
+    },
+    "type": "deal",
+    "title": "Free Delivery on Orders SAR 200+",
+    "code": "",
+    "discount": "FREE DELIVERY",
+    "description": "Free delivery on HP Saudi Arabia orders of SAR 200 or more. Check terms on the official HP Saudi store.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.hp.com/sa-en",
+    "affiliateUrl": "https://www.hp.com/sa-en",
+    "url": "https://www.hp.com/sa-en",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "hp-1798188884856-8",
+    "storeId": "hp",
+    "store": {
+      "id": "hp",
+      "name": "HP",
+      "logo": "/assets/stores/hp/logo.jpg"
+    },
+    "type": "deal",
+    "title": "SAR 150 Off Printer/Monitor Bundle",
+    "code": "",
+    "discount": "SAR 150 OFF",
+    "description": "SAR 150 off printer/monitor bundle at HP Saudi Arabia. Check offer on the official HP Saudi store; may be limited-time.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.hp.com/sa-en",
+    "affiliateUrl": "https://www.hp.com/sa-en",
+    "url": "https://www.hp.com/sa-en",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "hp-1798188884856-9",
+    "storeId": "hp",
+    "store": {
+      "id": "hp",
+      "name": "HP",
+      "logo": "/assets/stores/hp/logo.jpg"
+    },
+    "type": "deal",
+    "title": "25% Off Accessories & HyperX Bundle",
+    "code": "",
+    "discount": "25% OFF",
+    "description": "25% off accessories and HyperX bundle at HP Saudi Arabia. Check offer on the official HP Saudi store; may be limited-time.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.hp.com/sa-en",
+    "affiliateUrl": "https://www.hp.com/sa-en",
+    "url": "https://www.hp.com/sa-en",
+    "expiryDate": "2027-12-31"
+  },
+  {
     "id": "ezhire-1798187841443-0",
     "storeId": "ezhire",
     "store": {
