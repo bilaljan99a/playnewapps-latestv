@@ -6226,13 +6226,17 @@
   },
   {
     "id": "woodestic-newsletter-welcome",
-    "store": "woodestic",
+    "store": {
+      "id": "woodestic",
+      "name": "Woodestic",
+      "logo": "/assets/stores/woodestic/logo.svg"
+    },
     "storeId": "woodestic",
-    "title": "5% OFF First Order via Woodestic Artisan Club Newsletter",
-    "description": "Subscribe to the official Woodestic newsletter for an exclusive 5% coupon code on your first handcrafted game purchase plus care guides.",
-    "code": "WELCOME5",
+    "title": "5% OFF First Order via Newsletter",
+    "description": "Subscribe to the official Woodestic newsletter for a first-order saving. Check current terms on the official Woodestic website.",
+    "code": "",
     "discount": "5% OFF",
-    "type": "code",
+    "type": "deal",
     "category": "Shopping",
     "verified": true,
     "featured": false,
@@ -6241,8 +6245,10 @@
     "affiliateUrl": "https://naiawork.com/g/do86ucnzhxb68b264a76c586cc6aee/?ulp=https://woodestic.com",
     "url": "https://naiawork.com/g/do86ucnzhxb68b264a76c586cc6aee/?ulp=https://woodestic.com",
     "expiryDate": "2026-12-31",
-    "status": "Active",
-    "terms": "Valid for new subscribers on first order at woodestic.com."
+    "status": "active",
+    "terms": "Valid for new subscribers on first order at woodestic.com.",
+    "image": "",
+    "isFeatured": false
   },
   {
     "id": "woodestic-30day-guarantee",
