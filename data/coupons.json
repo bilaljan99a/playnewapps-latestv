@@ -5944,8 +5944,8 @@
       "logo": "/assets/stores/kkday/logo.svg"
     },
     "storeId": "kkday",
-    "title": "10% OFF Sitewide Deal — No Minimum Spend (Capped at USD 5)",
-    "description": "Save 10% on eligible travel experiences, attraction tickets, day tours or eSIM bookings with no minimum spend, capped at USD 5. Check terms on official KKday pages before booking.",
+    "title": "10% OFF Sitewide Deal — No Minimum Spend (Capped at $5)",
+    "description": "Save 10% on eligible travel experiences, attraction tickets, day tours or eSIM bookings with no minimum spend, capped at $5. Check terms on official KKday pages before booking.",
     "code": "",
     "discount": "10% OFF",
     "type": "deal",
@@ -5958,7 +5958,7 @@
     "url": "https://rcpsj.com/g/sbdob37fx1b68b264a765053cbfa2e/?ulp=https://www.kkday.com/en-us",
     "expiryDate": "2026-12-31",
     "status": "active",
-    "terms": "Eligible bookings only. No minimum spend, maximum saving USD 5. Check official KKday terms before booking.",
+    "terms": "Eligible bookings only. No minimum spend, maximum saving $5. Check official KKday terms before booking.",
     "image": "",
     "isFeatured": true
   },
