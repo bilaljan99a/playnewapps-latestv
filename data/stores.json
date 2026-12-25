@@ -7794,5 +7794,56 @@
     "region": "Saudi Arabia",
     "featured": false,
     "isFeatured": false
+  },
+  {
+    "id": "budget-car-rental-ksa",
+    "name": "Budget Saudi",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [
+      {
+        "question": "What is WAFI long-term rental?",
+        "answer": "WAFI plans run 1-12 months with up to 25% off eligible long-term rentals. Check terms officially."
+      },
+      {
+        "question": "Do I need a credit card and deposit?",
+        "answer": "Yes, a major credit card and deposit are required even with a voucher; cash/debit usually not accepted."
+      },
+      {
+        "question": "Which licence do I need?",
+        "answer": "Saudi/GCC licence for local renters; others generally need an international licence with home licence."
+      },
+      {
+        "question": "Can I cancel a Budget Saudi booking?",
+        "answer": "Homepage wording mentions free cancellation/full refund, but check your rate terms before booking."
+      },
+      {
+        "question": "Who can use employee offers?",
+        "answer": "Al Rajhi offer is for Al Rajhi employees and Ministry of Health offer for its employees; proof may be required."
+      },
+      {
+        "question": "How can I contact Budget Saudi?",
+        "answer": "Call 920004124, email bccc@budgetsaudi.com, or road assistance 8002443399 during a rental."
+      }
+    ],
+    "logo": "/assets/stores/budget-saudi/logo.png",
+    "website": "https://www.budgetsaudi.com",
+    "storeUrl": "/budget-car-rental-ksa-coupons",
+    "affiliateLink": "https://www.budgetsaudi.com",
+    "affiliateUrl": "https://www.budgetsaudi.com",
+    "categories": [
+      "Travel",
+      "Automotive"
+    ],
+    "about": "Budget Saudi Arabia car rental with branches across the Kingdom including airports and railway stations, long-term WAFI plans, loyalty programme and corporate leasing.",
+    "shortDescription": "Budget Saudi Arabia car rental, WAFI long-term plans, loyalty and corporate leasing.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "Budget Saudi Coupon Code & Rental Offers (2026)",
+    "seoDescription": "Budget Saudi car rental: WAFI long-term up to 25% off, AlUla 12% off, loyalty up to 12%, airport branches and corporate leasing. Check terms.",
+    "focusKeyword": "Budget Saudi coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false
   }
 ]
