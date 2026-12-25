@@ -6154,13 +6154,17 @@
   },
   {
     "id": "woodestic-free-gliss-gift",
-    "store": "woodestic",
+    "store": {
+      "id": "woodestic",
+      "name": "Woodestic",
+      "logo": "/assets/stores/woodestic/logo.svg"
+    },
     "storeId": "woodestic",
-    "title": "Complimentary 90g Ultra-Speed Gliss Powder with Any Board Set",
-    "description": "Get an authentic 90g container of Woodestic Ultra-Speed Gliss Powder added free of charge to your game board order.",
-    "code": "FREEGLISS",
+    "title": "Free Gliss Powder with Board Sets",
+    "description": "Free Gliss Powder may be included with selected Woodestic board sets. Check current eligibility and terms on the official Woodestic website.",
+    "code": "",
     "discount": "FREE GIFT",
-    "type": "code",
+    "type": "deal",
     "category": "Fashion",
     "verified": true,
     "featured": false,
@@ -6169,8 +6173,10 @@
     "affiliateUrl": "https://naiawork.com/g/do86ucnzhxb68b264a76c586cc6aee/?ulp=https://woodestic.com/shop/woodestic-gliss-powder-90-g/",
     "url": "https://naiawork.com/g/do86ucnzhxb68b264a76c586cc6aee/?ulp=https://woodestic.com/shop/woodestic-gliss-powder-90-g/",
     "expiryDate": "2026-12-31",
-    "status": "Active",
-    "terms": "Add board set and 90g gliss powder to cart, then apply coupon code to zero out the gliss powder price."
+    "status": "active",
+    "terms": "Check current eligibility on the official Woodestic website.",
+    "image": "",
+    "isFeatured": false
   },
   {
     "id": "woodestic-shuffleboard-70-off",
