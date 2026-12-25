@@ -1,5 +1,173 @@
 [
   {
+    "id": "netflix-1798190675551-0",
+    "storeId": "netflix",
+    "store": {
+      "id": "netflix",
+      "name": "Netflix",
+      "logo": "/assets/images/brands/default-store.svg"
+    },
+    "type": "deal",
+    "title": "Basic Plan HD",
+    "code": "",
+    "discount": "FROM SAR 35",
+    "description": "Basic plan verified at SAR 35/month in Saudi Arabia, 720p HD on 1 device. Check official Netflix Saudi pages before subscribing.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.netflix.com/sa-en",
+    "affiliateUrl": "https://www.netflix.com/sa-en",
+    "url": "https://www.netflix.com/sa-en",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "netflix-1798190675551-1",
+    "storeId": "netflix",
+    "store": {
+      "id": "netflix",
+      "name": "Netflix",
+      "logo": "/assets/images/brands/default-store.svg"
+    },
+    "type": "deal",
+    "title": "Standard Plan Full HD 2 Screens",
+    "code": "",
+    "discount": "SAR 49",
+    "description": "Standard plan verified at SAR 49/month, 1080p Full HD on 2 devices. Check official Netflix Saudi pages before subscribing.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.netflix.com/sa-en",
+    "affiliateUrl": "https://www.netflix.com/sa-en",
+    "url": "https://www.netflix.com/sa-en",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "netflix-1798190675551-2",
+    "storeId": "netflix",
+    "store": {
+      "id": "netflix",
+      "name": "Netflix",
+      "logo": "/assets/images/brands/default-store.svg"
+    },
+    "type": "deal",
+    "title": "Premium Plan 4K+HDR 4 Screens",
+    "code": "",
+    "discount": "SAR 71",
+    "description": "Premium plan verified at SAR 71/month, 4K Ultra HD plus HDR on 4 devices. Check official Netflix Saudi pages before subscribing.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.netflix.com/sa-en",
+    "affiliateUrl": "https://www.netflix.com/sa-en",
+    "url": "https://www.netflix.com/sa-en",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "netflix-1798190675551-3",
+    "storeId": "netflix",
+    "store": {
+      "id": "netflix",
+      "name": "Netflix",
+      "logo": "/assets/images/brands/default-store.svg"
+    },
+    "type": "deal",
+    "title": "Extra Member Add-on",
+    "code": "",
+    "discount": "SAR 18",
+    "description": "Extra member verified at SAR 18/month each where available on Standard or Premium. Check official Netflix Saudi pages.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.netflix.com/sa-en",
+    "affiliateUrl": "https://www.netflix.com/sa-en",
+    "url": "https://www.netflix.com/sa-en",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "netflix-1798190675551-4",
+    "storeId": "netflix",
+    "store": {
+      "id": "netflix",
+      "name": "Netflix",
+      "logo": "/assets/images/brands/default-store.svg"
+    },
+    "type": "deal",
+    "title": "All Plans Ad-Free in Saudi Arabia",
+    "code": "",
+    "discount": "AD-FREE",
+    "description": "All listed Saudi plans are ad-free movies, TV shows and games. Check official Netflix Saudi pages for current plan details.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.netflix.com/sa-en",
+    "affiliateUrl": "https://www.netflix.com/sa-en",
+    "url": "https://www.netflix.com/sa-en",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "netflix-1798190675551-5",
+    "storeId": "netflix",
+    "store": {
+      "id": "netflix",
+      "name": "Netflix",
+      "logo": "/assets/images/brands/default-store.svg"
+    },
+    "type": "deal",
+    "title": "Watch Offline with Downloads",
+    "code": "",
+    "discount": "DOWNLOAD",
+    "description": "Download titles for offline viewing, with download device limits by plan. Check official Netflix Saudi pages for details.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.netflix.com/sa-en",
+    "affiliateUrl": "https://www.netflix.com/sa-en",
+    "url": "https://www.netflix.com/sa-en",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "netflix-1798190675551-6",
+    "storeId": "netflix",
+    "store": {
+      "id": "netflix",
+      "name": "Netflix",
+      "logo": "/assets/images/brands/default-store.svg"
+    },
+    "type": "deal",
+    "title": "TV, Mobile, Tablet and Computer",
+    "code": "",
+    "discount": "ANY DEVICE",
+    "description": "Watch on TV, mobile, tablet and computer, subject to device support. Check official Netflix Saudi pages for details.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.netflix.com/sa-en",
+    "affiliateUrl": "https://www.netflix.com/sa-en",
+    "url": "https://www.netflix.com/sa-en",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "netflix-1798190675551-7",
+    "storeId": "netflix",
+    "store": {
+      "id": "netflix",
+      "name": "Netflix",
+      "logo": "/assets/images/brands/default-store.svg"
+    },
+    "type": "deal",
+    "title": "No Long-Term Contract",
+    "code": "",
+    "discount": "CANCEL ANYTIME",
+    "description": "Change your plan or cancel at any time, with access to the end of the billing period. Check official Netflix Saudi pages.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.netflix.com/sa-en",
+    "affiliateUrl": "https://www.netflix.com/sa-en",
+    "url": "https://www.netflix.com/sa-en",
+    "expiryDate": "2027-12-31"
+  },
+  {
     "id": "hp-1798188884856-0",
     "storeId": "hp",
     "store": {
