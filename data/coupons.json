@@ -1,5 +1,173 @@
 [
   {
+    "id": "ezhire-1798187841443-0",
+    "storeId": "ezhire",
+    "store": {
+      "id": "ezhire",
+      "name": "eZhire",
+      "logo": "/assets/stores/ezhire/logo.png"
+    },
+    "type": "deal",
+    "title": "No Deposit Car Rental",
+    "code": "",
+    "discount": "NO DEPOSIT",
+    "description": "Rent a car with eZhire in Riyadh and Jeddah with no deposit on eligible bookings. Terms apply.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.ezhire.sa",
+    "affiliateUrl": "https://www.ezhire.sa",
+    "url": "https://www.ezhire.sa",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "ezhire-1798187841443-1",
+    "storeId": "ezhire",
+    "store": {
+      "id": "ezhire",
+      "name": "eZhire",
+      "logo": "/assets/stores/ezhire/logo.png"
+    },
+    "type": "deal",
+    "title": "Free Pickup in Riyadh and Jeddah",
+    "code": "",
+    "discount": "FREE PICKUP",
+    "description": "Free pickup in Riyadh and Jeddah on eligible eZhire car rental bookings. Terms apply.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.ezhire.sa",
+    "affiliateUrl": "https://www.ezhire.sa",
+    "url": "https://www.ezhire.sa",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "ezhire-1798187841443-2",
+    "storeId": "ezhire",
+    "store": {
+      "id": "ezhire",
+      "name": "eZhire",
+      "logo": "/assets/stores/ezhire/logo.png"
+    },
+    "type": "deal",
+    "title": "24/7 On-Demand Car Delivery",
+    "code": "",
+    "discount": "24/7 DELIVERY",
+    "description": "24/7 on-demand car delivery from eZhire in Riyadh and Jeddah. Delivery terms and charges apply.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.ezhire.sa",
+    "affiliateUrl": "https://www.ezhire.sa",
+    "url": "https://www.ezhire.sa",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "ezhire-1798187841443-3",
+    "storeId": "ezhire",
+    "store": {
+      "id": "ezhire",
+      "name": "eZhire",
+      "logo": "/assets/stores/ezhire/logo.png"
+    },
+    "type": "deal",
+    "title": "Monthly Car Rental Plans",
+    "code": "",
+    "discount": "MONTHLY DEAL",
+    "description": "Monthly car rental plans from eZhire in Riyadh and Jeddah. Confirm mileage terms before booking.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.ezhire.sa",
+    "affiliateUrl": "https://www.ezhire.sa",
+    "url": "https://www.ezhire.sa",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "ezhire-1798187841443-4",
+    "storeId": "ezhire",
+    "store": {
+      "id": "ezhire",
+      "name": "eZhire",
+      "logo": "/assets/stores/ezhire/logo.png"
+    },
+    "type": "deal",
+    "title": "Self-Drive Rentals",
+    "code": "",
+    "discount": "SELF-DRIVE",
+    "description": "Self-drive car rentals from eZhire in Riyadh and Jeddah. Documents and terms apply.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.ezhire.sa",
+    "affiliateUrl": "https://www.ezhire.sa",
+    "url": "https://www.ezhire.sa",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "ezhire-1798187841443-5",
+    "storeId": "ezhire",
+    "store": {
+      "id": "ezhire",
+      "name": "eZhire",
+      "logo": "/assets/stores/ezhire/logo.png"
+    },
+    "type": "deal",
+    "title": "Car with Chauffeur Service",
+    "code": "",
+    "discount": "CHAUFFEUR",
+    "description": "Car with chauffeur service from eZhire in Riyadh and Jeddah for business and family travel.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.ezhire.sa",
+    "affiliateUrl": "https://www.ezhire.sa",
+    "url": "https://www.ezhire.sa",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "ezhire-1798187841443-6",
+    "storeId": "ezhire",
+    "store": {
+      "id": "ezhire",
+      "name": "eZhire",
+      "logo": "/assets/stores/ezhire/logo.png"
+    },
+    "type": "deal",
+    "title": "Free Cancellation Until Driver En Route",
+    "code": "",
+    "discount": "FREE CANCELLATION",
+    "description": "Free cancellation until the driver is en route on eZhire bookings. Refunds take 7-10 working days.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.ezhire.sa",
+    "affiliateUrl": "https://www.ezhire.sa",
+    "url": "https://www.ezhire.sa",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "ezhire-1798187841443-7",
+    "storeId": "ezhire",
+    "store": {
+      "id": "ezhire",
+      "name": "eZhire",
+      "logo": "/assets/stores/ezhire/logo.png"
+    },
+    "type": "deal",
+    "title": "Pay by Debit Card Accepted",
+    "code": "",
+    "discount": "DEBIT CARDS",
+    "description": "Pay by debit card accepted at eZhire, as well as credit cards. Prepaid cards are refused.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.ezhire.sa",
+    "affiliateUrl": "https://www.ezhire.sa",
+    "url": "https://www.ezhire.sa",
+    "expiryDate": "2027-12-31"
+  },
+  {
     "id": "air-india-1798186721911-0",
     "storeId": "air-india",
     "store": {
