@@ -7696,7 +7696,7 @@
     "isFeatured": false
   },
   {
-    "id": "shahid-sa",
+    "id": "shahid",
     "name": "Shahid",
     "icon": "storefront",
     "coupons": [],
@@ -7728,7 +7728,7 @@
     ],
     "logo": "/assets/stores/shahid/logo.png",
     "website": "https://shahid.mbc.net",
-    "storeUrl": "/shahid-sa-coupons",
+    "storeUrl": "/shahid-coupons",
     "affiliateLink": "https://shahid.mbc.net",
     "affiliateUrl": "https://shahid.mbc.net",
     "categories": [
