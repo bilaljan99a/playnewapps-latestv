@@ -7492,5 +7492,56 @@
     "region": "Saudi Arabia",
     "featured": false,
     "isFeatured": false
+  },
+  {
+    "id": "ezhire-sa",
+    "name": "eZhire",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [
+      {
+        "question": "Where does eZhire offer car rental in Saudi Arabia?",
+        "answer": "eZhire offers car rental in Riyadh and Jeddah, including monthly rentals, self-drive, chauffeur service, 24/7 on-demand delivery and free pickup on eligible bookings."
+      },
+      {
+        "question": "What is the minimum age and documents for eZhire?",
+        "answer": "The minimum driver age is 21 and resident or visitor documents are required. Check exact requirements on ezhire.sa before booking."
+      },
+      {
+        "question": "How much is eZhire delivery or collection?",
+        "answer": "Delivery or collection is SAR 39 each way excluding VAT where selected. Free pickup is available in Riyadh and Jeddah on eligible bookings."
+      },
+      {
+        "question": "What insurance and payment does eZhire accept?",
+        "answer": "Comprehensive insurance is included with a full-insurance upgrade available. Payment is by credit or debit card only; prepaid cards are refused."
+      },
+      {
+        "question": "Can I cancel my eZhire booking for free?",
+        "answer": "Free cancellation is available until the driver is en route. Refunds take 7 to 10 working days according to official information."
+      },
+      {
+        "question": "How do I contact eZhire?",
+        "answer": "Call the eZhire hotline on +966 11 834 3429 or use the contact options on ezhire.sa."
+      }
+    ],
+    "logo": "/assets/stores/ezhire/logo.png",
+    "website": "https://www.ezhire.sa",
+    "storeUrl": "/ezhire-sa-coupons",
+    "affiliateLink": "https://www.ezhire.sa",
+    "affiliateUrl": "https://www.ezhire.sa",
+    "categories": [
+      "Travel",
+      "Automotive"
+    ],
+    "about": "eZhire car rental in Riyadh and Jeddah with monthly rentals, chauffeur service, 24/7 on-demand delivery and free pickup.",
+    "shortDescription": "eZhire car rental in Riyadh and Jeddah with monthly rentals, chauffeur service, 24/7 on-demand delivery and free pickup.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "eZhire Coupon Code & Car Rental Offers Saudi (2026)",
+    "seoDescription": "Find eZhire coupon code guidance, monthly car rental, chauffeur, delivery, insurance and cancellation terms in Riyadh and Jeddah.",
+    "focusKeyword": "eZhire coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false
   }
 ]
