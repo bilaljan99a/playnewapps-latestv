@@ -1,5 +1,215 @@
 [
   {
+    "id": "hm-1798183784896-0",
+    "storeId": "hm",
+    "store": {
+      "id": "hm",
+      "name": "H&M",
+      "logo": "/assets/stores/hm/logo.png"
+    },
+    "type": "deal",
+    "title": "Membership 10% Off First Purchase",
+    "code": "",
+    "discount": "10% OFF",
+    "description": "Join H&M membership in Saudi Arabia and get 10% off your first purchase, subject to official terms.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://sa.hm.com/en/membership",
+    "affiliateUrl": "https://sa.hm.com/en/membership",
+    "url": "https://sa.hm.com/en/membership",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "hm-1798183784896-1",
+    "storeId": "hm",
+    "store": {
+      "id": "hm",
+      "name": "H&M",
+      "logo": "/assets/stores/hm/logo.png"
+    },
+    "type": "deal",
+    "title": "Birthday Treat 30% Off for Members",
+    "code": "",
+    "discount": "30% OFF",
+    "description": "H&M members in Saudi Arabia receive a birthday treat of 30% off, subject to eligibility and official terms.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://sa.hm.com/en/membership",
+    "affiliateUrl": "https://sa.hm.com/en/membership",
+    "url": "https://sa.hm.com/en/membership",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "hm-1798183784896-2",
+    "storeId": "hm",
+    "store": {
+      "id": "hm",
+      "name": "H&M",
+      "logo": "/assets/stores/hm/logo.png"
+    },
+    "type": "deal",
+    "title": "30% Off on Tops",
+    "code": "",
+    "discount": "30% OFF",
+    "description": "Save 30% on selected tops at H&M Saudi Arabia while the promotion is live on the official website.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://sa.hm.com/en/women",
+    "affiliateUrl": "https://sa.hm.com/en/women",
+    "url": "https://sa.hm.com/en/women",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "hm-1798183784896-3",
+    "storeId": "hm",
+    "store": {
+      "id": "hm",
+      "name": "H&M",
+      "logo": "/assets/stores/hm/logo.png"
+    },
+    "type": "deal",
+    "title": "Women Sale at H&M Saudi",
+    "code": "",
+    "discount": "SALE",
+    "description": "Shop reduced womens fashion in the H&M Saudi Arabia sale while stock lasts.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://sa.hm.com/en/women",
+    "affiliateUrl": "https://sa.hm.com/en/women",
+    "url": "https://sa.hm.com/en/women",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "hm-1798183784896-4",
+    "storeId": "hm",
+    "store": {
+      "id": "hm",
+      "name": "H&M",
+      "logo": "/assets/stores/hm/logo.png"
+    },
+    "type": "deal",
+    "title": "Men Sale",
+    "code": "",
+    "discount": "SALE",
+    "description": "Shop reduced mens clothing and accessories in the H&M Saudi Arabia sale while stock lasts.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://sa.hm.com/en/men",
+    "affiliateUrl": "https://sa.hm.com/en/men",
+    "url": "https://sa.hm.com/en/men",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "hm-1798183784896-5",
+    "storeId": "hm",
+    "store": {
+      "id": "hm",
+      "name": "H&M",
+      "logo": "/assets/stores/hm/logo.png"
+    },
+    "type": "deal",
+    "title": "Kids Sale",
+    "code": "",
+    "discount": "SALE",
+    "description": "Shop reduced kids and baby clothing in the H&M Saudi Arabia sale while stock lasts.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://sa.hm.com/en/kids",
+    "affiliateUrl": "https://sa.hm.com/en/kids",
+    "url": "https://sa.hm.com/en/kids",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "hm-1798183784896-6",
+    "storeId": "hm",
+    "store": {
+      "id": "hm",
+      "name": "H&M",
+      "logo": "/assets/stores/hm/logo.png"
+    },
+    "type": "deal",
+    "title": "H&M Home Sale",
+    "code": "",
+    "discount": "SALE",
+    "description": "Shop reduced bedding, decor and home essentials in the H&M Home sale in Saudi Arabia.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://sa.hm.com/en/home",
+    "affiliateUrl": "https://sa.hm.com/en/home",
+    "url": "https://sa.hm.com/en/home",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "hm-1798183784896-7",
+    "storeId": "hm",
+    "store": {
+      "id": "hm",
+      "name": "H&M",
+      "logo": "/assets/stores/hm/logo.png"
+    },
+    "type": "deal",
+    "title": "Kids Best Sellers from SAR 49",
+    "code": "",
+    "discount": "FROM SAR 49",
+    "description": "Shop kids best sellers at H&M Saudi Arabia with prices starting from SAR 49 on selected lines.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://sa.hm.com/en/kids",
+    "affiliateUrl": "https://sa.hm.com/en/kids",
+    "url": "https://sa.hm.com/en/kids",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "hm-1798183784896-8",
+    "storeId": "hm",
+    "store": {
+      "id": "hm",
+      "name": "H&M",
+      "logo": "/assets/stores/hm/logo.png"
+    },
+    "type": "deal",
+    "title": "Beauty Picks Under SAR 20",
+    "code": "",
+    "discount": "UNDER SAR 20",
+    "description": "Shop beauty picks under SAR 20 at H&M Saudi Arabia on selected make-up and beauty lines.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://sa.hm.com/en/beauty",
+    "affiliateUrl": "https://sa.hm.com/en/beauty",
+    "url": "https://sa.hm.com/en/beauty",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "hm-1798183784896-9",
+    "storeId": "hm",
+    "store": {
+      "id": "hm",
+      "name": "H&M",
+      "logo": "/assets/stores/hm/logo.png"
+    },
+    "type": "deal",
+    "title": "Free Click & Collect in Store",
+    "code": "",
+    "discount": "FREE PICKUP",
+    "description": "Order online and collect free in store with H&M Click & Collect in Saudi Arabia.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://sa.hm.com/en/",
+    "affiliateUrl": "https://sa.hm.com/en/",
+    "url": "https://sa.hm.com/en/",
+    "expiryDate": "2027-12-31"
+  },
+  {
     "id": "stc-tv-1798103952432-0",
     "storeId": "stc-tv",
     "store": {
