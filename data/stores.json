@@ -7694,5 +7694,55 @@
     "region": "Saudi Arabia",
     "featured": false,
     "isFeatured": false
+  },
+  {
+    "id": "shahid-sa",
+    "name": "Shahid",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [
+      {
+        "question": "How much is Shahid in Saudi Arabia?",
+        "answer": "Listed monthly prices: VIP SAR 44.99, VIP Sports SAR 69.99, BigTime SAR 54.99 and Ultimate SAR 89.99. Check the current price on the official Shahid or stc page."
+      },
+      {
+        "question": "Does Shahid include live TV and sports?",
+        "answer": "Relevant plans include live TV in Full HD and sports in HD across MENA. Check your tier on the official Shahid page."
+      },
+      {
+        "question": "How many profiles and devices does Shahid allow?",
+        "answer": "Up to 5 profiles and 20 devices where included, with simultaneous streams depending on tier. Check your plan officially."
+      },
+      {
+        "question": "How do I cancel Shahid?",
+        "answer": "Cancel through the same route you subscribed: Shahid account, App Store, Google Play or stc, before the renewal date."
+      },
+      {
+        "question": "How can I contact Shahid support?",
+        "answer": "Use the help options in the Shahid app or website, or email care@shahid.net. Never share your password or codes."
+      },
+      {
+        "question": "Does Shahid have kids and parental controls?",
+        "answer": "Yes, Shahid offers kids content and parental controls to help families manage children's viewing."
+      }
+    ],
+    "logo": "/assets/stores/shahid/logo.png",
+    "website": "https://shahid.mbc.net",
+    "storeUrl": "/shahid-sa-coupons",
+    "affiliateLink": "https://shahid.mbc.net",
+    "affiliateUrl": "https://shahid.mbc.net",
+    "categories": [
+      "Entertainment"
+    ],
+    "about": "MBC Shahid streaming in Saudi Arabia with Arabic originals, live TV, sports and Riyadh/Jeddah Season content.",
+    "shortDescription": "MBC Shahid streaming in Saudi Arabia with Arabic originals, live TV and sports.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "Shahid Coupon Code & Plans Saudi Arabia (2026)",
+    "seoDescription": "Shahid Saudi Arabia plans: VIP SAR 44.99, VIP Sports SAR 69.99, BigTime SAR 54.99, Ultimate SAR 89.99. Arabic originals, live TV and sports.",
+    "focusKeyword": "Shahid coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false
   }
 ]
