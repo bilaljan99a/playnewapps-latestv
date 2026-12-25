@@ -6030,12 +6030,16 @@
   },
   {
     "id": "kkday-app-first-order",
-    "store": "kkday",
+    "store": {
+      "id": "kkday",
+      "name": "KKday",
+      "logo": "/assets/stores/kkday/logo.svg"
+    },
     "storeId": "kkday",
-    "title": "KKday App Exclusive —  OFF or 5% Discount on First Mobile Booking",
+    "title": "KKday App Exclusive — 5% Discount on First Mobile Booking",
     "description": "Download the official KKday mobile app on iOS or Android and receive an instant bonus coupon applied automatically to your first booking.",
     "code": "",
-    "discount": " OFF",
+    "discount": "5% OFF",
     "type": "deal",
     "category": "Software & Apps",
     "verified": true,
@@ -6045,8 +6049,10 @@
     "affiliateUrl": "https://rcpsj.com/g/sbdob37fx1b68b264a765053cbfa2e/?ulp=https://www.kkday.com/en-us",
     "url": "https://rcpsj.com/g/sbdob37fx1b68b264a765053cbfa2e/?ulp=https://www.kkday.com/en-us",
     "expiryDate": "2026-12-31",
-    "status": "Active",
-    "terms": "Valid on first-time bookings made via the KKday mobile application. One discount per new registered user account."
+    "status": "active",
+    "terms": "Valid on first-time bookings made via the KKday mobile application. One discount per new registered user account.",
+    "image": "",
+    "isFeatured": false
   },
   {
     "id": "kkday-points-rewards",
