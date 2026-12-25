@@ -1,5 +1,152 @@
 [
   {
+    "id": "osn-plus-1798192014924-0",
+    "storeId": "osn-plus",
+    "store": {
+      "id": "osn-plus",
+      "name": "OSN+",
+      "logo": "/assets/stores/osn-plus/logo.svg"
+    },
+    "type": "deal",
+    "title": "Standard Plan 2 Streams",
+    "code": "",
+    "discount": "STANDARD",
+    "description": "Standard plan with 2 streams. Check current price and terms on official OSN+ Saudi pages before subscribing.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://osnplus.com",
+    "affiliateUrl": "https://osnplus.com",
+    "url": "https://osnplus.com",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "osn-plus-1798192014924-1",
+    "storeId": "osn-plus",
+    "store": {
+      "id": "osn-plus",
+      "name": "OSN+",
+      "logo": "/assets/stores/osn-plus/logo.svg"
+    },
+    "type": "deal",
+    "title": "Premium Plan 4K Dolby Atmos 4 Streams",
+    "code": "",
+    "discount": "PREMIUM 4K",
+    "description": "Premium plan with 4K, Dolby Atmos on supported titles and 4 streams. Check official OSN+ terms before subscribing.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://osnplus.com",
+    "affiliateUrl": "https://osnplus.com",
+    "url": "https://osnplus.com",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "osn-plus-1798192014924-2",
+    "storeId": "osn-plus",
+    "store": {
+      "id": "osn-plus",
+      "name": "OSN+",
+      "logo": "/assets/stores/osn-plus/logo.svg"
+    },
+    "type": "deal",
+    "title": "HBO Originals Included",
+    "code": "",
+    "discount": "HBO",
+    "description": "HBO Originals included in OSN+ streaming in Saudi Arabia. Catalogue can change; check official OSN+ pages.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://osnplus.com",
+    "affiliateUrl": "https://osnplus.com",
+    "url": "https://osnplus.com",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "osn-plus-1798192014924-3",
+    "storeId": "osn-plus",
+    "store": {
+      "id": "osn-plus",
+      "name": "OSN+",
+      "logo": "/assets/stores/osn-plus/logo.svg"
+    },
+    "type": "deal",
+    "title": "Paramount+ Movies and Series",
+    "code": "",
+    "discount": "PARAMOUNT+",
+    "description": "Paramount+ movies and series on OSN+. Catalogue can change; check official OSN+ Saudi pages.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://osnplus.com",
+    "affiliateUrl": "https://osnplus.com",
+    "url": "https://osnplus.com",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "osn-plus-1798192014924-4",
+    "storeId": "osn-plus",
+    "store": {
+      "id": "osn-plus",
+      "name": "OSN+",
+      "logo": "/assets/stores/osn-plus/logo.svg"
+    },
+    "type": "deal",
+    "title": "OSN+ and Shahid Epic Bundle",
+    "code": "",
+    "discount": "EPIC BUNDLE",
+    "description": "OSN+ and Shahid Epic Bundle where offered. Check bundle price, billing and cancellation terms officially.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://osnplus.com",
+    "affiliateUrl": "https://osnplus.com",
+    "url": "https://osnplus.com",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "osn-plus-1798192014924-5",
+    "storeId": "osn-plus",
+    "store": {
+      "id": "osn-plus",
+      "name": "OSN+",
+      "logo": "/assets/stores/osn-plus/logo.svg"
+    },
+    "type": "deal",
+    "title": "Offline Downloads",
+    "code": "",
+    "discount": "DOWNLOAD",
+    "description": "Offline downloads for viewing on the go, subject to title and device limits. Check official OSN+ help pages.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://osnplus.com",
+    "affiliateUrl": "https://osnplus.com",
+    "url": "https://osnplus.com",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "osn-plus-1798192014924-6",
+    "storeId": "osn-plus",
+    "store": {
+      "id": "osn-plus",
+      "name": "OSN+",
+      "logo": "/assets/stores/osn-plus/logo.svg"
+    },
+    "type": "deal",
+    "title": "Kids Profiles and Parental Controls",
+    "code": "",
+    "discount": "KIDS",
+    "description": "Kids profiles and parental controls for family viewing. Check official OSN+ Saudi pages for plan details.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://osnplus.com",
+    "affiliateUrl": "https://osnplus.com",
+    "url": "https://osnplus.com",
+    "expiryDate": "2027-12-31"
+  },
+  {
     "id": "netflix-1798190675551-0",
     "storeId": "netflix",
     "store": {
