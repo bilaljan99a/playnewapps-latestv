@@ -1,5 +1,173 @@
 [
   {
+    "id": "shahid-1798192871323-0",
+    "storeId": "shahid",
+    "store": {
+      "id": "shahid",
+      "name": "Shahid",
+      "logo": "/assets/stores/shahid/logo.png"
+    },
+    "type": "deal",
+    "title": "VIP Plan",
+    "code": "",
+    "discount": "SAR 44.99",
+    "description": "VIP plan listed at SAR 44.99/month. Check current price on official Shahid/stc page before subscribing.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://shahid.mbc.net",
+    "affiliateUrl": "https://shahid.mbc.net",
+    "url": "https://shahid.mbc.net",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "shahid-1798192871323-1",
+    "storeId": "shahid",
+    "store": {
+      "id": "shahid",
+      "name": "Shahid",
+      "logo": "/assets/stores/shahid/logo.png"
+    },
+    "type": "deal",
+    "title": "VIP Sports Plan",
+    "code": "",
+    "discount": "SAR 69.99",
+    "description": "VIP Sports plan listed at SAR 69.99/month. Check current price on official Shahid/stc page before subscribing.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://shahid.mbc.net",
+    "affiliateUrl": "https://shahid.mbc.net",
+    "url": "https://shahid.mbc.net",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "shahid-1798192871323-2",
+    "storeId": "shahid",
+    "store": {
+      "id": "shahid",
+      "name": "Shahid",
+      "logo": "/assets/stores/shahid/logo.png"
+    },
+    "type": "deal",
+    "title": "BigTime Plan",
+    "code": "",
+    "discount": "SAR 54.99",
+    "description": "BigTime plan listed at SAR 54.99/month. Check current price on official Shahid/stc page before subscribing.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://shahid.mbc.net",
+    "affiliateUrl": "https://shahid.mbc.net",
+    "url": "https://shahid.mbc.net",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "shahid-1798192871323-3",
+    "storeId": "shahid",
+    "store": {
+      "id": "shahid",
+      "name": "Shahid",
+      "logo": "/assets/stores/shahid/logo.png"
+    },
+    "type": "deal",
+    "title": "Ultimate Plan",
+    "code": "",
+    "discount": "SAR 89.99",
+    "description": "Ultimate plan listed at SAR 89.99/month. Check current price on official Shahid/stc page before subscribing.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://shahid.mbc.net",
+    "affiliateUrl": "https://shahid.mbc.net",
+    "url": "https://shahid.mbc.net",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "shahid-1798192871323-4",
+    "storeId": "shahid",
+    "store": {
+      "id": "shahid",
+      "name": "Shahid",
+      "logo": "/assets/stores/shahid/logo.png"
+    },
+    "type": "deal",
+    "title": "Shahid Original Series",
+    "code": "",
+    "discount": "ARABIC ORIGINALS",
+    "description": "Shahid Original Arabic series and films. Catalogue can change; check official Shahid pages.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://shahid.mbc.net",
+    "affiliateUrl": "https://shahid.mbc.net",
+    "url": "https://shahid.mbc.net",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "shahid-1798192871323-5",
+    "storeId": "shahid",
+    "store": {
+      "id": "shahid",
+      "name": "Shahid",
+      "logo": "/assets/stores/shahid/logo.png"
+    },
+    "type": "deal",
+    "title": "Live TV in Full HD",
+    "code": "",
+    "discount": "LIVE TV",
+    "description": "Live TV in Full HD on relevant Shahid plans. Check tier features on official Shahid pages.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://shahid.mbc.net",
+    "affiliateUrl": "https://shahid.mbc.net",
+    "url": "https://shahid.mbc.net",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "shahid-1798192871323-6",
+    "storeId": "shahid",
+    "store": {
+      "id": "shahid",
+      "name": "Shahid",
+      "logo": "/assets/stores/shahid/logo.png"
+    },
+    "type": "deal",
+    "title": "Sports in HD across MENA",
+    "code": "",
+    "discount": "SPORTS HD",
+    "description": "Sports in HD across MENA on sports tiers. Rights can change; check official Shahid pages.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://shahid.mbc.net",
+    "affiliateUrl": "https://shahid.mbc.net",
+    "url": "https://shahid.mbc.net",
+    "expiryDate": "2027-12-31"
+  },
+  {
+    "id": "shahid-1798192871323-7",
+    "storeId": "shahid",
+    "store": {
+      "id": "shahid",
+      "name": "Shahid",
+      "logo": "/assets/stores/shahid/logo.png"
+    },
+    "type": "deal",
+    "title": "Up to 5 Profiles, 20 Devices",
+    "code": "",
+    "discount": "5 PROFILES",
+    "description": "Up to 5 profiles and 20 devices where included. Check plan limits on official Shahid pages.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://shahid.mbc.net",
+    "affiliateUrl": "https://shahid.mbc.net",
+    "url": "https://shahid.mbc.net",
+    "expiryDate": "2027-12-31"
+  },
+  {
     "id": "osn-plus-1798192014924-0",
     "storeId": "osn-plus",
     "store": {
