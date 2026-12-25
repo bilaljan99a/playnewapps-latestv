@@ -6168,13 +6168,17 @@
   },
   {
     "id": "woodestic-shuffleboard-70-off",
-    "store": "woodestic",
+    "store": {
+      "id": "woodestic",
+      "name": "Woodestic",
+      "logo": "/assets/stores/woodestic/logo.svg"
+    },
     "storeId": "woodestic",
-    "title": "Up to 0 OFF Premium Tabletop Wooden Shuffleboard Sets",
-    "description": "Save up to 0 on handcrafted beechwood tabletop shuffleboard tables with magnetic scorepeekers and weighted chrome pucks.",
-    "code": "SHUFFLE70",
-    "discount": "0 OFF",
-    "type": "code",
+    "title": "Up to USD 70 OFF Shuffleboard Sets",
+    "description": "Save up to USD 70 on selected handcrafted Woodestic tabletop Shuffleboard sets. Check current prices and terms on the official Woodestic website.",
+    "code": "",
+    "discount": "UP TO USD 70 OFF",
+    "type": "deal",
     "category": "Sports & Fitness",
     "verified": true,
     "featured": false,
@@ -6183,8 +6187,10 @@
     "affiliateUrl": "https://naiawork.com/g/do86ucnzhxb68b264a76c586cc6aee/?ulp=https://woodestic.com/shop/shuffleboard/",
     "url": "https://naiawork.com/g/do86ucnzhxb68b264a76c586cc6aee/?ulp=https://woodestic.com/shop/shuffleboard/",
     "expiryDate": "2026-12-31",
-    "status": "Active",
-    "terms": "Valid on tabletop shuffleboard models while stocks last."
+    "status": "active",
+    "terms": "Valid on tabletop shuffleboard models while stocks last.",
+    "image": "",
+    "isFeatured": false
   },
   {
     "id": "woodestic-travel-set-15-off",
