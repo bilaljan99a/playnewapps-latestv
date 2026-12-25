@@ -7339,5 +7339,56 @@
     "region": "Saudi Arabia",
     "featured": false,
     "isFeatured": false
+  },
+  {
+    "id": "hm",
+    "name": "H&M",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [
+      {
+        "question": "Does H&M Saudi Arabia offer a public coupon code?",
+        "answer": "No public coupon code is published on the official H&M Saudi Arabia website. Savings usually come from membership benefits, sale sections and promotions applied on the product page or at checkout."
+      },
+      {
+        "question": "How do I get 10% off my first H&M Saudi Arabia purchase?",
+        "answer": "Join H&M membership and sign in before shopping. The 10% welcome saving for a first purchase is subject to the terms shown on the official website."
+      },
+      {
+        "question": "Do H&M members get a birthday offer in Saudi Arabia?",
+        "answer": "Yes, members receive a birthday treat of 30% off, subject to the eligibility and terms shown by H&M Saudi Arabia."
+      },
+      {
+        "question": "What delivery options does H&M Saudi Arabia offer?",
+        "answer": "H&M Saudi Arabia offers home delivery and Click & Collect from participating stores. Charges and timing are shown at checkout on the official website."
+      },
+      {
+        "question": "How do I return an H&M Saudi Arabia order?",
+        "answer": "Returns are accepted within 14 days subject to the official conditions. Check the returns page on sa.hm.com, as partner brand items are sold online only."
+      },
+      {
+        "question": "What payment methods does H&M Saudi Arabia accept?",
+        "answer": "Payment options include card, cash on delivery where offered, eGift cards and SADAD, plus buy-now-pay-later instalments through the providers shown at checkout."
+      }
+    ],
+    "logo": "/assets/stores/hm/logo.png",
+    "website": "https://sa.hm.com",
+    "storeUrl": "/hm-coupons",
+    "affiliateLink": "https://sa.hm.com",
+    "affiliateUrl": "https://sa.hm.com",
+    "categories": [
+      "Fashion",
+      "Beauty & Personal Care"
+    ],
+    "about": "H&M Saudi Arabia online store for women, men, kids and home fashion with home delivery and Click & Collect across the Kingdom.",
+    "shortDescription": "H&M Saudi Arabia online store for women, men, kids and home fashion with home delivery and Click & Collect across the Kingdom.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "H&M Coupon Code & Offers Saudi Arabia (2026)",
+    "seoDescription": "Find H&M coupon code guidance, member offers, sale deals, delivery, payment and returns for H&M Saudi Arabia before you order online.",
+    "focusKeyword": "H&M coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false
   }
 ]
