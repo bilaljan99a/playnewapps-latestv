@@ -11940,15 +11940,14 @@
   {
     "id": "lenovo-thinkpad-e16-gen3",
     "storeId": "lenovo",
-    "title": "Up to $830 Off ThinkPad E16 Gen 3 Enterprise Laptops",
-    "description": "High-powered 16-inch ThinkPad workstation with numeric keypad, robust security features, and military-grade durability.",
-    "code": "NO CODE NEEDED",
-    "discount": "SAVE $830",
+    "title": "ThinkPad Business Laptops Deal",
+    "description": "Explore current ThinkPad business laptop deals available to shoppers in Saudi Arabia. Check the final price, specifications, warranty and delivery terms on the Lenovo store before you buy.",
+    "code": "",
+    "discount": "DEAL",
     "type": "deal",
     "verified": true,
     "isVerified": true,
     "expiry": "2026-12-31",
-    "expiryDate": "2026-12-31",
     "affiliateUrl": "https://bednari.com/g/6iia5dppfeb68b264a76cc01b591a8/",
     "url": "https://bednari.com/g/6iia5dppfeb68b264a76cc01b591a8/",
     "store": {
@@ -11956,7 +11955,13 @@
       "name": "Lenovo",
       "logo": "/assets/stores/lenovo/logo.svg"
     },
-    "category": "Computers & Technology"
+    "category": "Computers & Technology",
+    "link": "https://bednari.com/g/6iia5dppfeb68b264a76cc01b591a8/",
+    "terms": "",
+    "status": "active",
+    "image": "",
+    "featured": false,
+    "isFeatured": false
   },
   {
     "id": "lenovo-legion-7-oled-gaming",
