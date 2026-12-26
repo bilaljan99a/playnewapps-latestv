@@ -184,6 +184,20 @@ tr.user-row:hover td{background:#fff7ed}
  td,th{padding:7px 5px}
  .added-cell{white-space:normal}
 }
+/* activity log saaf + clickable 2026-12-26 */
+.act-badge{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:700;white-space:nowrap}
+.act-badge.add{background:#dcfce7;color:#116329}.act-badge.update{background:#dbeafe;color:#1e40af}.act-badge.delete{background:#fee2e2;color:#b91c1c}
+.type-badge{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:700;white-space:nowrap;background:#ffedd5;color:#9a3412;border:1px solid #fdba74}
+.act-item-link{background:none;border:0;padding:0;font:inherit;font-weight:600;color:#c2410c;text-align:left;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+.act-item-link:hover{color:#9a3412}
+.act-deleted{color:#6b7280}.act-deleted small{display:block;color:#b91c1c;font-weight:600}
+.activity-table td{vertical-align:top}
+@media(max-width:640px){
+ .activity-table th:nth-child(1),.activity-table td:nth-child(1){white-space:normal!important;min-width:74px}
+ .activity-table th:nth-child(2),.activity-table td:nth-child(2){min-width:70px}
+ .activity-table td:nth-child(5){min-width:130px}
+ .act-badge,.type-badge{padding:2px 7px;font-size:11px}
+}
 /* admin mobile pass */</style><link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
 <link rel="icon" type="image/png" sizes="96x96" href="/assets/images/favicon-96x96.png">
 <link rel="shortcut icon" href="/assets/images/favicon.ico">
@@ -2900,15 +2914,42 @@ async function viewActivity(v){
         if(activityAction&&e.action!==activityAction)return false;
         return !activityQ||((e.name||'')+' '+(e.id||'')+' '+(e.user||'')).toLowerCase().includes(activityQ);
       });
+      const ACTION_LABEL={add:'Added',update:'Updated',delete:'Deleted'};
+      const TYPE_LABEL={store:'Store',offer:'Offer / Coupon',blog:'Blog',product:'Product',category:'Category',network:'Network',page:'Page'};
+      const itemExists=e=>{
+        if(e.action==='delete')return false;
+        if(e.type==='store')return DB.stores.some(s=>s.id===e.id);
+        if(e.type==='offer')return DB.coupons.some(c=>c.id===e.id);
+        if(e.type==='blog')return DB.blogs.some(b=>b.id===e.id||b.slug===e.id);
+        if(e.type==='product')return (DB.products||[]).some(p=>p.id===e.id);
+        if(e.type==='category')return true;
+        if(e.type==='network')return (DB.networks||[]).some(n=>n.slug===e.id);
+        if(e.type==='page')return DB.stores.some(s=>pageFileFor(s.storeUrl,s.id)===e.id||s.id===e.id);
+        return false;
+      };
       $('#act').innerHTML=`<h3>Activity (${rows.length})</h3>
       <div class="toolbar"><input id="q" placeholder="Search item or user..." value="${esc(activityQ)}">
-      <select id="ftype"><option value="">All types</option>${['store','offer','blog','product','category','network','page'].map(t=>`<option value="${t}" ${activityType===t?'selected':''}>${t}</option>`).join('')}</select>
-      <select id="faction"><option value="">All actions</option>${['add','update','delete'].map(a=>`<option value="${a}" ${activityAction===a?'selected':''}>${a}</option>`).join('')}</select></div>
-      <div style="overflow:auto"><table><tr><th>Date / time</th><th>User</th><th>Action</th><th>Type</th><th>Item</th></tr>
-      ${rows.slice(0,300).map(e=>`<tr><td style="white-space:nowrap">${esc(e.at?new Date(e.at).toLocaleString('en-GB',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'}):'')}</td>
-        <td>${esc(userLabel(e.user))}</td><td class="act-${esc(e.action)}">${esc(e.action)}</td><td>${esc(e.type)}</td>
-        <td>${esc(e.name||e.id||'')}</td></tr>`).join('')||'<tr><td colspan="5">Is filter mein koi activity nahi hai.</td></tr>'}
+      <select id="ftype"><option value="">All types</option>${['store','offer','blog','product','category','network','page'].map(t=>`<option value="${t}" ${activityType===t?'selected':''}>${TYPE_LABEL[t]}</option>`).join('')}</select>
+      <select id="faction"><option value="">All actions</option>${['add','update','delete'].map(a=>`<option value="${a}" ${activityAction===a?'selected':''}>${ACTION_LABEL[a]}</option>`).join('')}</select></div>
+      <p class="sub" style="margin:0 0 8px">Item ke naam par click karen to wahi store, offer ya blog admin mein khul jayega.</p>
+      <div style="overflow:auto"><table class="activity-table"><tr><th>Date / time</th><th>User</th><th>Action</th><th>Type</th><th>Item (click karen)</th></tr>
+      ${rows.slice(0,300).map((e,i)=>`<tr><td style="white-space:nowrap">${esc(e.at?new Date(e.at).toLocaleString('en-GB',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'}):'')}</td>
+        <td><b>${esc(userLabel(e.user))}</b></td>
+        <td><span class="act-badge ${esc(e.action)}">${esc(ACTION_LABEL[e.action]||e.action)}</span></td>
+        <td><span class="type-badge">${esc(TYPE_LABEL[e.type]||e.type)}</span></td>
+        <td>${itemExists(e)?`<button class="act-item-link" data-act-open="${i}" title="Admin mein kholen">${esc(e.name||e.id||'')}</button>`
+          :`<span class="act-deleted">${esc(e.name||e.id||'')}<small>${e.action==='delete'?'Deleted — ab maujood nahi':'Ab maujood nahi'}</small></span>`}</td></tr>`).join('')||'<tr><td colspan="5">Is filter mein koi activity nahi hai.</td></tr>'}
       </table></div>${rows.length>300?'<p class="sub">Pehli 300 entries dikh rahi hain, filter se kam karen.</p>':''}`;
+      $('#act').querySelectorAll('[data-act-open]').forEach(b=>b.onclick=()=>{
+        const e=rows[+b.dataset.actOpen];if(!e)return;
+        if(e.type==='store'){const i=DB.stores.findIndex(s=>s.id===e.id);if(i>=0)storeEditor(i)}
+        else if(e.type==='offer'){const i=DB.coupons.findIndex(c=>c.id===e.id);if(i>=0)offerForm(i,DB.coupons[i].storeId||(DB.coupons[i].store&&DB.coupons[i].store.id))}
+        else if(e.type==='blog'){const i=DB.blogs.findIndex(x=>x.id===e.id||x.slug===e.id);if(i>=0)blogEditor(i)}
+        else if(e.type==='product'){const i=(DB.products||[]).findIndex(p=>p.id===e.id);if(i>=0)prodForm(i)}
+        else if(e.type==='category'){catForm(e.name||e.id)}
+        else if(e.type==='network'){networkForm(e.id)}
+        else if(e.type==='page'){const i=DB.stores.findIndex(s=>pageFileFor(s.storeUrl,s.id)===e.id||s.id===e.id);if(i>=0)storeEditor(i,'content')}
+      });
       $('#fmonth').onchange=e=>{activityMonth=e.target.value;activityFrom='';activityTo='';draw()};
       $('#ffrom').onchange=e=>{activityFrom=e.target.value;draw()};
       $('#fto').onchange=e=>{activityTo=e.target.value;draw()};
