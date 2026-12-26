@@ -7891,5 +7891,51 @@
     "region": "Saudi Arabia",
     "featured": false,
     "isFeatured": false
+  },
+  {
+    "id": "expedia",
+    "name": "Expedia",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [
+      {
+        "question": "Does Expedia work in Saudi Arabia?",
+        "answer": "Yes, Expedia.sa shows SAR pricing and Saudi destinations."
+      },
+      {
+        "question": "Is there a public Expedia code right now?",
+        "answer": "The Saudi homepage showed deals without a public code, so offers are listed as deals."
+      },
+      {
+        "question": "How do member prices work?",
+        "answer": "Sign in to see member prices, promoted as 10% off select hotels."
+      },
+      {
+        "question": "Can I cancel an Expedia booking?",
+        "answer": "Many hotel rates allow free cancellation until a deadline; flights follow airline rules."
+      },
+      {
+        "question": "What currency does Expedia Saudi Arabia use?",
+        "answer": "Prices are shown in Saudi riyals (SAR)."
+      }
+    ],
+    "logo": "https://www.expedia.sa/_dms/header/logo.svg?locale=en_US&siteid=77&2",
+    "website": "https://www.expedia.sa",
+    "storeUrl": "/expedia-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Travel"
+    ],
+    "about": "",
+    "shortDescription": "Stays, flights, packages and car hire for Saudi Arabia travellers in SAR.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Expedia Coupon Code & Travel Deals Saudi Arabia (2026)",
+    "seoDescription": "Check Expedia coupon code updates and travel deals in Saudi Arabia with SAR pricing, member prices and cancellation guidance.",
+    "focusKeyword": "Expedia coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false
   }
 ]
