@@ -1,5 +1,137 @@
 [
   {
+    "id": "lumi-1798273065108-0",
+    "storeId": "lumi",
+    "store": {
+      "id": "lumi",
+      "name": "Lumi",
+      "logo": "https://lumirental.com/images/svg/lumi-logo.svg"
+    },
+    "type": "code",
+    "title": "40% Off Luxury Cars at Lumi",
+    "code": "WNT40B",
+    "discount": "40% OFF",
+    "description": "40% off luxury cars, Central and Southern branches, zero different drop-off fee. Valid until 31 Jan 2027.",
+    "category": "Automotive",
+    "categories": [
+      "Automotive"
+    ],
+    "status": "active",
+    "link": "https://lumirental.com/en/offers",
+    "affiliateUrl": "https://lumirental.com/en/offers",
+    "url": "https://lumirental.com/en/offers"
+  },
+  {
+    "id": "lumi-1798273065108-1",
+    "storeId": "lumi",
+    "store": {
+      "id": "lumi",
+      "name": "Lumi",
+      "logo": "https://lumirental.com/images/svg/lumi-logo.svg"
+    },
+    "type": "code",
+    "title": "35% Off Family Cars at Lumi",
+    "code": "WNT35B",
+    "discount": "35% OFF",
+    "description": "35% off family cars, Central and Southern branches. Valid until 31 Jan 2027.",
+    "category": "Automotive",
+    "categories": [
+      "Automotive"
+    ],
+    "status": "active",
+    "link": "https://lumirental.com/en/offers",
+    "affiliateUrl": "https://lumirental.com/en/offers",
+    "url": "https://lumirental.com/en/offers"
+  },
+  {
+    "id": "lumi-1798273065108-2",
+    "storeId": "lumi",
+    "store": {
+      "id": "lumi",
+      "name": "Lumi",
+      "logo": "https://lumirental.com/images/svg/lumi-logo.svg"
+    },
+    "type": "code",
+    "title": "20% Off Economy and Midsize Cars",
+    "code": "WNT20B",
+    "discount": "20% OFF",
+    "description": "20% off economy and midsize, Central and Southern branches. Valid until 31 Jan 2027.",
+    "category": "Automotive",
+    "categories": [
+      "Automotive"
+    ],
+    "status": "active",
+    "link": "https://lumirental.com/en/offers",
+    "affiliateUrl": "https://lumirental.com/en/offers",
+    "url": "https://lumirental.com/en/offers"
+  },
+  {
+    "id": "lumi-1798273065108-3",
+    "storeId": "lumi",
+    "store": {
+      "id": "lumi",
+      "name": "Lumi",
+      "logo": "https://lumirental.com/images/svg/lumi-logo.svg"
+    },
+    "type": "code",
+    "title": "20% Off Economy Cars in Northern Branches",
+    "code": "NORTH20",
+    "discount": "20% OFF",
+    "description": "20% off economy cars in Northern branches. Valid until 31 Dec 2026.",
+    "category": "Automotive",
+    "categories": [
+      "Automotive"
+    ],
+    "status": "active",
+    "link": "https://lumirental.com/en/offers",
+    "affiliateUrl": "https://lumirental.com/en/offers",
+    "url": "https://lumirental.com/en/offers"
+  },
+  {
+    "id": "lumi-1798273065108-4",
+    "storeId": "lumi",
+    "store": {
+      "id": "lumi",
+      "name": "Lumi",
+      "logo": "https://lumirental.com/images/svg/lumi-logo.svg"
+    },
+    "type": "code",
+    "title": "20% Off Pick-up Trucks in Western Branches",
+    "code": "WEST20",
+    "discount": "20% OFF",
+    "description": "20% off pick-up trucks in Western branches. Valid until 31 Dec 2026.",
+    "category": "Automotive",
+    "categories": [
+      "Automotive"
+    ],
+    "status": "active",
+    "link": "https://lumirental.com/en/offers",
+    "affiliateUrl": "https://lumirental.com/en/offers",
+    "url": "https://lumirental.com/en/offers"
+  },
+  {
+    "id": "lumi-1798273065108-5",
+    "storeId": "lumi",
+    "store": {
+      "id": "lumi",
+      "name": "Lumi",
+      "logo": "https://lumirental.com/images/svg/lumi-logo.svg"
+    },
+    "type": "code",
+    "title": "10% Off with Free Unlimited KMs",
+    "code": "NPOPEN",
+    "discount": "10% OFF",
+    "description": "10% off with free unlimited KMs, Northern branches. Valid until 31 Dec 2026.",
+    "category": "Automotive",
+    "categories": [
+      "Automotive"
+    ],
+    "status": "active",
+    "link": "https://lumirental.com/en/offers",
+    "affiliateUrl": "https://lumirental.com/en/offers",
+    "url": "https://lumirental.com/en/offers"
+  },
+  {
     "id": "expedia-1798271612913-0",
     "storeId": "expedia",
     "store": {
