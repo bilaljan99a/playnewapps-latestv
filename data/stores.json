@@ -7873,7 +7873,7 @@
         "answer": "Confirmation is sent by email and stored in your Agoda account or app. Save it on your phone for check-in."
       }
     ],
-    "logo": "https://cdn6.agoda.net/images/kite-js/logo/agoda/color-default.svg",
+    "logo": "/assets/stores/agoda/logo.svg",
     "website": "https://www.agoda.com",
     "storeUrl": "/agoda-coupons",
     "affiliateLink": "",
