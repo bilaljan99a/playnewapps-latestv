@@ -247,7 +247,7 @@
     "store": {
       "id": "agoda",
       "name": "Agoda",
-      "logo": "https://cdn6.agoda.net/images/kite-js/logo/agoda/color-default.svg"
+      "logo": "/assets/stores/agoda/logo.svg"
     },
     "type": "deal",
     "title": "Up to $50 Off Hotels on Agoda",
@@ -269,7 +269,7 @@
     "store": {
       "id": "agoda",
       "name": "Agoda",
-      "logo": "https://cdn6.agoda.net/images/kite-js/logo/agoda/color-default.svg"
+      "logo": "/assets/stores/agoda/logo.svg"
     },
     "type": "deal",
     "title": "Up to $40 Off Hotels on Agoda",
@@ -291,7 +291,7 @@
     "store": {
       "id": "agoda",
       "name": "Agoda",
-      "logo": "https://cdn6.agoda.net/images/kite-js/logo/agoda/color-default.svg"
+      "logo": "/assets/stores/agoda/logo.svg"
     },
     "type": "deal",
     "title": "Weekend Flash Sale: Up to 25% Off Hotels",
@@ -313,7 +313,7 @@
     "store": {
       "id": "agoda",
       "name": "Agoda",
-      "logo": "https://cdn6.agoda.net/images/kite-js/logo/agoda/color-default.svg"
+      "logo": "/assets/stores/agoda/logo.svg"
     },
     "type": "deal",
     "title": "International Deals: Up to 30% Off",
@@ -335,7 +335,7 @@
     "store": {
       "id": "agoda",
       "name": "Agoda",
-      "logo": "https://cdn6.agoda.net/images/kite-js/logo/agoda/color-default.svg"
+      "logo": "/assets/stores/agoda/logo.svg"
     },
     "type": "deal",
     "title": "Limited Time Price Drop: Up to 15% Off",
@@ -357,7 +357,7 @@
     "store": {
       "id": "agoda",
       "name": "Agoda",
-      "logo": "https://cdn6.agoda.net/images/kite-js/logo/agoda/color-default.svg"
+      "logo": "/assets/stores/agoda/logo.svg"
     },
     "type": "deal",
     "title": "AgodaVIP Member Hotel Deals",
