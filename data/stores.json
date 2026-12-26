@@ -7778,7 +7778,7 @@
         "answer": "Smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players, phones, tablets and computers, subject to device support."
       }
     ],
-    "logo": "/assets/images/brands/default-store.svg",
+    "logo": "/assets/stores/netflix/logo.svg",
     "website": "https://www.netflix.com/sa-en",
     "storeUrl": "/netflix-coupons",
     "affiliateLink": "https://www.netflix.com/sa-en",
@@ -7798,7 +7798,9 @@
     "isFeatured": false,
     "createdAt": "2026-12-25T07:00:00.000Z",
     "createdBy": "bilaljan99a@gmail.com",
-    "position": 122
+    "position": 122,
+    "updatedAt": "2026-12-26T14:06:55.152Z",
+    "updatedBy": "bilaljan99a@gmail.com"
   },
   {
     "id": "osn-plus",
