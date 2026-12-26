@@ -7845,5 +7845,51 @@
     "region": "Saudi Arabia",
     "featured": false,
     "isFeatured": false
+  },
+  {
+    "id": "agoda",
+    "name": "Agoda",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [
+      {
+        "question": "Does Agoda work for travellers in Saudi Arabia?",
+        "answer": "Yes. Saudi travellers can book hotels in Makkah, Madinah, Riyadh, Jeddah and worldwide, plus flights and bundles, on Agoda's website and app."
+      },
+      {
+        "question": "Is there a public Agoda code right now?",
+        "answer": "Agoda's deals page showed public promotions without a code to type in when checked, so offers here are listed as deals."
+      },
+      {
+        "question": "How do I get the cheapest Agoda price?",
+        "answer": "Compare dates, check flash sales on the deals page, sign in for member prices and consider a flight-plus-hotel bundle."
+      },
+      {
+        "question": "Can I cancel an Agoda hotel booking?",
+        "answer": "Many rooms include free cancellation until a stated deadline; non-refundable rates cannot be refunded. Check the policy before paying."
+      },
+      {
+        "question": "How will I receive my booking confirmation?",
+        "answer": "Confirmation is sent by email and stored in your Agoda account or app. Save it on your phone for check-in."
+      }
+    ],
+    "logo": "https://cdn6.agoda.net/images/kite-js/logo/agoda/color-default.svg",
+    "website": "https://www.agoda.com",
+    "storeUrl": "/agoda-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Travel"
+    ],
+    "about": "",
+    "shortDescription": "Hotels, flights and holiday deals for Saudi Arabia travellers on Agoda.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Agoda Coupon Code & Hotel Deals Saudi Arabia (2026)",
+    "seoDescription": "Find the latest Agoda coupon code checks and hotel deals for Saudi Arabia, with booking, cancellation and payment guidance before you reserve.",
+    "focusKeyword": "Agoda coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false
   }
 ]
