@@ -1654,5 +1654,69 @@
   "type": "store",
   "id": "netflix",
   "name": "Netflix"
+ },
+ {
+  "at": "2026-12-26T14:06:59.276Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "offer",
+  "id": "netflix-1798190675551-0",
+  "name": "Basic Plan HD"
+ },
+ {
+  "at": "2026-12-26T14:06:59.276Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "offer",
+  "id": "netflix-1798190675551-1",
+  "name": "Standard Plan Full HD 2 Screens"
+ },
+ {
+  "at": "2026-12-26T14:06:59.276Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "offer",
+  "id": "netflix-1798190675551-2",
+  "name": "Premium Plan 4K+HDR 4 Screens"
+ },
+ {
+  "at": "2026-12-26T14:06:59.276Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "offer",
+  "id": "netflix-1798190675551-3",
+  "name": "Extra Member Add-on"
+ },
+ {
+  "at": "2026-12-26T14:06:59.276Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "offer",
+  "id": "netflix-1798190675551-4",
+  "name": "All Plans Ad-Free in Saudi Arabia"
+ },
+ {
+  "at": "2026-12-26T14:06:59.276Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "offer",
+  "id": "netflix-1798190675551-5",
+  "name": "Watch Offline with Downloads"
+ },
+ {
+  "at": "2026-12-26T14:06:59.276Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "offer",
+  "id": "netflix-1798190675551-6",
+  "name": "TV, Mobile, Tablet and Computer"
+ },
+ {
+  "at": "2026-12-26T14:06:59.276Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "offer",
+  "id": "netflix-1798190675551-7",
+  "name": "No Long-Term Contract"
  }
 ]
