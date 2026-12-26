@@ -1,5 +1,137 @@
 [
   {
+    "id": "agoda-1798270357259-0",
+    "storeId": "agoda",
+    "store": {
+      "id": "agoda",
+      "name": "Agoda",
+      "logo": "https://cdn6.agoda.net/images/kite-js/logo/agoda/color-default.svg"
+    },
+    "type": "deal",
+    "title": "Up to $50 Off Hotels on Agoda",
+    "code": "",
+    "discount": "$50 OFF",
+    "description": "Save up to $50 on eligible hotels with minimum spend $120 on Agoda's official deals page. No public code shown.",
+    "category": "Travel",
+    "categories": [
+      "Travel"
+    ],
+    "status": "active",
+    "link": "https://www.agoda.com/deals",
+    "affiliateUrl": "https://www.agoda.com/deals",
+    "url": "https://www.agoda.com/deals"
+  },
+  {
+    "id": "agoda-1798270357259-1",
+    "storeId": "agoda",
+    "store": {
+      "id": "agoda",
+      "name": "Agoda",
+      "logo": "https://cdn6.agoda.net/images/kite-js/logo/agoda/color-default.svg"
+    },
+    "type": "deal",
+    "title": "Up to $40 Off Hotels on Agoda",
+    "code": "",
+    "discount": "$40 OFF",
+    "description": "Save up to $40 on eligible hotels on Agoda's official deals page. No public code shown.",
+    "category": "Travel",
+    "categories": [
+      "Travel"
+    ],
+    "status": "active",
+    "link": "https://www.agoda.com/deals",
+    "affiliateUrl": "https://www.agoda.com/deals",
+    "url": "https://www.agoda.com/deals"
+  },
+  {
+    "id": "agoda-1798270357259-2",
+    "storeId": "agoda",
+    "store": {
+      "id": "agoda",
+      "name": "Agoda",
+      "logo": "https://cdn6.agoda.net/images/kite-js/logo/agoda/color-default.svg"
+    },
+    "type": "deal",
+    "title": "Weekend Flash Sale: Up to 25% Off Hotels",
+    "code": "",
+    "discount": "25% OFF",
+    "description": "Agoda Weekend Flash Sale: up to 25% off eligible hotels, limited time. No public code shown.",
+    "category": "Travel",
+    "categories": [
+      "Travel"
+    ],
+    "status": "active",
+    "link": "https://www.agoda.com/deals",
+    "affiliateUrl": "https://www.agoda.com/deals",
+    "url": "https://www.agoda.com/deals"
+  },
+  {
+    "id": "agoda-1798270357259-3",
+    "storeId": "agoda",
+    "store": {
+      "id": "agoda",
+      "name": "Agoda",
+      "logo": "https://cdn6.agoda.net/images/kite-js/logo/agoda/color-default.svg"
+    },
+    "type": "deal",
+    "title": "International Deals: Up to 30% Off",
+    "code": "",
+    "discount": "30% OFF",
+    "description": "Save up to 30% on eligible international hotel deals on Agoda. No public code shown.",
+    "category": "Travel",
+    "categories": [
+      "Travel"
+    ],
+    "status": "active",
+    "link": "https://www.agoda.com/deals",
+    "affiliateUrl": "https://www.agoda.com/deals",
+    "url": "https://www.agoda.com/deals"
+  },
+  {
+    "id": "agoda-1798270357259-4",
+    "storeId": "agoda",
+    "store": {
+      "id": "agoda",
+      "name": "Agoda",
+      "logo": "https://cdn6.agoda.net/images/kite-js/logo/agoda/color-default.svg"
+    },
+    "type": "deal",
+    "title": "Limited Time Price Drop: Up to 15% Off",
+    "code": "",
+    "discount": "15% OFF",
+    "description": "Limited-time price drops up to 15% on selected Agoda properties. No public code shown.",
+    "category": "Travel",
+    "categories": [
+      "Travel"
+    ],
+    "status": "active",
+    "link": "https://www.agoda.com/deals",
+    "affiliateUrl": "https://www.agoda.com/deals",
+    "url": "https://www.agoda.com/deals"
+  },
+  {
+    "id": "agoda-1798270357259-5",
+    "storeId": "agoda",
+    "store": {
+      "id": "agoda",
+      "name": "Agoda",
+      "logo": "https://cdn6.agoda.net/images/kite-js/logo/agoda/color-default.svg"
+    },
+    "type": "deal",
+    "title": "AgodaVIP Member Hotel Deals",
+    "code": "",
+    "discount": "DEAL",
+    "description": "AgodaVIP member prices and perks on selected properties. Sign in to see eligible rates.",
+    "category": "Travel",
+    "categories": [
+      "Travel"
+    ],
+    "status": "active",
+    "link": "https://www.agoda.com/deals",
+    "affiliateUrl": "https://www.agoda.com/deals",
+    "url": "https://www.agoda.com/deals"
+  },
+  {
     "id": "budget-saudi-1798194974060-0",
     "storeId": "budget-saudi",
     "store": {
