@@ -104,6 +104,8 @@
     'All Stores': 'جميع المتاجر',
     'View All Stores →': 'عرض جميع المتاجر ←',
     'View All Stores': 'عرض جميع المتاجر',
+    'View All Arab Stores': 'عرض جميع المتاجر العربية',
+    'Arab Stores': 'المتاجر العربية',
     'Popular Stores': 'المتاجر الشائعة',
     'Popular Related Stores': 'متاجر مشابهة شائعة',
     'Related Stores': 'متاجر ذات صلة',

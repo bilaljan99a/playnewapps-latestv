@@ -165,7 +165,9 @@
           '<span class="pna-rec-logo"><img src="' + esc(s.logo || '') + '" alt="' + esc(s.name) + ' logo" loading="lazy"></span>' +
           '<span class="pna-rec-name">' + esc(s.name) + '</span>' +
           '<span class="pna-rec-offer">' + esc(best(sid)) + '</span></a>';
-      }).join('') + '</div><a class="pna-rec-all" href="/stores">View All Stores</a>';
+      }).join('') + '</div>' + ((cur.region === 'Saudi Arabia' || (cur.categories || []).indexOf('Saudi Arabia') !== -1)
+        ? '<a class="pna-rec-all" href="/stores?category=Arab%20Stores">View All Arab Stores</a>'
+        : '<a class="pna-rec-all" href="/stores">View All Stores</a>');
   }
   function render(coupons, stores) {
     var mine = coupons.filter(function (c) {
