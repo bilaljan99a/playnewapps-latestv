@@ -146,6 +146,40 @@ h1,h2,h3{font-weight:600!important;letter-spacing:0!important}
 .month-cards .card b{font-size:24px}
 .report-table td.num,.report-table th.num{text-align:center;font-variant-numeric:tabular-nums}
 .act-add{color:#116329;font-weight:700}.act-update{color:#1e40af;font-weight:700}.act-delete{color:#b91c1c;font-weight:700}
+
+/* tracking UI fix 2026-12-26: date filter wazeh, mobile par table kata na ho */
+.date-sort{display:inline-flex;align-items:center;gap:7px;font-weight:700;color:#122f52;background:#fff7ed;border:1.5px solid #fdba74;border-radius:8px;padding:5px 8px 5px 11px}
+.date-sort select{width:auto;margin:0;font-weight:700;border-color:#fdba74}
+.added-cell{font-weight:600;color:#122f52}.added-cell small{font-weight:400}
+.month-bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 12px}
+.month-bar label{display:inline-flex;align-items:center;gap:7px;font-weight:600}
+.month-bar input{width:auto;margin:0}
+@media(max-width:820px){
+ .toolbar input,.toolbar select{min-width:0;flex:1 1 150px}
+ .date-sort{flex:1 1 100%;justify-content:space-between}
+ .date-sort select{flex:1}
+}
+@media(max-width:640px){
+ table{display:table}
+ .stores-table th:nth-child(1),.stores-table td:nth-child(1),
+ .stores-table th:nth-child(4),.stores-table td:nth-child(4),
+ .stores-table th:nth-child(6),.stores-table td:nth-child(6),
+ .stores-table th:nth-child(9),.stores-table td:nth-child(9),
+ .stores-table th:nth-child(10),.stores-table td:nth-child(10),
+ .stores-table th:nth-child(12),.stores-table td:nth-child(12){display:none}
+ .offers-table th:nth-child(1),.offers-table td:nth-child(1),
+ .offers-table th:nth-child(4),.offers-table td:nth-child(4),
+ .offers-table th:nth-child(5),.offers-table td:nth-child(5),
+ .offers-table th:nth-child(6),.offers-table td:nth-child(6),
+ .offers-table th:nth-child(9),.offers-table td:nth-child(9),
+ .offers-table th:nth-child(10),.offers-table td:nth-child(10),
+ .offers-table th:nth-child(11),.offers-table td:nth-child(11){display:none}
+ .blog-table th:nth-child(1),.blog-table td:nth-child(1),
+ .blog-table th:nth-child(3),.blog-table td:nth-child(3){display:none}
+ .logo{width:32px;height:32px}
+ td,th{padding:7px 5px}
+ .added-cell{white-space:normal}
+}
 /* admin mobile pass */</style><link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
 <link rel="icon" type="image/png" sizes="96x96" href="/assets/images/favicon-96x96.png">
 <link rel="shortcut icon" href="/assets/images/favicon.ico">
@@ -233,7 +267,7 @@ function dateSort(rows,mode,get){
   });
 }
 function sortSelectHTML(id,mode){
-  return `<select id="${id}" title="Date wise sort"><option value="" ${!mode?'selected':''}>Sort: Default order</option><option value="newest" ${mode==='newest'?'selected':''}>Newest to Oldest</option><option value="oldest" ${mode==='oldest'?'selected':''}>Oldest to Newest</option></select>`;
+  return `<label class="date-sort">Date filter <select id="${id}" title="Date wise filter: newest ya oldest pehle"><option value="newest" ${mode==='newest'?'selected':''}>Newest to Oldest (New to Old)</option><option value="oldest" ${mode==='oldest'?'selected':''}>Oldest to Newest (Old to New)</option><option value="" ${!mode?'selected':''}>Default order</option></select></label>`;
 }
 let ACTLOG=null;
 async function loadActivityLog(force){
@@ -872,7 +906,7 @@ async function viewDash(v){
    <button type="button" class="card clickable ${missingLogos?'warn':''}" data-dash="logos" title="Show stores without logo"><b>${missingLogos}</b><span>Stores without logo</span><span class="go">View these stores →</span></button>
    <button type="button" class="card clickable" data-dash="blog" title="Show blog posts"><b>${DB.blogs.length}</b><span>Blog posts</span><span class="go">View blog →</span></button>
   </div>
-  <div class="panel"><h3>This month</h3><div id="dash-month">Loading...</div></div>
+  <div class="panel"><h3>Month wise kaam — This month</h3><div id="dash-month">Loading...</div></div>
   <div class="panel"><h3>Needs attention</h3><div class="attention">
    <button data-attn="expired"><b>${expired} expired offers</b><br><small>Update or delete expired offers</small></button>
    <button data-attn="no-offers"><b>${noCoupons.length} stores without offers</b><br><small>Add offers to these stores</small></button>
@@ -929,26 +963,46 @@ async function viewDash(v){
   const nb=$('#dash-no-offers');if(nb)nb.onclick=()=>openStores('','no-offers');
   try{
     const events=await loadActivityLog();
-    const now=new Date(),ym=now.getFullYear()+'-'+String(now.getMonth()+1).padStart(2,'0');
-    const monthName=now.toLocaleDateString('en-GB',{month:'long',year:'numeric'});
-    const inMonth=events.filter(e=>String(e.at||'').startsWith(ym));
-    const cnt=(type,action)=>inMonth.filter(e=>e.type===type&&e.action===action).length;
-    const stampCnt=(arr)=>arr.filter(r=>String(r.createdAt||'').startsWith(ym)).length;
-    const newStores=Math.max(cnt('store','add'),stampCnt(DB.stores));
-    const newOffers=Math.max(cnt('offer','add'),stampCnt(DB.coupons));
-    const newBlogs=Math.max(cnt('blog','add'),stampCnt(DB.blogs));
-    const updates=inMonth.filter(e=>e.action==='update').length;
-    const deletes=inMonth.filter(e=>e.action==='delete').length;
-    const el=$('#dash-month');
-    if(el)el.innerHTML=`<p class="sub" style="margin:0 0 12px">${esc(monthName)} mein add hue naye records. Poori user report Activity Log mein hai.</p>
-    <div class="month-cards">
-     <div class="card"><b>${newStores}</b><span>New stores this month</span></div>
-     <div class="card"><b>${newOffers}</b><span>New offers / codes this month</span></div>
-     <div class="card"><b>${newBlogs}</b><span>New blog posts this month</span></div>
-     <div class="card"><b>${updates}</b><span>Updates this month</span></div>
-     <div class="card"><b>${deletes}</b><span>Deletes this month</span></div>
-    </div>`;
-  }catch(e){const el=$('#dash-month');if(el)el.textContent='Could not load this month counts: '+e.message}
+    const now=new Date();
+    let dashMonth=now.getFullYear()+'-'+String(now.getMonth()+1).padStart(2,'0');
+    let dashFrom='',dashTo='';
+    const drawMonth=()=>{
+      const el=$('#dash-month');if(!el)return;
+      const inRange=iso=>{const d=String(iso||'').slice(0,10);if(!d)return false;
+        if(dashFrom||dashTo)return (!dashFrom||d>=dashFrom)&&(!dashTo||d<=dashTo);
+        return d.startsWith(dashMonth)};
+      const inSel=events.filter(e=>inRange(e.at));
+      const cnt=(type,action)=>inSel.filter(e=>e.type===type&&e.action===action).length;
+      const stampCnt=arr=>arr.filter(r=>inRange(r.createdAt)).length;
+      const newStores=Math.max(cnt('store','add'),stampCnt(DB.stores));
+      const newOffers=Math.max(cnt('offer','add'),stampCnt(DB.coupons));
+      const newBlogs=Math.max(cnt('blog','add'),stampCnt(DB.blogs));
+      const updates=inSel.filter(e=>e.action==='update').length;
+      const deletes=inSel.filter(e=>e.action==='delete').length;
+      const label=(dashFrom||dashTo)?((dashFrom||'shuru')+' se '+(dashTo||'aaj')+' tak')
+        :new Date(dashMonth+'-02T00:00:00').toLocaleDateString('en-GB',{month:'long',year:'numeric'});
+      const isThisMonth=!(dashFrom||dashTo)&&dashMonth===now.getFullYear()+'-'+String(now.getMonth()+1).padStart(2,'0');
+      el.innerHTML=`<div class="month-bar">
+       <label>Month <input type="month" id="dash-fmonth" value="${esc(dashMonth)}"></label>
+       <label>From <input type="date" id="dash-from" value="${esc(dashFrom)}"></label>
+       <label>To <input type="date" id="dash-to" value="${esc(dashTo)}"></label>
+       <button class="btn alt small" id="dash-this-month">This month</button>
+      </div>
+      <p class="sub" style="margin:0 0 12px"><b>${esc(label)}${isThisMonth?' (this month)':''}</b> mein add hue naye records — ye overall total nahi, sirf isi period ka kaam hai. Poori user report Activity Log mein hai.</p>
+      <div class="month-cards">
+       <div class="card"><b>${newStores}</b><span>New stores ${isThisMonth?'this month':'is period mein'}</span></div>
+       <div class="card"><b>${newOffers}</b><span>New offers / codes ${isThisMonth?'this month':'is period mein'}</span></div>
+       <div class="card"><b>${newBlogs}</b><span>New blog posts ${isThisMonth?'this month':'is period mein'}</span></div>
+       <div class="card"><b>${updates}</b><span>Updates ${isThisMonth?'this month':'is period mein'}</span></div>
+       <div class="card"><b>${deletes}</b><span>Deletes ${isThisMonth?'this month':'is period mein'}</span></div>
+      </div>`;
+      $('#dash-fmonth').onchange=e=>{if(e.target.value){dashMonth=e.target.value;dashFrom='';dashTo='';drawMonth()}};
+      $('#dash-from').onchange=e=>{dashFrom=e.target.value;drawMonth()};
+      $('#dash-to').onchange=e=>{dashTo=e.target.value;drawMonth()};
+      $('#dash-this-month').onclick=()=>{dashMonth=now.getFullYear()+'-'+String(now.getMonth()+1).padStart(2,'0');dashFrom='';dashTo='';drawMonth()};
+    };
+    drawMonth();
+  }catch(e){const el=$('#dash-month');if(el)el.textContent='Could not load month counts: '+e.message}
   try{
     if(!ACTIVITY)ACTIVITY=(await api({action:'activity'})).commits;
     $('#dash-activity').innerHTML=activityTable(ACTIVITY.slice(0,8));
@@ -1184,7 +1238,7 @@ document.addEventListener('pointercancel',e=>{
 });
 
 /* ---------- Stores list ---------- */
-let storeQ='',storePage=0,storeRegion='',storeCat='',storeFilter='',storeNetwork='',storeStatus='',storeSort='';
+let storeQ='',storePage=0,storeRegion='',storeCat='',storeFilter='',storeNetwork='',storeStatus='',storeSort='newest';
 function allCategoryNames(){
   const set=new Set(DB.categories.map(c=>c.name));
   DB.stores.forEach(s=>(s.categories||[]).forEach(c=>set.add(c)));
@@ -1230,7 +1284,7 @@ function viewStores(v){syncListRoute();
    <span class="spacer"></span>
    <select id="store-bulk-action" style="width:auto;margin:0"><option value="">Bulk action</option><option value="feature">Feature selected</option><option value="activate">Activate selected</option><option value="deactivate">Deactivate selected</option><option value="delete">Delete selected</option></select><button class="btn alt" id="bulk-apply-stores">Apply</button><span id="store-bulk-count"><small>Select stores</small></span>
    <button class="btn" id="add-store">+ New Store</button></div>
-  <div style="overflow:auto"><table><tr><th><input type="checkbox" id="sel-all-stores" title="Select all on this page"></th><th>Logo</th><th>Store</th><th>Network</th><th>Coupons</th><th>Categories</th><th>Region</th><th>Added</th><th>Affiliate link</th><th>Pos</th><th>Status</th><th>Featured</th><th>Actions</th></tr>
+  <div style="overflow:auto"><table class="stores-table"><tr><th><input type="checkbox" id="sel-all-stores" title="Select all on this page"></th><th>Logo</th><th>Store</th><th>Network</th><th>Coupons</th><th>Categories</th><th>Region</th><th>Added</th><th>Affiliate link</th><th>Pos</th><th>Status</th><th>Featured</th><th>Actions</th></tr>
   ${page.map(({s,i})=>`<tr data-drag-row="stores|${i}">
    <td><input type="checkbox" data-sel="${i}"></td>
    <td>${s.logo?`<img class="logo" src="${esc(s.logo)}" alt="" onerror="this.style.display='none'">`:''}</td>
@@ -1592,7 +1646,7 @@ async function storeEditor(idx,tab){
 }
 
 /* ---------- Offers & Coupons ---------- */
-let offerQ='',offerStore='',offerPage=0,offerFilter='',offerType='',offerSort='';
+let offerQ='',offerStore='',offerPage=0,offerFilter='',offerType='',offerSort='newest';
 function viewOffers(v){syncListRoute();
   const per=perPage();
   const rows=DB.coupons.map((c,i)=>({c,i})).filter(({c})=>{
@@ -1628,7 +1682,7 @@ function viewOffers(v){syncListRoute();
   <div class="bulkbar" style="margin-bottom:12px"><b>Bulk actions:</b>
    <select id="bulk-action"><option value="">Choose action</option><option value="feature">Feature selected</option><option value="unfeature">Unfeature selected</option><option value="activate">Activate selected</option><option value="deactivate">Deactivate selected</option><option value="delete">Delete selected</option></select>
    <button class="btn alt small" id="bulk-apply">Apply</button><span id="bulk-count"><small>Select offers with checkboxes</small></span></div>
-  <div style="overflow:auto"><table><tr><th><input type="checkbox" id="sel-all-offers" title="Select all on this page"></th><th>Store</th><th>Title</th><th>Code</th><th>Discount</th><th>Type</th><th>Expiry</th><th>Pos</th><th>Status</th><th>Featured</th><th>Actions</th></tr>
+  <div style="overflow:auto"><table class="offers-table"><tr><th><input type="checkbox" id="sel-all-offers" title="Select all on this page"></th><th>Store</th><th>Title</th><th>Code</th><th>Discount</th><th>Type</th><th>Expiry</th><th>Added</th><th>Pos</th><th>Status</th><th>Featured</th><th>Actions</th></tr>
   ${page.map(({c,i})=>{const sid=c.storeId||(c.store&&c.store.id)||'';const st=DB.stores.find(x=>x.id===sid);return `<tr data-drag-row="offers|${i}">
    <td><input type="checkbox" data-bulk="${i}"></td>
    <td>${st&&st.logo?`<img class="logo" src="${esc(st.logo)}" alt="" onerror="this.style.display='none'"> `:''}<b>${esc(storeName(sid)||sid)}</b></td>
@@ -1643,7 +1697,7 @@ function viewOffers(v){syncListRoute();
    <td><input type="checkbox" data-feat="${i}" ${isFeatured(c)?'checked':''}></td>
    <td style="white-space:nowrap"><button class="btn alt small" data-edit="${i}">Edit</button>
    <button class="btn alt small" data-dup="${i}">Duplicate</button>
-   <button class="btn danger small" data-del="${i}">Delete</button></td></tr>`}).join('')||'<tr><td colspan="10">No offers match this filter.</td></tr>'}
+   <button class="btn danger small" data-del="${i}">Delete</button></td></tr>`}).join('')||'<tr><td colspan="12">No offers match this filter.</td></tr>'}
   </table></div>
   <div class="pager"><button class="btn alt small" id="prev" ${offerPage===0?'disabled':''}>← Prev</button>
   <span>Page ${offerPage+1} of ${pages} · ${rows.length} offers</span>
@@ -2022,7 +2076,7 @@ async function pageEditor(file,label,backFn,opts={}){
 }
 
 /* ---------- Blog ---------- */
-let blogQ='',blogStatus='',blogSort='';
+let blogQ='',blogStatus='',blogSort='newest';
 function viewBlog(v){syncListRoute();
   const blogRows=dateSort(DB.blogs.map((b,i)=>({b,i})).filter(({b})=>(!blogStatus||(b.status||'published')===blogStatus)&&(!blogQ||((b.title||'')+' '+(b.category||'')).toLowerCase().includes(blogQ))),blogSort,r=>r.b);
   v.innerHTML=`<div class="page-head"><h2>Blog</h2><button class="btn" id="add-blog-top">+ New Post</button></div><p class="sub">${blogRows.length} of ${DB.blogs.length} blog posts. Edit opens the full post editor: content with images, featured image, FAQs, SEO, slug, tags, publish status.</p>
@@ -2030,13 +2084,13 @@ function viewBlog(v){syncListRoute();
   <select id="fstatus"><option value="">All statuses</option><option value="published" ${blogStatus==='published'?'selected':''}>Published</option><option value="draft" ${blogStatus==='draft'?'selected':''}>Draft</option></select>
   ${sortSelectHTML('fsort',blogSort)}
   <span class="spacer"></span><button class="btn" id="add-blog">+ New blog post</button></div>
-  <table><tr><th>Image</th><th>Title</th><th>Category</th><th>Added</th><th>Status</th><th>Actions</th></tr>
+  <div style="overflow:auto"><table class="blog-table"><tr><th>Image</th><th>Title</th><th>Category</th><th>Added</th><th>Status</th><th>Actions</th></tr>
   ${blogRows.map(({b,i})=>`<tr><td>${b.image?`<img class="logo" src="${esc(b.image)}" alt="" onerror="this.style.display='none'">`:''}</td>
   <td><b>${esc(b.title||'')}</b><br><small>${esc(b.url||b.slug||'')}</small></td><td>${esc(b.category||'')}</td><td>${addedCell(b)}${b.date?`<br><small>${esc(b.date)}</small>`:''}</td>
   <td>${b.status==='draft'?'<span class="pill amber">draft</span>':'<span class="pill green">published</span>'}</td>
   <td style="white-space:nowrap"><button class="btn small" data-edit="${i}">Edit post</button>
   <button class="btn danger small" data-del="${i}">Delete</button></td></tr>`).join('')}
-  </table></div>`;
+  </table></div></div>`;
   $('#q').oninput=e=>{blogQ=e.target.value.toLowerCase();render();const q=$('#q');q.focus();q.setSelectionRange(q.value.length,q.value.length)};
   $('#fstatus').onchange=e=>{blogStatus=e.target.value;render()};
   $('#fsort').onchange=e=>{blogSort=e.target.value;render()};
@@ -2325,7 +2379,7 @@ function viewSlider(v){
   const home=DB.homepage||{};home.banners=home.banners||[];DB.homepage=home;
   v.innerHTML=`<div class="page-head"><h2>Slider</h2><button class="btn" id="add-slide">+ New Slide</button></div>
   <p class="sub">Homepage hero slider slides. These are the same banners managed in Homepage; saving here publishes to the live homepage.</p>
-  <div class="panel"><table><tr><th>Image</th><th>Title</th><th>Link</th><th>CTA</th><th>Position</th><th>Active</th><th>Actions</th></tr>
+  <div class="panel"><div style="overflow:auto"><table class="blog-table"><tr><th>Image</th><th>Title</th><th>Link</th><th>CTA</th><th>Position</th><th>Active</th><th>Actions</th></tr>
   ${home.banners.map((b,n)=>({b,n})).sort((a,b)=>((a.b.position??9999)-(b.b.position??9999))||(a.n-b.n)).map(({b,n})=>`<tr data-drag-row="slider|${n}"><td>${b.image?`<img class="logo" style="width:110px;height:62px;object-fit:cover" src="${esc(b.image)}" alt="" onerror="this.style.display='none'">`:''}</td>
   <td><b>${esc(b.headline||b.title||'')}</b><br><small>${esc(b.sub||'')} ${esc(b.tag||'')}</small></td>
   <td>${esc(b.link||'')}</td><td>${esc(b.cta||'Shop Deals')}</td><td>${posCell('slider',n)}</td>
@@ -2741,7 +2795,7 @@ async function viewRedirects(v){
 }
 
 /* ---------- Activity Log + User Report ---------- */
-let activityQ='',activityUser='',activityMonth='',activityType='',activityAction='';
+let activityQ='',activityUser='',activityMonth='',activityType='',activityAction='',activityFrom='',activityTo='';
 async function viewActivity(v){
   v.innerHTML=`<h2>Activity Log &amp; User Report</h2><p class="sub">Har add, update aur delete yahan record hota hai: kis user ne, kis date ko, kya kiya. Month aur user select karke report dekhen ke kis ne kitne stores, offers aur blogs add, update ya delete kiye.</p>
   <div class="panel" id="act-report">Loading report...</div>
@@ -2752,13 +2806,19 @@ async function viewActivity(v){
     const users=[...new Set(events.map(e=>e.user).filter(Boolean))].sort();
     if(!activityMonth){const n=new Date();activityMonth=n.getFullYear()+'-'+String(n.getMonth()+1).padStart(2,'0')}
     const draw=()=>{
-      const inMonth=events.filter(e=>!activityMonth||String(e.at||'').startsWith(activityMonth));
+      const inPeriod=e=>{const d=String(e.at||'').slice(0,10);
+        if(activityFrom||activityTo)return (!activityFrom||d>=activityFrom)&&(!activityTo||d<=activityTo);
+        return !activityMonth||d.startsWith(activityMonth)};
+      const inMonth=events.filter(inPeriod);
       const reportUsers=activityUser?[activityUser]:users;
       const cell=(u,type,action)=>inMonth.filter(e=>e.user===u&&e.type===type&&e.action===action).length;
-      const monthLabel=activityMonth?new Date(activityMonth+'-02T00:00:00').toLocaleDateString('en-GB',{month:'long',year:'numeric'}):'All time';
+      const monthLabel=(activityFrom||activityTo)?((activityFrom||'shuru')+' se '+(activityTo||'aaj')+' tak')
+        :(activityMonth?new Date(activityMonth+'-02T00:00:00').toLocaleDateString('en-GB',{month:'long',year:'numeric'}):'All time');
       $('#act-report').innerHTML=`<h3>User report — ${esc(monthLabel)}</h3>
       <div class="toolbar">
        <label>Month <input type="month" id="fmonth" value="${esc(activityMonth)}" style="width:auto;margin:0"></label>
+       <label>From <input type="date" id="ffrom" value="${esc(activityFrom)}" style="width:auto;margin:0"></label>
+       <label>To <input type="date" id="fto" value="${esc(activityTo)}" style="width:auto;margin:0"></label>
        <button class="btn alt small" id="fall-months">All time</button>
        <select id="fuser"><option value="">All users</option>${users.map(u=>`<option ${activityUser===u?'selected':''}>${esc(u)}</option>`).join('')}</select>
       </div>
@@ -2775,7 +2835,7 @@ async function viewActivity(v){
       </table></div>
       <p class="sub" style="margin:10px 0 0">Tracking ${events.length?'shuru ho chuki hai':'abhi shuru hogi'} — is se pehle ke purane records ki date system mein nahi hai, wo lists mein "Date not recorded" dikhte hain.</p>`;
       const rows=events.filter(e=>{
-        if(activityMonth&&!String(e.at||'').startsWith(activityMonth))return false;
+        if(!inPeriod(e))return false;
         if(activityUser&&e.user!==activityUser)return false;
         if(activityType&&e.type!==activityType)return false;
         if(activityAction&&e.action!==activityAction)return false;
@@ -2790,8 +2850,10 @@ async function viewActivity(v){
         <td>${esc(e.user||'')}</td><td class="act-${esc(e.action)}">${esc(e.action)}</td><td>${esc(e.type)}</td>
         <td>${esc(e.name||e.id||'')}</td></tr>`).join('')||'<tr><td colspan="5">Is filter mein koi activity nahi hai.</td></tr>'}
       </table></div>${rows.length>300?'<p class="sub">Pehli 300 entries dikh rahi hain, filter se kam karen.</p>':''}`;
-      $('#fmonth').onchange=e=>{activityMonth=e.target.value;draw()};
-      $('#fall-months').onclick=()=>{activityMonth='';draw()};
+      $('#fmonth').onchange=e=>{activityMonth=e.target.value;activityFrom='';activityTo='';draw()};
+      $('#ffrom').onchange=e=>{activityFrom=e.target.value;draw()};
+      $('#fto').onchange=e=>{activityTo=e.target.value;draw()};
+      $('#fall-months').onclick=()=>{activityMonth='';activityFrom='';activityTo='';draw()};
       $('#fuser').onchange=e=>{activityUser=e.target.value;draw()};
       $('#q').oninput=e=>{activityQ=e.target.value.toLowerCase();draw();const q=$('#q');q.focus();q.setSelectionRange(q.value.length,q.value.length)};
       $('#ftype').onchange=e=>{activityType=e.target.value;draw()};
@@ -2922,7 +2984,7 @@ async function viewUsers(v){
    <button class="btn alt small" data-role="${esc(u.username)}" data-to="${u.role==='admin'?'user':'admin'}">Make ${u.role==='admin'?'user':'admin'}</button>
    <button class="btn alt small" data-pw="${esc(u.username)}">Reset password</button>
    <button class="btn danger small" data-del="${esc(u.username)}">Delete</button></td></tr>`).join('')}
-  </table></div>`;
+  </table></div></div>`;
   const userForm=(u)=>{
     const isNew=!u;u=u||{};
     openModal(isNew?'Add user':'Edit user: '+u.username,`
