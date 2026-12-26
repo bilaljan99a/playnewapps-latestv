@@ -12044,15 +12044,14 @@
   {
     "id": "lenovo-monitors-45-off",
     "storeId": "lenovo",
-    "title": "Up to 45% Off ThinkVision & Legion Curved Gaming Monitors",
-    "description": "Upgrade your desk setup with color-accurate 4K ThinkVision professional displays and ultra-fast 240Hz Legion gaming monitors.",
-    "code": "NO CODE NEEDED",
-    "discount": "UP TO 45% OFF",
+    "title": "ThinkVision Monitors Deal",
+    "description": "Explore current ThinkVision monitor deals available to shoppers in Saudi Arabia. Check the final price, size, resolution, warranty and delivery terms on the Lenovo store before you buy.",
+    "code": "",
+    "discount": "DEAL",
     "type": "deal",
     "verified": true,
     "isVerified": true,
     "expiry": "2026-12-31",
-    "expiryDate": "2026-12-31",
     "affiliateUrl": "https://bednari.com/g/6iia5dppfeb68b264a76cc01b591a8/",
     "url": "https://bednari.com/g/6iia5dppfeb68b264a76cc01b591a8/",
     "store": {
@@ -12060,7 +12059,15 @@
       "name": "Lenovo",
       "logo": "/assets/stores/lenovo/logo.svg"
     },
-    "category": "Computers & Technology"
+    "category": "Computers & Technology",
+    "link": "https://bednari.com/g/6iia5dppfeb68b264a76cc01b591a8/",
+    "terms": "",
+    "status": "active",
+    "image": "",
+    "featured": false,
+    "isFeatured": false,
+    "updatedAt": "2026-12-26T13:46:57.929Z",
+    "updatedBy": "bilaljan99a@gmail.com"
   },
   {
     "id": "lenovo-loq-gaming-laptop",
