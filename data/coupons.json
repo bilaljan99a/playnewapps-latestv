@@ -11966,15 +11966,14 @@
   {
     "id": "lenovo-legion-7-oled-gaming",
     "storeId": "lenovo",
-    "title": "Up to $615 Off Legion 7i & 7a 2.5K 240Hz OLED Gaming Laptops",
-    "description": "Premium CNC aluminum gaming laptop powered by AMD Ryzen AI / Intel Core Ultra and NVIDIA GeForce RTX 40-series GPUs.",
-    "code": "NO CODE NEEDED",
-    "discount": "SAVE $615",
+    "title": "Legion Gaming Laptops Deal",
+    "description": "Explore current Legion gaming laptop deals available to shoppers in Saudi Arabia. Check the final price, graphics, display, warranty and delivery terms on the Lenovo store before you buy.",
+    "code": "",
+    "discount": "DEAL",
     "type": "deal",
     "verified": true,
     "isVerified": true,
     "expiry": "2026-12-31",
-    "expiryDate": "2026-12-31",
     "affiliateUrl": "https://bednari.com/g/6iia5dppfeb68b264a76cc01b591a8/",
     "url": "https://bednari.com/g/6iia5dppfeb68b264a76cc01b591a8/",
     "store": {
@@ -11982,7 +11981,13 @@
       "name": "Lenovo",
       "logo": "/assets/stores/lenovo/logo.svg"
     },
-    "category": "Computers & Technology"
+    "category": "Computers & Technology",
+    "link": "https://bednari.com/g/6iia5dppfeb68b264a76cc01b591a8/",
+    "terms": "",
+    "status": "active",
+    "image": "",
+    "featured": false,
+    "isFeatured": false
   },
   {
     "id": "lenovo-ideapad-slim-discount",
