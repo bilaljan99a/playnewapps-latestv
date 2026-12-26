@@ -251,10 +251,17 @@ function pageFileFor(url,id){let u=String(url||('/'+id+'-coupons')).replace(/^\/
 function perPage(){const n=Number(DB.settings&&DB.settings.panelPerPage);return [25,50,100].includes(n)?n:50}
 /* Date + user stamps (server lagata hai har save par; purane records par
    stamp nahi hota to saaf "Date not recorded" dikhta hai, date invent nahi). */
+/* Display naam: settings.userDisplayNames mein email/username -> naam.
+   Naam na ho to email ka pehla hissa, poora Gmail kabhi nahi. */
+function userLabel(u){
+  if(!u)return '';
+  const map=(DB.settings&&DB.settings.userDisplayNames)||{};
+  return map[String(u).toLowerCase()]||map[u]||String(u).split('@')[0];
+}
 function fmtStamp(iso){if(!iso)return '';const d=new Date(iso);return isNaN(d)?'':d.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})}
 function addedCell(r){
   if(!r||!r.createdAt)return '<span class="added-cell"><small>Date not recorded</small></span>';
-  return `<span class="added-cell">${esc(fmtStamp(r.createdAt))}<small>by ${esc(r.createdBy||'')}</small>${r.updatedAt?`<small>updated ${esc(fmtStamp(r.updatedAt))}${r.updatedBy?' by '+esc(r.updatedBy):''}</small>`:''}</span>`;
+  return `<span class="added-cell">${esc(fmtStamp(r.createdAt))}<small>by ${esc(userLabel(r.createdBy))}</small>${r.updatedAt?`<small>updated ${esc(fmtStamp(r.updatedAt))}${r.updatedBy?' by '+esc(userLabel(r.updatedBy)):''}</small>`:''}</span>`;
 }
 function dateSort(rows,mode,get){
   if(mode!=='newest'&&mode!=='oldest')return rows;
@@ -876,7 +883,7 @@ function renderNav(){
     +`<button id="logout"><span class="ico">⏻</span><span class="lbl">Sign out</span></button>`;
   $('#nav').querySelectorAll('button[data-v]').forEach(b=>b.onclick=()=>go(b.dataset.v));
   $('#logout').onclick=()=>{sessionStorage.removeItem('pna_admin_token');location.reload()};
-  $('#who').innerHTML=ME?`Signed in as <b>${esc(ME.username)}</b><br>Role: ${esc(ME.role)}${ME.mainAdmin?' (main admin)':''}`:'';
+  $('#who').innerHTML=ME?`Signed in as <b>${esc(userLabel(ME.username))}</b><br>Role: ${esc(ME.role)}${ME.mainAdmin?' (main admin)':''}`:'';
 }
 /* go() is defined in the routing section above */
 
@@ -2820,14 +2827,14 @@ async function viewActivity(v){
        <label>From <input type="date" id="ffrom" value="${esc(activityFrom)}" style="width:auto;margin:0"></label>
        <label>To <input type="date" id="fto" value="${esc(activityTo)}" style="width:auto;margin:0"></label>
        <button class="btn alt small" id="fall-months">All time</button>
-       <select id="fuser"><option value="">All users</option>${users.map(u=>`<option ${activityUser===u?'selected':''}>${esc(u)}</option>`).join('')}</select>
+       <select id="fuser"><option value="">All users</option>${users.map(u=>`<option value="${esc(u)}" ${activityUser===u?'selected':''}>${esc(userLabel(u))}</option>`).join('')}</select>
       </div>
       <div style="overflow:auto"><table class="report-table"><tr><th>User</th>
        <th class="num">Stores added</th><th class="num">Stores updated</th><th class="num">Stores deleted</th>
        <th class="num">Offers added</th><th class="num">Offers updated</th><th class="num">Offers deleted</th>
        <th class="num">Blogs added</th><th class="num">Blogs updated</th><th class="num">Blogs deleted</th>
        <th class="num">Total actions</th></tr>
-      ${reportUsers.map(u=>`<tr><td><b>${esc(u)}</b></td>
+      ${reportUsers.map(u=>`<tr><td><b>${esc(userLabel(u))}</b></td>
        <td class="num">${cell(u,'store','add')}</td><td class="num">${cell(u,'store','update')}</td><td class="num">${cell(u,'store','delete')}</td>
        <td class="num">${cell(u,'offer','add')}</td><td class="num">${cell(u,'offer','update')}</td><td class="num">${cell(u,'offer','delete')}</td>
        <td class="num">${cell(u,'blog','add')}</td><td class="num">${cell(u,'blog','update')}</td><td class="num">${cell(u,'blog','delete')}</td>
@@ -2847,7 +2854,7 @@ async function viewActivity(v){
       <select id="faction"><option value="">All actions</option>${['add','update','delete'].map(a=>`<option value="${a}" ${activityAction===a?'selected':''}>${a}</option>`).join('')}</select></div>
       <div style="overflow:auto"><table><tr><th>Date / time</th><th>User</th><th>Action</th><th>Type</th><th>Item</th></tr>
       ${rows.slice(0,300).map(e=>`<tr><td style="white-space:nowrap">${esc(e.at?new Date(e.at).toLocaleString('en-GB',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'}):'')}</td>
-        <td>${esc(e.user||'')}</td><td class="act-${esc(e.action)}">${esc(e.action)}</td><td>${esc(e.type)}</td>
+        <td>${esc(userLabel(e.user))}</td><td class="act-${esc(e.action)}">${esc(e.action)}</td><td>${esc(e.type)}</td>
         <td>${esc(e.name||e.id||'')}</td></tr>`).join('')||'<tr><td colspan="5">Is filter mein koi activity nahi hai.</td></tr>'}
       </table></div>${rows.length>300?'<p class="sub">Pehli 300 entries dikh rahi hain, filter se kam karen.</p>':''}`;
       $('#fmonth').onchange=e=>{activityMonth=e.target.value;activityFrom='';activityTo='';draw()};
@@ -2971,9 +2978,9 @@ async function viewUsers(v){
   v.innerHTML=`<div class="page-head"><h2>Users &amp; Access</h2><button class="btn" id="add-user">+ New User</button></div>
   <p class="sub">Admins can do everything, including users and redirects. Users can manage stores, offers, categories, blog, products, slider and homepage. Passwords are stored hashed only.</p>
   <div class="panel"><table><tr><th>User</th><th>Username</th><th>Email</th><th>Role</th><th>Created</th><th>Actions</th></tr>
-  <tr><td><span class="avatar">${esc(initials(main.firstName||main.username,main.username))}</span> <b>${esc([main.firstName,main.lastName].filter(Boolean).join(' ')||'Main admin')}</b> <span class="pill green">main admin</span></td>
+  <tr><td><span class="avatar">${esc(initials(main.firstName||main.username,main.username))}</span> <b>${esc(userLabel(main.username))}</b> <span class="pill green">main admin</span></td>
   <td>${esc(main.username)}</td><td>${esc(main.email||main.username)}</td><td>admin</td><td>—</td>
-  <td><small>Password set in Cloudflare, cannot be deleted</small></td></tr>
+  <td style="white-space:nowrap"><button class="btn alt small" data-dname="${esc(main.username)}">Display name</button><br><small>Password set in Cloudflare, cannot be deleted</small></td></tr>
   ${USERS.users.map(u=>`<tr><td><span class="avatar">${esc(initials([u.firstName,u.lastName].filter(Boolean).join(' '),u.username))}</span>
   <b>${esc([u.firstName,u.lastName].filter(Boolean).join(' ')||u.username)}</b></td>
   <td>${esc(u.username)}</td><td>${esc(u.email||'')}</td>
@@ -2981,6 +2988,7 @@ async function viewUsers(v){
   <td>${esc(u.created?new Date(u.created).toLocaleDateString():'')}</td>
   <td style="white-space:nowrap">
    <button class="btn alt small" data-edit-user="${esc(u.username)}">Edit</button>
+   <button class="btn alt small" data-dname="${esc(u.username)}">Display name</button>
    <button class="btn alt small" data-role="${esc(u.username)}" data-to="${u.role==='admin'?'user':'admin'}">Make ${u.role==='admin'?'user':'admin'}</button>
    <button class="btn alt small" data-pw="${esc(u.username)}">Reset password</button>
    <button class="btn danger small" data-del="${esc(u.username)}">Delete</button></td></tr>`).join('')}
@@ -3012,6 +3020,21 @@ async function viewUsers(v){
     if(!isNew)$('#f-username').readOnly=true;
   };
   $('#add-user').onclick=()=>userForm(null);
+  v.querySelectorAll('[data-dname]').forEach(b=>b.onclick=()=>{
+    const uname=b.dataset.dname;
+    openModal('Display name: '+userLabel(uname),
+     field('displayName','Display name (Gmail ki jagah ye naam dikhega)',userLabel(uname),{placeholder:'e.g. Bilal Khan'})+
+     '<p><small>Ye naam Added column, Activity Log aur User Report mein email ki jagah dikhega. Khali chhoda to email ka pehla hissa dikhega.</small></p>',
+     async fd=>{
+       DB.settings=DB.settings||{};
+       DB.settings.userDisplayNames=DB.settings.userDisplayNames||{};
+       const name=String(fd.get('displayName')||'').trim();
+       if(name)DB.settings.userDisplayNames[String(uname).toLowerCase()]=name;
+       else delete DB.settings.userDisplayNames[String(uname).toLowerCase()];
+       await save('settings','Display name');
+       render();
+     },'Save display name');
+  });
   v.querySelectorAll('[data-edit-user]').forEach(b=>b.onclick=()=>userForm(USERS.users.find(u=>u.username===b.dataset.editUser)));
   v.querySelectorAll('[data-del]').forEach(b=>b.onclick=async()=>{
     if(!await askConfirm('Delete user "'+b.dataset.del+'"? They will no longer be able to sign in.'))return;
