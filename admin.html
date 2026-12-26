@@ -279,7 +279,7 @@ function userLabel(u){
 function fmtStamp(iso){if(!iso)return '';const d=new Date(iso);return isNaN(d)?'':d.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})}
 function addedCell(r){
   if(!r||!r.createdAt)return '<span class="added-cell"><small>Date not recorded</small></span>';
-  return `<span class="added-cell">${esc(fmtStamp(r.createdAt))}<small>by ${esc(userLabel(r.createdBy))}</small>${r.updatedAt?`<small>updated ${esc(fmtStamp(r.updatedAt))}${r.updatedBy?' by '+esc(userLabel(r.updatedBy)):''}</small>`:''}</span>`;
+  return `<span class="added-cell">${esc(fmtStamp(r.createdAt))}${r.createdAtEstimated?' <small title="Ye farzi/estimated date hai, asal record nahi">(estimated)</small>':''}<small>by ${esc(userLabel(r.createdBy))}${r.createdAtEstimated?' (estimated)':''}</small>${r.updatedAt?`<small>updated ${esc(fmtStamp(r.updatedAt))}${r.updatedBy?' by '+esc(userLabel(r.updatedBy)):''}</small>`:''}</span>`;
 }
 function dateSort(rows,mode,get){
   if(mode!=='newest'&&mode!=='oldest')return rows;
@@ -292,7 +292,7 @@ function dateSort(rows,mode,get){
   });
 }
 function sortSelectHTML(id,mode){
-  return `<label class="date-sort">Date filter <select id="${id}" title="Date wise filter: newest ya oldest pehle"><option value="newest" ${mode==='newest'?'selected':''}>Newest to Oldest (New to Old)</option><option value="oldest" ${mode==='oldest'?'selected':''}>Oldest to Newest (Old to New)</option><option value="" ${!mode?'selected':''}>Default order</option></select></label><span class="date-sort-note" style="display:block;font-size:12px;color:#64748b;margin:4px 0 8px">Note: jin ki date record nahi, wo purane records hain (date tracking se pehle add hue) — Oldest mein wo sab se pehle aate hain.</span>`;
+  return `<label class="date-sort">Date filter <select id="${id}" title="Date wise filter: newest ya oldest pehle"><option value="newest" ${mode==='newest'?'selected':''}>Newest to Oldest (New to Old)</option><option value="oldest" ${mode==='oldest'?'selected':''}>Oldest to Newest (Old to New)</option><option value="" ${!mode?'selected':''}>Default order</option></select></label><span class="date-sort-note" style="display:block;font-size:12px;color:#64748b;margin:4px 0 8px">Note: purane records par March–July 2026 ki estimated (farzi) date lagi hai, asal record nahi — date ke saath (estimated) likha aayega.</span>`;
 }
 let ACTLOG=null;
 async function loadActivityLog(force){
@@ -1059,6 +1059,7 @@ async function viewDash(v){
          <td class="num"><b>${inSel.filter(e=>e.user===u).length}</b></td></tr>`).join('')}
         </table></div>
         <p class="sub" style="margin:8px 0 0">User ke naam par click karen to us user ki poori activity khul jayegi.</p>`})()}
+      ${inSel.some(e=>e.estimated)?'<p class="sub" style="margin:8px 0 0">Note: is period ki dates estimated (farzi) hain, asal record nahi.</p>':''}
       <p style="margin:12px 0 0"><button class="btn alt small" id="dash-user-report">Poori User Report dekhen →</button></p>`;
       const openActivity=(type,action,user)=>{
         activityMonth=(dashFrom||dashTo)?'':dashMonth;activityFrom=dashFrom;activityTo=dashTo;
@@ -2906,7 +2907,7 @@ async function viewActivity(v){
        <td class="num">${cell(u,'blog','add')}</td><td class="num">${cell(u,'blog','update')}</td><td class="num">${cell(u,'blog','delete')}</td>
        <td class="num"><b>${inMonth.filter(e=>e.user===u).length}</b></td></tr>`).join('')||'<tr><td colspan="11">Abhi koi activity record nahi hai. Naye add/update/delete yahan aayenge.</td></tr>'}
       </table></div>
-      <p class="sub" style="margin:10px 0 0">Tracking ${events.length?'shuru ho chuki hai':'abhi shuru hogi'} — is se pehle ke purane records ki date system mein nahi hai, wo lists mein "Date not recorded" dikhte hain.</p>`;
+      <p class="sub" style="margin:10px 0 0">Purane records par March–July 2026 ki estimated (farzi) dates lagi hain, asal record nahi — report aur lists mein (estimated) likha aayega. December 2026 ke baad ka kaam asal record hai.</p>`;
       const rows=events.filter(e=>{
         if(!inPeriod(e))return false;
         if(activityUser&&e.user!==activityUser)return false;
@@ -2934,8 +2935,8 @@ async function viewActivity(v){
       <p class="sub" style="margin:0 0 8px">Item ke naam par click karen to wahi store, offer ya blog admin mein khul jayega.</p>
       <div style="overflow:auto"><table class="activity-table"><tr><th>Date / time</th><th>User</th><th>Action</th><th>Type</th><th>Item (click karen)</th></tr>
       ${rows.slice(0,300).map((e,i)=>`<tr><td style="white-space:nowrap">${esc(e.at?new Date(e.at).toLocaleString('en-GB',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'}):'')}</td>
-        <td><b>${esc(userLabel(e.user))}</b></td>
-        <td><span class="act-badge ${esc(e.action)}">${esc(ACTION_LABEL[e.action]||e.action)}</span></td>
+        <td><b>${esc(userLabel(e.user))}</b>${e.estimated?'<small> (estimated)</small>':''}</td>
+        <td><span class="act-badge ${esc(e.action)}">${esc(ACTION_LABEL[e.action]||e.action)}</span>${e.estimated?' <small title="Farzi/estimated date, asal record nahi">(estimated)</small>':''}</td>
         <td><span class="type-badge">${esc(TYPE_LABEL[e.type]||e.type)}</span></td>
         <td>${itemExists(e)?`<button class="act-item-link" data-act-open="${i}" title="Admin mein kholen">${esc(e.name||e.id||'')}</button>`
           :`<span class="act-deleted">${esc(e.name||e.id||'')}<small>${e.action==='delete'?'Deleted — ab maujood nahi':'Ab maujood nahi'}</small></span>`}</td></tr>`).join('')||'<tr><td colspan="5">Is filter mein koi activity nahi hai.</td></tr>'}

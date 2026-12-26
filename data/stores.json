@@ -101,7 +101,10 @@
       }
     ],
     "network": "admitad",
-    "position": 1
+    "position": 1,
+    "createdAt": "2026-03-01T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "the-luxury-closet",
@@ -138,7 +141,10 @@
     "faqs": [],
     "network": "admitad",
     "focusKeyword": "",
-    "position": 2
+    "position": 2,
+    "createdAt": "2026-03-02T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "kkday",
@@ -223,7 +229,10 @@
       }
     ],
     "network": "admitad",
-    "position": 3
+    "position": 3,
+    "createdAt": "2026-03-04T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "woodestic",
@@ -304,7 +313,10 @@
       }
     ],
     "network": "admitad",
-    "position": 5
+    "position": 5,
+    "createdAt": "2026-03-05T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "metrobrazil",
@@ -356,7 +368,10 @@
       }
     ],
     "network": "admitad",
-    "position": 6
+    "position": 6,
+    "createdAt": "2026-03-07T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "gamivo",
@@ -412,7 +427,10 @@
       }
     ],
     "network": "admitad",
-    "position": 7
+    "position": 7,
+    "createdAt": "2026-03-08T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "casetify",
@@ -468,7 +486,10 @@
       }
     ],
     "network": "admitad",
-    "position": 8
+    "position": 8,
+    "createdAt": "2026-03-10T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "mytriv",
@@ -524,7 +545,10 @@
       }
     ],
     "network": "admitad",
-    "position": 9
+    "position": 9,
+    "createdAt": "2026-03-11T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "myheritage",
@@ -585,7 +609,10 @@
       }
     ],
     "network": "admitad",
-    "position": 10
+    "position": 10,
+    "createdAt": "2026-03-13T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "elevenlabs",
@@ -646,7 +673,10 @@
     "isTop": true,
     "priority": 1,
     "network": "direct",
-    "position": 11
+    "position": 11,
+    "createdAt": "2026-03-14T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "1password",
@@ -699,7 +729,10 @@
       }
     ],
     "network": "direct",
-    "position": 12
+    "position": 12,
+    "createdAt": "2026-03-15T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "expressvpn",
@@ -753,7 +786,10 @@
       }
     ],
     "network": "direct",
-    "position": 13
+    "position": 13,
+    "createdAt": "2026-03-17T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "protonvpn",
@@ -807,7 +843,10 @@
       }
     ],
     "network": "admitad",
-    "position": 14
+    "position": 14,
+    "createdAt": "2026-03-18T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "sitpack",
@@ -859,7 +898,10 @@
       }
     ],
     "network": "admitad",
-    "position": 15
+    "position": 15,
+    "createdAt": "2026-03-20T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "chicme",
@@ -907,7 +949,10 @@
       }
     ],
     "network": "admitad",
-    "position": 16
+    "position": 16,
+    "createdAt": "2026-03-21T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "tiqets",
@@ -959,7 +1004,10 @@
       }
     ],
     "network": "admitad",
-    "position": 17
+    "position": 17,
+    "createdAt": "2026-03-23T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "asaptickets",
@@ -1011,7 +1059,10 @@
       }
     ],
     "network": "admitad",
-    "position": 18
+    "position": 18,
+    "createdAt": "2026-03-24T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "kissandfly",
@@ -1063,7 +1114,10 @@
       }
     ],
     "network": "admitad",
-    "position": 19
+    "position": 19,
+    "createdAt": "2026-03-26T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "gomlab",
@@ -1120,7 +1174,10 @@
       }
     ],
     "network": "admitad",
-    "position": 20
+    "position": 20,
+    "createdAt": "2026-03-27T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "keeper-security",
@@ -1177,7 +1234,10 @@
       }
     ],
     "network": "admitad",
-    "position": 21
+    "position": 21,
+    "createdAt": "2026-03-29T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "walmart",
@@ -1234,7 +1294,10 @@
       }
     ],
     "network": "admitad",
-    "position": 22
+    "position": 22,
+    "createdAt": "2026-03-30T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "italiarail",
@@ -1290,7 +1353,10 @@
       }
     ],
     "network": "admitad",
-    "position": 23
+    "position": 23,
+    "createdAt": "2026-03-31T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "naga",
@@ -1347,7 +1413,10 @@
       }
     ],
     "network": "admitad",
-    "position": 24
+    "position": 24,
+    "createdAt": "2026-04-02T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "klook",
@@ -1402,7 +1471,10 @@
       }
     ],
     "network": "admitad",
-    "position": 25
+    "position": 25,
+    "createdAt": "2026-04-03T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "headway",
@@ -1458,7 +1530,10 @@
       }
     ],
     "network": "admitad",
-    "position": 26
+    "position": 26,
+    "createdAt": "2026-04-05T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "sanatoriums",
@@ -1514,7 +1589,10 @@
       }
     ],
     "network": "admitad",
-    "position": 27
+    "position": 27,
+    "createdAt": "2026-04-06T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "cheapvuelos",
@@ -1569,7 +1647,10 @@
       }
     ],
     "network": "admitad",
-    "position": 28
+    "position": 28,
+    "createdAt": "2026-04-08T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "eurowings",
@@ -1622,7 +1703,10 @@
     "isPopular": true,
     "featured": true,
     "network": "admitad",
-    "position": 29
+    "position": 29,
+    "createdAt": "2026-04-09T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "discovercars",
@@ -1673,7 +1757,10 @@
       }
     ],
     "network": "admitad",
-    "position": 30
+    "position": 30,
+    "createdAt": "2026-04-11T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "crsed",
@@ -1713,7 +1800,10 @@
       }
     ],
     "network": "admitad",
-    "position": 31
+    "position": 31,
+    "createdAt": "2026-04-12T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "placeit",
@@ -1754,7 +1844,10 @@
       }
     ],
     "network": "admitad",
-    "position": 32
+    "position": 32,
+    "createdAt": "2026-04-13T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "f-secure",
@@ -1795,7 +1888,10 @@
       }
     ],
     "network": "admitad",
-    "position": 33
+    "position": 33,
+    "createdAt": "2026-04-15T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "lenovo",
@@ -1853,7 +1949,10 @@
     "isTop": true,
     "priority": 1,
     "network": "admitad",
-    "position": 34
+    "position": 34,
+    "createdAt": "2026-04-16T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "forcedrop",
@@ -1909,7 +2008,10 @@
     "status": "inactive",
     "featured": false,
     "isFeatured": false,
-    "position": 35
+    "position": 35,
+    "createdAt": "2026-04-18T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "purevpn",
@@ -1963,7 +2065,10 @@
     "isTop": true,
     "priority": 1,
     "network": "admitad",
-    "position": 36
+    "position": 36,
+    "createdAt": "2026-04-19T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "vectorstock",
@@ -2013,7 +2118,10 @@
       }
     ],
     "network": "admitad",
-    "position": 37
+    "position": 37,
+    "createdAt": "2026-04-21T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "enlisted",
@@ -2058,7 +2166,10 @@
       }
     ],
     "network": "admitad",
-    "position": 38
+    "position": 38,
+    "createdAt": "2026-04-22T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "crossout",
@@ -2107,7 +2218,10 @@
       }
     ],
     "network": "admitad",
-    "position": 39
+    "position": 39,
+    "createdAt": "2026-04-24T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "doctronic-us",
@@ -2156,7 +2270,10 @@
       }
     ],
     "network": "admitad",
-    "position": 40
+    "position": 40,
+    "createdAt": "2026-04-25T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "adguard",
@@ -2201,7 +2318,10 @@
       }
     ],
     "network": "admitad",
-    "position": 41
+    "position": 41,
+    "createdAt": "2026-04-26T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "movavi",
@@ -2256,7 +2376,10 @@
       }
     ],
     "network": "admitad",
-    "position": 42
+    "position": 42,
+    "createdAt": "2026-04-28T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "lennuabi",
@@ -2342,7 +2465,10 @@
       }
     ],
     "network": "admitad",
-    "position": 43
+    "position": 43,
+    "createdAt": "2026-04-29T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "retouch4me",
@@ -2376,7 +2502,10 @@
     "isTop": true,
     "priority": 1,
     "network": "admitad",
-    "position": 44
+    "position": 44,
+    "createdAt": "2026-05-01T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "hidemyname",
@@ -2405,7 +2534,10 @@
       }
     ],
     "network": "admitad",
-    "position": 45
+    "position": 45,
+    "createdAt": "2026-05-02T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "aliexpress",
@@ -2534,7 +2666,10 @@
     "isTop": true,
     "priority": 1,
     "network": "admitad",
-    "position": 46
+    "position": 46,
+    "createdAt": "2026-05-04T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "wps-office",
@@ -2599,7 +2734,10 @@
     "isTop": true,
     "priority": 1,
     "network": "admitad",
-    "position": 47
+    "position": 47,
+    "createdAt": "2026-05-05T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "nordpass",
@@ -2718,7 +2856,10 @@
     "keyFeatures": "Key features include XChaCha20 encryption, FIDO2 biometric passkeys, automated dark web data breach scanning, password health scoring, emergency access handover, and multi-device synchronization.",
     "buyingGuide": "Maximize your savings by choosing the 2-year plan with 3 bonus months free, lowering effective cost to $1.49/mo, or get the 6-user Family Plan for $2.79/mo total ($0.47/user).",
     "network": "admitad",
-    "position": 48
+    "position": 48,
+    "createdAt": "2026-05-07T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "nordvpn",
@@ -2854,7 +2995,10 @@
     "isTop": true,
     "priority": 1,
     "network": "admitad",
-    "position": 49
+    "position": 49,
+    "createdAt": "2026-05-08T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "grammarly",
@@ -2978,7 +3122,10 @@
     ],
     "storeUrl": "/grammarly-coupons",
     "network": "direct",
-    "position": 50
+    "position": 50,
+    "createdAt": "2026-05-09T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "hostinger",
@@ -3109,7 +3256,10 @@
     "isTop": true,
     "priority": 1,
     "network": "direct",
-    "position": 51
+    "position": 51,
+    "createdAt": "2026-05-11T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "adobe",
@@ -3253,7 +3403,10 @@
     ],
     "storeUrl": "/adobe-coupons",
     "network": "direct",
-    "position": 52
+    "position": 52,
+    "createdAt": "2026-05-12T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "canva",
@@ -3380,7 +3533,10 @@
     "isTop": true,
     "priority": 1,
     "network": "direct",
-    "position": 53
+    "position": 53,
+    "createdAt": "2026-05-14T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "envato",
@@ -3500,7 +3656,10 @@
     ],
     "storeUrl": "/envato-coupons",
     "network": "direct",
-    "position": 54
+    "position": 54,
+    "createdAt": "2026-05-15T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "hacoo",
@@ -3623,7 +3782,10 @@
     ],
     "storeUrl": "/hacoo-coupons",
     "network": "admitad",
-    "position": 55
+    "position": 55,
+    "createdAt": "2026-05-17T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "notta-ai",
@@ -3752,7 +3914,10 @@
     ],
     "storeUrl": "/notta-ai-coupons",
     "network": "admitad",
-    "position": 56
+    "position": 56,
+    "createdAt": "2026-05-18T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "wondershare",
@@ -3910,7 +4075,10 @@
     "isTop": true,
     "priority": 1,
     "network": "admitad",
-    "position": 57
+    "position": 57,
+    "createdAt": "2026-05-20T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "war-thunder",
@@ -4063,7 +4231,10 @@
     ],
     "storeUrl": "/war-thunder-coupons",
     "network": "admitad",
-    "position": 58
+    "position": 58,
+    "createdAt": "2026-05-21T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "flyfi",
@@ -4223,7 +4394,10 @@
     ],
     "storeUrl": "/flyfi-coupons",
     "network": "admitad",
-    "position": 59
+    "position": 59,
+    "createdAt": "2026-05-23T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "alibaba",
@@ -4312,7 +4486,10 @@
       }
     ],
     "network": "admitad",
-    "position": 60
+    "position": 60,
+    "createdAt": "2026-05-24T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "fiverr",
@@ -4401,7 +4578,10 @@
     ],
     "storeUrl": "/fiverr",
     "network": "admitad",
-    "position": 61
+    "position": 61,
+    "createdAt": "2026-05-25T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "way",
@@ -4504,7 +4684,10 @@
     ],
     "storeUrl": "/way",
     "network": "admitad",
-    "position": 62
+    "position": 62,
+    "createdAt": "2026-05-27T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "adheart",
@@ -4595,7 +4778,10 @@
     "buyingGuide": "Select the Pro Plan for 300 daily searches and full video downloading capabilities. Use the annual option to lock in a 25% discount.",
     "storeUrl": "/adheart",
     "network": "admitad",
-    "position": 63
+    "position": 63,
+    "createdAt": "2026-05-28T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "jetpac",
@@ -4678,7 +4864,10 @@
     "buyingGuide": "the coupon code or the coupon code at checkout to receive 10% off plans above $10.",
     "storeUrl": "/jetpac",
     "network": "admitad",
-    "position": 64
+    "position": 64,
+    "createdAt": "2026-05-30T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "box",
@@ -4714,7 +4903,10 @@
     "isTop": true,
     "priority": 1,
     "network": "admitad",
-    "position": 65
+    "position": 65,
+    "createdAt": "2026-05-31T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "applicantally",
@@ -4765,7 +4957,10 @@
       "Pause tracking during waiting rooms or casual intro talk to maximize your minute balance."
     ],
     "network": "admitad",
-    "position": 66
+    "position": 66,
+    "createdAt": "2026-06-02T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "italki",
@@ -4898,7 +5093,10 @@
     "title": "italki Review (2026): 1-on-1 Online Language Lessons & Tutors",
     "storeUrl": "/italki-coupons",
     "network": "admitad",
-    "position": 67
+    "position": 67,
+    "createdAt": "2026-06-03T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "hide-expert-vpn",
@@ -4944,7 +5142,10 @@
     ],
     "title": "Hide Expert VPN Deals, Pricing & VPN Offers (2026)",
     "network": "admitad",
-    "position": 68
+    "position": 68,
+    "createdAt": "2026-06-05T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "3dlabprint",
@@ -5015,7 +5216,10 @@
       "aliexpress"
     ],
     "network": "admitad",
-    "position": 69
+    "position": 69,
+    "createdAt": "2026-06-06T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "presenti-ai",
@@ -5084,7 +5288,10 @@
       "wps-office"
     ],
     "network": "admitad",
-    "position": 70
+    "position": 70,
+    "createdAt": "2026-06-07T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "godlike-host",
@@ -5138,7 +5345,10 @@
       }
     ],
     "network": "admitad",
-    "position": 71
+    "position": 71,
+    "createdAt": "2026-06-09T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "star-conflict",
@@ -5188,7 +5398,10 @@
       }
     ],
     "network": "admitad",
-    "position": 72
+    "position": 72,
+    "createdAt": "2026-06-10T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "aomei",
@@ -5245,7 +5458,10 @@
       }
     ],
     "network": "admitad",
-    "position": 73
+    "position": 73,
+    "createdAt": "2026-06-12T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "qustodio",
@@ -5291,7 +5507,10 @@
       }
     ],
     "network": "admitad",
-    "position": 74
+    "position": 74,
+    "createdAt": "2026-06-13T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "keycense",
@@ -5343,7 +5562,10 @@
       }
     ],
     "network": "admitad",
-    "position": 75
+    "position": 75,
+    "createdAt": "2026-06-15T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "ufl",
@@ -5392,7 +5614,10 @@
       }
     ],
     "network": "admitad",
-    "position": 76
+    "position": 76,
+    "createdAt": "2026-06-16T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "wau",
@@ -5442,7 +5667,10 @@
       }
     ],
     "network": "admitad",
-    "position": 77
+    "position": 77,
+    "createdAt": "2026-06-18T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "redmagic",
@@ -5498,7 +5726,10 @@
       }
     ],
     "network": "admitad",
-    "position": 78
+    "position": 78,
+    "createdAt": "2026-06-19T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "vevor",
@@ -5555,7 +5786,10 @@
       }
     ],
     "network": "admitad",
-    "position": 79
+    "position": 79,
+    "createdAt": "2026-06-20T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "xp-pen",
@@ -5619,7 +5853,10 @@
     "categories": [
       "Design & Creative"
     ],
-    "position": 80
+    "position": 80,
+    "createdAt": "2026-06-22T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "openhagen",
@@ -5671,7 +5908,10 @@
       }
     ],
     "network": "admitad",
-    "position": 81
+    "position": 81,
+    "createdAt": "2026-06-23T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "surfshark",
@@ -5724,7 +5964,10 @@
       }
     ],
     "network": "direct",
-    "position": 82
+    "position": 82,
+    "createdAt": "2026-06-25T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "planner5d",
@@ -5781,7 +6024,10 @@
       }
     ],
     "network": "admitad",
-    "position": 83
+    "position": 83,
+    "createdAt": "2026-06-26T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "corsair",
@@ -5834,7 +6080,10 @@
       }
     ],
     "network": "admitad",
-    "position": 84
+    "position": 84,
+    "createdAt": "2026-06-28T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "aovica",
@@ -5914,7 +6163,10 @@
       }
     ],
     "network": "admitad",
-    "position": 85
+    "position": 85,
+    "createdAt": "2026-06-29T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "amazon-prime-video",
@@ -5971,7 +6223,10 @@
       }
     ],
     "network": "admitad",
-    "position": 86
+    "position": 86,
+    "createdAt": "2026-07-01T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "appygamer",
@@ -6031,7 +6286,10 @@
       }
     ],
     "network": "direct",
-    "position": 87
+    "position": 87,
+    "createdAt": "2026-07-02T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "temu",
@@ -6056,7 +6314,10 @@
     "priority": 1,
     "region": "Saudi Arabia",
     "network": "direct",
-    "position": 88
+    "position": 88,
+    "createdAt": "2026-07-03T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "planet-of-hotels",
@@ -6203,7 +6464,10 @@
       }
     ],
     "network": "admitad",
-    "position": 89
+    "position": 89,
+    "createdAt": "2026-07-05T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "italo-jewelry",
@@ -6350,7 +6614,10 @@
       }
     ],
     "network": "admitad",
-    "position": 90
+    "position": 90,
+    "createdAt": "2026-07-06T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "kicks-crew",
@@ -6497,7 +6764,10 @@
       }
     ],
     "network": "admitad",
-    "position": 91
+    "position": 91,
+    "createdAt": "2026-07-08T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "sunsky-online",
@@ -6667,7 +6937,10 @@
       }
     ],
     "network": "admitad",
-    "position": 92
+    "position": 92,
+    "createdAt": "2026-07-09T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "noon",
@@ -6707,7 +6980,10 @@
     "network": "direct",
     "shortDescription": "",
     "status": "active",
-    "position": 93
+    "position": 93,
+    "createdAt": "2026-07-11T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "namshi",
@@ -6743,7 +7019,10 @@
     "isFeatured": true,
     "region": "Saudi Arabia",
     "network": "direct",
-    "position": 94
+    "position": 94,
+    "createdAt": "2026-07-12T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "trendyol",
@@ -6780,7 +7059,10 @@
     "isFeatured": true,
     "region": "Saudi Arabia",
     "network": "direct",
-    "position": 95
+    "position": 95,
+    "createdAt": "2026-07-14T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "shein",
@@ -6816,7 +7098,10 @@
     "isFeatured": true,
     "region": "Saudi Arabia",
     "network": "direct",
-    "position": 96
+    "position": 96,
+    "createdAt": "2026-07-15T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "iherb",
@@ -6852,7 +7137,10 @@
     "isFeatured": true,
     "region": "Saudi Arabia",
     "network": "direct",
-    "position": 97
+    "position": 97,
+    "createdAt": "2026-07-17T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "nice-one",
@@ -6888,7 +7176,10 @@
     "isFeatured": true,
     "region": "Saudi Arabia",
     "network": "direct",
-    "position": 98
+    "position": 98,
+    "createdAt": "2026-07-18T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "ounass",
@@ -6924,7 +7215,10 @@
     "isFeatured": true,
     "region": "Saudi Arabia",
     "network": "direct",
-    "position": 99
+    "position": 99,
+    "createdAt": "2026-07-19T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "amazon-sa",
@@ -6961,7 +7255,10 @@
     "isFeatured": true,
     "region": "Saudi Arabia",
     "network": "direct",
-    "position": 100
+    "position": 100,
+    "createdAt": "2026-07-21T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "eyewa",
@@ -6995,7 +7292,10 @@
     "isFeatured": true,
     "region": "Saudi Arabia",
     "network": "admitad",
-    "position": 101
+    "position": 101,
+    "createdAt": "2026-07-22T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "dkny",
@@ -7029,7 +7329,10 @@
     "isFeatured": true,
     "region": "Saudi Arabia",
     "network": "admitad",
-    "position": 102
+    "position": 102,
+    "createdAt": "2026-07-24T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "nazih",
@@ -7063,7 +7366,10 @@
     "isFeatured": true,
     "region": "Saudi Arabia",
     "network": "admitad",
-    "position": 103
+    "position": 103,
+    "createdAt": "2026-07-25T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "reebok",
@@ -7098,7 +7404,10 @@
     "isFeatured": true,
     "region": "Saudi Arabia",
     "network": "admitad",
-    "position": 104
+    "position": 104,
+    "createdAt": "2026-07-27T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "al-rugaib-furniture",
@@ -7138,7 +7447,10 @@
     "region": "Saudi Arabia",
     "featured": false,
     "isFeatured": false,
-    "position": 105
+    "position": 105,
+    "createdAt": "2026-07-28T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "lef-cosmetics",
@@ -7163,7 +7475,10 @@
     "focusKeyword": "LEF Cosmetics offers",
     "featured": false,
     "isFeatured": false,
-    "position": 106
+    "position": 106,
+    "createdAt": "2026-07-30T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "cade-cosmetics",
@@ -7189,7 +7504,10 @@
     "featured": false,
     "isFeatured": false,
     "region": "Saudi Arabia",
-    "position": 107
+    "position": 107,
+    "createdAt": "2026-07-31T07:00:00.000Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "createdAtEstimated": true
   },
   {
     "id": "apple",
