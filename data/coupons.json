@@ -1,5 +1,115 @@
 [
   {
+    "id": "expedia-1798271612913-0",
+    "storeId": "expedia",
+    "store": {
+      "id": "expedia",
+      "name": "Expedia",
+      "logo": "https://www.expedia.sa/_dms/header/logo.svg?locale=en_US&siteid=77&2"
+    },
+    "type": "deal",
+    "title": "Last-Minute Deals: Up to 25% Off",
+    "code": "",
+    "discount": "25% OFF",
+    "description": "Last-minute deals up to 25% off hotels, vacation rentals, packages and flights on Expedia Saudi Arabia. No public code shown.",
+    "category": "Travel",
+    "categories": [
+      "Travel"
+    ],
+    "status": "active",
+    "link": "https://www.expedia.sa",
+    "affiliateUrl": "https://www.expedia.sa",
+    "url": "https://www.expedia.sa"
+  },
+  {
+    "id": "expedia-1798271612913-1",
+    "storeId": "expedia",
+    "store": {
+      "id": "expedia",
+      "name": "Expedia",
+      "logo": "https://www.expedia.sa/_dms/header/logo.svg?locale=en_US&siteid=77&2"
+    },
+    "type": "deal",
+    "title": "Book Early and Save 20% or More",
+    "code": "",
+    "discount": "20% OFF",
+    "description": "Book early and save 20% or more on eligible 2027 travel. No public code shown.",
+    "category": "Travel",
+    "categories": [
+      "Travel"
+    ],
+    "status": "active",
+    "link": "https://www.expedia.sa",
+    "affiliateUrl": "https://www.expedia.sa",
+    "url": "https://www.expedia.sa"
+  },
+  {
+    "id": "expedia-1798271612913-2",
+    "storeId": "expedia",
+    "store": {
+      "id": "expedia",
+      "name": "Expedia",
+      "logo": "https://www.expedia.sa/_dms/header/logo.svg?locale=en_US&siteid=77&2"
+    },
+    "type": "deal",
+    "title": "Member Prices: 10% Off Select Hotels",
+    "code": "",
+    "discount": "10% OFF",
+    "description": "Member Prices: save 10% off select hotels when signed in. No public code shown.",
+    "category": "Travel",
+    "categories": [
+      "Travel"
+    ],
+    "status": "active",
+    "link": "https://www.expedia.sa",
+    "affiliateUrl": "https://www.expedia.sa",
+    "url": "https://www.expedia.sa"
+  },
+  {
+    "id": "expedia-1798271612913-3",
+    "storeId": "expedia",
+    "store": {
+      "id": "expedia",
+      "name": "Expedia",
+      "logo": "https://www.expedia.sa/_dms/header/logo.svg?locale=en_US&siteid=77&2"
+    },
+    "type": "deal",
+    "title": "Domestic Deals on Saudi Stays",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Domestic Deals on Saudi stays for an easy getaway close to home. No public code shown.",
+    "category": "Travel",
+    "categories": [
+      "Travel"
+    ],
+    "status": "active",
+    "link": "https://www.expedia.sa",
+    "affiliateUrl": "https://www.expedia.sa",
+    "url": "https://www.expedia.sa"
+  },
+  {
+    "id": "expedia-1798271612913-4",
+    "storeId": "expedia",
+    "store": {
+      "id": "expedia",
+      "name": "Expedia",
+      "logo": "https://www.expedia.sa/_dms/header/logo.svg?locale=en_US&siteid=77&2"
+    },
+    "type": "deal",
+    "title": "Bundle & Save Flight + Hotel",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Bundle & Save when you book flight and hotel together. No public code shown.",
+    "category": "Travel",
+    "categories": [
+      "Travel"
+    ],
+    "status": "active",
+    "link": "https://www.expedia.sa",
+    "affiliateUrl": "https://www.expedia.sa",
+    "url": "https://www.expedia.sa"
+  },
+  {
     "id": "agoda-1798270357259-0",
     "storeId": "agoda",
     "store": {
