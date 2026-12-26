@@ -11992,15 +11992,14 @@
   {
     "id": "lenovo-ideapad-slim-discount",
     "storeId": "lenovo",
-    "title": "Up to 31% Off IdeaPad Slim 3 & Slim 5 Everyday Laptops",
-    "description": "Thin, lightweight laptops with vivid FHD displays, fast charging, and all-day battery life for students and home users.",
-    "code": "NO CODE NEEDED",
-    "discount": "UP TO 31% OFF",
+    "title": "IdeaPad Everyday Laptops Deal",
+    "description": "Explore current IdeaPad everyday laptop deals available to shoppers in Saudi Arabia. Check the final price, specifications, warranty and delivery terms on the Lenovo store before you buy.",
+    "code": "",
+    "discount": "DEAL",
     "type": "deal",
     "verified": true,
     "isVerified": true,
     "expiry": "2026-12-31",
-    "expiryDate": "2026-12-31",
     "affiliateUrl": "https://bednari.com/g/6iia5dppfeb68b264a76cc01b591a8/",
     "url": "https://bednari.com/g/6iia5dppfeb68b264a76cc01b591a8/",
     "store": {
@@ -12008,7 +12007,13 @@
       "name": "Lenovo",
       "logo": "/assets/stores/lenovo/logo.svg"
     },
-    "category": "Computers & Technology"
+    "category": "Computers & Technology",
+    "link": "https://bednari.com/g/6iia5dppfeb68b264a76cc01b591a8/",
+    "terms": "",
+    "status": "active",
+    "image": "",
+    "featured": false,
+    "isFeatured": false
   },
   {
     "id": "lenovo-accessories-50-off",
