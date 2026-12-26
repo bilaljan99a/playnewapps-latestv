@@ -7937,5 +7937,51 @@
     "region": "Saudi Arabia",
     "featured": false,
     "isFeatured": false
+  },
+  {
+    "id": "lumi",
+    "name": "Lumi",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [
+      {
+        "question": "Does Lumi rent cars across Saudi Arabia?",
+        "answer": "Yes, airport and city branches including Riyadh, Jeddah, Dammam, Madinah and Taif."
+      },
+      {
+        "question": "How do I use a Lumi promo code?",
+        "answer": "Copy it from Show Code and enter it in Lumi's booking form."
+      },
+      {
+        "question": "What discount can I get?",
+        "answer": "Published winter offers up to 40% luxury, 35% family, 20% economy, terms apply."
+      },
+      {
+        "question": "What documents do I need?",
+        "answer": "Valid licence, ID or passport and payment card."
+      },
+      {
+        "question": "Can I rent monthly?",
+        "answer": "Yes, long-term and monthly rental options are available."
+      }
+    ],
+    "logo": "https://lumirental.com/images/svg/lumi-logo.svg",
+    "website": "https://lumirental.com/en",
+    "storeUrl": "/lumi-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Automotive"
+    ],
+    "about": "",
+    "shortDescription": "Saudi car rental with seasonal offers up to 40% off and airport branches.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Lumi Coupon Code & Car Rental Offers Saudi Arabia (2026)",
+    "seoDescription": "Check Lumi coupon code offers for car rental in Saudi Arabia, with branch, deposit and cancellation guidance.",
+    "focusKeyword": "Lumi coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false
   }
 ]
