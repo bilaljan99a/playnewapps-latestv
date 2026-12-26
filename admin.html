@@ -287,12 +287,12 @@ function dateSort(rows,mode,get){
   return rows.slice().sort((a,b)=>{
     const ta=t(a),tb=t(b);
     if(ta==null&&tb==null)return 0;
-    if(ta==null)return 1; if(tb==null)return -1;
+    if(ta==null)return mode==='oldest'?-1:1; if(tb==null)return mode==='oldest'?1:-1;
     return mode==='newest'?tb-ta:ta-tb;
   });
 }
 function sortSelectHTML(id,mode){
-  return `<label class="date-sort">Date filter <select id="${id}" title="Date wise filter: newest ya oldest pehle"><option value="newest" ${mode==='newest'?'selected':''}>Newest to Oldest (New to Old)</option><option value="oldest" ${mode==='oldest'?'selected':''}>Oldest to Newest (Old to New)</option><option value="" ${!mode?'selected':''}>Default order</option></select></label>`;
+  return `<label class="date-sort">Date filter <select id="${id}" title="Date wise filter: newest ya oldest pehle"><option value="newest" ${mode==='newest'?'selected':''}>Newest to Oldest (New to Old)</option><option value="oldest" ${mode==='oldest'?'selected':''}>Oldest to Newest (Old to New)</option><option value="" ${!mode?'selected':''}>Default order</option></select></label><span class="date-sort-note" style="display:block;font-size:12px;color:#64748b;margin:4px 0 8px">Note: jin ki date record nahi, wo purane records hain (date tracking se pehle add hue) — Oldest mein wo sab se pehle aate hain.</span>`;
 }
 let ACTLOG=null;
 async function loadActivityLog(force){
