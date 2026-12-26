@@ -12018,15 +12018,14 @@
   {
     "id": "lenovo-accessories-50-off",
     "storeId": "lenovo",
-    "title": "Up to 50% Off Lenovo Accessories, Audio, Bags & Peripherals",
-    "description": "Stock up on Lenovo wireless mice, mechanical gaming keyboards, active pens, laptop backpacks, and USB-C adapters.",
-    "code": "NO CODE NEEDED",
-    "discount": "UP TO 50% OFF",
+    "title": "Lenovo Accessories Deal",
+    "description": "Explore current Lenovo accessories deals available to shoppers in Saudi Arabia, including mice, keyboards, bags and adapters. Check the final price, compatibility, warranty and delivery terms before you buy.",
+    "code": "",
+    "discount": "DEAL",
     "type": "deal",
     "verified": true,
     "isVerified": true,
     "expiry": "2026-12-31",
-    "expiryDate": "2026-12-31",
     "affiliateUrl": "https://bednari.com/g/6iia5dppfeb68b264a76cc01b591a8/",
     "url": "https://bednari.com/g/6iia5dppfeb68b264a76cc01b591a8/",
     "store": {
@@ -12034,7 +12033,13 @@
       "name": "Lenovo",
       "logo": "/assets/stores/lenovo/logo.svg"
     },
-    "category": "Computers & Technology"
+    "category": "Computers & Technology",
+    "link": "https://bednari.com/g/6iia5dppfeb68b264a76cc01b591a8/",
+    "terms": "",
+    "status": "active",
+    "image": "",
+    "featured": false,
+    "isFeatured": false
   },
   {
     "id": "lenovo-monitors-45-off",
