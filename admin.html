@@ -887,6 +887,31 @@ function renderNav(){
 }
 /* go() is defined in the routing section above */
 
+/* ---------- Logo check: khali, default/placeholder, ya load na hone wala logo = missing ---------- */
+const BROKEN_LOGOS=new Set();
+let logoProbeStarted=false;
+function logoMissing(s){
+  const l=String(s.logo||'').trim().toLowerCase();
+  if(!l)return true;
+  if(l.includes('default-store')||l.includes('placeholder')||l.includes('/default.')||l.includes('no-logo')||l.includes('missing-logo'))return true;
+  return BROKEN_LOGOS.has(s.id);
+}
+function probeLogos(){
+  if(logoProbeStarted||!DB.stores.length)return;logoProbeStarted=true;
+  DB.stores.forEach(s=>{
+    const l=String(s.logo||'').trim();
+    if(!l||logoMissing(s))return;
+    const img=new Image();
+    img.onerror=()=>{BROKEN_LOGOS.add(s.id);updateLogoCounts();};
+    img.src=l;
+  });
+}
+function updateLogoCounts(){
+  const n=DB.stores.filter(logoMissing).length;
+  document.querySelectorAll('[data-logo-count]').forEach(el=>{el.textContent=el.dataset.logoCount==='label'?n+' stores without logo':n;});
+  document.querySelectorAll('[data-dash="logos"]').forEach(el=>el.classList.toggle('warn',n>0));
+}
+
 /* ---------- Dashboard ---------- */
 async function viewDash(v){
   const sa=DB.stores.filter(s=>s.region==='Saudi Arabia').length;
@@ -895,7 +920,7 @@ async function viewDash(v){
   const noCoupons=DB.stores.filter(s=>couponCount(s.id)===0);
   const inactive=DB.stores.filter(s=>s.status==='inactive').length;
   const missingLinks=DB.stores.filter(s=>!(s.affiliateLink||s.affiliateUrl)).length;
-  const missingLogos=DB.stores.filter(s=>!s.logo).length;
+  const missingLogos=DB.stores.filter(logoMissing).length;probeLogos();
   const draftBlogs=DB.blogs.filter(b=>b.status==='draft').length;
   const directStores=DB.stores.filter(s=>{const n=networkRecordForStore(s);return n&&n.slug==='direct'}).length;
   v.innerHTML=`<h2>Dashboard</h2><p class="sub">PlayNewApps store, offers and content at a glance. Every save is a GitHub commit, so anything can be rolled back.</p>
@@ -910,7 +935,7 @@ async function viewDash(v){
    <button type="button" class="card clickable ${noCoupons.length?'warn':''}" data-dash="no-offers" title="Show stores without offers"><b>${noCoupons.length}</b><span>Stores without offers</span><span class="go">View these stores →</span></button>
    <button type="button" class="card clickable" data-dash="inactive" title="Show inactive stores"><b>${inactive}</b><span>Inactive stores</span><span class="go">View inactive →</span></button>
    <button type="button" class="card clickable" data-dash="direct" title="Show direct stores (no affiliate link)"><b>${directStores}</b><span>Direct Stores</span><span class="go">View direct stores →</span></button>
-   <button type="button" class="card clickable ${missingLogos?'warn':''}" data-dash="logos" title="Show stores without logo"><b>${missingLogos}</b><span>Stores without logo</span><span class="go">View these stores →</span></button>
+   <button type="button" class="card clickable ${missingLogos?'warn':''}" data-dash="logos" title="Show stores without logo"><b data-logo-count="num">${missingLogos}</b><span>Stores without logo</span><span class="go">View these stores →</span></button>
    <button type="button" class="card clickable" data-dash="blog" title="Show blog posts"><b>${DB.blogs.length}</b><span>Blog posts</span><span class="go">View blog →</span></button>
   </div>
   <div class="panel"><h3>Month wise kaam — This month</h3><div id="dash-month">Loading...</div></div>
@@ -920,7 +945,7 @@ async function viewDash(v){
    <button data-attn="missing-links"><b>${missingLinks} stores without affiliate link</b><br><small>Check store affiliate links</small></button>
    <button data-attn="inactive"><b>${inactive} inactive stores</b><br><small>Review inactive stores</small></button>
    <button data-attn="drafts"><b>${draftBlogs} draft blog posts</b><br><small>Finish and publish drafts</small></button>
-   <button data-attn="logos"><b>${missingLogos} stores without logo</b><br><small>Upload missing store logos</small></button>
+   <button data-attn="logos"><b data-logo-count="label">${missingLogos} stores without logo</b><br><small>Upload missing store logos</small></button>
   </div></div>
   <div class="panel"><h3>Quick Add</h3><div class="quick">
    <button class="btn" id="quick-store">+ Add Store</button>
@@ -1261,7 +1286,7 @@ function viewStores(v){syncListRoute();
     if(storeFilter==='no-offers'&&couponCount(s.id)!==0)return false;
     if(storeFilter==='inactive'&&s.status!=='inactive')return false;
     if(storeFilter==='missing-link'&&(s.affiliateLink||s.affiliateUrl))return false;
-    if(storeFilter==='missing-logo'&&s.logo)return false;
+    if(storeFilter==='missing-logo'&&!logoMissing(s))return false;
     if(storeNetwork){const n=networkRecordForStore(s);if(!n||(n.slug||n.name)!==storeNetwork)return false}
     if(storeStatus==='active'&&s.status==='inactive')return false;
     if(storeStatus==='inactive'&&s.status!=='inactive')return false;
