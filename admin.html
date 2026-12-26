@@ -144,6 +144,10 @@ h1,h2,h3{font-weight:600!important;letter-spacing:0!important}
 @media(max-width:640px){.main{padding:16px 12px}table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}.backbar{margin-bottom:12px}input,select,textarea{font-size:16px}}.added-cell{white-space:nowrap;font-size:12px}.added-cell small{display:block}
 .month-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
 .month-cards .card b{font-size:24px}
+button.card.clickable{min-height:56px;-webkit-tap-highlight-color:transparent}
+.attention button{min-height:56px}
+tr.user-row:hover td{background:#fff7ed}
+@media(max-width:640px){.cards{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}.month-cards{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}button.card.clickable{padding:14px}}
 .report-table td.num,.report-table th.num{text-align:center;font-variant-numeric:tabular-nums}
 .act-add{color:#116329;font-weight:700}.act-update{color:#1e40af;font-weight:700}.act-delete{color:#b91c1c;font-weight:700}
 
@@ -1020,14 +1024,37 @@ async function viewDash(v){
        <label>To <input type="date" id="dash-to" value="${esc(dashTo)}"></label>
        <button class="btn alt small" id="dash-this-month">This month</button>
       </div>
-      <p class="sub" style="margin:0 0 12px"><b>${esc(label)}${isThisMonth?' (this month)':''}</b> mein add hue naye records — ye overall total nahi, sirf isi period ka kaam hai. Poori user report Activity Log mein hai.</p>
+      <p class="sub" style="margin:0 0 12px"><b>${esc(label)}${isThisMonth?' (this month)':''}</b> mein add hue naye records — ye overall total nahi, sirf isi period ka kaam hai. Kisi card par click karen to us ki detail khul jayegi.</p>
       <div class="month-cards">
-       <div class="card"><b>${newStores}</b><span>New stores ${isThisMonth?'this month':'is period mein'}</span></div>
-       <div class="card"><b>${newOffers}</b><span>New offers / codes ${isThisMonth?'this month':'is period mein'}</span></div>
-       <div class="card"><b>${newBlogs}</b><span>New blog posts ${isThisMonth?'this month':'is period mein'}</span></div>
-       <div class="card"><b>${updates}</b><span>Updates ${isThisMonth?'this month':'is period mein'}</span></div>
-       <div class="card"><b>${deletes}</b><span>Deletes ${isThisMonth?'this month':'is period mein'}</span></div>
-      </div>`;
+       <button type="button" class="card clickable" data-month-card="store|add" title="Is period mein add hue stores ki detail"><b>${newStores}</b><span>New stores ${isThisMonth?'this month':'is period mein'}</span><span class="go">Detail dekhen →</span></button>
+       <button type="button" class="card clickable" data-month-card="offer|add" title="Is period mein add hue offers ki detail"><b>${newOffers}</b><span>New offers / codes ${isThisMonth?'this month':'is period mein'}</span><span class="go">Detail dekhen →</span></button>
+       <button type="button" class="card clickable" data-month-card="blog|add" title="Is period mein add hue blogs ki detail"><b>${newBlogs}</b><span>New blog posts ${isThisMonth?'this month':'is period mein'}</span><span class="go">Detail dekhen →</span></button>
+       <button type="button" class="card clickable" data-month-card="|update" title="Is period ke updates ki detail"><b>${updates}</b><span>Updates ${isThisMonth?'this month':'is period mein'}</span><span class="go">Detail dekhen →</span></button>
+       <button type="button" class="card clickable" data-month-card="|delete" title="Is period ke deletes ki detail"><b>${deletes}</b><span>Deletes ${isThisMonth?'this month':'is period mein'}</span><span class="go">Detail dekhen →</span></button>
+      </div>
+      ${(()=>{const users=[...new Set(inSel.map(e=>e.user).filter(Boolean))].sort();
+        if(!users.length)return '<p class="sub" style="margin:12px 0 0">Is period mein kisi user ka kaam record nahi hai.</p>';
+        const c=(u,t,a)=>inSel.filter(e=>e.user===u&&(!t||e.type===t)&&e.action===a).length;
+        return `<h4 style="margin:16px 0 8px">Kis user ne kitna kaam kiya — ${esc(label)}</h4>
+        <div style="overflow:auto"><table class="report-table"><tr><th>User</th>
+         <th class="num">Stores add</th><th class="num">Offers add</th><th class="num">Blogs add</th>
+         <th class="num">Updates</th><th class="num">Deletes</th><th class="num">Total kaam</th></tr>
+        ${users.map(u=>`<tr class="user-row" data-month-user="${esc(u)}" title="Is user ki poori detail dekhen" style="cursor:pointer"><td><b>${esc(userLabel(u))}</b></td>
+         <td class="num">${c(u,'store','add')}</td><td class="num">${c(u,'offer','add')}</td><td class="num">${c(u,'blog','add')}</td>
+         <td class="num">${c(u,'','update')}</td><td class="num">${c(u,'','delete')}</td>
+         <td class="num"><b>${inSel.filter(e=>e.user===u).length}</b></td></tr>`).join('')}
+        </table></div>
+        <p class="sub" style="margin:8px 0 0">User ke naam par click karen to us user ki poori activity khul jayegi.</p>`})()}
+      <p style="margin:12px 0 0"><button class="btn alt small" id="dash-user-report">Poori User Report dekhen →</button></p>`;
+      const openActivity=(type,action,user)=>{
+        activityMonth=(dashFrom||dashTo)?'':dashMonth;activityFrom=dashFrom;activityTo=dashTo;
+        activityType=type||'';activityAction=action||'';activityUser=user||'';activityQ='';go('activity');
+      };
+      el.querySelectorAll('[data-month-card]').forEach(card=>card.onclick=()=>{
+        const [t,a]=card.dataset.monthCard.split('|');openActivity(t,a,'');
+      });
+      el.querySelectorAll('[data-month-user]').forEach(row=>row.onclick=()=>openActivity('','',row.dataset.monthUser));
+      $('#dash-user-report').onclick=()=>openActivity('','','');
       $('#dash-fmonth').onchange=e=>{if(e.target.value){dashMonth=e.target.value;dashFrom='';dashTo='';drawMonth()}};
       $('#dash-from').onchange=e=>{dashFrom=e.target.value;drawMonth()};
       $('#dash-to').onchange=e=>{dashTo=e.target.value;drawMonth()};
