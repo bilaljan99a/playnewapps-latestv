@@ -38,7 +38,7 @@ export async function onRequest(context) {
                        path.includes('mod-apk') ||
                        path.includes('apk-download') ||
                        path.includes('hotspot-shield') ||
-                       (path.includes('netflix') && !path.includes('netflix-coupons')) ||
+                       (path.includes('netflix') && !path.includes('netflix-coupons') && !path.startsWith('/assets/stores/netflix/')) ||
                        path.includes('ludo-star') ||
                        path.includes('usa-network') ||
                        path.includes('runes-of-magic') ||
