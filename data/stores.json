@@ -7724,7 +7724,7 @@
         "answer": "HP Laptop 14 and 15 models are popular for study. Compare processor, memory, storage and battery on the official store."
       }
     ],
-    "logo": "/assets/stores/hp/logo.jpg",
+    "logo": "/assets/stores/hp/logo.svg",
     "website": "https://www.hp.com/sa-en",
     "storeUrl": "/hp-coupons",
     "affiliateLink": "https://www.hp.com/sa-en",
@@ -7745,7 +7745,9 @@
     "isFeatured": false,
     "createdAt": "2026-12-25T07:00:00.000Z",
     "createdBy": "bilaljan99a@gmail.com",
-    "position": 121
+    "position": 121,
+    "updatedAt": "2026-12-26T14:07:18.821Z",
+    "updatedBy": "bilaljan99a@gmail.com"
   },
   {
     "id": "netflix",
