@@ -12,7 +12,7 @@ export async function onRequest(context) {
   const path = url.pathname.toLowerCase();
 
   // Admin users file (password hashes) must never be served publicly.
-  if (path === '/data/users.json' || path === '/data/users') {
+  if (path === '/data/users.json' || path === '/data/users' || path === '/data/activity.json' || path === '/data/activity') {
     return new Response('Not found', { status: 404, headers: { 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow' } });
   }
 

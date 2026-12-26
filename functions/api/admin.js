@@ -23,6 +23,14 @@ const UPLOAD_RE = /^(assets\/images\/(brands|blog|products|categories|banners|si
 const STORE_SLUG_RE = /^[a-z0-9][a-z0-9-]{0,79}$/;
 const PAGE_RE = /^(blog\/)?[a-z0-9][a-z0-9-]*\.html$/;
 const USERS_PATH = 'data/users.json';
+const ACTIVITY_PATH = 'data/activity.json';
+// Files whose records get created/updated stamps + activity events on save.
+const TRACKED = {
+  'data/stores.json': 'store', 'data/coupons.json': 'offer',
+  'data/blogs.json': 'blog', 'data/products.json': 'product',
+  'data/categories.json': 'category', 'data/networks.json': 'network'
+};
+const ACTIVITY_CAP = 10000;
 const SESSION_DAYS = 7;
 
 const json = (obj, status = 200) => new Response(JSON.stringify(obj), {
@@ -189,6 +197,70 @@ function splicePage(html, fields) {
   }
   return out;
 }
+
+/* ---------- Activity tracking: date + user on every add/update/delete ----------
+   On each tracked data save the server diffs old vs new records by id:
+   new records get createdAt/createdBy, changed records get
+   updatedAt/updatedBy (created stamps are preserved), and every
+   add/update/delete is appended to data/activity.json so deletes stay
+   countable in user reports. Old records without stamps keep none —
+   the panel shows "Date not recorded" instead of inventing a date. */
+function recordKey(r) {
+  if (!r || typeof r !== 'object') return null;
+  const k = r.id || r.slug || r.name;
+  return k ? String(k) : null;
+}
+function recordName(type, r) {
+  return String((r && (r.name || r.title || r.id || r.slug)) || '').slice(0, 160);
+}
+function comparable(r) {
+  const c = { ...r };
+  delete c.createdAt; delete c.createdBy; delete c.updatedAt; delete c.updatedBy;
+  delete c.position; // reordering alone is not an "update"
+  return JSON.stringify(c);
+}
+function stampAndDiff(type, oldArr, newArr, username, nowIso) {
+  const events = [];
+  const oldMap = new Map();
+  for (const r of oldArr) { const k = recordKey(r); if (k && !oldMap.has(k)) oldMap.set(k, r); }
+  const seen = new Set();
+  for (const r of newArr) {
+    if (!r || typeof r !== 'object') continue;
+    const k = recordKey(r);
+    if (!k) continue;
+    seen.add(k);
+    const old = oldMap.get(k);
+    if (!old) {
+      if (!r.createdAt) { r.createdAt = nowIso; r.createdBy = username; }
+      events.push({ at: nowIso, user: username, action: 'add', type, id: k, name: recordName(type, r) });
+    } else {
+      if (old.createdAt && !r.createdAt) { r.createdAt = old.createdAt; r.createdBy = old.createdBy || ''; }
+      if (old.updatedAt && !r.updatedAt) { r.updatedAt = old.updatedAt; r.updatedBy = old.updatedBy || ''; }
+      if (comparable(old) !== comparable(r)) {
+        r.updatedAt = nowIso; r.updatedBy = username;
+        events.push({ at: nowIso, user: username, action: 'update', type, id: k, name: recordName(type, r) });
+      }
+    }
+  }
+  for (const [k, old] of oldMap) {
+    if (!seen.has(k)) events.push({ at: nowIso, user: username, action: 'delete', type, id: k, name: recordName(type, old) });
+  }
+  return events;
+}
+async function appendActivity(env, events) {
+  if (!events.length) return true;
+  try {
+    const f = await ghGetFile(env, ACTIVITY_PATH).catch(() => null);
+    let log = [];
+    if (f) { try { const p = JSON.parse(f.text); if (Array.isArray(p)) log = p; } catch {} }
+    log.push(...events);
+    if (log.length > ACTIVITY_CAP) log = log.slice(log.length - ACTIVITY_CAP);
+    await ghPutFile(env, ACTIVITY_PATH, JSON.stringify(log, null, 1) + '\n',
+      f ? f.sha : null, 'Admin: activity log (' + events.length + ' event' + (events.length === 1 ? '' : 's') + ')');
+    return true;
+  } catch { return false; }
+}
+
 async function loadUsers(env) {
   try {
     const f = await ghGetFile(env, USERS_PATH);
@@ -275,9 +347,23 @@ export async function onRequestPost(context) {
         return json({ ok: true, ...res });
       }
       if (!DATA_FILES.has(body.path)) return json({ ok: false, error: 'File not allowed' }, 400);
-      try { JSON.parse(body.content); } catch { return json({ ok: false, error: 'Content is not valid JSON' }, 400); }
-      const res = await ghPutFile(env, body.path, body.content, body.sha, (body.message || 'Admin: update ' + body.path) + ' (by ' + me.username + ')');
-      return json({ ok: true, ...res });
+      let parsed;
+      try { parsed = JSON.parse(body.content); } catch { return json({ ok: false, error: 'Content is not valid JSON' }, 400); }
+      let content = body.content, events = [];
+      const trackType = TRACKED[body.path];
+      if (trackType && Array.isArray(parsed)) {
+        try {
+          const oldFile = await ghGetFile(env, body.path).catch(() => null);
+          const oldArr = oldFile ? JSON.parse(oldFile.text) : [];
+          if (Array.isArray(oldArr)) {
+            events = stampAndDiff(trackType, oldArr, parsed, me.username, new Date().toISOString());
+            content = JSON.stringify(parsed, null, 2) + '\n';
+          }
+        } catch { events = []; content = body.content; }
+      }
+      const res = await ghPutFile(env, body.path, content, body.sha, (body.message || 'Admin: update ' + body.path) + ' (by ' + me.username + ')');
+      const activitySaved = await appendActivity(env, events);
+      return json({ ok: true, ...res, events: events.length, activitySaved });
     }
 
     if (body.action === 'upload') {
@@ -323,6 +409,7 @@ export async function onRequestPost(context) {
       if (html.length > 900000) return json({ ok: false, error: 'Page too large after edit' }, 400);
       const res = await ghPutFile(env, path, html, f.sha,
         (body.message || 'Admin: edit page ' + path) + ' (by ' + me.username + ')');
+      await appendActivity(env, [{ at: new Date().toISOString(), user: me.username, action: 'update', type: path.startsWith('blog/') ? 'blog' : 'page', id: path, name: path }]);
       return json({ ok: true, path, ...res });
     }
 
@@ -347,7 +434,15 @@ export async function onRequestPost(context) {
         '<script src="/assets/js/i18n.js?v=20261219-3"></script>\n<script src="/assets/js/store-offers.js?v=20261220-2" data-store="' + slug.replace(/-coupons$/, '') + '" defer></script>\n<script src="/assets/js/script.min.js?v=20261219-4" defer></script>\n<script src="/assets/js/site-settings.js?v=20261219-5" defer></script>\n</body>\n</html>\n';
       const res = await ghPutFile(env, path, html, null,
         (body.message || 'Admin: create page ' + path) + ' (by ' + me.username + ')');
+      await appendActivity(env, [{ at: new Date().toISOString(), user: me.username, action: 'add', type: path.startsWith('blog/') ? 'blog' : 'page', id: path, name: title.slice(0, 160) }]);
       return json({ ok: true, path, ...res });
+    }
+
+    if (body.action === 'activity_log') {
+      const f = await ghGetFile(env, ACTIVITY_PATH).catch(() => null);
+      let events = [];
+      if (f) { try { const p = JSON.parse(f.text); if (Array.isArray(p)) events = p; } catch {} }
+      return json({ ok: true, events });
     }
 
     if (body.action === 'activity') {

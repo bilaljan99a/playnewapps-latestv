@@ -141,7 +141,12 @@ h1,h2,h3{font-weight:600!important;letter-spacing:0!important}
 .badge{border-radius:6px;font-weight:500}
 *{transition:background-color .15s cubic-bezier(.22,1,.36,1),color .15s cubic-bezier(.22,1,.36,1),border-color .15s cubic-bezier(.22,1,.36,1)}
 .animate-pulse{animation:none!important}
-@media(max-width:640px){.main{padding:16px 12px}table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}.backbar{margin-bottom:12px}input,select,textarea{font-size:16px}}/* admin mobile pass */</style><link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+@media(max-width:640px){.main{padding:16px 12px}table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}.backbar{margin-bottom:12px}input,select,textarea{font-size:16px}}.added-cell{white-space:nowrap;font-size:12px}.added-cell small{display:block}
+.month-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.month-cards .card b{font-size:24px}
+.report-table td.num,.report-table th.num{text-align:center;font-variant-numeric:tabular-nums}
+.act-add{color:#116329;font-weight:700}.act-update{color:#1e40af;font-weight:700}.act-delete{color:#b91c1c;font-weight:700}
+/* admin mobile pass */</style><link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
 <link rel="icon" type="image/png" sizes="96x96" href="/assets/images/favicon-96x96.png">
 <link rel="shortcut icon" href="/assets/images/favicon.ico">
 </head><body>
@@ -199,7 +204,7 @@ async function loadAll(){for(const k of Object.keys(FILES))await loadFile(k)}
 async function save(k,label){
   msg('Saving '+label+' to GitHub...','warn');
   const d=await api({action:'put',path:FILES[k],sha:SHA[k],content:JSON.stringify(DB[k],null,2)+'\n',message:'Admin: update '+k});
-  SHA[k]=d.sha;
+  SHA[k]=d.sha; ACTLOG=null;
   msg(label+' saved. Commit '+d.commit.slice(0,7)+'. Live site updates after Cloudflare deploys (about a minute).');
 }
 function storeName(id){const s=DB.stores.find(x=>x.id===id);return s?s.name:(id||'')}
@@ -210,6 +215,32 @@ function slugify(s){return String(s||'').toLowerCase().trim().replace(/[^a-z0-9]
 function isExpired(c){const e=c.expiryDate||c.expiry;return e&&new Date(e)<new Date(new Date().toDateString())}
 function pageFileFor(url,id){let u=String(url||('/'+id+'-coupons')).replace(/^\//,'').replace(/\.html$/,'');return u+'.html'}
 function perPage(){const n=Number(DB.settings&&DB.settings.panelPerPage);return [25,50,100].includes(n)?n:50}
+/* Date + user stamps (server lagata hai har save par; purane records par
+   stamp nahi hota to saaf "Date not recorded" dikhta hai, date invent nahi). */
+function fmtStamp(iso){if(!iso)return '';const d=new Date(iso);return isNaN(d)?'':d.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'})}
+function addedCell(r){
+  if(!r||!r.createdAt)return '<span class="added-cell"><small>Date not recorded</small></span>';
+  return `<span class="added-cell">${esc(fmtStamp(r.createdAt))}<small>by ${esc(r.createdBy||'')}</small>${r.updatedAt?`<small>updated ${esc(fmtStamp(r.updatedAt))}${r.updatedBy?' by '+esc(r.updatedBy):''}</small>`:''}</span>`;
+}
+function dateSort(rows,mode,get){
+  if(mode!=='newest'&&mode!=='oldest')return rows;
+  const t=r=>{const v=get(r);const d=v&&v.createdAt?new Date(v.createdAt).getTime():NaN;return isNaN(d)?null:d};
+  return rows.slice().sort((a,b)=>{
+    const ta=t(a),tb=t(b);
+    if(ta==null&&tb==null)return 0;
+    if(ta==null)return 1; if(tb==null)return -1;
+    return mode==='newest'?tb-ta:ta-tb;
+  });
+}
+function sortSelectHTML(id,mode){
+  return `<select id="${id}" title="Date wise sort"><option value="" ${!mode?'selected':''}>Sort: Default order</option><option value="newest" ${mode==='newest'?'selected':''}>Newest to Oldest</option><option value="oldest" ${mode==='oldest'?'selected':''}>Oldest to Newest</option></select>`;
+}
+let ACTLOG=null;
+async function loadActivityLog(force){
+  if(ACTLOG&&!force)return ACTLOG;
+  ACTLOG=(await api({action:'activity_log'})).events||[];
+  return ACTLOG;
+}
 function hostOf(url){try{return new URL(url).hostname.replace(/^www\./,'')}catch{return ''}}
 function networkRecordForStore(store){
   const nets=DB.networks||[];
@@ -841,6 +872,7 @@ async function viewDash(v){
    <button type="button" class="card clickable ${missingLogos?'warn':''}" data-dash="logos" title="Show stores without logo"><b>${missingLogos}</b><span>Stores without logo</span><span class="go">View these stores →</span></button>
    <button type="button" class="card clickable" data-dash="blog" title="Show blog posts"><b>${DB.blogs.length}</b><span>Blog posts</span><span class="go">View blog →</span></button>
   </div>
+  <div class="panel"><h3>This month</h3><div id="dash-month">Loading...</div></div>
   <div class="panel"><h3>Needs attention</h3><div class="attention">
    <button data-attn="expired"><b>${expired} expired offers</b><br><small>Update or delete expired offers</small></button>
    <button data-attn="no-offers"><b>${noCoupons.length} stores without offers</b><br><small>Add offers to these stores</small></button>
@@ -895,6 +927,28 @@ async function viewDash(v){
   $('#quick-slide').onclick=()=>{pendingSlideAdd=true;go('slider')};
   const b=$('#dash-expired');if(b)b.onclick=()=>openOffers('expired');
   const nb=$('#dash-no-offers');if(nb)nb.onclick=()=>openStores('','no-offers');
+  try{
+    const events=await loadActivityLog();
+    const now=new Date(),ym=now.getFullYear()+'-'+String(now.getMonth()+1).padStart(2,'0');
+    const monthName=now.toLocaleDateString('en-GB',{month:'long',year:'numeric'});
+    const inMonth=events.filter(e=>String(e.at||'').startsWith(ym));
+    const cnt=(type,action)=>inMonth.filter(e=>e.type===type&&e.action===action).length;
+    const stampCnt=(arr)=>arr.filter(r=>String(r.createdAt||'').startsWith(ym)).length;
+    const newStores=Math.max(cnt('store','add'),stampCnt(DB.stores));
+    const newOffers=Math.max(cnt('offer','add'),stampCnt(DB.coupons));
+    const newBlogs=Math.max(cnt('blog','add'),stampCnt(DB.blogs));
+    const updates=inMonth.filter(e=>e.action==='update').length;
+    const deletes=inMonth.filter(e=>e.action==='delete').length;
+    const el=$('#dash-month');
+    if(el)el.innerHTML=`<p class="sub" style="margin:0 0 12px">${esc(monthName)} mein add hue naye records. Poori user report Activity Log mein hai.</p>
+    <div class="month-cards">
+     <div class="card"><b>${newStores}</b><span>New stores this month</span></div>
+     <div class="card"><b>${newOffers}</b><span>New offers / codes this month</span></div>
+     <div class="card"><b>${newBlogs}</b><span>New blog posts this month</span></div>
+     <div class="card"><b>${updates}</b><span>Updates this month</span></div>
+     <div class="card"><b>${deletes}</b><span>Deletes this month</span></div>
+    </div>`;
+  }catch(e){const el=$('#dash-month');if(el)el.textContent='Could not load this month counts: '+e.message}
   try{
     if(!ACTIVITY)ACTIVITY=(await api({action:'activity'})).commits;
     $('#dash-activity').innerHTML=activityTable(ACTIVITY.slice(0,8));
@@ -1130,7 +1184,7 @@ document.addEventListener('pointercancel',e=>{
 });
 
 /* ---------- Stores list ---------- */
-let storeQ='',storePage=0,storeRegion='',storeCat='',storeFilter='',storeNetwork='',storeStatus='';
+let storeQ='',storePage=0,storeRegion='',storeCat='',storeFilter='',storeNetwork='',storeStatus='',storeSort='';
 function allCategoryNames(){
   const set=new Set(DB.categories.map(c=>c.name));
   DB.stores.forEach(s=>(s.categories||[]).forEach(c=>set.add(c)));
@@ -1153,8 +1207,9 @@ function viewStores(v){syncListRoute();
     if(storeQ&&!(s.name+' '+s.id+' '+(s.region||'')).toLowerCase().includes(storeQ))return false;
     return true;
   }).sort((a,b)=>(a.s.position??9999)-(b.s.position??9999));
-  const pages=Math.max(1,Math.ceil(rows.length/per));if(storePage>=pages)storePage=pages-1;
-  const page=rows.slice(storePage*per,storePage*per+per);
+  const sortedRows=dateSort(rows,storeSort,r=>r.s);
+  const pages=Math.max(1,Math.ceil(sortedRows.length/per));if(storePage>=pages)storePage=pages-1;
+  const page=sortedRows.slice(storePage*per,storePage*per+per);
   const regions=[...new Set(DB.stores.map(s=>s.region).filter(Boolean))];
   const filterLabel={'featured':'Featured stores','no-offers':'Stores without offers','inactive':'Inactive stores','missing-link':'Stores without affiliate link','missing-logo':'Stores without logo'}[storeFilter];
   v.innerHTML=`<h2>Stores</h2><p class="sub">${rows.length} of ${DB.stores.length} stores shown${storeRegion?' · Region: '+esc(storeRegion==='__global'?'Global / English':storeRegion):''}${filterLabel?' · '+filterLabel:''}. Edit opens the full store editor: logo upload, page content with images, SEO, FAQs and offers.</p>
@@ -1171,10 +1226,11 @@ function viewStores(v){syncListRoute();
     <option value="inactive" ${storeFilter==='inactive'?'selected':''}>Inactive only</option></select>
    <select id="fnetwork"><option value="">All networks</option>${(DB.networks||[]).map(n=>`<option value="${esc(n.slug||n.name)}" ${storeNetwork===(n.slug||n.name)?'selected':''}>${esc(n.name||n.slug)}</option>`).join('')}</select>
    <select id="fstatus"><option value="">All statuses</option><option value="active" ${storeStatus==='active'?'selected':''}>Active</option><option value="inactive" ${storeStatus==='inactive'?'selected':''}>Inactive</option></select>
+   ${sortSelectHTML('fsort',storeSort)}
    <span class="spacer"></span>
    <select id="store-bulk-action" style="width:auto;margin:0"><option value="">Bulk action</option><option value="feature">Feature selected</option><option value="activate">Activate selected</option><option value="deactivate">Deactivate selected</option><option value="delete">Delete selected</option></select><button class="btn alt" id="bulk-apply-stores">Apply</button><span id="store-bulk-count"><small>Select stores</small></span>
    <button class="btn" id="add-store">+ New Store</button></div>
-  <div style="overflow:auto"><table><tr><th><input type="checkbox" id="sel-all-stores" title="Select all on this page"></th><th>Logo</th><th>Store</th><th>Network</th><th>Coupons</th><th>Categories</th><th>Region</th><th>Affiliate link</th><th>Pos</th><th>Status</th><th>Featured</th><th>Actions</th></tr>
+  <div style="overflow:auto"><table><tr><th><input type="checkbox" id="sel-all-stores" title="Select all on this page"></th><th>Logo</th><th>Store</th><th>Network</th><th>Coupons</th><th>Categories</th><th>Region</th><th>Added</th><th>Affiliate link</th><th>Pos</th><th>Status</th><th>Featured</th><th>Actions</th></tr>
   ${page.map(({s,i})=>`<tr data-drag-row="stores|${i}">
    <td><input type="checkbox" data-sel="${i}"></td>
    <td>${s.logo?`<img class="logo" src="${esc(s.logo)}" alt="" onerror="this.style.display='none'">`:''}</td>
@@ -1183,11 +1239,12 @@ function viewStores(v){syncListRoute();
    <td><button class="btn alt small" data-store-offers="${esc(s.id)}" title="Show this store's offers">${couponCount(s.id)}</button></td>
    <td>${esc((s.categories||[]).slice(0,3).join(', '))}</td>
    <td>${s.region?`<span class="pill green">${esc(s.region)}</span>`:'<span class="pill">Global / English</span>'}</td>
+   <td>${addedCell(s)}</td>
    <td>${(s.affiliateLink||s.affiliateUrl)?'<span class="pill green">ready</span>':'<span class="pill red">missing</span>'} <button class="btn alt small" data-check-link="${i}">Check</button></td>
    <td>${posCell('stores',i)}</td>
    <td>${s.status==='inactive'?'<span class="pill red">inactive</span>':'<span class="pill green">active</span>'}</td>
    <td><button class="star ${isFeatured(s)?'on':''}" data-star="${i}" title="Toggle featured">${isFeatured(s)?'★':'☆'}</button><input type="checkbox" data-feat="${i}" ${isFeatured(s)?'checked':''} style="display:none"></td>
-   <td style="white-space:nowrap"><button class="btn small" data-edit="${i}">Edit</button> <button class="btn alt small" data-add-coupon="${i}">Add Coupon</button> <button class="btn danger small" data-del="${i}">Delete</button></td></tr>`).join('')||'<tr><td colspan="12">No stores match this filter.</td></tr>'}
+   <td style="white-space:nowrap"><button class="btn small" data-edit="${i}">Edit</button> <button class="btn alt small" data-add-coupon="${i}">Add Coupon</button> <button class="btn danger small" data-del="${i}">Delete</button></td></tr>`).join('')||'<tr><td colspan="13">No stores match this filter.</td></tr>'}
   </table></div>
   <div class="pager"><button class="btn alt small" id="prev" ${storePage===0?'disabled':''}>← Prev</button>
   <span>Page ${storePage+1} of ${pages} · ${rows.length} stores</span>
@@ -1199,6 +1256,7 @@ function viewStores(v){syncListRoute();
   $('#fstorefilter').onchange=e=>{storeFilter=e.target.value;storePage=0;render()};
   $('#fnetwork').onchange=e=>{storeNetwork=e.target.value;storePage=0;render()};
   $('#fstatus').onchange=e=>{storeStatus=e.target.value;storePage=0;render()};
+  $('#fsort').onchange=e=>{storeSort=e.target.value;storePage=0;render()};
   v.querySelectorAll('[data-store-offers]').forEach(b=>b.onclick=()=>{offerStore=b.dataset.storeOffers;offerQ='';offerType='';offerFilter='';offerPage=0;go('offers')});
   v.querySelectorAll('[data-add-coupon]').forEach(b=>b.onclick=()=>offerForm(null,DB.stores[+b.dataset.addCoupon].id));
   v.querySelectorAll('[data-star]').forEach(b=>b.onclick=async()=>{
@@ -1513,7 +1571,7 @@ async function storeEditor(idx,tab){
       body.innerHTML=`<div class="panel"><div class="toolbar"><h3 style="margin:0">Offers for ${esc(s.name)} (${mine.length})</h3>
       <span class="spacer"></span><button class="btn alt" id="add-multiple">Add multiple coupons</button><button class="btn" id="add-offer">+ New Coupon</button></div>
       <p class="sub">Order badalne ke liye row ko <b>⠿</b> se drag karen, ya position number likh kar Enter dabayen. Page par offers isi order mein dikhenge.</p>
-      <table><tr><th>Title</th><th>Code</th><th>Discount</th><th>Type</th><th>Expiry</th><th>Pos</th><th>Featured</th><th>Actions</th></tr>
+      <table><tr><th>Title</th><th>Code</th><th>Discount</th><th>Type</th><th>Expiry</th><th>Added</th><th>Pos</th><th>Featured</th><th>Actions</th></tr>
       ${mine.map(({c,i})=>`<tr data-drag-row="offers|${i}"><td>${esc(c.title||'')}</td><td>${c.code?`<code>${esc(c.code)}</code>`:'—'}</td><td>${esc(c.discount||'')}</td>
       <td>${esc(c.type||'')}</td><td>${esc(c.expiryDate||'')}${isExpired(c)?' <span class="pill red">expired</span>':''}</td>
    <td>${posCell('offers',i)}</td>
@@ -1534,7 +1592,7 @@ async function storeEditor(idx,tab){
 }
 
 /* ---------- Offers & Coupons ---------- */
-let offerQ='',offerStore='',offerPage=0,offerFilter='',offerType='';
+let offerQ='',offerStore='',offerPage=0,offerFilter='',offerType='',offerSort='';
 function viewOffers(v){syncListRoute();
   const per=perPage();
   const rows=DB.coupons.map((c,i)=>({c,i})).filter(({c})=>{
@@ -1551,8 +1609,9 @@ function viewOffers(v){syncListRoute();
     const sa=storeName(a.c.storeId||(a.c.store&&a.c.store.id)||''),sb=storeName(b.c.storeId||(b.c.store&&b.c.store.id)||'');
     return sa.localeCompare(sb)||((a.c.position??9999)-(b.c.position??9999))||(a.i-b.i);
   });
-  const pages=Math.max(1,Math.ceil(rows.length/per));if(offerPage>=pages)offerPage=pages-1;
-  const page=rows.slice(offerPage*per,offerPage*per+per);
+  const sortedOfferRows=dateSort(rows,offerSort,r=>r.c);
+  const pages=Math.max(1,Math.ceil(sortedOfferRows.length/per));if(offerPage>=pages)offerPage=pages-1;
+  const page=sortedOfferRows.slice(offerPage*per,offerPage*per+per);
   const types=[...new Set([...(DB.couponTypes||[]).map(t=>t.key),...DB.coupons.map(c=>typeKey(c.type))])].sort();
   const offerFilterLabel={'expired':'Expired offers','featured':'Featured offers','inactive':'Inactive offers'}[offerFilter];
   v.innerHTML=`<h2>Offers &amp; Coupons</h2><p class="sub">${rows.length} of ${DB.coupons.length} offers shown${offerFilterLabel?' · '+offerFilterLabel:''}. Only add codes, discounts and expiry dates you have actually checked. Order ke liye row ko <b>⠿</b> se drag karen ya position number likh kar Enter dabayen — order har store ke andar hota hai, drag ke liye pehle Store filter se ek store select karen.</p>
@@ -1564,6 +1623,7 @@ function viewOffers(v){syncListRoute();
     <option value="expired" ${offerFilter==='expired'?'selected':''}>Expired only</option>
     <option value="featured" ${offerFilter==='featured'?'selected':''}>Featured only</option>
     <option value="active" ${offerFilter==='active'?'selected':''}>Active only</option><option value="inactive" ${offerFilter==='inactive'?'selected':''}>Inactive only</option></select>
+   ${sortSelectHTML('fsort',offerSort)}
    <span class="spacer"></span><button class="btn alt" id="add-multiple">Add multiple coupons</button><button class="btn" id="add-offer">+ New Coupon</button></div>
   <div class="bulkbar" style="margin-bottom:12px"><b>Bulk actions:</b>
    <select id="bulk-action"><option value="">Choose action</option><option value="feature">Feature selected</option><option value="unfeature">Unfeature selected</option><option value="activate">Activate selected</option><option value="deactivate">Deactivate selected</option><option value="delete">Delete selected</option></select>
@@ -1577,6 +1637,7 @@ function viewOffers(v){syncListRoute();
    <td>${esc(c.discount||'')}</td>
    <td>${typeBadge(c.type||'SALE')}</td>
    <td>${esc(c.expiryDate||'')}${isExpired(c)?' <span class="pill red">expired</span>':''}</td>
+   <td>${addedCell(c)}</td>
    <td>${posCell('offers',i)}</td>
    <td>${c.status==='inactive'?'<span class="pill red">inactive</span>':'<span class="pill green">active</span>'}</td>
    <td><input type="checkbox" data-feat="${i}" ${isFeatured(c)?'checked':''}></td>
@@ -1592,6 +1653,7 @@ function viewOffers(v){syncListRoute();
   {const inp=$('#fstore-search');inp.value=offerStore?storeName(offerStore):'';inp.onchange=()=>{offerStore=storeIdFromName(inp.value);offerPage=0;render()}}
   $('#ftype').onchange=e=>{offerType=e.target.value;offerPage=0;render()};
   $('#ffilter').onchange=e=>{offerFilter=e.target.value;offerPage=0;render()};
+  $('#fsort').onchange=e=>{offerSort=e.target.value;offerPage=0;render()};
   $('#prev').onclick=()=>{offerPage--;render()};$('#next').onclick=()=>{offerPage++;render()};
   $('#save-feat').onclick=async()=>{v.querySelectorAll('[data-feat]').forEach(c=>setFeatured(DB.coupons[+c.dataset.feat],c.checked));try{await save('coupons','Featured offers');render()}catch(e){msg(e.message,'err')}};
   const bulkBoxes=()=>[...v.querySelectorAll('[data-bulk]:checked')];
@@ -1960,22 +2022,24 @@ async function pageEditor(file,label,backFn,opts={}){
 }
 
 /* ---------- Blog ---------- */
-let blogQ='',blogStatus='';
+let blogQ='',blogStatus='',blogSort='';
 function viewBlog(v){syncListRoute();
-  const blogRows=DB.blogs.map((b,i)=>({b,i})).filter(({b})=>(!blogStatus||(b.status||'published')===blogStatus)&&(!blogQ||((b.title||'')+' '+(b.category||'')).toLowerCase().includes(blogQ)));
+  const blogRows=dateSort(DB.blogs.map((b,i)=>({b,i})).filter(({b})=>(!blogStatus||(b.status||'published')===blogStatus)&&(!blogQ||((b.title||'')+' '+(b.category||'')).toLowerCase().includes(blogQ))),blogSort,r=>r.b);
   v.innerHTML=`<div class="page-head"><h2>Blog</h2><button class="btn" id="add-blog-top">+ New Post</button></div><p class="sub">${blogRows.length} of ${DB.blogs.length} blog posts. Edit opens the full post editor: content with images, featured image, FAQs, SEO, slug, tags, publish status.</p>
   <div class="panel"><div class="toolbar"><input id="q" placeholder="Search blog posts..." value="${esc(blogQ)}">
   <select id="fstatus"><option value="">All statuses</option><option value="published" ${blogStatus==='published'?'selected':''}>Published</option><option value="draft" ${blogStatus==='draft'?'selected':''}>Draft</option></select>
+  ${sortSelectHTML('fsort',blogSort)}
   <span class="spacer"></span><button class="btn" id="add-blog">+ New blog post</button></div>
-  <table><tr><th>Image</th><th>Title</th><th>Category</th><th>Date</th><th>Status</th><th>Actions</th></tr>
+  <table><tr><th>Image</th><th>Title</th><th>Category</th><th>Added</th><th>Status</th><th>Actions</th></tr>
   ${blogRows.map(({b,i})=>`<tr><td>${b.image?`<img class="logo" src="${esc(b.image)}" alt="" onerror="this.style.display='none'">`:''}</td>
-  <td><b>${esc(b.title||'')}</b><br><small>${esc(b.url||b.slug||'')}</small></td><td>${esc(b.category||'')}</td><td>${esc(b.date||'')}</td>
+  <td><b>${esc(b.title||'')}</b><br><small>${esc(b.url||b.slug||'')}</small></td><td>${esc(b.category||'')}</td><td>${addedCell(b)}${b.date?`<br><small>${esc(b.date)}</small>`:''}</td>
   <td>${b.status==='draft'?'<span class="pill amber">draft</span>':'<span class="pill green">published</span>'}</td>
   <td style="white-space:nowrap"><button class="btn small" data-edit="${i}">Edit post</button>
   <button class="btn danger small" data-del="${i}">Delete</button></td></tr>`).join('')}
   </table></div>`;
   $('#q').oninput=e=>{blogQ=e.target.value.toLowerCase();render();const q=$('#q');q.focus();q.setSelectionRange(q.value.length,q.value.length)};
   $('#fstatus').onchange=e=>{blogStatus=e.target.value;render()};
+  $('#fsort').onchange=e=>{blogSort=e.target.value;render()};
   $('#add-blog').onclick=()=>blogEditor(null);
   $('#add-blog-top').onclick=()=>blogEditor(null);
   v.querySelectorAll('[data-edit]').forEach(b=>b.onclick=()=>blogEditor(+b.dataset.edit));
@@ -2676,34 +2740,69 @@ async function viewRedirects(v){
   draw();
 }
 
-/* ---------- Activity Log ---------- */
-let activityQ='',activityUser='';
+/* ---------- Activity Log + User Report ---------- */
+let activityQ='',activityUser='',activityMonth='',activityType='',activityAction='';
 async function viewActivity(v){
-  v.innerHTML=`<h2>Activity Log</h2><p class="sub">Latest changes to the site repository. Every panel save appears here with who made it.</p>
-  <div class="panel" id="act">Loading...</div>`;
+  v.innerHTML=`<h2>Activity Log &amp; User Report</h2><p class="sub">Har add, update aur delete yahan record hota hai: kis user ne, kis date ko, kya kiya. Month aur user select karke report dekhen ke kis ne kitne stores, offers aur blogs add, update ya delete kiye.</p>
+  <div class="panel" id="act-report">Loading report...</div>
+  <div class="panel" id="act">Loading activity...</div>
+  <div class="panel"><h3>Recent repository commits</h3><div id="act-commits">Loading...</div></div>`;
   try{
-    ACTIVITY=(await api({action:'activity'})).commits;
-    const users=[...new Set(ACTIVITY.map(c=>{
-      const m=String(c.message||'').match(/\(by ([^)]+)\)/);return m?m[1]:c.author;
-    }).filter(Boolean))].sort();
+    const events=(await loadActivityLog(true)).slice().sort((a,b)=>String(b.at).localeCompare(String(a.at)));
+    const users=[...new Set(events.map(e=>e.user).filter(Boolean))].sort();
+    if(!activityMonth){const n=new Date();activityMonth=n.getFullYear()+'-'+String(n.getMonth()+1).padStart(2,'0')}
     const draw=()=>{
-      const rows=ACTIVITY.filter(c=>{
-        const m=String(c.message||'').match(/\(by ([^)]+)\)/);const user=m?m[1]:c.author;
-        if(activityUser&&user!==activityUser)return false;
-        return !activityQ||(c.message+' '+user+' '+c.sha).toLowerCase().includes(activityQ);
+      const inMonth=events.filter(e=>!activityMonth||String(e.at||'').startsWith(activityMonth));
+      const reportUsers=activityUser?[activityUser]:users;
+      const cell=(u,type,action)=>inMonth.filter(e=>e.user===u&&e.type===type&&e.action===action).length;
+      const monthLabel=activityMonth?new Date(activityMonth+'-02T00:00:00').toLocaleDateString('en-GB',{month:'long',year:'numeric'}):'All time';
+      $('#act-report').innerHTML=`<h3>User report — ${esc(monthLabel)}</h3>
+      <div class="toolbar">
+       <label>Month <input type="month" id="fmonth" value="${esc(activityMonth)}" style="width:auto;margin:0"></label>
+       <button class="btn alt small" id="fall-months">All time</button>
+       <select id="fuser"><option value="">All users</option>${users.map(u=>`<option ${activityUser===u?'selected':''}>${esc(u)}</option>`).join('')}</select>
+      </div>
+      <div style="overflow:auto"><table class="report-table"><tr><th>User</th>
+       <th class="num">Stores added</th><th class="num">Stores updated</th><th class="num">Stores deleted</th>
+       <th class="num">Offers added</th><th class="num">Offers updated</th><th class="num">Offers deleted</th>
+       <th class="num">Blogs added</th><th class="num">Blogs updated</th><th class="num">Blogs deleted</th>
+       <th class="num">Total actions</th></tr>
+      ${reportUsers.map(u=>`<tr><td><b>${esc(u)}</b></td>
+       <td class="num">${cell(u,'store','add')}</td><td class="num">${cell(u,'store','update')}</td><td class="num">${cell(u,'store','delete')}</td>
+       <td class="num">${cell(u,'offer','add')}</td><td class="num">${cell(u,'offer','update')}</td><td class="num">${cell(u,'offer','delete')}</td>
+       <td class="num">${cell(u,'blog','add')}</td><td class="num">${cell(u,'blog','update')}</td><td class="num">${cell(u,'blog','delete')}</td>
+       <td class="num"><b>${inMonth.filter(e=>e.user===u).length}</b></td></tr>`).join('')||'<tr><td colspan="11">Abhi koi activity record nahi hai. Naye add/update/delete yahan aayenge.</td></tr>'}
+      </table></div>
+      <p class="sub" style="margin:10px 0 0">Tracking ${events.length?'shuru ho chuki hai':'abhi shuru hogi'} — is se pehle ke purane records ki date system mein nahi hai, wo lists mein "Date not recorded" dikhte hain.</p>`;
+      const rows=events.filter(e=>{
+        if(activityMonth&&!String(e.at||'').startsWith(activityMonth))return false;
+        if(activityUser&&e.user!==activityUser)return false;
+        if(activityType&&e.type!==activityType)return false;
+        if(activityAction&&e.action!==activityAction)return false;
+        return !activityQ||((e.name||'')+' '+(e.id||'')+' '+(e.user||'')).toLowerCase().includes(activityQ);
       });
-      $('#act').innerHTML=`<div class="toolbar"><input id="q" placeholder="Search action or item..." value="${esc(activityQ)}">
-      <select id="fuser"><option value="">All users</option>${users.map(u=>`<option ${activityUser===u?'selected':''}>${esc(u)}</option>`).join('')}</select></div>
-      <table><tr><th>Date / time</th><th>User</th><th>Action / item</th><th>Commit</th></tr>
-      ${rows.map(c=>{const m=String(c.message||'').match(/\(by ([^)]+)\)/);const user=m?m[1]:c.author;
-        return `<tr><td>${esc(c.date?new Date(c.date).toLocaleString():'')}</td><td>${esc(user||'')}</td>
-        <td>${esc(c.message)}</td><td><code>${esc(c.sha)}</code></td></tr>`}).join('')||'<tr><td colspan="4">No activity matches.</td></tr>'}
-      </table>`;
-      $('#q').oninput=e=>{activityQ=e.target.value.toLowerCase();draw();const q=$('#q');q.focus();q.setSelectionRange(q.value.length,q.value.length)};
+      $('#act').innerHTML=`<h3>Activity (${rows.length})</h3>
+      <div class="toolbar"><input id="q" placeholder="Search item or user..." value="${esc(activityQ)}">
+      <select id="ftype"><option value="">All types</option>${['store','offer','blog','product','category','network','page'].map(t=>`<option value="${t}" ${activityType===t?'selected':''}>${t}</option>`).join('')}</select>
+      <select id="faction"><option value="">All actions</option>${['add','update','delete'].map(a=>`<option value="${a}" ${activityAction===a?'selected':''}>${a}</option>`).join('')}</select></div>
+      <div style="overflow:auto"><table><tr><th>Date / time</th><th>User</th><th>Action</th><th>Type</th><th>Item</th></tr>
+      ${rows.slice(0,300).map(e=>`<tr><td style="white-space:nowrap">${esc(e.at?new Date(e.at).toLocaleString('en-GB',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'}):'')}</td>
+        <td>${esc(e.user||'')}</td><td class="act-${esc(e.action)}">${esc(e.action)}</td><td>${esc(e.type)}</td>
+        <td>${esc(e.name||e.id||'')}</td></tr>`).join('')||'<tr><td colspan="5">Is filter mein koi activity nahi hai.</td></tr>'}
+      </table></div>${rows.length>300?'<p class="sub">Pehli 300 entries dikh rahi hain, filter se kam karen.</p>':''}`;
+      $('#fmonth').onchange=e=>{activityMonth=e.target.value;draw()};
+      $('#fall-months').onclick=()=>{activityMonth='';draw()};
       $('#fuser').onchange=e=>{activityUser=e.target.value;draw()};
+      $('#q').oninput=e=>{activityQ=e.target.value.toLowerCase();draw();const q=$('#q');q.focus();q.setSelectionRange(q.value.length,q.value.length)};
+      $('#ftype').onchange=e=>{activityType=e.target.value;draw()};
+      $('#faction').onchange=e=>{activityAction=e.target.value;draw()};
     };
     draw();
-  }catch(e){$('#act').innerHTML=`<div class="msg err">${esc(e.message)}</div>`}
+  }catch(e){$('#act-report').innerHTML=`<div class="msg err">${esc(e.message)}</div>`;$('#act').innerHTML=''}
+  try{
+    ACTIVITY=(await api({action:'activity'})).commits;
+    $('#act-commits').innerHTML=activityTable(ACTIVITY.slice(0,15));
+  }catch(e){$('#act-commits').textContent='Could not load commits: '+e.message}
 }
 
 /* ---------- Backup & Restore ---------- */
