@@ -1,5 +1,181 @@
 [
   {
+    "id": "speero-1798366136595-0",
+    "storeId": "speero",
+    "store": {
+      "id": "speero",
+      "name": "Speero",
+      "logo": "/assets/stores/speero/logo.webp"
+    },
+    "type": "deal",
+    "title": "92% Off Computer Inspection/Diagnostics in Riyadh — SAR 25 was SAR 300",
+    "code": "",
+    "discount": "92% OFF",
+    "description": "Riyadh centre-specific deal: computer diagnostics and fault identification for SAR 25 instead of SAR 300. Check centre and terms on Speero before paying.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://speero.net/?lang=en",
+    "affiliateUrl": "https://speero.net/?lang=en",
+    "url": "https://speero.net/?lang=en",
+    "createdAt": "2026-12-27T10:08:57.133Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "speero-1798366136595-1",
+    "storeId": "speero",
+    "store": {
+      "id": "speero",
+      "name": "Speero",
+      "logo": "/assets/stores/speero/logo.webp"
+    },
+    "type": "deal",
+    "title": "79% Off Comprehensive Inspection in Riyadh — SAR 150 was SAR 700",
+    "code": "",
+    "discount": "79% OFF",
+    "description": "Riyadh centre-specific deal: comprehensive inspection for SAR 150 instead of SAR 700. Check centre and terms on Speero before paying.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://speero.net/?lang=en",
+    "affiliateUrl": "https://speero.net/?lang=en",
+    "url": "https://speero.net/?lang=en",
+    "createdAt": "2026-12-27T10:08:57.133Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "speero-1798366136595-2",
+    "storeId": "speero",
+    "store": {
+      "id": "speero",
+      "name": "Speero",
+      "logo": "/assets/stores/speero/logo.webp"
+    },
+    "type": "deal",
+    "title": "56% Off Thermal Insulation Tinting (10-Year Warranty) in Riyadh — from SAR 399 was SAR 900",
+    "code": "",
+    "discount": "56% OFF",
+    "description": "Riyadh centre-specific deal: thermal insulation tinting with 10-year warranty from SAR 399 instead of SAR 900.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://speero.net/?lang=en",
+    "affiliateUrl": "https://speero.net/?lang=en",
+    "url": "https://speero.net/?lang=en",
+    "createdAt": "2026-12-27T10:08:57.133Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "speero-1798366136595-3",
+    "storeId": "speero",
+    "store": {
+      "id": "speero",
+      "name": "Speero",
+      "logo": "/assets/stores/speero/logo.webp"
+    },
+    "type": "deal",
+    "title": "51% Off Brake Pads Change with Hub Turning in Riyadh — SAR 110 was SAR 225",
+    "code": "",
+    "discount": "51% OFF",
+    "description": "Riyadh centre-specific deal: brake pads change with hub skimming/turning for SAR 110 instead of SAR 225.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://speero.net/?lang=en",
+    "affiliateUrl": "https://speero.net/?lang=en",
+    "url": "https://speero.net/?lang=en",
+    "createdAt": "2026-12-27T10:08:57.133Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "speero-1798366136595-4",
+    "storeId": "speero",
+    "store": {
+      "id": "speero",
+      "name": "Speero",
+      "logo": "/assets/stores/speero/logo.webp"
+    },
+    "type": "deal",
+    "title": "50% Off 3 Layers Nano Ceramic in Jeddah — from SAR 800 was SAR 1,600",
+    "code": "",
+    "discount": "50% OFF",
+    "description": "Jeddah centre-specific deal: 3 layers of exterior nano ceramic protection from SAR 800 instead of SAR 1,600.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://speero.net/?lang=en",
+    "affiliateUrl": "https://speero.net/?lang=en",
+    "url": "https://speero.net/?lang=en",
+    "createdAt": "2026-12-27T10:08:57.133Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "speero-1798366136595-5",
+    "storeId": "speero",
+    "store": {
+      "id": "speero",
+      "name": "Speero",
+      "logo": "/assets/stores/speero/logo.webp"
+    },
+    "type": "deal",
+    "title": "48% Off Exterior Polishing in Riyadh — SAR 494 was SAR 950",
+    "code": "",
+    "discount": "48% OFF",
+    "description": "Riyadh centre-specific deal: exterior polishing with high-quality American products for SAR 494 instead of SAR 950.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://speero.net/?lang=en",
+    "affiliateUrl": "https://speero.net/?lang=en",
+    "url": "https://speero.net/?lang=en",
+    "createdAt": "2026-12-27T10:08:57.133Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "speero-1798366136595-6",
+    "storeId": "speero",
+    "store": {
+      "id": "speero",
+      "name": "Speero",
+      "logo": "/assets/stores/speero/logo.webp"
+    },
+    "type": "deal",
+    "title": "40% Off Engine Tuning in Riyadh — from SAR 345 was SAR 575",
+    "code": "",
+    "discount": "40% OFF",
+    "description": "Riyadh centre-specific deal: engine tuning/cleaning from SAR 345 instead of SAR 575.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://speero.net/?lang=en",
+    "affiliateUrl": "https://speero.net/?lang=en",
+    "url": "https://speero.net/?lang=en",
+    "createdAt": "2026-12-27T10:08:57.133Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "speero-1798366136595-7",
+    "storeId": "speero",
+    "store": {
+      "id": "speero",
+      "name": "Speero",
+      "logo": "/assets/stores/speero/logo.webp"
+    },
+    "type": "deal",
+    "title": "25% Off Brake Pad, Fuel Filter & Spark Plug Deals in Riyadh",
+    "code": "",
+    "discount": "25% OFF",
+    "description": "Riyadh centre-specific deals: 25% off selected brake pad, fuel filter and spark plug change services. Check live centre prices on Speero.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://speero.net/?lang=en",
+    "affiliateUrl": "https://speero.net/?lang=en",
+    "url": "https://speero.net/?lang=en",
+    "createdAt": "2026-12-27T10:08:57.133Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "theeb-sa-1798365497522-0",
     "storeId": "theeb-sa",
     "store": {
