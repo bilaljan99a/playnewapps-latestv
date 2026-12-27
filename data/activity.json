@@ -10685,5 +10685,13 @@
   "type": "category",
   "id": "transport",
   "name": "Transport"
+ },
+ {
+  "at": "2026-12-27T09:43:18.496Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "store",
+  "id": "yelo",
+  "name": "Yelo"
  }
 ]
