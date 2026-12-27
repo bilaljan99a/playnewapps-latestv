@@ -1,5 +1,159 @@
 [
   {
+    "id": "morni-1798366620228-0",
+    "storeId": "morni",
+    "store": {
+      "id": "morni",
+      "name": "Morni",
+      "logo": "/assets/stores/morni/logo.svg"
+    },
+    "type": "deal",
+    "title": "Annual Roadside Assistance Membership at Morni",
+    "code": "",
+    "discount": "DEAL",
+    "description": "One payment for a full year; covered roadside services can then be requested free of charge. Check in-app price and covered services.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://morni.com/en",
+    "affiliateUrl": "https://morni.com/en",
+    "url": "https://morni.com/en",
+    "createdAt": "2026-12-27T10:17:00.792Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "morni-1798366620228-1",
+    "storeId": "morni",
+    "store": {
+      "id": "morni",
+      "name": "Morni",
+      "logo": "/assets/stores/morni/logo.svg"
+    },
+    "type": "deal",
+    "title": "24/7 Roadside Assistance On Demand Across Saudi Arabia",
+    "code": "",
+    "discount": "24/7",
+    "description": "On-demand roadside assistance, inside and outside cities in all Saudi regions, pay per service.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://morni.com/en",
+    "affiliateUrl": "https://morni.com/en",
+    "url": "https://morni.com/en",
+    "createdAt": "2026-12-27T10:17:00.792Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "morni-1798366620228-2",
+    "storeId": "morni",
+    "store": {
+      "id": "morni",
+      "name": "Morni",
+      "logo": "/assets/stores/morni/logo.svg"
+    },
+    "type": "deal",
+    "title": "Towing for All Vehicle Types with Morni Assist",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Professional towing for all vehicle types, including regular, hydraulic flatbed, covered flatbed and winch options.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://morni.com/en",
+    "affiliateUrl": "https://morni.com/en",
+    "url": "https://morni.com/en",
+    "createdAt": "2026-12-27T10:17:00.792Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "morni-1798366620228-3",
+    "storeId": "morni",
+    "store": {
+      "id": "morni",
+      "name": "Morni",
+      "logo": "/assets/stores/morni/logo.svg"
+    },
+    "type": "deal",
+    "title": "Battery, Tyre, Fuel, Lockout & Winching Help",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Battery jump start, tyre repair/replacement and spare installation, emergency fuel, lockout help and winching.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://morni.com/en",
+    "affiliateUrl": "https://morni.com/en",
+    "url": "https://morni.com/en",
+    "createdAt": "2026-12-27T10:17:00.792Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "morni-1798366620228-4",
+    "storeId": "morni",
+    "store": {
+      "id": "morni",
+      "name": "Morni",
+      "logo": "/assets/stores/morni/logo.svg"
+    },
+    "type": "deal",
+    "title": "Morni Care Maintenance & Repairs with Parts Warranty",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Scheduled maintenance, diagnostics and repairs with genuine/high-quality parts with warranty, inspections and detailing.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://morni.com/en",
+    "affiliateUrl": "https://morni.com/en",
+    "url": "https://morni.com/en",
+    "createdAt": "2026-12-27T10:17:00.792Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "morni-1798366620228-5",
+    "storeId": "morni",
+    "store": {
+      "id": "morni",
+      "name": "Morni",
+      "logo": "/assets/stores/morni/logo.svg"
+    },
+    "type": "deal",
+    "title": "Morni Auction Inspected Vehicles & Online Bidding",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Inspected vehicles with detailed reports, online bidding, secure payment, delivery/collection and transfer handling.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://morni.com/en",
+    "affiliateUrl": "https://morni.com/en",
+    "url": "https://morni.com/en",
+    "createdAt": "2026-12-27T10:17:00.792Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "morni-1798366620228-6",
+    "storeId": "morni",
+    "store": {
+      "id": "morni",
+      "name": "Morni",
+      "logo": "/assets/stores/morni/logo.svg"
+    },
+    "type": "deal",
+    "title": "Free Morni App Download",
+    "code": "",
+    "discount": "FREE",
+    "description": "Download the Morni app free on App Store/Google Play; services and membership are paid. Pay cash/card/Apple Pay/mada. Call 920003922.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://morni.com/en",
+    "affiliateUrl": "https://morni.com/en",
+    "url": "https://morni.com/en",
+    "createdAt": "2026-12-27T10:17:00.792Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "speero-1798366136595-0",
     "storeId": "speero",
     "store": {
