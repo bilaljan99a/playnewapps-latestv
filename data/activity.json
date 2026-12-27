@@ -10485,5 +10485,13 @@
   "type": "category",
   "id": "airlines",
   "name": "Airlines"
+ },
+ {
+  "at": "2026-12-27T09:08:43.858Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "store",
+  "id": "turkish-airlines",
+  "name": "Turkish Airlines"
  }
 ]
