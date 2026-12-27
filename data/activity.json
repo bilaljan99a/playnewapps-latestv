@@ -10333,5 +10333,37 @@
   "type": "page",
   "id": "randb-fashion-coupons.html",
   "name": "R&B Fashion Coupon Code & Saudi Fashion Deals | PlayNewApps"
+ },
+ {
+  "at": "2026-12-27T07:36:23.067Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "women",
+  "name": "Women"
+ },
+ {
+  "at": "2026-12-27T07:36:23.067Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "men",
+  "name": "Men"
+ },
+ {
+  "at": "2026-12-27T07:36:23.067Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "kids",
+  "name": "Kids"
+ },
+ {
+  "at": "2026-12-27T07:36:23.067Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "footwear",
+  "name": "Footwear"
  }
 ]
