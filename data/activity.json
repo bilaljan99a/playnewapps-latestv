@@ -10973,5 +10973,29 @@
   "type": "page",
   "id": "morni-coupons.html",
   "name": "Morni Coupon Code & Roadside Assistance Deals in Saudi Arabia | PlayNewApps"
+ },
+ {
+  "at": "2026-12-27T10:13:58.568Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "roadside-assistance",
+  "name": "Roadside Assistance"
+ },
+ {
+  "at": "2026-12-27T10:13:58.568Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "auto-services",
+  "name": "Auto Services"
+ },
+ {
+  "at": "2026-12-27T10:13:58.568Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "car-maintenance",
+  "name": "Car Maintenance"
  }
 ]
