@@ -10877,5 +10877,21 @@
   "type": "page",
   "id": "speero-coupons.html",
   "name": "Speero Coupon Code & Car Parts Deals in Saudi Arabia | PlayNewApps"
+ },
+ {
+  "at": "2026-12-27T10:04:47.036Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "auto-parts",
+  "name": "Auto Parts"
+ },
+ {
+  "at": "2026-12-27T10:04:47.036Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "car-services",
+  "name": "Car Services"
  }
 ]
