@@ -10669,5 +10669,21 @@
   "type": "page",
   "id": "yelo-coupons.html",
   "name": "Yelo Coupon Code & Car Rental Deals in Saudi Arabia | PlayNewApps"
+ },
+ {
+  "at": "2026-12-27T09:43:15.593Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "car-rental",
+  "name": "Car Rental"
+ },
+ {
+  "at": "2026-12-27T09:43:15.593Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "transport",
+  "name": "Transport"
  }
 ]
