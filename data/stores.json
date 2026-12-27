@@ -8411,7 +8411,7 @@
         "answer": "Prices are shown in Saudi riyals (SAR)."
       }
     ],
-    "logo": "https://www.expedia.sa/_dms/header/logo.svg?locale=en_US&siteid=77&2",
+    "logo": "/assets/stores/expedia/logo.svg",
     "website": "https://www.expedia.sa",
     "storeUrl": "/expedia-coupons",
     "affiliateLink": "",
@@ -8431,7 +8431,9 @@
     "isFeatured": false,
     "createdAt": "2026-12-26T07:00:00.000Z",
     "createdBy": "bilaljan99a@gmail.com",
-    "position": 128
+    "position": 128,
+    "updatedAt": "2026-12-27T07:22:32.386Z",
+    "updatedBy": "bilaljan99a@gmail.com"
   },
   {
     "id": "lumi",
