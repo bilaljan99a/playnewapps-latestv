@@ -308,5 +308,25 @@
     "count": 0,
     "createdAt": "2026-12-27T09:43:15.593Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "auto-parts",
+    "slug": "auto-parts",
+    "name": "Auto Parts",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-27T10:04:47.036Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "car-services",
+    "slug": "car-services",
+    "name": "Car Services",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-27T10:04:47.036Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
