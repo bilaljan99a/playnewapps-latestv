@@ -10229,5 +10229,53 @@
   "type": "store",
   "id": "lumi",
   "name": "Lumi"
+ },
+ {
+  "at": "2026-12-27T07:11:50.155Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "offer",
+  "id": "lumi-1798273065108-0",
+  "name": "40% Off Luxury Cars at Lumi"
+ },
+ {
+  "at": "2026-12-27T07:11:50.155Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "offer",
+  "id": "lumi-1798273065108-1",
+  "name": "35% Off Family Cars at Lumi"
+ },
+ {
+  "at": "2026-12-27T07:11:50.155Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "offer",
+  "id": "lumi-1798273065108-2",
+  "name": "20% Off Economy and Midsize Cars"
+ },
+ {
+  "at": "2026-12-27T07:11:50.155Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "offer",
+  "id": "lumi-1798273065108-3",
+  "name": "20% Off Economy Cars in Northern Branches"
+ },
+ {
+  "at": "2026-12-27T07:11:50.155Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "offer",
+  "id": "lumi-1798273065108-4",
+  "name": "20% Off Pick-up Trucks in Western Branches"
+ },
+ {
+  "at": "2026-12-27T07:11:50.155Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "offer",
+  "id": "lumi-1798273065108-5",
+  "name": "10% Off with Free Unlimited KMs"
  }
 ]
