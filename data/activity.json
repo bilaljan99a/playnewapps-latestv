@@ -10893,5 +10893,13 @@
   "type": "category",
   "id": "car-services",
   "name": "Car Services"
+ },
+ {
+  "at": "2026-12-27T10:04:50.087Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "store",
+  "id": "speero",
+  "name": "Speero"
  }
 ]
