@@ -1,5 +1,159 @@
 [
   {
+    "id": "randb-fashion-1798357436519-0",
+    "storeId": "randb-fashion",
+    "store": {
+      "id": "randb-fashion",
+      "name": "R&B Fashion",
+      "logo": "/assets/stores/randbfashion/logo.svg"
+    },
+    "type": "deal",
+    "title": "20% Off Your First R&B App Order in Saudi Arabia",
+    "code": "",
+    "discount": "20% OFF",
+    "description": "Get 20% off your first order in the official R&B app, as advertised on the official Saudi website. Check the current app terms before ordering.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.randbfashion.com/en_sa",
+    "affiliateUrl": "https://www.randbfashion.com/en_sa",
+    "url": "https://www.randbfashion.com/en_sa",
+    "createdAt": "2026-12-27T07:43:58.964Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "randb-fashion-1798357436519-1",
+    "storeId": "randb-fashion",
+    "store": {
+      "id": "randb-fashion",
+      "name": "R&B Fashion",
+      "logo": "/assets/stores/randbfashion/logo.svg"
+    },
+    "type": "deal",
+    "title": "Free Delivery on R&B Orders Above SAR 50 in Saudi Arabia",
+    "code": "",
+    "discount": "FREE DELIVERY",
+    "description": "Free delivery on orders above SAR 50, as advertised on the official R&B Saudi website. Confirm the threshold at checkout for your address.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.randbfashion.com/en_sa",
+    "affiliateUrl": "https://www.randbfashion.com/en_sa",
+    "url": "https://www.randbfashion.com/en_sa",
+    "createdAt": "2026-12-27T07:43:58.964Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "randb-fashion-1798357436519-2",
+    "storeId": "randb-fashion",
+    "store": {
+      "id": "randb-fashion",
+      "name": "R&B Fashion",
+      "logo": "/assets/stores/randbfashion/logo.svg"
+    },
+    "type": "deal",
+    "title": "Cash on Delivery Available at R&B Saudi Arabia",
+    "code": "",
+    "discount": "COD",
+    "description": "Pay cash on delivery when your R&B order arrives. Check any cash-on-delivery fee in the checkout total.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.randbfashion.com/en_sa",
+    "affiliateUrl": "https://www.randbfashion.com/en_sa",
+    "url": "https://www.randbfashion.com/en_sa",
+    "createdAt": "2026-12-27T07:43:58.964Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "randb-fashion-1798357436519-3",
+    "storeId": "randb-fashion",
+    "store": {
+      "id": "randb-fashion",
+      "name": "R&B Fashion",
+      "logo": "/assets/stores/randbfashion/logo.svg"
+    },
+    "type": "deal",
+    "title": "Pay Later in Instalments with Tabby at R&B",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Split eligible R&B purchases into instalments with Tabby, as listed in the official R&B app.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.randbfashion.com/en_sa",
+    "affiliateUrl": "https://www.randbfashion.com/en_sa",
+    "url": "https://www.randbfashion.com/en_sa",
+    "createdAt": "2026-12-27T07:43:58.964Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "randb-fashion-1798357436519-4",
+    "storeId": "randb-fashion",
+    "store": {
+      "id": "randb-fashion",
+      "name": "R&B Fashion",
+      "logo": "/assets/stores/randbfashion/logo.svg"
+    },
+    "type": "deal",
+    "title": "Click & Collect Your R&B Order from an R&B Store",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Order online and collect from an R&B store where available, as listed in the official app and help section.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.randbfashion.com/en_sa",
+    "affiliateUrl": "https://www.randbfashion.com/en_sa",
+    "url": "https://www.randbfashion.com/en_sa",
+    "createdAt": "2026-12-27T07:43:58.964Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "randb-fashion-1798357436519-5",
+    "storeId": "randb-fashion",
+    "store": {
+      "id": "randb-fashion",
+      "name": "R&B Fashion",
+      "logo": "/assets/stores/randbfashion/logo.svg"
+    },
+    "type": "deal",
+    "title": "14-Day Online Returns at R&B Saudi Arabia",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Return within 14 days of delivery through the online process, in original packaging with invoice and accessories. Exchanges are not offered and exclusions apply.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.randbfashion.com/en_sa",
+    "affiliateUrl": "https://www.randbfashion.com/en_sa",
+    "url": "https://www.randbfashion.com/en_sa",
+    "createdAt": "2026-12-27T07:43:58.964Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "randb-fashion-1798357436519-6",
+    "storeId": "randb-fashion",
+    "store": {
+      "id": "randb-fashion",
+      "name": "R&B Fashion",
+      "logo": "/assets/stores/randbfashion/logo.svg"
+    },
+    "type": "deal",
+    "title": "R&B App Deals with Clearer Coupon Eligibility",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Shop app deals and promotion badges with clearer coupon eligibility in the official R&B app.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.randbfashion.com/en_sa",
+    "affiliateUrl": "https://www.randbfashion.com/en_sa",
+    "url": "https://www.randbfashion.com/en_sa",
+    "createdAt": "2026-12-27T07:43:58.964Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "lumi-1798273065108-0",
     "storeId": "lumi",
     "store": {
