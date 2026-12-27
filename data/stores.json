@@ -8529,5 +8529,43 @@
     "isFeatured": false,
     "createdAt": "2026-12-27T07:36:26.388Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "turkish-airlines",
+    "name": "Turkish Airlines",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [
+      {
+        "question": "Which Saudi cities does Turkish Airlines serve?",
+        "answer": "Its official Saudi Arabia page lists Al-Qassim, Dammam, Jeddah, Medina, Riyadh, Taif and Yanbu, connecting through Istanbul."
+      },
+      {
+        "question": "How much is the Turkish Airlines student discount from Saudi Arabia?",
+        "answer": "Verified Miles&Smiles students receive 10% on flights to or from Türkiye and 15% on international flights between two destinations outside Türkiye with a layover in Türkiye, subject to eligibility and fare conditions."
+      }
+    ],
+    "logo": "/assets/stores/turkish-airlines/logo.jpg",
+    "website": "https://www.turkishairlines.com/en-sa/",
+    "storeUrl": "/turkish-airlines-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Travel",
+      "Flights",
+      "Airlines"
+    ],
+    "about": "Turkish Airlines connects Saudi travellers from Riyadh, Jeddah, Medina, Dammam, Al-Qassim, Taif and Yanbu through Istanbul to destinations worldwide, with Miles&Smiles rewards and verified student discounts.",
+    "shortDescription": "Flights from Saudi Arabia to Istanbul and worldwide, with student discounts, Miles&Smiles rewards and extra baggage options.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Turkish Airlines Coupon Code & Flight Deals from Saudi Arabia | PlayNewApps",
+    "seoDescription": "Find Turkish Airlines coupon code offers and flight deals from Saudi Arabia, including student discounts up to 15%, extra student baggage, Miles&Smiles rewards and car rental savings. Check live fare terms before booking.",
+    "focusKeyword": "Turkish Airlines coupon code Saudi Arabia",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-27T09:08:43.858Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
