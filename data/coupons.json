@@ -5,7 +5,7 @@
     "store": {
       "id": "lumi",
       "name": "Lumi",
-      "logo": "https://lumirental.com/images/svg/lumi-logo.svg"
+      "logo": "/assets/stores/lumi/logo.svg"
     },
     "type": "code",
     "title": "40% Off Luxury Cars at Lumi",
@@ -21,7 +21,9 @@
     "affiliateUrl": "https://lumirental.com/en/offers",
     "url": "https://lumirental.com/en/offers",
     "createdAt": "2026-12-26T07:00:00.000Z",
-    "createdBy": "bilaljan99a@gmail.com"
+    "createdBy": "bilaljan99a@gmail.com",
+    "updatedAt": "2026-12-27T07:11:50.155Z",
+    "updatedBy": "bilaljan99a@gmail.com"
   },
   {
     "id": "lumi-1798273065108-1",
@@ -29,7 +31,7 @@
     "store": {
       "id": "lumi",
       "name": "Lumi",
-      "logo": "https://lumirental.com/images/svg/lumi-logo.svg"
+      "logo": "/assets/stores/lumi/logo.svg"
     },
     "type": "code",
     "title": "35% Off Family Cars at Lumi",
@@ -45,7 +47,9 @@
     "affiliateUrl": "https://lumirental.com/en/offers",
     "url": "https://lumirental.com/en/offers",
     "createdAt": "2026-12-26T07:00:00.000Z",
-    "createdBy": "bilaljan99a@gmail.com"
+    "createdBy": "bilaljan99a@gmail.com",
+    "updatedAt": "2026-12-27T07:11:50.155Z",
+    "updatedBy": "bilaljan99a@gmail.com"
   },
   {
     "id": "lumi-1798273065108-2",
@@ -53,7 +57,7 @@
     "store": {
       "id": "lumi",
       "name": "Lumi",
-      "logo": "https://lumirental.com/images/svg/lumi-logo.svg"
+      "logo": "/assets/stores/lumi/logo.svg"
     },
     "type": "code",
     "title": "20% Off Economy and Midsize Cars",
@@ -69,7 +73,9 @@
     "affiliateUrl": "https://lumirental.com/en/offers",
     "url": "https://lumirental.com/en/offers",
     "createdAt": "2026-12-26T07:00:00.000Z",
-    "createdBy": "bilaljan99a@gmail.com"
+    "createdBy": "bilaljan99a@gmail.com",
+    "updatedAt": "2026-12-27T07:11:50.155Z",
+    "updatedBy": "bilaljan99a@gmail.com"
   },
   {
     "id": "lumi-1798273065108-3",
@@ -77,7 +83,7 @@
     "store": {
       "id": "lumi",
       "name": "Lumi",
-      "logo": "https://lumirental.com/images/svg/lumi-logo.svg"
+      "logo": "/assets/stores/lumi/logo.svg"
     },
     "type": "code",
     "title": "20% Off Economy Cars in Northern Branches",
@@ -93,7 +99,9 @@
     "affiliateUrl": "https://lumirental.com/en/offers",
     "url": "https://lumirental.com/en/offers",
     "createdAt": "2026-12-26T07:00:00.000Z",
-    "createdBy": "bilaljan99a@gmail.com"
+    "createdBy": "bilaljan99a@gmail.com",
+    "updatedAt": "2026-12-27T07:11:50.155Z",
+    "updatedBy": "bilaljan99a@gmail.com"
   },
   {
     "id": "lumi-1798273065108-4",
@@ -101,7 +109,7 @@
     "store": {
       "id": "lumi",
       "name": "Lumi",
-      "logo": "https://lumirental.com/images/svg/lumi-logo.svg"
+      "logo": "/assets/stores/lumi/logo.svg"
     },
     "type": "code",
     "title": "20% Off Pick-up Trucks in Western Branches",
@@ -117,7 +125,9 @@
     "affiliateUrl": "https://lumirental.com/en/offers",
     "url": "https://lumirental.com/en/offers",
     "createdAt": "2026-12-26T07:00:00.000Z",
-    "createdBy": "bilaljan99a@gmail.com"
+    "createdBy": "bilaljan99a@gmail.com",
+    "updatedAt": "2026-12-27T07:11:50.155Z",
+    "updatedBy": "bilaljan99a@gmail.com"
   },
   {
     "id": "lumi-1798273065108-5",
@@ -125,7 +135,7 @@
     "store": {
       "id": "lumi",
       "name": "Lumi",
-      "logo": "https://lumirental.com/images/svg/lumi-logo.svg"
+      "logo": "/assets/stores/lumi/logo.svg"
     },
     "type": "code",
     "title": "10% Off with Free Unlimited KMs",
@@ -141,7 +151,9 @@
     "affiliateUrl": "https://lumirental.com/en/offers",
     "url": "https://lumirental.com/en/offers",
     "createdAt": "2026-12-26T07:00:00.000Z",
-    "createdBy": "bilaljan99a@gmail.com"
+    "createdBy": "bilaljan99a@gmail.com",
+    "updatedAt": "2026-12-27T07:11:50.155Z",
+    "updatedBy": "bilaljan99a@gmail.com"
   },
   {
     "id": "expedia-1798271612913-0",
