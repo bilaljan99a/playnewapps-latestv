@@ -8567,5 +8567,40 @@
     "isFeatured": false,
     "createdAt": "2026-12-27T09:08:43.858Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "al-dakheel-oud-sa",
+    "name": "Al Dakheel Oud",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [
+      {
+        "question": "Does Al Dakheel Oud deliver across Saudi Arabia?",
+        "answer": "Yes. Its homepage states fast delivery across Saudi Arabia and the GCC, and the app describes delivery to all regions of the Kingdom with options including click and collect."
+      }
+    ],
+    "logo": "/assets/stores/al-dakheel-oud-sa/logo.png",
+    "website": "https://sa.aldakheeloud.com/en",
+    "storeUrl": "/al-dakheel-oud-sa-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Perfume",
+      "Oud",
+      "Beauty",
+      "Gifts"
+    ],
+    "about": "Al Dakheel Oud, Saudi perfumers since 1984, sells perfumes for men and women, oud and bakhour, perfume oils, hair mist, home fragrances and gift collections with delivery across Saudi Arabia and the GCC.",
+    "shortDescription": "Saudi perfumes, oud, bakhour and gift sets with Winter Offers, outlet savings, Tabby, Tamara and cash on delivery.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Al Dakheel Oud Coupon Code & Perfume Deals in Saudi Arabia | PlayNewApps",
+    "seoDescription": "Find Al Dakheel Oud coupon code offers and perfume deals in Saudi Arabia, including Winter Offers from SAR 50, outlet savings, oud and bakhour, gift sets, Tabby, Tamara and cash on delivery. Check live prices before ordering.",
+    "focusKeyword": "Al Dakheel Oud coupon code Saudi Arabia",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-27T09:23:01.993Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
