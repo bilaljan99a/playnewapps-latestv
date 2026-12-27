@@ -10277,5 +10277,13 @@
   "type": "offer",
   "id": "lumi-1798273065108-5",
   "name": "10% Off with Free Unlimited KMs"
+ },
+ {
+  "at": "2026-12-27T07:22:32.386Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "store",
+  "id": "expedia",
+  "name": "Expedia"
  }
 ]
