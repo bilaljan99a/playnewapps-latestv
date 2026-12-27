@@ -9329,7 +9329,11 @@
   },
   {
     "id": "casetify-student-unidays-15",
-    "store": "casetify",
+    "store": {
+      "id": "casetify",
+      "name": "CASETiFY",
+      "logo": "/assets/stores/casetify/logo.svg"
+    },
     "storeId": "casetify",
     "title": "15% Student & Educator Discount with UNiDAYS",
     "description": "College, university, and high school students as well as teachers receive an exclusive 15% discount code through instant UNiDAYS verification.",
@@ -9343,12 +9347,16 @@
     "link": "https://bywiola.com/g/tv8h1uy8nib68b264a762f7a77e67e/?ulp=https://www.casetify.com/promotions",
     "affiliateUrl": "https://bywiola.com/g/tv8h1uy8nib68b264a762f7a77e67e/?ulp=https://www.casetify.com/promotions",
     "url": "https://bywiola.com/g/tv8h1uy8nib68b264a762f7a77e67e/?ulp=https://www.casetify.com/promotions",
-    "expiryDate": "2026-12-31",
-    "status": "Active",
+    "expiryDate": "2027-12-31",
+    "status": "active",
     "terms": "Requires valid UNiDAYS account. Single-use code issued per checkout session.",
     "createdAt": "2026-03-15T07:00:00.000Z",
     "createdBy": "bilaljan99a@gmail.com",
-    "createdAtEstimated": true
+    "createdAtEstimated": true,
+    "image": "",
+    "isFeatured": true,
+    "updatedAt": "2026-12-27T10:50:14.684Z",
+    "updatedBy": "bilaljan99a@gmail.com"
   },
   {
     "id": "casetify-recycling-tradein-15",
