@@ -1,5 +1,160 @@
 [
   {
+    "id": "turkish-airlines-1798362796470-0",
+    "storeId": "turkish-airlines",
+    "store": {
+      "id": "turkish-airlines",
+      "name": "Turkish Airlines",
+      "logo": "/assets/stores/turkish-airlines/logo.jpg"
+    },
+    "type": "deal",
+    "title": "10% Student Discount on Flights To/From Türkiye (Miles&Smiles Student Members)",
+    "code": "",
+    "discount": "10% OFF",
+    "description": "For verified Miles&Smiles student members: 10% off flights to/from Türkiye. Log in and select Student passenger type when booking.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.turkishairlines.com/en-sa/",
+    "affiliateUrl": "https://www.turkishairlines.com/en-sa/",
+    "url": "https://www.turkishairlines.com/en-sa/",
+    "createdAt": "2026-12-27T09:13:17.128Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "turkish-airlines-1798362796470-1",
+    "storeId": "turkish-airlines",
+    "store": {
+      "id": "turkish-airlines",
+      "name": "Turkish Airlines",
+      "logo": "/assets/stores/turkish-airlines/logo.jpg"
+    },
+    "type": "deal",
+    "title": "15% Student Discount on International Flights via Türkiye (Miles&Smiles Student Members)",
+    "code": "",
+    "discount": "15% OFF",
+    "description": "For verified Miles&Smiles student members: 15% off international flights between two destinations outside Türkiye with a layover in Türkiye.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.turkishairlines.com/en-sa/",
+    "affiliateUrl": "https://www.turkishairlines.com/en-sa/",
+    "url": "https://www.turkishairlines.com/en-sa/",
+    "createdAt": "2026-12-27T09:13:17.128Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "turkish-airlines-1798362796470-2",
+    "storeId": "turkish-airlines",
+    "store": {
+      "id": "turkish-airlines",
+      "name": "Turkish Airlines",
+      "logo": "/assets/stores/turkish-airlines/logo.jpg"
+    },
+    "type": "deal",
+    "title": "Student Extra Baggage 40kg / 2x23kg (Miles&Smiles Student Members)",
+    "code": "",
+    "discount": "40KG",
+    "description": "For verified Miles&Smiles student members: checked baggage of 40kg, or 2x23kg where the piece concept applies.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.turkishairlines.com/en-sa/",
+    "affiliateUrl": "https://www.turkishairlines.com/en-sa/",
+    "url": "https://www.turkishairlines.com/en-sa/",
+    "createdAt": "2026-12-27T09:13:17.128Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "turkish-airlines-1798362796470-3",
+    "storeId": "turkish-airlines",
+    "store": {
+      "id": "turkish-airlines",
+      "name": "Turkish Airlines",
+      "logo": "/assets/stores/turkish-airlines/logo.jpg"
+    },
+    "type": "deal",
+    "title": "Student First Change Free on International Ticket (Miles&Smiles Student Members)",
+    "code": "",
+    "discount": "FREE CHANGE",
+    "description": "For verified Miles&Smiles student members: first change free on an international student ticket; fare difference may apply.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.turkishairlines.com/en-sa/",
+    "affiliateUrl": "https://www.turkishairlines.com/en-sa/",
+    "url": "https://www.turkishairlines.com/en-sa/",
+    "createdAt": "2026-12-27T09:13:17.128Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "turkish-airlines-1798362796470-4",
+    "storeId": "turkish-airlines",
+    "store": {
+      "id": "turkish-airlines",
+      "name": "Turkish Airlines",
+      "logo": "/assets/stores/turkish-airlines/logo.jpg"
+    },
+    "type": "deal",
+    "title": "35% Off Avis/Budget Car Rental in Türkiye for Turkish Airlines Passengers + up to 4,000 Miles",
+    "code": "",
+    "discount": "35% OFF",
+    "description": "For Turkish Airlines passengers: up to 35% off Avis/Budget car rental in Türkiye, with Miles&Smiles members earning up to 4,000 Miles on eligible rentals.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.turkishairlines.com/en-sa/",
+    "affiliateUrl": "https://www.turkishairlines.com/en-sa/",
+    "url": "https://www.turkishairlines.com/en-sa/",
+    "expiryDate": "2026-12-31",
+    "createdAt": "2026-12-27T09:13:17.128Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "turkish-airlines-1798362796470-5",
+    "storeId": "turkish-airlines",
+    "store": {
+      "id": "turkish-airlines",
+      "name": "Turkish Airlines",
+      "logo": "/assets/stores/turkish-airlines/logo.jpg"
+    },
+    "type": "deal",
+    "title": "Miles&Smiles: Earn Miles, Extra Baggage and Cabin Upgrade Options (Members)",
+    "code": "",
+    "discount": "DEAL",
+    "description": "For Miles&Smiles members: earn Miles as you fly, with extra baggage and cabin upgrade options.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.turkishairlines.com/en-sa/",
+    "affiliateUrl": "https://www.turkishairlines.com/en-sa/",
+    "url": "https://www.turkishairlines.com/en-sa/",
+    "createdAt": "2026-12-27T09:13:17.128Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "turkish-airlines-1798362796470-6",
+    "storeId": "turkish-airlines",
+    "store": {
+      "id": "turkish-airlines",
+      "name": "Turkish Airlines",
+      "logo": "/assets/stores/turkish-airlines/logo.jpg"
+    },
+    "type": "deal",
+    "title": "Turkish Airlines Holidays: 500 Miles + 500 Status Miles per TRY 10,000 (Eligible Packages)",
+    "code": "",
+    "discount": "DEAL",
+    "description": "For eligible Turkish Airlines Holidays packages: 500 Miles + 500 Status Miles per TRY 10,000 spent, with free cancellation up to 30 days before on eligible packages.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.turkishairlines.com/en-sa/",
+    "affiliateUrl": "https://www.turkishairlines.com/en-sa/",
+    "url": "https://www.turkishairlines.com/en-sa/",
+    "createdAt": "2026-12-27T09:13:17.128Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "randb-fashion-1798357436519-0",
     "storeId": "randb-fashion",
     "store": {
