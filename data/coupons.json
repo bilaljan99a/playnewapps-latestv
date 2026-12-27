@@ -1,5 +1,159 @@
 [
   {
+    "id": "aldo-1798367135849-0",
+    "storeId": "aldo",
+    "store": {
+      "id": "aldo",
+      "name": "Aldo",
+      "logo": "/assets/stores/aldo/logo.png"
+    },
+    "type": "deal",
+    "title": "Up to 60% Off Aldo Sale — Selected Styles",
+    "code": "",
+    "discount": "UP TO 60% OFF",
+    "description": "Aldo Sale on selected women's and men's styles while stocks last; some styles sold out/low stock.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://aldo.com.sa/en",
+    "affiliateUrl": "https://aldo.com.sa/en",
+    "url": "https://aldo.com.sa/en",
+    "createdAt": "2026-12-27T10:25:36.393Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "aldo-1798367135849-1",
+    "storeId": "aldo",
+    "store": {
+      "id": "aldo",
+      "name": "Aldo",
+      "logo": "/assets/stores/aldo/logo.png"
+    },
+    "type": "deal",
+    "title": "Free Shipping on Aldo Orders Over SAR 250",
+    "code": "",
+    "discount": "FREE SHIPPING",
+    "description": "Free shipping on orders over SAR 250; SAR 25 charge under SAR 250.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://aldo.com.sa/en",
+    "affiliateUrl": "https://aldo.com.sa/en",
+    "url": "https://aldo.com.sa/en",
+    "createdAt": "2026-12-27T10:25:36.393Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "aldo-1798367135849-2",
+    "storeId": "aldo",
+    "store": {
+      "id": "aldo",
+      "name": "Aldo",
+      "logo": "/assets/stores/aldo/logo.png"
+    },
+    "type": "deal",
+    "title": "Free Returns on All Aldo Orders (14 Days)",
+    "code": "",
+    "discount": "FREE RETURNS",
+    "description": "Free returns on all orders within 14 days of purchase (unworn, original packaging); delivery cost not refunded, hygiene exclusions apply.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://aldo.com.sa/en",
+    "affiliateUrl": "https://aldo.com.sa/en",
+    "url": "https://aldo.com.sa/en",
+    "createdAt": "2026-12-27T10:25:36.393Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "aldo-1798367135849-3",
+    "storeId": "aldo",
+    "store": {
+      "id": "aldo",
+      "name": "Aldo",
+      "logo": "/assets/stores/aldo/logo.png"
+    },
+    "type": "deal",
+    "title": "Women's Sale Footwear, Handbags & Accessories",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Women's Sale footwear, handbags and accessories at reduced prices while stocks last.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://aldo.com.sa/en",
+    "affiliateUrl": "https://aldo.com.sa/en",
+    "url": "https://aldo.com.sa/en",
+    "createdAt": "2026-12-27T10:25:36.393Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "aldo-1798367135849-4",
+    "storeId": "aldo",
+    "store": {
+      "id": "aldo",
+      "name": "Aldo",
+      "logo": "/assets/stores/aldo/logo.png"
+    },
+    "type": "deal",
+    "title": "Men's Sale Shoes, Bags & Accessories",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Men's Sale shoes, bags and accessories at reduced prices while stocks last.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://aldo.com.sa/en",
+    "affiliateUrl": "https://aldo.com.sa/en",
+    "url": "https://aldo.com.sa/en",
+    "createdAt": "2026-12-27T10:25:36.393Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "aldo-1798367135849-5",
+    "storeId": "aldo",
+    "store": {
+      "id": "aldo",
+      "name": "Aldo",
+      "logo": "/assets/stores/aldo/logo.png"
+    },
+    "type": "deal",
+    "title": "Last Chance Clearance — Women & Men",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Last Chance clearance for women and men; final styles while stocks last.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://aldo.com.sa/en",
+    "affiliateUrl": "https://aldo.com.sa/en",
+    "url": "https://aldo.com.sa/en",
+    "createdAt": "2026-12-27T10:25:36.393Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "aldo-1798367135849-6",
+    "storeId": "aldo",
+    "store": {
+      "id": "aldo",
+      "name": "Aldo",
+      "logo": "/assets/stores/aldo/logo.png"
+    },
+    "type": "deal",
+    "title": "Pay with Tamara or Apple Pay at Aldo",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Pay with Tamara or Apple Pay, plus mada, Visa, Mastercard, American Express and Benefit. Contact support@aldo.com.sa.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://aldo.com.sa/en",
+    "affiliateUrl": "https://aldo.com.sa/en",
+    "url": "https://aldo.com.sa/en",
+    "createdAt": "2026-12-27T10:25:36.393Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "morni-1798366620228-0",
     "storeId": "morni",
     "store": {
