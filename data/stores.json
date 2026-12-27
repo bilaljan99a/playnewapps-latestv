@@ -8602,5 +8602,39 @@
     "isFeatured": false,
     "createdAt": "2026-12-27T09:23:01.993Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "yelo",
+    "name": "Yelo",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [
+      {
+        "question": "How does Amyali membership work?",
+        "answer": "Yellow starts after your first contract at 10% off; Silver gives 15%, Gold 20% and Platinum 25% off the total contract value, with extra daily kilometres and miles by tier."
+      }
+    ],
+    "logo": "/assets/stores/yelo/logo.png",
+    "website": "https://www.iyelo.com/ar",
+    "storeUrl": "/yelo-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Car Rental",
+      "Transport",
+      "Travel"
+    ],
+    "about": "Yelo Rent A Car offers daily rental, monthly subscription and long-term lease across Saudi cities and airports, with Amyali loyalty savings and Yelo Shield protection.",
+    "shortDescription": "Car rental across Saudi Arabia with Amyali membership savings, monthly subscription, open kilometres and Yelo Shield protection.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Yelo Coupon Code & Car Rental Deals in Saudi Arabia | PlayNewApps",
+    "seoDescription": "Find Yelo coupon code offers and car rental deals in Saudi Arabia, including 10% off for SNB cardholders, Amyali membership savings up to 25%, monthly subscription with no cancellation penalty, open kilometres and Yelo Shield protection. Check live terms before booking.",
+    "focusKeyword": "Yelo coupon code Saudi Arabia",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-27T09:43:18.496Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
