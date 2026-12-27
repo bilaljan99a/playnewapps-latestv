@@ -188,5 +188,45 @@
     "name": "Halloween",
     "slug": "halloween",
     "position": 38
+  },
+  {
+    "id": "women",
+    "slug": "women",
+    "name": "Women",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-27T07:36:23.067Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "men",
+    "slug": "men",
+    "name": "Men",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-27T07:36:23.067Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "kids",
+    "slug": "kids",
+    "name": "Kids",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-27T07:36:23.067Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "footwear",
+    "slug": "footwear",
+    "name": "Footwear",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-27T07:36:23.067Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
