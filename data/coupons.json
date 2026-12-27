@@ -1,5 +1,181 @@
 [
   {
+    "id": "alsaif-gallery-1798367677302-0",
+    "storeId": "alsaif-gallery",
+    "store": {
+      "id": "alsaif-gallery",
+      "name": "Alsaif Gallery",
+      "logo": "/assets/stores/alsaif-gallery/logo.svg"
+    },
+    "type": "deal",
+    "title": "Up to 69% Off Cookware at Alsaif Gallery",
+    "code": "",
+    "discount": "UP TO 69% OFF",
+    "description": "Official campaign: up to 69% off cookware at Alsaif Gallery Saudi Arabia.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://alsaifgallery.com/SA_en",
+    "affiliateUrl": "https://alsaifgallery.com/SA_en",
+    "url": "https://alsaifgallery.com/SA_en",
+    "createdAt": "2026-12-27T10:34:37.910Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "alsaif-gallery-1798367677302-1",
+    "storeId": "alsaif-gallery",
+    "store": {
+      "id": "alsaif-gallery",
+      "name": "Alsaif Gallery",
+      "logo": "/assets/stores/alsaif-gallery/logo.svg"
+    },
+    "type": "deal",
+    "title": "58% Off Edison Stand Mixer & Steel Air Fryer",
+    "code": "",
+    "discount": "58% OFF",
+    "description": "Examples: Edison stand mixer SAR 229 was SAR 539; Edison steel air fryer SAR 379 was SAR 899.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://alsaifgallery.com/SA_en",
+    "affiliateUrl": "https://alsaifgallery.com/SA_en",
+    "url": "https://alsaifgallery.com/SA_en",
+    "createdAt": "2026-12-27T10:34:37.910Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "alsaif-gallery-1798367677302-2",
+    "storeId": "alsaif-gallery",
+    "store": {
+      "id": "alsaif-gallery",
+      "name": "Alsaif Gallery",
+      "logo": "/assets/stores/alsaif-gallery/logo.svg"
+    },
+    "type": "deal",
+    "title": "55% Off Edison Air Fryer 3.2L — SAR 249",
+    "code": "",
+    "discount": "55% OFF",
+    "description": "Edison air fryer 3.2L SAR 249 was SAR 559, with 3-year warranty.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://alsaifgallery.com/SA_en",
+    "affiliateUrl": "https://alsaifgallery.com/SA_en",
+    "url": "https://alsaifgallery.com/SA_en",
+    "createdAt": "2026-12-27T10:34:37.910Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "alsaif-gallery-1798367677302-3",
+    "storeId": "alsaif-gallery",
+    "store": {
+      "id": "alsaif-gallery",
+      "name": "Alsaif Gallery",
+      "logo": "/assets/stores/alsaif-gallery/logo.svg"
+    },
+    "type": "deal",
+    "title": "52% Off Edison Electric Pressure Pot 8L — SAR 329",
+    "code": "",
+    "discount": "52% OFF",
+    "description": "Edison electric pressure pot 8L SAR 329 was SAR 679.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://alsaifgallery.com/SA_en",
+    "affiliateUrl": "https://alsaifgallery.com/SA_en",
+    "url": "https://alsaifgallery.com/SA_en",
+    "createdAt": "2026-12-27T10:34:37.910Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "alsaif-gallery-1798367677302-4",
+    "storeId": "alsaif-gallery",
+    "store": {
+      "id": "alsaif-gallery",
+      "name": "Alsaif Gallery",
+      "logo": "/assets/stores/alsaif-gallery/logo.svg"
+    },
+    "type": "deal",
+    "title": "Free Shipping on Orders from SAR 399",
+    "code": "",
+    "discount": "FREE SHIPPING",
+    "description": "Free shipping on orders from SAR 399; confirm at checkout for your address.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://alsaifgallery.com/SA_en",
+    "affiliateUrl": "https://alsaifgallery.com/SA_en",
+    "url": "https://alsaifgallery.com/SA_en",
+    "createdAt": "2026-12-27T10:34:37.910Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "alsaif-gallery-1798367677302-5",
+    "storeId": "alsaif-gallery",
+    "store": {
+      "id": "alsaif-gallery",
+      "name": "Alsaif Gallery",
+      "logo": "/assets/stores/alsaif-gallery/logo.svg"
+    },
+    "type": "deal",
+    "title": "Hal Hilaluh Offers — 200 Products",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Hal Hilaluh offers collection with 200 discounted products.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://alsaifgallery.com/SA_en",
+    "affiliateUrl": "https://alsaifgallery.com/SA_en",
+    "url": "https://alsaifgallery.com/SA_en",
+    "createdAt": "2026-12-27T10:34:37.910Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "alsaif-gallery-1798367677302-6",
+    "storeId": "alsaif-gallery",
+    "store": {
+      "id": "alsaif-gallery",
+      "name": "Alsaif Gallery",
+      "logo": "/assets/stores/alsaif-gallery/logo.svg"
+    },
+    "type": "deal",
+    "title": "In-App Coupons & App Offers",
+    "code": "",
+    "discount": "DEAL",
+    "description": "In-app coupons and app offers in the official Alsaif Gallery app.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://alsaifgallery.com/SA_en",
+    "affiliateUrl": "https://alsaifgallery.com/SA_en",
+    "url": "https://alsaifgallery.com/SA_en",
+    "createdAt": "2026-12-27T10:34:37.910Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "alsaif-gallery-1798367677302-7",
+    "storeId": "alsaif-gallery",
+    "store": {
+      "id": "alsaif-gallery",
+      "name": "Alsaif Gallery",
+      "logo": "/assets/stores/alsaif-gallery/logo.svg"
+    },
+    "type": "deal",
+    "title": "Tabby, Tamara & Cash on Delivery",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Tabby 4 payments, Tamara 3 payments (18+), plus cash on delivery in Saudi Arabia for SAR 28 fee.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://alsaifgallery.com/SA_en",
+    "affiliateUrl": "https://alsaifgallery.com/SA_en",
+    "url": "https://alsaifgallery.com/SA_en",
+    "createdAt": "2026-12-27T10:34:37.910Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "aldo-1798367135849-0",
     "storeId": "aldo",
     "store": {
