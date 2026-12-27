@@ -288,5 +288,25 @@
     "count": 0,
     "createdAt": "2026-12-27T09:22:58.744Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "car-rental",
+    "slug": "car-rental",
+    "name": "Car Rental",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-27T09:43:15.593Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "transport",
+    "slug": "transport",
+    "name": "Transport",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-27T09:43:15.593Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
