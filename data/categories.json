@@ -228,5 +228,25 @@
     "count": 0,
     "createdAt": "2026-12-27T07:36:23.067Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "flights",
+    "slug": "flights",
+    "name": "Flights",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-27T09:08:40.463Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "airlines",
+    "slug": "airlines",
+    "name": "Airlines",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-27T09:08:40.463Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
