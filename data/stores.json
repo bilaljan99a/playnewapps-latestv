@@ -8738,5 +8738,40 @@
     "isFeatured": false,
     "createdAt": "2026-12-27T10:14:01.790Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "aldo",
+    "name": "Aldo",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [
+      {
+        "question": "Are Aldo returns free?",
+        "answer": "Yes, free returns for all orders within 14 days of purchase for unworn items in original packaging, though the original delivery cost is not refunded and hygiene items are excluded."
+      }
+    ],
+    "logo": "/assets/stores/aldo/logo.png",
+    "website": "https://aldo.com.sa/en",
+    "storeUrl": "/aldo-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Fashion",
+      "Shoes",
+      "Handbags",
+      "Accessories"
+    ],
+    "about": "Aldo Saudi Arabia sells women's and men's fashion footwear, handbags and accessories in SAR with VAT included, free shipping over SAR 250, free returns and Tamara/Apple Pay payment.",
+    "shortDescription": "Women's and men's shoes, handbags and accessories in Saudi Arabia, up to 60% off selected sale styles.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Aldo Coupon Code & Sale Deals in Saudi Arabia | PlayNewApps",
+    "seoDescription": "Find Aldo coupon code offers and sale deals in Saudi Arabia — up to 60% off selected shoes and bags, free shipping over SAR 250, free returns and Tamara payment at aldo.com.sa.",
+    "focusKeyword": "Aldo coupon code Saudi Arabia",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-27T10:22:47.228Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
