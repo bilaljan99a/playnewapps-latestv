@@ -248,5 +248,45 @@
     "count": 0,
     "createdAt": "2026-12-27T09:08:40.463Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "perfume",
+    "slug": "perfume",
+    "name": "Perfume",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-27T09:22:58.744Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "oud",
+    "slug": "oud",
+    "name": "Oud",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-27T09:22:58.744Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "beauty",
+    "slug": "beauty",
+    "name": "Beauty",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-27T09:22:58.744Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "gifts",
+    "slug": "gifts",
+    "name": "Gifts",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-27T09:22:58.744Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
