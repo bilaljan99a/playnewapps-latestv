@@ -10365,5 +10365,13 @@
   "type": "category",
   "id": "footwear",
   "name": "Footwear"
+ },
+ {
+  "at": "2026-12-27T07:36:26.388Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "store",
+  "id": "randb-fashion",
+  "name": "R&B Fashion"
  }
 ]
