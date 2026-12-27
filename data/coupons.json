@@ -9236,10 +9236,14 @@
   },
   {
     "id": "casetify-free-shipping",
-    "store": "casetify",
+    "store": {
+      "id": "casetify",
+      "name": "CASETiFY",
+      "logo": "/assets/stores/casetify/logo.svg"
+    },
     "storeId": "casetify",
-    "title": "Free Standard Shipping on All Orders Worldwide",
-    "description": "Receive free standard doorstep delivery with real-time tracking on all eligible orders with no minimum spending threshold.",
+    "title": "Free Standard Shipping on Orders from USD $40",
+    "description": "Free standard shipping on orders from USD $40; below that threshold a shipping fee is shown at checkout.",
     "code": "",
     "discount": "FREE SHIPPING",
     "type": "deal",
@@ -9250,12 +9254,16 @@
     "link": "https://bywiola.com/g/tv8h1uy8nib68b264a762f7a77e67e/?ulp=https://www.casetify.com",
     "affiliateUrl": "https://bywiola.com/g/tv8h1uy8nib68b264a762f7a77e67e/?ulp=https://www.casetify.com",
     "url": "https://bywiola.com/g/tv8h1uy8nib68b264a762f7a77e67e/?ulp=https://www.casetify.com",
-    "expiryDate": "2026-12-31",
-    "status": "Active",
+    "expiryDate": "2027-12-31",
+    "status": "active",
     "terms": "Applies automatically at checkout to standard postal delivery options worldwide.",
     "createdAt": "2026-03-12T07:00:00.000Z",
     "createdBy": "bilaljan99a@gmail.com",
-    "createdAtEstimated": true
+    "createdAtEstimated": true,
+    "image": "",
+    "isFeatured": true,
+    "updatedAt": "2026-12-27T10:38:43.303Z",
+    "updatedBy": "bilaljan99a@gmail.com"
   },
   {
     "id": "casetify-club-welcome-15",
