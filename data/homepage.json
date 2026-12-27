@@ -132,7 +132,6 @@
     "anghami",
     "tod",
     "stc-tv",
-    "hm",
     "extra",
     "air-india",
     "ezhire",
@@ -145,7 +144,8 @@
     "agoda",
     "lumi",
     "expedia",
-    "randb-fashion"
+    "randb-fashion",
+    "hm"
   ],
   "featuredStoreIds": [
     "nordvpn",
