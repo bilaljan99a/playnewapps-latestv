@@ -161,7 +161,7 @@
     "store": {
       "id": "expedia",
       "name": "Expedia",
-      "logo": "https://www.expedia.sa/_dms/header/logo.svg?locale=en_US&siteid=77&2"
+      "logo": "/assets/stores/expedia/logo.svg"
     },
     "type": "deal",
     "title": "Last-Minute Deals: Up to 25% Off",
@@ -177,7 +177,9 @@
     "affiliateUrl": "https://www.expedia.sa",
     "url": "https://www.expedia.sa",
     "createdAt": "2026-12-26T07:00:00.000Z",
-    "createdBy": "bilaljan99a@gmail.com"
+    "createdBy": "bilaljan99a@gmail.com",
+    "updatedAt": "2026-12-27T07:22:35.990Z",
+    "updatedBy": "bilaljan99a@gmail.com"
   },
   {
     "id": "expedia-1798271612913-1",
@@ -185,7 +187,7 @@
     "store": {
       "id": "expedia",
       "name": "Expedia",
-      "logo": "https://www.expedia.sa/_dms/header/logo.svg?locale=en_US&siteid=77&2"
+      "logo": "/assets/stores/expedia/logo.svg"
     },
     "type": "deal",
     "title": "Book Early and Save 20% or More",
@@ -201,7 +203,9 @@
     "affiliateUrl": "https://www.expedia.sa",
     "url": "https://www.expedia.sa",
     "createdAt": "2026-12-26T07:00:00.000Z",
-    "createdBy": "bilaljan99a@gmail.com"
+    "createdBy": "bilaljan99a@gmail.com",
+    "updatedAt": "2026-12-27T07:22:35.990Z",
+    "updatedBy": "bilaljan99a@gmail.com"
   },
   {
     "id": "expedia-1798271612913-2",
@@ -209,7 +213,7 @@
     "store": {
       "id": "expedia",
       "name": "Expedia",
-      "logo": "https://www.expedia.sa/_dms/header/logo.svg?locale=en_US&siteid=77&2"
+      "logo": "/assets/stores/expedia/logo.svg"
     },
     "type": "deal",
     "title": "Member Prices: 10% Off Select Hotels",
@@ -225,7 +229,9 @@
     "affiliateUrl": "https://www.expedia.sa",
     "url": "https://www.expedia.sa",
     "createdAt": "2026-12-26T07:00:00.000Z",
-    "createdBy": "bilaljan99a@gmail.com"
+    "createdBy": "bilaljan99a@gmail.com",
+    "updatedAt": "2026-12-27T07:22:35.990Z",
+    "updatedBy": "bilaljan99a@gmail.com"
   },
   {
     "id": "expedia-1798271612913-3",
@@ -233,7 +239,7 @@
     "store": {
       "id": "expedia",
       "name": "Expedia",
-      "logo": "https://www.expedia.sa/_dms/header/logo.svg?locale=en_US&siteid=77&2"
+      "logo": "/assets/stores/expedia/logo.svg"
     },
     "type": "deal",
     "title": "Domestic Deals on Saudi Stays",
@@ -249,7 +255,9 @@
     "affiliateUrl": "https://www.expedia.sa",
     "url": "https://www.expedia.sa",
     "createdAt": "2026-12-26T07:00:00.000Z",
-    "createdBy": "bilaljan99a@gmail.com"
+    "createdBy": "bilaljan99a@gmail.com",
+    "updatedAt": "2026-12-27T07:22:35.990Z",
+    "updatedBy": "bilaljan99a@gmail.com"
   },
   {
     "id": "expedia-1798271612913-4",
@@ -257,7 +265,7 @@
     "store": {
       "id": "expedia",
       "name": "Expedia",
-      "logo": "https://www.expedia.sa/_dms/header/logo.svg?locale=en_US&siteid=77&2"
+      "logo": "/assets/stores/expedia/logo.svg"
     },
     "type": "deal",
     "title": "Bundle & Save Flight + Hotel",
@@ -273,7 +281,9 @@
     "affiliateUrl": "https://www.expedia.sa",
     "url": "https://www.expedia.sa",
     "createdAt": "2026-12-26T07:00:00.000Z",
-    "createdBy": "bilaljan99a@gmail.com"
+    "createdBy": "bilaljan99a@gmail.com",
+    "updatedAt": "2026-12-27T07:22:35.990Z",
+    "updatedBy": "bilaljan99a@gmail.com"
   },
   {
     "id": "agoda-1798270357259-0",
