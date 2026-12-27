@@ -8460,7 +8460,7 @@
         "answer": "Yes, long-term and monthly rental options are available."
       }
     ],
-    "logo": "https://lumirental.com/images/svg/lumi-logo.svg",
+    "logo": "/assets/stores/lumi/logo.svg",
     "website": "https://lumirental.com/en",
     "storeUrl": "/lumi-coupons",
     "affiliateLink": "",
@@ -8480,6 +8480,8 @@
     "isFeatured": false,
     "createdAt": "2026-12-26T07:00:00.000Z",
     "createdBy": "bilaljan99a@gmail.com",
-    "position": 129
+    "position": 129,
+    "updatedAt": "2026-12-27T07:11:46.548Z",
+    "updatedBy": "bilaljan99a@gmail.com"
   }
 ]
