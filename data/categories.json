@@ -328,5 +328,35 @@
     "count": 0,
     "createdAt": "2026-12-27T10:04:47.036Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "roadside-assistance",
+    "slug": "roadside-assistance",
+    "name": "Roadside Assistance",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-27T10:13:58.568Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "auto-services",
+    "slug": "auto-services",
+    "name": "Auto Services",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-27T10:13:58.568Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "car-maintenance",
+    "slug": "car-maintenance",
+    "name": "Car Maintenance",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-27T10:13:58.568Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
