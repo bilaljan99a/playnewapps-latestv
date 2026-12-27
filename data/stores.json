@@ -8485,5 +8485,49 @@
     "position": 129,
     "updatedAt": "2026-12-27T07:11:46.548Z",
     "updatedBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "randb-fashion",
+    "name": "R&B Fashion",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [
+      {
+        "question": "Does R&B Fashion deliver in Saudi Arabia?",
+        "answer": "Yes. R&B operates a Saudi online storefront priced in riyals and physical stores in Saudi cities including Riyadh, Jeddah, Dammam, Makkah and Madinah, with home delivery and store collection options."
+      },
+      {
+        "question": "How much is R&B delivery in Saudi Arabia?",
+        "answer": "The official Saudi website banner advertised free delivery above SAR 50 when this page was checked; earlier shipping information stated SAR 15 below the threshold and an extra SAR 20 for cash on delivery. Always confirm the current figure at checkout."
+      },
+      {
+        "question": "What is the R&B return window?",
+        "answer": "Returns are accepted within 14 days of delivery through the online process, in original packaging with invoice and accessories. Exchanges are not offered, and underwear, jewellery, perfumes and toiletries are excluded."
+      }
+    ],
+    "logo": "/assets/stores/randbfashion/logo.svg",
+    "website": "https://www.randbfashion.com/en_sa",
+    "storeUrl": "/randb-fashion-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Fashion",
+      "Women",
+      "Men",
+      "Kids",
+      "Footwear"
+    ],
+    "about": "R&B Fashion is Apparel Group's value fashion brand for women, men and kids in Saudi Arabia, offering clothing, footwear and accessories with home delivery, store collection, Tabby and cash on delivery.",
+    "shortDescription": "Value fashion for women, men and kids in Saudi Arabia, with footwear, accessories, beauty and home basics.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "R&B Fashion Coupon Code & Saudi Fashion Deals | PlayNewApps",
+    "seoDescription": "Find R&B Fashion coupon code offers and fashion deals in Saudi Arabia for women, men and kids, with free delivery over SAR 50, Tabby, cash on delivery and store collection. Check live terms before ordering.",
+    "focusKeyword": "R&B Fashion coupon code Saudi Arabia",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-27T07:36:26.388Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
