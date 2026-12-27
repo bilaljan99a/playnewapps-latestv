@@ -8670,5 +8670,39 @@
     "isFeatured": false,
     "createdAt": "2026-12-27T09:53:19.631Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "speero",
+    "name": "Speero",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [
+      {
+        "question": "Does Speero deliver across Saudi Arabia?",
+        "answer": "Yes, sellers ship inside the Kingdom with delivery in two to four business days to most cities, including Riyadh, Jeddah, Dammam, Makkah and Madinah."
+      }
+    ],
+    "logo": "/assets/stores/speero/logo.webp",
+    "website": "https://speero.net/?lang=en",
+    "storeUrl": "/speero-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Auto Parts",
+      "Car Services",
+      "Automotive"
+    ],
+    "about": "Speero is a Saudi online marketplace for genuine and aftermarket car parts and discounted car-service deals, covering more than 50,000 parts and 24+ car makes with delivery in 2–4 business days to most cities.",
+    "shortDescription": "Genuine and aftermarket car parts for 24+ brands plus discounted car services in Saudi Arabia, with Tabby and Tamara instalments.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Speero Coupon Code & Car Parts Deals in Saudi Arabia | PlayNewApps",
+    "seoDescription": "Find Speero coupon code offers and car service deals in Saudi Arabia — genuine and aftermarket parts for 24+ brands, delivery in 2–4 days, Tabby and Tamara instalments and up to 92% off selected services.",
+    "focusKeyword": "Speero coupon code Saudi Arabia",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-27T10:04:50.087Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
