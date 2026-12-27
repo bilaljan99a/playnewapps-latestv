@@ -9267,12 +9267,16 @@
   },
   {
     "id": "casetify-club-welcome-15",
-    "store": "casetify",
+    "store": {
+      "id": "casetify",
+      "name": "CASETiFY",
+      "logo": "/assets/stores/casetify/logo.svg"
+    },
     "storeId": "casetify",
-    "title": "Join Club Casetify: 15% Off First Purchase + Birthday Gift",
-    "description": "Sign up for the official Club Casetify rewards program for free to instantly unlock a 15% off voucher, member-only drops, and anniversary perks.",
+    "title": "10% Off Email/SMS Sign-Up at CASETiFY",
+    "description": "Sign up for CASETiFY email/SMS to receive the official 10% off sign-up offer. Terms as shown on casetify.com.",
     "code": "",
-    "discount": "15% OFF",
+    "discount": "10% OFF",
     "type": "deal",
     "category": "Shopping",
     "verified": true,
@@ -9281,12 +9285,16 @@
     "link": "https://bywiola.com/g/tv8h1uy8nib68b264a762f7a77e67e/?ulp=https://www.casetify.com/promotions",
     "affiliateUrl": "https://bywiola.com/g/tv8h1uy8nib68b264a762f7a77e67e/?ulp=https://www.casetify.com/promotions",
     "url": "https://bywiola.com/g/tv8h1uy8nib68b264a762f7a77e67e/?ulp=https://www.casetify.com/promotions",
-    "expiryDate": "2026-12-31",
-    "status": "Active",
-    "terms": "New members only. Coupon code delivered via welcome email upon email confirmation.",
+    "expiryDate": "2027-12-31",
+    "status": "active",
+    "terms": "New email/SMS subscribers; terms on casetify.com.",
     "createdAt": "2026-03-13T07:00:00.000Z",
     "createdBy": "bilaljan99a@gmail.com",
-    "createdAtEstimated": true
+    "createdAtEstimated": true,
+    "image": "",
+    "isFeatured": true,
+    "updatedAt": "2026-12-27T10:44:42.484Z",
+    "updatedBy": "bilaljan99a@gmail.com"
   },
   {
     "id": "casetify-ultra-bounce-25",
