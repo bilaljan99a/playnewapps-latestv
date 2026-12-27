@@ -8704,5 +8704,39 @@
     "isFeatured": false,
     "createdAt": "2026-12-27T10:04:50.087Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "morni",
+    "name": "Morni",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [
+      {
+        "question": "Is Morni available across Saudi Arabia?",
+        "answer": "Morni says its roadside services are available 24/7 inside and outside cities in all regions of the Kingdom; confirm coverage for your exact location in the app."
+      }
+    ],
+    "logo": "/assets/stores/morni/logo.svg",
+    "website": "https://morni.com/en",
+    "storeUrl": "/morni-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Roadside Assistance",
+      "Auto Services",
+      "Car Maintenance"
+    ],
+    "about": "Morni is a Saudi automotive services platform founded in 2015, offering 24/7 roadside assistance, Morni Care maintenance and repairs, and Morni Auction inspected vehicles through one app.",
+    "shortDescription": "24/7 roadside assistance, towing, Morni Care maintenance and vehicle auctions across Saudi Arabia.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Morni Coupon Code & Roadside Assistance Deals in Saudi Arabia | PlayNewApps",
+    "seoDescription": "Find Morni coupon code offers and roadside assistance deals in Saudi Arabia — 24/7 towing, battery, tyre and fuel help, annual membership, Morni Care maintenance and vehicle auctions.",
+    "focusKeyword": "Morni coupon code Saudi Arabia",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-27T10:14:01.790Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
