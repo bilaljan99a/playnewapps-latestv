@@ -11293,5 +11293,13 @@
   "type": "offer",
   "id": "casetify-student-unidays-15",
   "name": "15% Student & Educator Discount with UNiDAYS"
+ },
+ {
+  "at": "2026-12-27T10:52:56.967Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "page",
+  "id": "casetify-coupons.html",
+  "name": "casetify-coupons.html"
  }
 ]
