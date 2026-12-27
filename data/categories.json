@@ -388,5 +388,35 @@
     "count": 0,
     "createdAt": "2026-12-27T10:22:44.148Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "appliances",
+    "slug": "appliances",
+    "name": "Appliances",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-27T10:31:30.870Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "cookware",
+    "slug": "cookware",
+    "name": "Cookware",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-27T10:31:30.870Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "serveware",
+    "slug": "serveware",
+    "name": "Serveware",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-27T10:31:30.870Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
