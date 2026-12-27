@@ -10493,5 +10493,61 @@
   "type": "store",
   "id": "turkish-airlines",
   "name": "Turkish Airlines"
+ },
+ {
+  "at": "2026-12-27T09:13:17.128Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "turkish-airlines-1798362796470-0",
+  "name": "10% Student Discount on Flights To/From Türkiye (Miles&Smiles Student Members)"
+ },
+ {
+  "at": "2026-12-27T09:13:17.128Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "turkish-airlines-1798362796470-1",
+  "name": "15% Student Discount on International Flights via Türkiye (Miles&Smiles Student Members)"
+ },
+ {
+  "at": "2026-12-27T09:13:17.128Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "turkish-airlines-1798362796470-2",
+  "name": "Student Extra Baggage 40kg / 2x23kg (Miles&Smiles Student Members)"
+ },
+ {
+  "at": "2026-12-27T09:13:17.128Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "turkish-airlines-1798362796470-3",
+  "name": "Student First Change Free on International Ticket (Miles&Smiles Student Members)"
+ },
+ {
+  "at": "2026-12-27T09:13:17.128Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "turkish-airlines-1798362796470-4",
+  "name": "35% Off Avis/Budget Car Rental in Türkiye for Turkish Airlines Passengers + up to 4,000 Miles"
+ },
+ {
+  "at": "2026-12-27T09:13:17.128Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "turkish-airlines-1798362796470-5",
+  "name": "Miles&Smiles: Earn Miles, Extra Baggage and Cabin Upgrade Options (Members)"
+ },
+ {
+  "at": "2026-12-27T09:13:17.128Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "turkish-airlines-1798362796470-6",
+  "name": "Turkish Airlines Holidays: 500 Miles + 500 Status Miles per TRY 10,000 (Eligible Packages)"
  }
 ]
