@@ -9242,8 +9242,8 @@
       "logo": "/assets/stores/casetify/logo.svg"
     },
     "storeId": "casetify",
-    "title": "Free Standard Shipping on Orders from USD $40",
-    "description": "Free standard shipping on orders from USD $40; below that threshold a shipping fee is shown at checkout.",
+    "title": "Free Standard Shipping on Orders from $40",
+    "description": "Free standard shipping on orders from $40; below that threshold a shipping fee is shown at checkout.",
     "code": "",
     "discount": "FREE SHIPPING",
     "type": "deal",
