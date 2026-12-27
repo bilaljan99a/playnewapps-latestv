@@ -11277,5 +11277,13 @@
   "type": "offer",
   "id": "casetify-club-welcome-15",
   "name": "10% Off Email/SMS Sign-Up at CASETiFY"
+ },
+ {
+  "at": "2026-12-27T10:48:00.578Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "offer",
+  "id": "casetify-bundle-bts-20",
+  "name": "10-Day Returns at CASETiFY"
  }
 ]
