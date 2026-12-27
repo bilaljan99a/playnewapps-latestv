@@ -11269,5 +11269,13 @@
   "type": "offer",
   "id": "casetify-free-shipping",
   "name": "Free Standard Shipping on Orders from USD $40"
+ },
+ {
+  "at": "2026-12-27T10:44:42.484Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "offer",
+  "id": "casetify-club-welcome-15",
+  "name": "10% Off Email/SMS Sign-Up at CASETiFY"
  }
 ]
