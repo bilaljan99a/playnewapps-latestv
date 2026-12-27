@@ -11101,5 +11101,61 @@
   "type": "store",
   "id": "aldo",
   "name": "Aldo"
+ },
+ {
+  "at": "2026-12-27T10:25:36.393Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "aldo-1798367135849-0",
+  "name": "Up to 60% Off Aldo Sale — Selected Styles"
+ },
+ {
+  "at": "2026-12-27T10:25:36.393Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "aldo-1798367135849-1",
+  "name": "Free Shipping on Aldo Orders Over SAR 250"
+ },
+ {
+  "at": "2026-12-27T10:25:36.393Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "aldo-1798367135849-2",
+  "name": "Free Returns on All Aldo Orders (14 Days)"
+ },
+ {
+  "at": "2026-12-27T10:25:36.393Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "aldo-1798367135849-3",
+  "name": "Women's Sale Footwear, Handbags & Accessories"
+ },
+ {
+  "at": "2026-12-27T10:25:36.393Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "aldo-1798367135849-4",
+  "name": "Men's Sale Shoes, Bags & Accessories"
+ },
+ {
+  "at": "2026-12-27T10:25:36.393Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "aldo-1798367135849-5",
+  "name": "Last Chance Clearance — Women & Men"
+ },
+ {
+  "at": "2026-12-27T10:25:36.393Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "aldo-1798367135849-6",
+  "name": "Pay with Tamara or Apple Pay at Aldo"
  }
 ]
