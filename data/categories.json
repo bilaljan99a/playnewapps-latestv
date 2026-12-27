@@ -358,5 +358,35 @@
     "count": 0,
     "createdAt": "2026-12-27T10:13:58.568Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "shoes",
+    "slug": "shoes",
+    "name": "Shoes",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-27T10:22:44.148Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "handbags",
+    "slug": "handbags",
+    "name": "Handbags",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-27T10:22:44.148Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "accessories",
+    "slug": "accessories",
+    "name": "Accessories",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-27T10:22:44.148Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
