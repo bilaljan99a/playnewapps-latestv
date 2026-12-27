@@ -10285,5 +10285,45 @@
   "type": "store",
   "id": "expedia",
   "name": "Expedia"
+ },
+ {
+  "at": "2026-12-27T07:22:35.990Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "offer",
+  "id": "expedia-1798271612913-0",
+  "name": "Last-Minute Deals: Up to 25% Off"
+ },
+ {
+  "at": "2026-12-27T07:22:35.990Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "offer",
+  "id": "expedia-1798271612913-1",
+  "name": "Book Early and Save 20% or More"
+ },
+ {
+  "at": "2026-12-27T07:22:35.990Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "offer",
+  "id": "expedia-1798271612913-2",
+  "name": "Member Prices: 10% Off Select Hotels"
+ },
+ {
+  "at": "2026-12-27T07:22:35.990Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "offer",
+  "id": "expedia-1798271612913-3",
+  "name": "Domestic Deals on Saudi Stays"
+ },
+ {
+  "at": "2026-12-27T07:22:35.990Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "offer",
+  "id": "expedia-1798271612913-4",
+  "name": "Bundle & Save Flight + Hotel"
  }
 ]
