@@ -8773,5 +8773,40 @@
     "isFeatured": false,
     "createdAt": "2026-12-27T10:22:47.228Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "alsaif-gallery",
+    "name": "Alsaif Gallery",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [
+      {
+        "question": "When is Alsaif Gallery shipping free?",
+        "answer": "Official storefront settings set free shipping from SAR 399, with about two days delivery in Riyadh and five days outside; confirm at checkout."
+      }
+    ],
+    "logo": "/assets/stores/alsaif-gallery/logo.svg",
+    "website": "https://alsaifgallery.com/SA_en",
+    "storeUrl": "/alsaif-gallery-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Home & Kitchen",
+      "Appliances",
+      "Cookware",
+      "Serveware"
+    ],
+    "about": "Alsaif Gallery is a Saudi home and kitchen retailer based in Riyadh, known for thermoses and dallahs, pressure cookers, air fryers, Edison appliances, cookware and serveware.",
+    "shortDescription": "Home and kitchen appliances, cookware and serveware in Saudi Arabia, up to 69% off cookware.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Alsaif Gallery Coupon Code & Home Deals in Saudi Arabia | PlayNewApps",
+    "seoDescription": "Find Alsaif Gallery coupon code offers and home deals in Saudi Arabia — up to 69% off cookware, free shipping from SAR 399, Tabby and Tamara instalments and cash on delivery.",
+    "focusKeyword": "Alsaif Gallery coupon code Saudi Arabia",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-27T10:31:34.069Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
