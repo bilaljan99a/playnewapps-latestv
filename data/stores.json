@@ -8636,5 +8636,39 @@
     "isFeatured": false,
     "createdAt": "2026-12-27T09:43:18.496Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "theeb-sa",
+    "name": "Theeb",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [
+      {
+        "question": "What is the best current Theeb offer for the general public?",
+        "answer": "20% off daily, weekly and monthly rates across all categories at all Saudi branches when presenting the Sahseh app, valid until 23 July 2027."
+      }
+    ],
+    "logo": "/assets/stores/theeb/logo.png",
+    "website": "https://www.theebonline.com/",
+    "storeUrl": "/theeb-sa-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Car Rental",
+      "Travel",
+      "Transport"
+    ],
+    "about": "Theeb Rent A Car, founded in Riyadh in 1991, offers daily, weekly and monthly rental, one-way service and car-with-driver options across Saudi Arabia.",
+    "shortDescription": "Car rental across Saudi Arabia with Sahseh app savings, monthly packages, one-way rental and loyalty points.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Theeb Coupon Code & Car Rental Deals in Saudi Arabia | PlayNewApps",
+    "seoDescription": "Find Theeb coupon code offers and car rental deals in Saudi Arabia, including 20% off with the Sahseh app, 15% off for Jeddah visitors, free one-way delivery to and from the Southern Region and monthly rental packages. Check live terms before booking.",
+    "focusKeyword": "Theeb coupon code Saudi Arabia",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-27T09:53:19.631Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
