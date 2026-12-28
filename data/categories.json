@@ -486,5 +486,22 @@
     "count": 0,
     "createdAt": "2026-12-28T10:35:10.164Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "vitamins",
+    "name": "Vitamins",
+    "slug": "vitamins",
+    "parent": "",
+    "description": "Vitamins and supplements deals in Saudi Arabia.",
+    "icon": "category",
+    "image": "",
+    "seoTitle": "",
+    "seoDescription": "",
+    "focusKeyword": "",
+    "featured": false,
+    "showOnHomepage": false,
+    "count": 0,
+    "createdAt": "2026-12-28T10:36:01.086Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
