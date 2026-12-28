@@ -11349,5 +11349,13 @@
   "type": "category",
   "id": "student-travel",
   "name": "Student Travel"
+ },
+ {
+  "at": "2026-12-28T07:23:22.143Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "hotels",
+  "name": "Hotels"
  }
 ]
