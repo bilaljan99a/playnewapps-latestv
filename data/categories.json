@@ -537,5 +537,22 @@
     "count": 0,
     "createdAt": "2026-12-28T11:03:32.709Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "restaurants",
+    "name": "Restaurants",
+    "slug": "restaurants",
+    "parent": "",
+    "description": "Restaurant deals and dining offers in Saudi Arabia.",
+    "icon": "category",
+    "image": "",
+    "seoTitle": "",
+    "seoDescription": "",
+    "focusKeyword": "",
+    "featured": false,
+    "showOnHomepage": false,
+    "count": 0,
+    "createdAt": "2026-12-28T11:04:21.601Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
