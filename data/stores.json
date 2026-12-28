@@ -8872,14 +8872,14 @@
     "createdBy": "bilaljan99a@gmail.com"
   },
   {
-    "id": "qatar-airways-temp",
+    "id": "qatar-airways",
     "name": "Qatar Airways",
     "icon": "storefront",
     "coupons": [],
     "faqs": [],
     "logo": "/assets/stores/qatar-airways/logo.png",
     "website": "https://www.qatarairways.com/en-sa/homepage.html",
-    "storeUrl": "/qatar-airways-temp-coupons",
+    "storeUrl": "/qatar-airways-coupons",
     "affiliateLink": "",
     "affiliateUrl": "",
     "categories": [
