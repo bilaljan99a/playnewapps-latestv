@@ -8870,5 +8870,36 @@
     "isFeatured": false,
     "createdAt": "2026-12-28T08:00:07.280Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "qatar-airways-temp",
+    "name": "Qatar Airways",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/qatar-airways/logo.png",
+    "website": "https://www.qatarairways.com/en-sa/homepage.html",
+    "storeUrl": "/qatar-airways-temp-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Flights",
+      "Airlines",
+      "Travel",
+      "Student Travel",
+      "Saudi Arabia"
+    ],
+    "about": "Qatar Airways serves Saudi Arabia through 11 gateways including Riyadh, Jeddah, Dammam, Madinah and AlUla, connecting via Doha to more than 170 destinations. Travellers can choose Economy, Business with Qsuite on select routes, and First on select routes, earn and spend Privilege Club Avios, and book flight-plus-hotel packages with Qatar Airways Holidays.",
+    "shortDescription": "Flights from 11 Saudi gateways via Doha to 170+ destinations, with Privilege Club Avios, Student Club savings and Qatar Airways Holidays packages.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Qatar Airways Coupon Code & Flight Deals in Saudi Arabia | PlayNewApps",
+    "seoDescription": "Find Qatar Airways coupon code offers from Saudi Arabia — save up to 10% on the Saudi site, Student Club up to 20% off, bonus Avios, free Starlink Wi-Fi for members and 11 Saudi gateways via Doha.",
+    "focusKeyword": "Qatar Airways coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-28T08:47:10.599Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
