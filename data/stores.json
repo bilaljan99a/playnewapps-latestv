@@ -8808,5 +8808,36 @@
     "isFeatured": false,
     "createdAt": "2026-12-27T10:31:34.069Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "air-arabia",
+    "name": "Air Arabia",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/air-arabia/logo.png",
+    "website": "https://www.airarabia.com/en",
+    "storeUrl": "/air-arabia-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Flights",
+      "Airlines",
+      "Travel",
+      "Holiday Packages",
+      "Saudi Arabia"
+    ],
+    "about": "Air Arabia offers low-cost flights and flights-plus-hotel holiday packages, with Air Arabia Dammam operating from King Fahd International Airport to domestic destinations including Riyadh, Jeddah, Madinah, Taif and Al Qassim, plus Amman, Damascus and Cairo. Travellers can add checked baggage, choose seats, order SkyCafé meals, use free SkyTime in-flight streaming, check in online and earn AirRewards points.",
+    "shortDescription": "Low-cost flights from Saudi Arabia, including Air Arabia Dammam domestic routes, baggage options, SkyCafé meals and AirRewards points.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Air Arabia Coupon Code & Flight Deals in Saudi Arabia | PlayNewApps",
+    "seoDescription": "Find Air Arabia coupon code offers and flight deals in Saudi Arabia — Dammam domestic routes, save up to 90% pre-booking baggage vs airport charges, AirRewards points and free Zamzam allowance from KSA.",
+    "focusKeyword": "Air Arabia coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-28T07:28:16.376Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
