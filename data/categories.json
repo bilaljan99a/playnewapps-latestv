@@ -690,7 +690,24 @@
     "count": 1,
     "createdAt": "2026-12-27T10:04:47.036Z",
     "createdBy": "bilaljan99a@gmail.com",
-    "updatedAt": "2026-12-28T11:29:15.279Z",
+    "updatedAt": "2026-12-28T11:29:35.385Z",
     "updatedBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "apps",
+    "name": "Apps",
+    "slug": "apps",
+    "parent": "",
+    "description": "App deals and digital services in Saudi Arabia.",
+    "icon": "category",
+    "image": "",
+    "seoTitle": "",
+    "seoDescription": "",
+    "focusKeyword": "",
+    "featured": false,
+    "showOnHomepage": false,
+    "count": 0,
+    "createdAt": "2026-12-28T11:29:35.385Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
