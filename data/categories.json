@@ -554,5 +554,22 @@
     "count": 0,
     "createdAt": "2026-12-28T11:04:21.601Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "food-delivery",
+    "name": "Food Delivery",
+    "slug": "food-delivery",
+    "parent": "",
+    "description": "Food delivery and restaurant ordering deals in Saudi Arabia.",
+    "icon": "category",
+    "image": "",
+    "seoTitle": "",
+    "seoDescription": "",
+    "focusKeyword": "",
+    "featured": false,
+    "showOnHomepage": false,
+    "count": 0,
+    "createdAt": "2026-12-28T11:04:48.274Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
