@@ -418,5 +418,22 @@
     "count": 0,
     "createdAt": "2026-12-27T10:31:30.870Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "holiday-packages",
+    "name": "Holiday Packages",
+    "slug": "holiday-packages",
+    "parent": "",
+    "description": "Flight and hotel holiday packages and travel bundle deals for shoppers in Saudi Arabia.",
+    "icon": "category",
+    "image": "",
+    "seoTitle": "",
+    "seoDescription": "",
+    "focusKeyword": "",
+    "featured": false,
+    "showOnHomepage": false,
+    "count": 0,
+    "createdAt": "2026-12-28T07:21:53.773Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
