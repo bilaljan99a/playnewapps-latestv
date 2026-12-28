@@ -571,5 +571,22 @@
     "count": 0,
     "createdAt": "2026-12-28T11:04:48.274Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "grilled-chicken",
+    "name": "Grilled Chicken",
+    "slug": "grilled-chicken",
+    "parent": "",
+    "description": "Grilled chicken and farouj restaurant deals in Saudi Arabia.",
+    "icon": "category",
+    "image": "",
+    "seoTitle": "",
+    "seoDescription": "",
+    "focusKeyword": "",
+    "featured": false,
+    "showOnHomepage": false,
+    "count": 0,
+    "createdAt": "2026-12-28T11:05:16.818Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
