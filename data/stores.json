@@ -8962,5 +8962,35 @@
     "isFeatured": false,
     "createdAt": "2026-12-28T11:09:05.868Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "al-tazaj",
+    "name": "Al Tazaj",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/al-tazaj/logo.png",
+    "website": "https://www.taza.com.sa",
+    "storeUrl": "/al-tazaj-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Restaurants",
+      "Grilled Chicken",
+      "Food Delivery",
+      "Saudi Arabia"
+    ],
+    "about": "Al Tazaj opened its first restaurant in Makkah in 1989 and is known for farouj, small fresh chicken from Fakieh farms marinated with garlic, tomato, lemon, ginger and spices, then grilled on charcoal. Order through the app for delivery, pre-order, takeaway or dine-in.",
+    "shortDescription": "Charcoal-grilled farouj since 1989, with app delivery, pre-order, takeaway and dine-in in Saudi Arabia.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Al Tazaj Coupon Code & Grilled Chicken Deals in Saudi Arabia | PlayNewApps",
+    "seoDescription": "Find Al Tazaj coupon code offers and app deals in Saudi Arabia — charcoal-grilled farouj since 1989, app delivery, pre-order, takeaway and dine-in.",
+    "focusKeyword": "Al Tazaj coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-28T11:15:45.569Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
