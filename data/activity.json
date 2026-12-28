@@ -12173,5 +12173,13 @@
   "type": "offer",
   "id": "barns-1798457112381-6",
   "name": "Free Barn's app download"
+ },
+ {
+  "at": "2026-12-28T11:28:27.761Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "fuel",
+  "name": "Fuel"
  }
 ]
