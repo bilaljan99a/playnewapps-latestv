@@ -8932,5 +8932,35 @@
     "isFeatured": false,
     "createdAt": "2026-12-28T10:29:41.564Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "maestro-pizza",
+    "name": "Maestro Pizza",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/maestro-pizza/logo.svg",
+    "website": "https://maestropizza.com/",
+    "storeUrl": "/maestro-pizza-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Pizza",
+      "Restaurants",
+      "Food Delivery",
+      "Saudi Arabia"
+    ],
+    "about": "Maestro Pizza is a Saudi pizza chain with an app by Daily Food Co. Order signature pizzas, sandwiches, sides, desserts and kids items for home delivery, in-store pick-up or car-window service, with real-time tracking and loyalty points redeemable for free pizzas or major discounts.",
+    "shortDescription": "Saudi pizza chain with app offers, loyalty points, home delivery, pick-up and car-window service.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Maestro Pizza Coupon Code & Pizza Deals in Saudi Arabia | PlayNewApps",
+    "seoDescription": "Find Maestro Pizza coupon code offers and app deals in Saudi Arabia — loyalty points for free pizza, app offers, home delivery, pick-up and car-window service.",
+    "focusKeyword": "Maestro Pizza coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-28T11:09:05.868Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
