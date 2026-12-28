@@ -673,5 +673,24 @@
     "count": 0,
     "createdAt": "2026-12-28T11:28:51.297Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "car-services",
+    "name": "Car Services",
+    "slug": "car-services",
+    "parent": "",
+    "description": "Car services, wash and maintenance deals in Saudi Arabia.",
+    "icon": "category",
+    "image": "",
+    "seoTitle": "",
+    "seoDescription": "",
+    "focusKeyword": "",
+    "featured": false,
+    "showOnHomepage": false,
+    "count": 1,
+    "createdAt": "2026-12-27T10:04:47.036Z",
+    "createdBy": "bilaljan99a@gmail.com",
+    "updatedAt": "2026-12-28T11:29:15.279Z",
+    "updatedBy": "bilaljan99a@gmail.com"
   }
 ]
