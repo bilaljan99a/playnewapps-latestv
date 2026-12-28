@@ -1,5 +1,143 @@
 [
   {
+    "id": "al-tazaj-1798456746075-0",
+    "storeId": "al-tazaj",
+    "store": {
+      "id": "al-tazaj",
+      "name": "Al Tazaj",
+      "logo": "/assets/stores/al-tazaj/logo.png"
+    },
+    "type": "deal",
+    "title": "App delivery to your doorstep",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Order charcoal-grilled farouj and meals for delivery to your doorstep through the Al Tazaj app.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.taza.com.sa",
+    "affiliateUrl": "https://www.taza.com.sa",
+    "url": "https://www.taza.com.sa",
+    "expiryDate": "2027-12-28",
+    "createdAt": "2026-12-28T11:19:06.067Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "al-tazaj-1798456746075-1",
+    "storeId": "al-tazaj",
+    "store": {
+      "id": "al-tazaj",
+      "name": "Al Tazaj",
+      "logo": "/assets/stores/al-tazaj/logo.png"
+    },
+    "type": "deal",
+    "title": "Pre-order and skip the waiting",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Pre-order in the app before reaching the branch to skip waiting for your grilled chicken meal.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.taza.com.sa",
+    "affiliateUrl": "https://www.taza.com.sa",
+    "url": "https://www.taza.com.sa",
+    "expiryDate": "2027-12-28",
+    "createdAt": "2026-12-28T11:19:06.067Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "al-tazaj-1798456746075-2",
+    "storeId": "al-tazaj",
+    "store": {
+      "id": "al-tazaj",
+      "name": "Al Tazaj",
+      "logo": "/assets/stores/al-tazaj/logo.png"
+    },
+    "type": "deal",
+    "title": "Takeaway ready on arrival",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Order takeaway in the app and collect your Al Tazaj meal ready on arrival.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.taza.com.sa",
+    "affiliateUrl": "https://www.taza.com.sa",
+    "url": "https://www.taza.com.sa",
+    "expiryDate": "2027-12-28",
+    "createdAt": "2026-12-28T11:19:06.067Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "al-tazaj-1798456746075-3",
+    "storeId": "al-tazaj",
+    "store": {
+      "id": "al-tazaj",
+      "name": "Al Tazaj",
+      "logo": "/assets/stores/al-tazaj/logo.png"
+    },
+    "type": "deal",
+    "title": "Dine-in order ready at the branch",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Order dine-in through the app so your farouj meal is ready at the branch.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.taza.com.sa",
+    "affiliateUrl": "https://www.taza.com.sa",
+    "url": "https://www.taza.com.sa",
+    "expiryDate": "2027-12-28",
+    "createdAt": "2026-12-28T11:19:06.067Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "al-tazaj-1798456746075-4",
+    "storeId": "al-tazaj",
+    "store": {
+      "id": "al-tazaj",
+      "name": "Al Tazaj",
+      "logo": "/assets/stores/al-tazaj/logo.png"
+    },
+    "type": "deal",
+    "title": "Order Now from the official website",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Use Order Now on the official Al Tazaj website for grilled chicken meals in Saudi Arabia.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.taza.com.sa",
+    "affiliateUrl": "https://www.taza.com.sa",
+    "url": "https://www.taza.com.sa",
+    "expiryDate": "2027-12-28",
+    "createdAt": "2026-12-28T11:19:06.067Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "al-tazaj-1798456746075-5",
+    "storeId": "al-tazaj",
+    "store": {
+      "id": "al-tazaj",
+      "name": "Al Tazaj",
+      "logo": "/assets/stores/al-tazaj/logo.png"
+    },
+    "type": "deal",
+    "title": "Free Al Tazaj KSA app download",
+    "code": "",
+    "discount": "FREE",
+    "description": "Download the Al Tazaj KSA app for delivery, pre-order, takeaway and dine-in ordering.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.taza.com.sa",
+    "affiliateUrl": "https://www.taza.com.sa",
+    "url": "https://www.taza.com.sa",
+    "expiryDate": "2027-12-28",
+    "createdAt": "2026-12-28T11:19:06.067Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "maestro-pizza-1798456417885-0",
     "storeId": "maestro-pizza",
     "store": {
