@@ -11341,5 +11341,13 @@
   "type": "category",
   "id": "holiday-packages",
   "name": "Holiday Packages"
+ },
+ {
+  "at": "2026-12-28T07:22:45.208Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "student-travel",
+  "name": "Student Travel"
  }
 ]
