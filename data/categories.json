@@ -503,5 +503,22 @@
     "count": 0,
     "createdAt": "2026-12-28T10:36:01.086Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "baby-care",
+    "name": "Baby Care",
+    "slug": "baby-care",
+    "parent": "",
+    "description": "Baby care, diapers, baby milk and mom and baby deals in Saudi Arabia.",
+    "icon": "category",
+    "image": "",
+    "seoTitle": "",
+    "seoDescription": "",
+    "focusKeyword": "",
+    "featured": false,
+    "showOnHomepage": false,
+    "count": 0,
+    "createdAt": "2026-12-28T10:37:07.547Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
