@@ -11917,5 +11917,13 @@
   "type": "category",
   "id": "pizza",
   "name": "Pizza"
+ },
+ {
+  "at": "2026-12-28T11:04:21.601Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "restaurants",
+  "name": "Restaurants"
  }
 ]
