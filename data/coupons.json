@@ -848,7 +848,13 @@
     "url": "https://almatar.com/en/",
     "expiryDate": "2027-12-28",
     "createdAt": "2026-12-28T10:34:11.439Z",
-    "createdBy": "bilaljan99a@gmail.com"
+    "createdBy": "bilaljan99a@gmail.com",
+    "terms": "",
+    "image": "",
+    "featured": false,
+    "isFeatured": false,
+    "updatedAt": "2026-12-28T11:48:22.656Z",
+    "updatedBy": "bilaljan99a@gmail.com"
   },
   {
     "id": "almatar-1798454051387-1",
