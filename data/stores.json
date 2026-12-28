@@ -8992,5 +8992,35 @@
     "isFeatured": false,
     "createdAt": "2026-12-28T11:15:45.569Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "barns",
+    "name": "Barn's",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/barns/logo.png",
+    "website": "https://barns.com.sa/en",
+    "storeUrl": "/barns-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Coffee",
+      "Cafes",
+      "Loyalty Rewards",
+      "Saudi Arabia"
+    ],
+    "about": "Barn's is a Saudi coffee chain since 1992, described officially as the first coffee-shop drive-thru and one of the first local coffee brands, with 200+ coffee shops in multiple cities. Join loyalty through the website or app, scan your unique QR in store for points and rewards, and buy beans and accessories in the app.",
+    "shortDescription": "Saudi coffee chain since 1992 with app loyalty points, birthday reward, beans and accessories.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Barn's Coupon Code & Coffee Loyalty Deals in Saudi Arabia | PlayNewApps",
+    "seoDescription": "Find Barn's coupon code offers and loyalty deals in Saudi Arabia — earn points with the app QR, birthday reward, tier upgrades, beans and accessories since 1992.",
+    "focusKeyword": "Barn's coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-28T11:21:23.072Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
