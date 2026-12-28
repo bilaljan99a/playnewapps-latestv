@@ -656,5 +656,22 @@
     "count": 0,
     "createdAt": "2026-12-28T11:28:27.761Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "fleet-management",
+    "name": "Fleet Management",
+    "slug": "fleet-management",
+    "parent": "",
+    "description": "Fleet management and vehicle expense deals in Saudi Arabia.",
+    "icon": "category",
+    "image": "",
+    "seoTitle": "",
+    "seoDescription": "",
+    "focusKeyword": "",
+    "featured": false,
+    "showOnHomepage": false,
+    "count": 0,
+    "createdAt": "2026-12-28T11:28:51.297Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
