@@ -11597,5 +11597,69 @@
   "type": "store",
   "id": "qatar-airways-temp",
   "name": "Qatar Airways"
+ },
+ {
+  "at": "2026-12-28T09:54:11.471Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "qatar-airways-saudi-1798451650379-0",
+  "name": "Save up to 10% on flights from Saudi Arabia"
+ },
+ {
+  "at": "2026-12-28T09:54:11.471Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "qatar-airways-saudi-1798451650379-1",
+  "name": "Up to 2,000 bonus Avios joining Privilege Club"
+ },
+ {
+  "at": "2026-12-28T09:54:11.471Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "qatar-airways-saudi-1798451650379-2",
+  "name": "Student Club up to 20% off first four flights"
+ },
+ {
+  "at": "2026-12-28T09:54:11.471Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "qatar-airways-saudi-1798451650379-3",
+  "name": "Free extra student baggage and date changes"
+ },
+ {
+  "at": "2026-12-28T09:54:11.471Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "qatar-airways-saudi-1798451650379-4",
+  "name": "Free Starlink Wi-Fi for Privilege Club members"
+ },
+ {
+  "at": "2026-12-28T09:54:11.471Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "qatar-airways-saudi-1798451650379-5",
+  "name": "Privilege Club Avios and tier extra baggage"
+ },
+ {
+  "at": "2026-12-28T09:54:11.471Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "qatar-airways-saudi-1798451650379-6",
+  "name": "Qatar Airways Holidays flight plus hotel packages"
+ },
+ {
+  "at": "2026-12-28T09:54:11.471Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "qatar-airways-saudi-1798451650379-7",
+  "name": "Hold My Booking up to 72 hours"
  }
 ]
