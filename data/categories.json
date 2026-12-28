@@ -435,5 +435,22 @@
     "count": 0,
     "createdAt": "2026-12-28T07:21:53.773Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "student-travel",
+    "name": "Student Travel",
+    "slug": "student-travel",
+    "parent": "",
+    "description": "Student flight and travel deals for verified students travelling from Saudi Arabia.",
+    "icon": "category",
+    "image": "",
+    "seoTitle": "",
+    "seoDescription": "",
+    "focusKeyword": "",
+    "featured": false,
+    "showOnHomepage": false,
+    "count": 0,
+    "createdAt": "2026-12-28T07:22:45.208Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
