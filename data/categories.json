@@ -452,5 +452,22 @@
     "count": 0,
     "createdAt": "2026-12-28T07:22:45.208Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "hotels",
+    "name": "Hotels",
+    "slug": "hotels",
+    "parent": "",
+    "description": "Hotel and stay deals for travellers booking from Saudi Arabia.",
+    "icon": "category",
+    "image": "",
+    "seoTitle": "",
+    "seoDescription": "",
+    "focusKeyword": "",
+    "featured": false,
+    "showOnHomepage": false,
+    "count": 0,
+    "createdAt": "2026-12-28T07:23:22.143Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
