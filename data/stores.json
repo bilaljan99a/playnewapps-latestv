@@ -9022,5 +9022,35 @@
     "isFeatured": false,
     "createdAt": "2026-12-28T11:21:23.072Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "dr-cafe",
+    "name": "Dr. Cafe",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/dr-cafe/logo.png",
+    "website": "https://www.drcafe.com/en-sa",
+    "storeUrl": "/dr-cafe-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Coffee",
+      "Cafes",
+      "Loyalty Rewards",
+      "Saudi Arabia"
+    ],
+    "about": "Dr. Cafe is a Saudi specialty coffee brand since 1997, serving 100% Arabica coffee in cafes including V12 specialty, drive-thru and 24/7 stores. Earn rewards points, order pick-up or dine-in in the app, subscribe to beans weekly, fortnightly or monthly, and use express delivery within Riyadh in 3–4 hours.",
+    "shortDescription": "Saudi specialty coffee since 1997 with rewards points, bean subscriptions and Riyadh express delivery.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Dr Cafe Coupon Code & Coffee Rewards Deals in Saudi Arabia | PlayNewApps",
+    "seoDescription": "Find Dr Cafe coupon code offers and rewards deals in Saudi Arabia — earn points, bean subscriptions, Riyadh express delivery in 3–4 hours and specialty Arabica since 1997.",
+    "focusKeyword": "Dr Cafe coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-28T11:32:06.913Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
