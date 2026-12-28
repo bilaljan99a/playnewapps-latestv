@@ -11941,5 +11941,13 @@
   "type": "category",
   "id": "grilled-chicken",
   "name": "Grilled Chicken"
+ },
+ {
+  "at": "2026-12-28T11:05:40.717Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "coffee",
+  "name": "Coffee"
  }
 ]
