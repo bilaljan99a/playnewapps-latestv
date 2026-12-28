@@ -11981,5 +11981,61 @@
   "type": "store",
   "id": "maestro-pizza",
   "name": "Maestro Pizza"
+ },
+ {
+  "at": "2026-12-28T11:13:37.763Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "maestro-pizza-1798456417885-0",
+  "name": "App Offers section exclusive offers"
+ },
+ {
+  "at": "2026-12-28T11:13:37.763Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "maestro-pizza-1798456417885-1",
+  "name": "Discount codes via app notifications"
+ },
+ {
+  "at": "2026-12-28T11:13:37.763Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "maestro-pizza-1798456417885-2",
+  "name": "Loyalty points redeem for free pizza or major discounts"
+ },
+ {
+  "at": "2026-12-28T11:13:37.763Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "maestro-pizza-1798456417885-3",
+  "name": "Home delivery from Maestro Pizza"
+ },
+ {
+  "at": "2026-12-28T11:13:37.763Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "maestro-pizza-1798456417885-4",
+  "name": "In-store pick-up and car-window service"
+ },
+ {
+  "at": "2026-12-28T11:13:37.763Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "maestro-pizza-1798456417885-5",
+  "name": "Real-time order tracking in the app"
+ },
+ {
+  "at": "2026-12-28T11:13:37.763Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "maestro-pizza-1798456417885-6",
+  "name": "Free Maestro Pizza app download"
  }
 ]
