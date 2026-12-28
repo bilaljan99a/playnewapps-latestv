@@ -12053,5 +12053,53 @@
   "type": "store",
   "id": "al-tazaj",
   "name": "Al Tazaj"
+ },
+ {
+  "at": "2026-12-28T11:19:06.067Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "al-tazaj-1798456746075-0",
+  "name": "App delivery to your doorstep"
+ },
+ {
+  "at": "2026-12-28T11:19:06.067Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "al-tazaj-1798456746075-1",
+  "name": "Pre-order and skip the waiting"
+ },
+ {
+  "at": "2026-12-28T11:19:06.067Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "al-tazaj-1798456746075-2",
+  "name": "Takeaway ready on arrival"
+ },
+ {
+  "at": "2026-12-28T11:19:06.067Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "al-tazaj-1798456746075-3",
+  "name": "Dine-in order ready at the branch"
+ },
+ {
+  "at": "2026-12-28T11:19:06.067Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "al-tazaj-1798456746075-4",
+  "name": "Order Now from the official website"
+ },
+ {
+  "at": "2026-12-28T11:19:06.067Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "al-tazaj-1798456746075-5",
+  "name": "Free Al Tazaj KSA app download"
  }
 ]
