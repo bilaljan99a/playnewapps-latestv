@@ -622,5 +622,22 @@
     "count": 0,
     "createdAt": "2026-12-28T11:06:00.395Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "loyalty-rewards",
+    "name": "Loyalty Rewards",
+    "slug": "loyalty-rewards",
+    "parent": "",
+    "description": "Loyalty points, rewards and member deals in Saudi Arabia.",
+    "icon": "category",
+    "image": "",
+    "seoTitle": "",
+    "seoDescription": "",
+    "focusKeyword": "",
+    "featured": false,
+    "showOnHomepage": false,
+    "count": 0,
+    "createdAt": "2026-12-28T11:06:21.977Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
