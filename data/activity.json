@@ -11333,5 +11333,13 @@
   "type": "page",
   "id": "mytriv-coupons.html",
   "name": "mytriv-coupons.html"
+ },
+ {
+  "at": "2026-12-28T07:21:53.773Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "holiday-packages",
+  "name": "Holiday Packages"
  }
 ]
