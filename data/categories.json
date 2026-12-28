@@ -639,5 +639,22 @@
     "count": 0,
     "createdAt": "2026-12-28T11:06:21.977Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "fuel",
+    "name": "Fuel",
+    "slug": "fuel",
+    "parent": "",
+    "description": "Fuel and fuelling deals in Saudi Arabia.",
+    "icon": "category",
+    "image": "",
+    "seoTitle": "",
+    "seoDescription": "",
+    "focusKeyword": "",
+    "featured": false,
+    "showOnHomepage": false,
+    "count": 0,
+    "createdAt": "2026-12-28T11:28:27.761Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
