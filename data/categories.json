@@ -605,5 +605,22 @@
     "count": 0,
     "createdAt": "2026-12-28T11:05:40.717Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "cafes",
+    "name": "Cafes",
+    "slug": "cafes",
+    "parent": "",
+    "description": "Cafe and coffee shop deals in Saudi Arabia.",
+    "icon": "category",
+    "image": "",
+    "seoTitle": "",
+    "seoDescription": "",
+    "focusKeyword": "",
+    "featured": false,
+    "showOnHomepage": false,
+    "count": 0,
+    "createdAt": "2026-12-28T11:06:00.395Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
