@@ -289,6 +289,10 @@
       if (guide) {
         var anchor = guide.closest('section') || guide;
         anchor.parentNode.insertBefore(container, anchor);
+      } else {
+        var h1 = document.querySelector('h1');
+        var hero = h1 && h1.closest('section');
+        if (hero && hero.parentNode) hero.parentNode.insertBefore(container, hero.nextSibling);
       }
     }
     renderRecommended(coupons, stores);
@@ -309,8 +313,12 @@
         if (/^(H2|H3)$/.test(node.tagName)) break;
         var txt = (node.textContent || '').trim();
         var next = node.nextElementSibling;
-        if (/updated today|exclusive deals|verified .*partner|read full .*review|compare .*pricing|offers available today/i.test(txt) ||
-            ((node.tagName === 'P' || node.tagName === 'DIV') && txt.length < 600 && !(node.querySelector && node.querySelector('h2,h3,article')))) {
+        // Never remove the guide/content article: its long text can match
+        // the strip phrases below (e.g. "compare ... pricing"), which hid
+        // the whole guide and left offers with nowhere to render (27 Dec).
+        if (node.classList && node.classList.contains('pna-guide')) break;
+        if (txt.length < 600 && (/updated today|exclusive deals|verified .*partner|read full .*review|compare .*pricing|offers available today/i.test(txt) ||
+            ((node.tagName === 'P' || node.tagName === 'DIV') && !(node.querySelector && node.querySelector('h2,h3,article'))))) {
           node.remove();
         } else break;
         node = next;
