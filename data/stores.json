@@ -9052,5 +9052,36 @@
     "isFeatured": false,
     "createdAt": "2026-12-28T11:32:06.913Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "petroapp",
+    "name": "PetroApp",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/petroapp/logo.png",
+    "website": "https://petroapp.com.sa",
+    "storeUrl": "/petroapp-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Fuel",
+      "Fleet Management",
+      "Car Services",
+      "Apps",
+      "Saudi Arabia"
+    ],
+    "about": "PetroApp is a Saudi fuel and fleet expense app launched in 2018, connecting fuel stations, service centres and car washes. It serves companies managing fleets and individuals using a wallet for fuel, wash, oil, battery and tyres, with NFC cashless fuelling, permission checks, analytics and e-invoicing.",
+    "shortDescription": "Saudi fuel and fleet expense app with first vehicle free, individual wallet and 3,000+ stations.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "PetroApp Coupon Code & Fuel Fleet Deals in Saudi Arabia | PlayNewApps",
+    "seoDescription": "Find PetroApp coupon code offers and fuel deals in Saudi Arabia — first vehicle free, individual wallet, 3,000+ stations, NFC cashless fuelling and plans from SAR 9 per vehicle.",
+    "focusKeyword": "PetroApp coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-28T11:38:51.297Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
