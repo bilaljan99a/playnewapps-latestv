@@ -9085,14 +9085,14 @@
     "createdBy": "bilaljan99a@gmail.com"
   },
   {
-    "id": "nahdi-restore",
+    "id": "nahdi",
     "name": "Nahdi",
     "icon": "storefront",
     "coupons": [],
     "faqs": [],
     "logo": "/assets/stores/nahdi/logo.svg",
     "website": "https://www.nahdionline.com/en-sa",
-    "storeUrl": "/nahdi-restore-coupons",
+    "storeUrl": "/nahdi-coupons",
     "affiliateLink": "",
     "affiliateUrl": "",
     "categories": [
@@ -9113,7 +9113,7 @@
     "region": "Saudi Arabia",
     "featured": false,
     "isFeatured": false,
-    "createdAt": "2026-12-28T11:58:18.171Z",
+    "createdAt": "2026-12-28T11:58:35.242Z",
     "createdBy": "bilaljan99a@gmail.com"
   }
 ]
