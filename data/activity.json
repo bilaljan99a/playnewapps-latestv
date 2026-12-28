@@ -12229,5 +12229,69 @@
   "type": "store",
   "id": "dr-cafe",
   "name": "Dr. Cafe"
+ },
+ {
+  "at": "2026-12-28T11:36:18.555Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "dr-cafe-1798457778573-0",
+  "name": "Rewards points for food, beverages, beans and merchandise"
+ },
+ {
+  "at": "2026-12-28T11:36:18.555Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "dr-cafe-1798457778573-1",
+  "name": "Referral programme for Dr. Cafe rewards members"
+ },
+ {
+  "at": "2026-12-28T11:36:18.555Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "dr-cafe-1798457778573-2",
+  "name": "Bean subscriptions weekly, fortnightly or monthly"
+ },
+ {
+  "at": "2026-12-28T11:36:18.555Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "dr-cafe-1798457778573-3",
+  "name": "Express delivery within Riyadh in 3–4 hours"
+ },
+ {
+  "at": "2026-12-28T11:36:18.555Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "dr-cafe-1798457778573-4",
+  "name": "Pick-up and dine-in app ordering with customisable drinks"
+ },
+ {
+  "at": "2026-12-28T11:36:18.555Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "dr-cafe-1798457778573-5",
+  "name": "Bulk and wholesale beans for larger needs"
+ },
+ {
+  "at": "2026-12-28T11:36:18.555Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "dr-cafe-1798457778573-6",
+  "name": "Catering from Dr. Cafe"
+ },
+ {
+  "at": "2026-12-28T11:36:18.555Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "dr-cafe-1798457778573-7",
+  "name": "Free dr.CAFE app download"
  }
 ]
