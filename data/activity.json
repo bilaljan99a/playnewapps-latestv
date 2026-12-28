@@ -11869,5 +11869,13 @@
   "type": "category",
   "id": "pharmacy",
   "name": "Pharmacy"
+ },
+ {
+  "at": "2026-12-28T10:36:01.086Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "vitamins",
+  "name": "Vitamins"
  }
 ]
