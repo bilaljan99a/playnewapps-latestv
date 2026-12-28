@@ -12413,5 +12413,21 @@
   "type": "store",
   "id": "nahdi-restore",
   "name": "Nahdi"
+ },
+ {
+  "at": "2026-12-28T11:58:35.242Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "store",
+  "id": "nahdi",
+  "name": "Nahdi"
+ },
+ {
+  "at": "2026-12-28T11:58:35.242Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "delete",
+  "type": "store",
+  "id": "nahdi-restore",
+  "name": "Nahdi"
  }
 ]
