@@ -12181,5 +12181,13 @@
   "type": "category",
   "id": "fuel",
   "name": "Fuel"
+ },
+ {
+  "at": "2026-12-28T11:28:51.297Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "fleet-management",
+  "name": "Fleet Management"
  }
 ]
