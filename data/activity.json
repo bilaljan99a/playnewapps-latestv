@@ -11957,5 +11957,13 @@
   "type": "category",
   "id": "cafes",
   "name": "Cafes"
+ },
+ {
+  "at": "2026-12-28T11:06:21.977Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "loyalty-rewards",
+  "name": "Loyalty Rewards"
  }
 ]
