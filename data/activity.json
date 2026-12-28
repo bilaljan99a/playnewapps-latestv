@@ -12309,5 +12309,69 @@
   "type": "store",
   "id": "petroapp",
   "name": "PetroApp"
+ },
+ {
+  "at": "2026-12-28T11:43:17.291Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "petroapp-1798458197479-0",
+  "name": "Register your first vehicle free"
+ },
+ {
+  "at": "2026-12-28T11:43:17.291Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "petroapp-1798458197479-1",
+  "name": "Individual wallet for fuel, wash, oil, battery and tyres"
+ },
+ {
+  "at": "2026-12-28T11:43:17.291Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "petroapp-1798458197479-2",
+  "name": "Network of 3,000+ fuel stations in Saudi Arabia"
+ },
+ {
+  "at": "2026-12-28T11:43:17.291Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "petroapp-1798458197479-3",
+  "name": "624 quick-service branches and 363+ car washes"
+ },
+ {
+  "at": "2026-12-28T11:43:17.291Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "petroapp-1798458197479-4",
+  "name": "Fleet plans from SAR 9 per vehicle per month on Gold"
+ },
+ {
+  "at": "2026-12-28T11:43:17.291Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "petroapp-1798458197479-5",
+  "name": "NFC cards from SAR 29 with cashless permission checks"
+ },
+ {
+  "at": "2026-12-28T11:43:17.291Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "petroapp-1798458197479-6",
+  "name": "E-invoicing and tax-ready reports"
+ },
+ {
+  "at": "2026-12-28T11:43:17.291Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "petroapp-1798458197479-7",
+  "name": "PetroApp Drive personal driver code"
  }
 ]
