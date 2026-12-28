@@ -9083,5 +9083,37 @@
     "isFeatured": false,
     "createdAt": "2026-12-28T11:38:51.297Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "nahdi-restore",
+    "name": "Nahdi",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/nahdi/logo.svg",
+    "website": "https://www.nahdionline.com/en-sa",
+    "storeUrl": "/nahdi-restore-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Pharmacy",
+      "Health & Wellness",
+      "Beauty",
+      "Baby Care",
+      "Vitamins",
+      "Saudi Arabia"
+    ],
+    "about": "Nahdi is a Saudi online pharmacy for beauty, baby care, vitamins, personal care and everyday health essentials, with Express delivery, Nahdi Now, 24/7 e-pharmacist chat and Nuhdeek rewards.",
+    "shortDescription": "Saudi online pharmacy with Express delivery, Nahdi Now, e-pharmacist chat and Nuhdeek points.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Nahdi Coupon Code & Pharmacy Deals in Saudi Arabia | PlayNewApps",
+    "seoDescription": "Find Nahdi coupon code offers and pharmacy deals in Saudi Arabia — up to 70% off hair care, clearance savings, free Express delivery over SAR 150, Nahdi Now in about 30 minutes and Nuhdeek points.",
+    "focusKeyword": "Nahdi coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-28T11:58:18.171Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
