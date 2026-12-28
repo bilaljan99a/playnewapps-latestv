@@ -11949,5 +11949,13 @@
   "type": "category",
   "id": "coffee",
   "name": "Coffee"
+ },
+ {
+  "at": "2026-12-28T11:06:00.395Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "cafes",
+  "name": "Cafes"
  }
 ]
