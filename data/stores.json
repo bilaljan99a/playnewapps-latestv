@@ -8901,5 +8901,36 @@
     "isFeatured": false,
     "createdAt": "2026-12-28T08:47:10.599Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "almatar",
+    "name": "Almatar",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/almatar/logo.png",
+    "website": "https://almatar.com/en/",
+    "storeUrl": "/almatar-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Travel",
+      "Flights",
+      "Hotels",
+      "Car Rental",
+      "Saudi Arabia"
+    ],
+    "about": "Almatar is a Saudi online travel agency offering flights and hotels inside and outside Saudi Arabia, car rental, offers and a flight tracker, with pricing in Saudi riyals and 24/7 support. Its Jawwak loyalty programme lets travellers earn points per riyal and redeem them on the payment page.",
+    "shortDescription": "Saudi online travel agency for flights, hotels and car rental in SAR, with Tabby and Tamara instalments and Jawwak loyalty points.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Almatar Coupon Code & Flight and Hotel Deals in Saudi Arabia | PlayNewApps",
+    "seoDescription": "Find Almatar coupon code offers and travel deals in Saudi Arabia — flights, hotels and car rental in SAR, Tabby and Tamara 4-payment instalments, Jawwak loyalty points and 24/7 support.",
+    "focusKeyword": "Almatar coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-28T10:29:41.564Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
