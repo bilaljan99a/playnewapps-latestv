@@ -12117,5 +12117,61 @@
   "type": "store",
   "id": "barns",
   "name": "Barn's"
+ },
+ {
+  "at": "2026-12-28T11:25:12.307Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "barns-1798457112381-0",
+  "name": "Loyalty points when you scan the app QR"
+ },
+ {
+  "at": "2026-12-28T11:25:12.307Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "barns-1798457112381-1",
+  "name": "Birthday reward for loyalty members"
+ },
+ {
+  "at": "2026-12-28T11:25:12.307Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "barns-1798457112381-2",
+  "name": "Tier upgrades: Silver at SAR 300, higher tier at SAR 666"
+ },
+ {
+  "at": "2026-12-28T11:25:12.307Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "barns-1798457112381-3",
+  "name": "Buy beans and accessories in the app"
+ },
+ {
+  "at": "2026-12-28T11:25:12.307Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "barns-1798457112381-4",
+  "name": "Custom coffee alerts for grind size and brew method"
+ },
+ {
+  "at": "2026-12-28T11:25:12.307Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "barns-1798457112381-5",
+  "name": "Branch locator with directions in the app"
+ },
+ {
+  "at": "2026-12-28T11:25:12.307Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "barns-1798457112381-6",
+  "name": "Free Barn's app download"
  }
 ]
