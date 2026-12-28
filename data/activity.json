@@ -11933,5 +11933,13 @@
   "type": "category",
   "id": "food-delivery",
   "name": "Food Delivery"
+ },
+ {
+  "at": "2026-12-28T11:05:16.818Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "grilled-chicken",
+  "name": "Grilled Chicken"
  }
 ]
