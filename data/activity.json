@@ -11861,5 +11861,13 @@
   "type": "offer",
   "id": "almatar-1798454051387-7",
   "name": "Flights, stays and car rental in one app"
+ },
+ {
+  "at": "2026-12-28T10:35:10.164Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "pharmacy",
+  "name": "Pharmacy"
  }
 ]
