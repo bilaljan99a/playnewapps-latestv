@@ -588,5 +588,22 @@
     "count": 0,
     "createdAt": "2026-12-28T11:05:16.818Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "coffee",
+    "name": "Coffee",
+    "slug": "coffee",
+    "parent": "",
+    "description": "Coffee deals and cafe offers in Saudi Arabia.",
+    "icon": "category",
+    "image": "",
+    "seoTitle": "",
+    "seoDescription": "",
+    "focusKeyword": "",
+    "featured": false,
+    "showOnHomepage": false,
+    "count": 0,
+    "createdAt": "2026-12-28T11:05:40.717Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
