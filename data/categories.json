@@ -690,7 +690,7 @@
     "count": 1,
     "createdAt": "2026-12-27T10:04:47.036Z",
     "createdBy": "bilaljan99a@gmail.com",
-    "updatedAt": "2026-12-29T07:45:04.300Z",
+    "updatedAt": "2026-12-29T07:56:25.939Z",
     "updatedBy": "bilaljan99a@gmail.com"
   },
   {
@@ -758,6 +758,36 @@
     "icon": "category",
     "count": 0,
     "createdAt": "2026-12-29T07:45:04.300Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "travel-transport",
+    "slug": "travel-transport",
+    "name": "Travel & Transport",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-29T07:56:25.939Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "taxi-rides",
+    "slug": "taxi-rides",
+    "name": "Taxi & Rides",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-29T07:56:25.939Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "apps-services",
+    "slug": "apps-services",
+    "name": "Apps & Services",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-29T07:56:25.939Z",
     "createdBy": "bilaljan99a@gmail.com"
   }
 ]
