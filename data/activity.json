@@ -12861,5 +12861,53 @@
   "type": "store",
   "id": "uber",
   "name": "Uber"
+ },
+ {
+  "at": "2026-12-29T08:22:55.578Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "uber-1798532574640-0",
+  "name": "Uber One Member Pricing and Exclusive Perks"
+ },
+ {
+  "at": "2026-12-29T08:22:55.578Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "uber-1798532574640-1",
+  "name": "Uber Reserve: Book a Ride Up to 90 Days Ahead"
+ },
+ {
+  "at": "2026-12-29T08:22:55.578Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "uber-1798532574640-2",
+  "name": "ALL Accor x Uber: Earn Reward Points in Saudi Arabia"
+ },
+ {
+  "at": "2026-12-29T08:22:55.578Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "uber-1798532574640-3",
+  "name": "Upfront Pricing Before You Confirm Your Uber Ride"
+ },
+ {
+  "at": "2026-12-29T08:22:55.578Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "uber-1798532574640-4",
+  "name": "Split Fare and Group Rides in the Uber App"
+ },
+ {
+  "at": "2026-12-29T08:22:55.578Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "uber-1798532574640-5",
+  "name": "Taxi Option in Select Saudi Cities with Uber"
  }
 ]
