@@ -9265,5 +9265,35 @@
     "isFeatured": false,
     "createdAt": "2026-12-29T08:48:50.683Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "holafly",
+    "name": "Holafly",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/holafly/logo.svg",
+    "website": "https://esim.holafly.com/esim-saudi-arabia/",
+    "storeUrl": "/holafly-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Travel",
+      "eSIM & Mobile Data",
+      "Travel Essentials",
+      "Saudi Arabia"
+    ],
+    "about": "Prepaid unlimited data eSIM plans for Saudi Arabia and 200+ destinations — buy online, install by QR code, switch on at arrival, no roaming bill shock.",
+    "shortDescription": "Prepaid unlimited data eSIM plans for Saudi Arabia and 200+ destinations — buy online, install by QR code, switch on at arrival, no roaming bill shock.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Holafly Coupon Code & Saudi Arabia eSIM Deals | PlayNewApps",
+    "seoDescription": "Find the latest Holafly coupon code and unlimited data eSIM deals for Saudi Arabia, with plan prices, hotspot rules, how to activate and honest booking tips for travellers.",
+    "focusKeyword": "Holafly coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-29T09:02:52.392Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
