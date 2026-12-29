@@ -1,5 +1,143 @@
 [
   {
+    "id": "oysho-1798534436660-0",
+    "storeId": "oysho",
+    "store": {
+      "id": "oysho",
+      "name": "Oysho",
+      "logo": "/assets/stores/oysho/logo.png"
+    },
+    "type": "deal",
+    "title": "70% OFF Sale at Oysho Saudi Arabia",
+    "code": "",
+    "discount": "70% OFF",
+    "description": "Sale from 20% to 70% off selected items, online and in-store at Oysho Saudi Arabia.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.oysho.com/sa/en/",
+    "affiliateUrl": "https://www.oysho.com/sa/en/",
+    "url": "https://www.oysho.com/sa/en/",
+    "expiryDate": "2027-01-31",
+    "createdAt": "2026-12-29T08:53:57.371Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "oysho-1798534436660-1",
+    "storeId": "oysho",
+    "store": {
+      "id": "oysho",
+      "name": "Oysho",
+      "logo": "/assets/stores/oysho/logo.png"
+    },
+    "type": "deal",
+    "title": "FREE RETURNS at Oysho Stores in Saudi Arabia",
+    "code": "",
+    "discount": "FREE RETURNS",
+    "description": "Free returns at any OYSHO store in Saudi Arabia with OYSHO ID or e-receipt.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.oysho.com/sa/en/",
+    "affiliateUrl": "https://www.oysho.com/sa/en/",
+    "url": "https://www.oysho.com/sa/en/",
+    "expiryDate": "2027-12-29",
+    "createdAt": "2026-12-29T08:53:57.371Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "oysho-1798534436660-2",
+    "storeId": "oysho",
+    "store": {
+      "id": "oysho",
+      "name": "Oysho",
+      "logo": "/assets/stores/oysho/logo.png"
+    },
+    "type": "deal",
+    "title": "30-Day Return Window at Oysho Saudi Arabia",
+    "code": "",
+    "discount": "DEAL",
+    "description": "30-day return window for online and store purchases, exclusions apply.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.oysho.com/sa/en/",
+    "affiliateUrl": "https://www.oysho.com/sa/en/",
+    "url": "https://www.oysho.com/sa/en/",
+    "expiryDate": "2027-12-29",
+    "createdAt": "2026-12-29T08:53:57.371Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "oysho-1798534436660-3",
+    "storeId": "oysho",
+    "store": {
+      "id": "oysho",
+      "name": "Oysho",
+      "logo": "/assets/stores/oysho/logo.png"
+    },
+    "type": "deal",
+    "title": "Oysho App Priority Access to New Collections",
+    "code": "",
+    "discount": "DEAL",
+    "description": "App priority access to new Sport and Fashion collections and selected launches.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.oysho.com/sa/en/",
+    "affiliateUrl": "https://www.oysho.com/sa/en/",
+    "url": "https://www.oysho.com/sa/en/",
+    "expiryDate": "2027-12-29",
+    "createdAt": "2026-12-29T08:53:57.371Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "oysho-1798534436660-4",
+    "storeId": "oysho",
+    "store": {
+      "id": "oysho",
+      "name": "Oysho",
+      "logo": "/assets/stores/oysho/logo.png"
+    },
+    "type": "deal",
+    "title": "New Oysho Collections Live in Saudi Arabia",
+    "code": "",
+    "discount": "DEAL",
+    "description": "New In, Ski, Training, Running, Yoga/Pilates and Warm collections live on the Saudi store.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.oysho.com/sa/en/",
+    "affiliateUrl": "https://www.oysho.com/sa/en/",
+    "url": "https://www.oysho.com/sa/en/",
+    "expiryDate": "2027-12-29",
+    "createdAt": "2026-12-29T08:53:57.371Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "oysho-1798534436660-5",
+    "storeId": "oysho",
+    "store": {
+      "id": "oysho",
+      "name": "Oysho",
+      "logo": "/assets/stores/oysho/logo.png"
+    },
+    "type": "deal",
+    "title": "Gift Receipt Option at Oysho Saudi Arabia",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Gift receipt option with voucher refund for gift returns.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.oysho.com/sa/en/",
+    "affiliateUrl": "https://www.oysho.com/sa/en/",
+    "url": "https://www.oysho.com/sa/en/",
+    "expiryDate": "2027-12-29",
+    "createdAt": "2026-12-29T08:53:57.371Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "oppo-1798533339103-0",
     "storeId": "oppo",
     "store": {
