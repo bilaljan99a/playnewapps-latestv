@@ -14,6 +14,19 @@
       "position": 1
     },
     {
+      "image": "/assets/stores/ounass/banner.jpg",
+      "logo": "/assets/stores/ounass/logo.svg",
+      "storeName": "Ounass",
+      "offerText": "Luxury Fashion Offers",
+      "headline": "عروض Ounass",
+      "sub": "Luxury Fashion Offers",
+      "tag": "Ounass",
+      "cta": "View Offers",
+      "link": "/ounass-coupons",
+      "active": true,
+      "position": 2
+    },
+    {
       "image": "/assets/stores/namshi/slider-20261221.jpg",
       "logo": "/assets/stores/namshi/logo.svg",
       "headline": "عروض Namshi",
@@ -35,7 +48,7 @@
       "cta": "View Offers",
       "link": "/shein-coupons",
       "active": true,
-      "position": 3,
+      "position": 4,
       "storeName": "SHEIN",
       "offerText": "Today's deals and sale prices"
     },
@@ -50,7 +63,7 @@
       "cta": "View Offers",
       "link": "/lef-cosmetics-coupons",
       "active": true,
-      "position": 4
+      "position": 5
     },
     {
       "image": "/assets/stores/the-luxury-closet/banner.jpg",
@@ -63,7 +76,7 @@
       "cta": "View Offers",
       "link": "/the-luxury-closet-coupons",
       "active": true,
-      "position": 5
+      "position": 6
     },
     {
       "image": "/assets/stores/aliexpress/slider-20261221.jpg",
@@ -76,7 +89,7 @@
       "cta": "View Offers",
       "link": "/aliexpress-coupons",
       "active": true,
-      "position": 6
+      "position": 7
     },
     {
       "image": "/assets/stores/wondershare/slider-20261222.jpg",
@@ -89,7 +102,7 @@
       "cta": "View Offers",
       "link": "/wondershare-filmora-coupons",
       "active": true,
-      "position": 7
+      "position": 8
     },
     {
       "image": "/assets/stores/lenovo/slider-20261222.jpg",
@@ -102,7 +115,7 @@
       "cta": "View Offers",
       "link": "/lenovo-coupons",
       "active": true,
-      "position": 8
+      "position": 9
     }
   ],
   "saudiStoreIds": [
