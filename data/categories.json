@@ -690,7 +690,7 @@
     "count": 1,
     "createdAt": "2026-12-27T10:04:47.036Z",
     "createdBy": "bilaljan99a@gmail.com",
-    "updatedAt": "2026-12-28T11:29:35.385Z",
+    "updatedAt": "2026-12-29T07:32:04.602Z",
     "updatedBy": "bilaljan99a@gmail.com"
   },
   {
@@ -708,6 +708,26 @@
     "showOnHomepage": false,
     "count": 0,
     "createdAt": "2026-12-28T11:29:35.385Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "sports-nutrition",
+    "slug": "sports-nutrition",
+    "name": "Sports Nutrition",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-29T07:32:04.602Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "vitamins-supplements",
+    "slug": "vitamins-supplements",
+    "name": "Vitamins & Supplements",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-29T07:32:04.602Z",
     "createdBy": "bilaljan99a@gmail.com"
   }
 ]
