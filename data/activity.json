@@ -13477,5 +13477,21 @@
   "type": "page",
   "id": "trivago-coupons.html",
   "name": "Trivago Coupon Code & Hotel Price Comparison Deals in Saudi Arabia | PlayNewApps"
+ },
+ {
+  "at": "2026-12-29T09:57:12.804Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "category",
+  "id": "car-services",
+  "name": "Car Services"
+ },
+ {
+  "at": "2026-12-29T09:57:12.804Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "price-comparison",
+  "name": "Price Comparison"
  }
 ]
