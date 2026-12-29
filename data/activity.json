@@ -13717,5 +13717,61 @@
   "type": "offer",
   "id": "myheritage-1798540557192-8",
   "name": "$199 — DNA Health test $199 + shipping, existing customers upgrade $120"
+ },
+ {
+  "at": "2026-12-29T10:45:54.528Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "elevenlabs-1798541154128-0",
+  "name": "FREE — Free plan: 10,000 credits/month, 3 custom voices, attribution, non-commercial"
+ },
+ {
+  "at": "2026-12-29T10:45:54.528Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "elevenlabs-1798541154128-1",
+  "name": "$1 — Starter first month $1, then $6/mo; 30,000 credits, instant voice cloning, commercial licence"
+ },
+ {
+  "at": "2026-12-29T10:45:54.528Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "elevenlabs-1798541154128-2",
+  "name": "$11 — Creator first month $11, then $22/mo; 121,000 credits, Professional Voice Cloning"
+ },
+ {
+  "at": "2026-12-29T10:45:54.528Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "elevenlabs-1798541154128-3",
+  "name": "2 MONTHS FREE — Annual billing: Starter $60/yr, Creator $220/yr, Pro $990/yr"
+ },
+ {
+  "at": "2026-12-29T10:45:54.528Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "elevenlabs-1798541154128-4",
+  "name": "$99 — Pro plan $99/mo, 600,000 credits, API audio"
+ },
+ {
+  "at": "2026-12-29T10:45:54.528Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "elevenlabs-1798541154128-5",
+  "name": "FREE — Startup Grants: 33M characters over 12 months for startups under 25 employees with business email"
+ },
+ {
+  "at": "2026-12-29T10:45:54.528Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "elevenlabs-1798541154128-6",
+  "name": "FREE APP — ElevenLabs Reader app free download"
  }
 ]
