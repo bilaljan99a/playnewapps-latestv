@@ -9175,5 +9175,35 @@
     "isFeatured": false,
     "createdAt": "2026-12-29T07:45:07.896Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "uber",
+    "name": "Uber",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/uber/logo.png",
+    "website": "https://www.uber.com/sa/en/",
+    "storeUrl": "/uber-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Travel & Transport",
+      "Taxi & Rides",
+      "Apps & Services",
+      "Saudi Arabia"
+    ],
+    "about": "Ride-hailing in Saudi Arabia — everyday city rides, airport trips, Reserve up to 90 days ahead and Uber One member pricing, booked in the Uber app or at uber.com.",
+    "shortDescription": "Ride-hailing in Saudi Arabia — everyday city rides, airport trips, Reserve up to 90 days ahead and Uber One member pricing, booked in the Uber app or at uber.com.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Uber Coupon Code & Ride Offers Saudi Arabia (2026)",
+    "seoDescription": "Looking for an Uber coupon code in Saudi Arabia? See verified Uber One member pricing, Reserve, upfront fares and official ride offers for Riyadh, Jeddah and beyond.",
+    "focusKeyword": "Uber coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-29T08:18:49.274Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
