@@ -1,5 +1,143 @@
 [
   {
+    "id": "uber-1798532574640-0",
+    "storeId": "uber",
+    "store": {
+      "id": "uber",
+      "name": "Uber",
+      "logo": "/assets/stores/uber/logo.png"
+    },
+    "type": "deal",
+    "title": "Uber One Member Pricing and Exclusive Perks",
+    "code": "",
+    "discount": "UBER ONE",
+    "description": "Uber One member pricing and exclusive perks on rides and delivery, price and terms in app.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.uber.com/sa/en/",
+    "affiliateUrl": "https://www.uber.com/sa/en/",
+    "url": "https://www.uber.com/sa/en/",
+    "expiryDate": "2027-12-29",
+    "createdAt": "2026-12-29T08:22:55.578Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "uber-1798532574640-1",
+    "storeId": "uber",
+    "store": {
+      "id": "uber",
+      "name": "Uber",
+      "logo": "/assets/stores/uber/logo.png"
+    },
+    "type": "deal",
+    "title": "Uber Reserve: Book a Ride Up to 90 Days Ahead",
+    "code": "",
+    "discount": "RESERVE",
+    "description": "Uber Reserve: book a ride up to 90 days ahead.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.uber.com/sa/en/",
+    "affiliateUrl": "https://www.uber.com/sa/en/",
+    "url": "https://www.uber.com/sa/en/",
+    "expiryDate": "2027-12-29",
+    "createdAt": "2026-12-29T08:22:55.578Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "uber-1798532574640-2",
+    "storeId": "uber",
+    "store": {
+      "id": "uber",
+      "name": "Uber",
+      "logo": "/assets/stores/uber/logo.png"
+    },
+    "type": "deal",
+    "title": "ALL Accor x Uber: Earn Reward Points in Saudi Arabia",
+    "code": "",
+    "discount": "REWARD POINTS",
+    "description": "ALL Accor x Uber: earn Reward points in Saudi Arabia, 1 point per SAR 4 or 1 per SAR 2 for Uber One members, on eligible Black, Comfort and Reserve rides.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.uber.com/sa/en/",
+    "affiliateUrl": "https://www.uber.com/sa/en/",
+    "url": "https://www.uber.com/sa/en/",
+    "expiryDate": "2027-12-29",
+    "createdAt": "2026-12-29T08:22:55.578Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "uber-1798532574640-3",
+    "storeId": "uber",
+    "store": {
+      "id": "uber",
+      "name": "Uber",
+      "logo": "/assets/stores/uber/logo.png"
+    },
+    "type": "deal",
+    "title": "Upfront Pricing Before You Confirm Your Uber Ride",
+    "code": "",
+    "discount": "UPFRONT FARE",
+    "description": "Upfront pricing: fare and estimated arrival shown before you confirm.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.uber.com/sa/en/",
+    "affiliateUrl": "https://www.uber.com/sa/en/",
+    "url": "https://www.uber.com/sa/en/",
+    "expiryDate": "2027-12-29",
+    "createdAt": "2026-12-29T08:22:55.578Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "uber-1798532574640-4",
+    "storeId": "uber",
+    "store": {
+      "id": "uber",
+      "name": "Uber",
+      "logo": "/assets/stores/uber/logo.png"
+    },
+    "type": "deal",
+    "title": "Split Fare and Group Rides in the Uber App",
+    "code": "",
+    "discount": "SPLIT FARE",
+    "description": "Split Fare and Group Rides in the app.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.uber.com/sa/en/",
+    "affiliateUrl": "https://www.uber.com/sa/en/",
+    "url": "https://www.uber.com/sa/en/",
+    "expiryDate": "2027-12-29",
+    "createdAt": "2026-12-29T08:22:55.578Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "uber-1798532574640-5",
+    "storeId": "uber",
+    "store": {
+      "id": "uber",
+      "name": "Uber",
+      "logo": "/assets/stores/uber/logo.png"
+    },
+    "type": "deal",
+    "title": "Taxi Option in Select Saudi Cities with Uber",
+    "code": "",
+    "discount": "TAXI",
+    "description": "Taxi option in select cities alongside standard ride options, availability by city in app.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.uber.com/sa/en/",
+    "affiliateUrl": "https://www.uber.com/sa/en/",
+    "url": "https://www.uber.com/sa/en/",
+    "expiryDate": "2027-12-29",
+    "createdAt": "2026-12-29T08:22:55.578Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "alwazn-almithaly-1798531764301-0",
     "storeId": "alwazn-almithaly",
     "store": {
