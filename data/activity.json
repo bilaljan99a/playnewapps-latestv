@@ -13597,5 +13597,13 @@
   "type": "store",
   "id": "myheritage",
   "name": "MyHeritage DNA"
+ },
+ {
+  "at": "2026-12-29T10:19:29.171Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "delete",
+  "type": "offer",
+  "id": "myheritage-dna-kit-60off",
+  "name": "Up to $60 OFF MyHeritage DNA Kits + 30-Day Free Complete Plan Trial"
  }
 ]
