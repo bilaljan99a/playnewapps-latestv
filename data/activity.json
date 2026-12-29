@@ -13581,5 +13581,13 @@
   "type": "offer",
   "id": "myheritage-dna-kit-29eur",
   "name": "MyHeritage DNA Kit from €29 Plus Extra 10% Coupon"
+ },
+ {
+  "at": "2026-12-29T10:17:49.938Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "page",
+  "id": "myheritage-coupons.html",
+  "name": "myheritage-coupons.html"
  }
 ]
