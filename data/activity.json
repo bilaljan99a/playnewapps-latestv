@@ -13605,5 +13605,13 @@
   "type": "offer",
   "id": "myheritage-dna-kit-60off",
   "name": "Up to $60 OFF MyHeritage DNA Kits + 30-Day Free Complete Plan Trial"
+ },
+ {
+  "at": "2026-12-29T10:25:22.329Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "delete",
+  "type": "offer",
+  "id": "elevenlabs-starter-80",
+  "name": "80% OFF First Month on Starter Plan ($1 for Month 1)"
  }
 ]
