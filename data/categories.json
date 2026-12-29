@@ -690,7 +690,7 @@
     "count": 1,
     "createdAt": "2026-12-27T10:04:47.036Z",
     "createdBy": "bilaljan99a@gmail.com",
-    "updatedAt": "2026-12-29T09:32:04.173Z",
+    "updatedAt": "2026-12-29T09:45:30.383Z",
     "updatedBy": "bilaljan99a@gmail.com"
   },
   {
@@ -878,6 +878,26 @@
     "icon": "category",
     "count": 0,
     "createdAt": "2026-12-29T09:32:04.173Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "tours-activities",
+    "slug": "tours-activities",
+    "name": "Tours & Activities",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-29T09:45:30.383Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "tickets",
+    "slug": "tickets",
+    "name": "Tickets",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-29T09:45:30.383Z",
     "createdBy": "bilaljan99a@gmail.com"
   }
 ]
