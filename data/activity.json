@@ -13493,5 +13493,13 @@
   "type": "category",
   "id": "price-comparison",
   "name": "Price Comparison"
+ },
+ {
+  "at": "2026-12-29T09:57:15.953Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "store",
+  "id": "trivago",
+  "name": "Trivago"
  }
 ]
