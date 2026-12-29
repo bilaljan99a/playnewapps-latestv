@@ -13501,5 +13501,61 @@
   "type": "store",
   "id": "trivago",
   "name": "Trivago"
+ },
+ {
+  "at": "2026-12-29T10:01:13.450Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "trivago-1798538472783-0",
+  "name": "FREE Hotel Price Comparison on Trivago"
+ },
+ {
+  "at": "2026-12-29T10:01:13.450Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "trivago-1798538472783-1",
+  "name": "MEMBER PRICES with a Free Trivago Account"
+ },
+ {
+  "at": "2026-12-29T10:01:13.450Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "trivago-1798538472783-2",
+  "name": "MOBILE RATES in the Trivago App"
+ },
+ {
+  "at": "2026-12-29T10:01:13.450Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "trivago-1798538472783-3",
+  "name": "PRICE ALERTS for Favourite Hotels"
+ },
+ {
+  "at": "2026-12-29T10:01:13.450Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "trivago-1798538472783-4",
+  "name": "Compare Makkah Hotels Near the Haram"
+ },
+ {
+  "at": "2026-12-29T10:01:13.450Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "trivago-1798538472783-5",
+  "name": "Save Favourite Hotels and Compare Side by Side"
+ },
+ {
+  "at": "2026-12-29T10:01:13.450Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "trivago-1798538472783-6",
+  "name": "5M+ PROPERTIES in 190+ Countries"
  }
 ]
