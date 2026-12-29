@@ -106,6 +106,7 @@
     }
   ],
   "saudiStoreIds": [
+    "noon",
     "namshi",
     "trendyol",
     "shein",
@@ -118,9 +119,6 @@
     "dkny",
     "nazih",
     "reebok",
-    "noon",
-    "test-template-check",
-    "test-template-two",
     "al-rugaib-furniture",
     "apple",
     "adidas",
@@ -241,7 +239,8 @@
     "trendingStores": 12,
     "reviews": 12,
     "topOffers": 8,
-    "trendingProducts": 8
+    "trendingProducts": 8,
+    "saudiStores": 12
   },
   "trendingStoreIds": [],
   "trendingTabs": [

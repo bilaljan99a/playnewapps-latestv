@@ -2508,7 +2508,7 @@ function viewHomepage(v){
   home.sections=Object.assign({hero:true,slider:true,trendingStores:true,saudi:true,brandBanners:true,reviews:true,topOffers:true,featured:true,trendingProducts:true,mostPopular:true,popularCategories:true,guide:true,newsletter:true},home.sections||{});
   home.hero=Object.assign({title:'Coupon Codes & Deals',subtitle:'Real offers from Saudi and global stores.',searchPlaceholder:'Search stores or coupons...'},home.hero||{});
   home.titles=Object.assign({trendingStores:'Trending Stores',saudi:'Saudi Arabia Stores & Offers',reviews:'Latest Reviews',topOffers:'Top Coupon Offers',featured:'Featured Partner Stores',trendingProducts:'Trending Products & Hot Deals',mostPopular:'Top Software Deals & Coupons',popularCategories:'Popular Categories',guide:'The Definitive Guide to Coupon Codes, Software Deals & In-Depth Tech Reviews',newsletter:'Never Miss a Deal or Review!'},home.titles||{});
-  home.counts=Object.assign({trendingStores:12,reviews:12,topOffers:8,trendingProducts:8},home.counts||{});
+  home.counts=Object.assign({trendingStores:12,saudiStores:12,reviews:12,topOffers:8,trendingProducts:8},home.counts||{});
   home.trendingStoreIds=home.trendingStoreIds||[];home.topOfferIds=home.topOfferIds||[];
   home.trendingProductIds=home.trendingProductIds||[];home.reviewSlugs=home.reviewSlugs||[];
   home.trendingTabs=home.trendingTabs||['All','Saudi Arabia','Fashion','Beauty & Personal Care','Electronics','Travel','Software & Apps','VPN & Security'];
@@ -2539,7 +2539,7 @@ function viewHomepage(v){
   <button class="btn danger small" data-bdel="${n}">Delete</button></td></tr>`).join('')||'<tr><td colspan="6">No banners.</td></tr>'}
   </table></div>
 
-  <div class="panel"><h3>Saudi Arabia stores (${home.saudiStoreIds.length})</h3><p><small>Ye stores homepage ke Saudi Arabia section mein isi order mein dikhte hain. Order badalne ke liye <b>⠿</b> handle pakar kar drag karen, phir Save homepage dabayen. Store add karte waqt Region Saudi Arabia select karne se store yahan khud aa jata hai.</small></p>
+  <div class="panel"><h3>Saudi Arabia stores (${home.saudiStoreIds.length})</h3><p><small>Homepage par sirf pehle <b>${home.counts.saudiStores}</b> stores dikhte hain, baqi Explore All Stores se milte hain. Order badalne ke liye <b>⠿</b> handle pakar kar drag karen, phir Save homepage dabayen. Naya Saudi store yahan khud aa jata hai lekin homepage lamba nahi hota.</small></p><div style="margin:10px 0"><label>Homepage par kitne Saudi stores dikhen</label><input id="hp-count-saudi" type="number" min="4" max="24" value="${home.counts.saudiStores}" style="max-width:160px"></div>
   <table><tr><th>#</th><th>Store</th><th>Order</th></tr>${listHTML(home.saudiStoreIds,'saudiStoreIds')}</table>
   <div class="row" style="margin-top:10px">${storeSearchInputHTML('add-saudi','Saudi store search karen')}
   <button class="btn alt small" id="add-saudi-btn">Add to Saudi section</button></div></div>
@@ -2650,7 +2650,7 @@ function viewHomepage(v){
     home.hero={title:$('#hp-hero-title').value.trim(),subtitle:$('#hp-hero-subtitle').value.trim(),searchPlaceholder:$('#hp-hero-search').value.trim()};
     home.newsletter={text:$('#hp-news-text').value.trim(),button:$('#hp-news-button').value.trim()||'Subscribe'};
     v.querySelectorAll('[data-hp-title]').forEach(i=>home.titles[i.dataset.hpTitle]=i.value.trim());
-    home.counts={trendingStores:+$('#hp-count-trending').value||12,reviews:+$('#hp-count-reviews').value||12,topOffers:+$('#hp-count-topoffers').value||8,trendingProducts:+$('#hp-count-products').value||8};
+    home.counts={trendingStores:+$('#hp-count-trending').value||12,saudiStores:+$('#hp-count-saudi').value||12,reviews:+$('#hp-count-reviews').value||12,topOffers:+$('#hp-count-topoffers').value||8,trendingProducts:+$('#hp-count-products').value||8};
     home.trendingTabs=$('#hp-trending-tabs').value.split(',').map(x=>x.trim()).filter(Boolean);
     home.reviewSlugs=$('#hp-review-slugs').value.split(/\s+/).map(x=>x.trim().replace(/^\//,'')).filter(Boolean);
     home.banners.forEach((b,n)=>b.position=n+1);

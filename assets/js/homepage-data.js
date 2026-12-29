@@ -77,7 +77,8 @@
     var byId = {};
     if (Array.isArray(stores)) {
       stores.forEach(function (s) { byId[s.id] = s; });
-      renderGrid('saudi-stores-grid', home.saudiStoreIds, byId);
+      var saudiLimit = (home.counts && home.counts.saudiStores) || 12;
+      renderGrid('saudi-stores-grid', (home.saudiStoreIds || []).slice(0, saudiLimit), byId);
       renderGrid('stores-grid', home.featuredStoreIds, byId);
     }
     var deals = document.getElementById('most-popular-grid');
