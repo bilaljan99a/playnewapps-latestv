@@ -690,7 +690,7 @@
     "count": 1,
     "createdAt": "2026-12-27T10:04:47.036Z",
     "createdBy": "bilaljan99a@gmail.com",
-    "updatedAt": "2026-12-29T07:56:25.939Z",
+    "updatedAt": "2026-12-29T08:30:17.122Z",
     "updatedBy": "bilaljan99a@gmail.com"
   },
   {
@@ -788,6 +788,26 @@
     "icon": "category",
     "count": 0,
     "createdAt": "2026-12-29T07:56:25.939Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "mobile-phones",
+    "slug": "mobile-phones",
+    "name": "Mobile Phones",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-29T08:30:17.122Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "audio-wearables",
+    "slug": "audio-wearables",
+    "name": "Audio & Wearables",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-29T08:30:17.122Z",
     "createdBy": "bilaljan99a@gmail.com"
   }
 ]
