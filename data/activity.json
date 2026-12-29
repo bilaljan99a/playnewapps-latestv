@@ -13229,5 +13229,61 @@
   "type": "store",
   "id": "saptco",
   "name": "SAPTCO"
+ },
+ {
+  "at": "2026-12-29T09:23:11.956Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "saptco-1798536191185-0",
+  "name": "Standard Intercity Coaches Across Saudi Arabia"
+ },
+ {
+  "at": "2026-12-29T09:23:11.956Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "saptco-1798536191185-1",
+  "name": "VIP Coach Option on Selected Routes"
+ },
+ {
+  "at": "2026-12-29T09:23:11.956Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "saptco-1798536191185-2",
+  "name": "SAVER Fare Type for Fixed Plans"
+ },
+ {
+  "at": "2026-12-29T09:23:11.956Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "saptco-1798536191185-3",
+  "name": "FLEX Fare Type for Flexible Changes"
+ },
+ {
+  "at": "2026-12-29T09:23:11.956Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "saptco-1798536191185-4",
+  "name": "Value and Regular Fare Types"
+ },
+ {
+  "at": "2026-12-29T09:23:11.956Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "saptco-1798536191185-5",
+  "name": "TAMARA Instalments Where Offered"
+ },
+ {
+  "at": "2026-12-29T09:23:11.956Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "saptco-1798536191185-6",
+  "name": "FREE APP for SAT and SAPTCO Bookings"
  }
 ]
