@@ -9235,5 +9235,35 @@
     "isFeatured": false,
     "createdAt": "2026-12-29T08:30:21.267Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "oysho",
+    "name": "Oysho",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/oysho/logo.png",
+    "website": "https://www.oysho.com/sa/en/",
+    "storeUrl": "/oysho-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Women's Fashion",
+      "Sportswear",
+      "Athleisure & Lingerie",
+      "Saudi Arabia"
+    ],
+    "about": "Women's sport and athleisure in Saudi Arabia — leggings, sports bras, training and yoga clothing and loungewear at oysho.com/sa, with seasonal sale and free in-store returns.",
+    "shortDescription": "Women's sport and athleisure in Saudi Arabia — leggings, sports bras, training and yoga clothing and loungewear at oysho.com/sa, with seasonal sale and free in-store returns.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Oysho Coupon Code & Sale Saudi Arabia (2026)",
+    "seoDescription": "Save with an Oysho coupon code in Saudi Arabia — sale up to 70% off selected sport and athleisure, free in-store returns and new collections at oysho.com/sa.",
+    "focusKeyword": "Oysho coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-29T08:48:50.683Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
