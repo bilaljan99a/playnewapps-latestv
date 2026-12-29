@@ -13101,5 +13101,29 @@
   "type": "page",
   "id": "holafly-coupons.html",
   "name": "Holafly Coupon Code & Saudi Arabia eSIM Deals | PlayNewApps"
+ },
+ {
+  "at": "2026-12-29T09:02:49.048Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "category",
+  "id": "car-services",
+  "name": "Car Services"
+ },
+ {
+  "at": "2026-12-29T09:02:49.048Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "esim-mobile-data",
+  "name": "eSIM & Mobile Data"
+ },
+ {
+  "at": "2026-12-29T09:02:49.048Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "travel-essentials",
+  "name": "Travel Essentials"
  }
 ]
