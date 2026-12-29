@@ -9355,5 +9355,35 @@
     "isFeatured": false,
     "createdAt": "2026-12-29T09:32:07.165Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "getyourguide",
+    "name": "GetYourGuide",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/getyourguide/logo.jpg",
+    "website": "https://www.getyourguide.com/saudi-arabia-l169036/",
+    "storeUrl": "/getyourguide-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Travel",
+      "Tours & Activities",
+      "Tickets",
+      "Saudi Arabia"
+    ],
+    "about": "Tours, activities and attraction tickets in Saudi Arabia — Edge of the World, Hegra, Al-Balad and Makkah Clock Tower, with free cancellation on most bookings and reserve now, pay later on selected activities.",
+    "shortDescription": "Tours, activities and attraction tickets in Saudi Arabia — Edge of the World, Hegra, Al-Balad and Makkah Clock Tower, with free cancellation on most bookings and reserve now, pay later on selected activities.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "GetYourGuide Coupon Code & Saudi Arabia Tours Deals | PlayNewApps",
+    "seoDescription": "Find a GetYourGuide coupon code and real Saudi Arabia tour deals: free cancellation on most bookings, reserve now pay later, Edge of the World, Hegra and Al-Balad tours.",
+    "focusKeyword": "GetYourGuide coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-29T09:45:33.665Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
