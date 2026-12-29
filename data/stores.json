@@ -9325,5 +9325,35 @@
     "isFeatured": false,
     "createdAt": "2026-12-29T09:17:56.543Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "sar-saudi-railways",
+    "name": "SAR (Saudi Railways)",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/sar-saudi-railways/logo.jpg",
+    "website": "https://www.sar.com.sa/",
+    "storeUrl": "/sar-saudi-railways-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Travel",
+      "Train Tickets",
+      "Transport in Saudi Arabia",
+      "Saudi Arabia"
+    ],
+    "about": "Saudi Arabia Railways passenger trains — Haramain High Speed between Makkah and Madinah, East line Riyadh–Dammam and North line to Qassim, Hail and Qurayyat, with dynamic early-booking fares.",
+    "shortDescription": "Saudi Arabia Railways passenger trains — Haramain High Speed between Makkah and Madinah, East line Riyadh–Dammam and North line to Qassim, Hail and Qurayyat, with dynamic early-booking fares.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "SAR Coupon Code & Saudi Railways Train Ticket Deals | PlayNewApps",
+    "seoDescription": "Look for a SAR coupon code and honest Saudi Railways ticket deals: Haramain, North and East trains, Economy and Business fares, early-booking savings and booking steps.",
+    "focusKeyword": "SAR coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-29T09:32:07.165Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
