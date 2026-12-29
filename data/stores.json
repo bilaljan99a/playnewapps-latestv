@@ -9385,5 +9385,35 @@
     "isFeatured": false,
     "createdAt": "2026-12-29T09:45:33.665Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "trivago",
+    "name": "Trivago",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/trivago/logo.jpg",
+    "website": "https://www.trivago.com/",
+    "storeUrl": "/trivago-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Travel",
+      "Hotels",
+      "Price Comparison",
+      "Saudi Arabia"
+    ],
+    "about": "Free hotel price comparison for Saudi Arabia and worldwide — compare Makkah, Madinah, Riyadh and Jeddah hotel prices from hundreds of booking sites, with member prices, mobile rates and price-drop alerts. Trivago compares prices; booking is completed with the seller you choose.",
+    "shortDescription": "Free hotel price comparison for Saudi Arabia and worldwide — compare Makkah, Madinah, Riyadh and Jeddah hotel prices from hundreds of booking sites, with member prices, mobile rates and price-drop alerts. Trivago compares prices; booking is completed with the seller you choose.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Trivago Coupon Code & Hotel Price Comparison Deals in Saudi Arabia | PlayNewApps",
+    "seoDescription": "Check for a Trivago coupon code and compare Saudi Arabia hotel prices free: Makkah, Madinah, Riyadh and Jeddah stays, member prices, mobile rates and price-drop alerts.",
+    "focusKeyword": "Trivago coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-29T09:57:15.953Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
