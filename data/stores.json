@@ -9205,5 +9205,35 @@
     "isFeatured": false,
     "createdAt": "2026-12-29T08:18:49.274Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "oppo",
+    "name": "OPPO",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/oppo/logo.png",
+    "website": "https://www.oppo.com/sa-en/",
+    "storeUrl": "/oppo-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Mobile Phones",
+      "Electronics",
+      "Audio & Wearables",
+      "Saudi Arabia"
+    ],
+    "about": "Smartphones and smart devices in Saudi Arabia — Find, Reno and A series phones, Enco earbuds, tablets and wearables at oppo.com/sa-en, with launch gifts, Tabby/Tamara instalments and local warranty support.",
+    "shortDescription": "Smartphones and smart devices in Saudi Arabia — Find, Reno and A series phones, Enco earbuds, tablets and wearables at oppo.com/sa-en, with launch gifts, Tabby/Tamara instalments and local warranty support.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "OPPO Coupon Code & Offers Saudi Arabia (2026)",
+    "seoDescription": "Use an OPPO coupon code and official Saudi offers — free gifts with Find X10 Pro Max, Tabby and Tamara instalments, Spotify and Google AI Pro trials at oppo.com/sa-en.",
+    "focusKeyword": "OPPO coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-29T08:30:21.267Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
