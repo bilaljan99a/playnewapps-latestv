@@ -690,7 +690,7 @@
     "count": 1,
     "createdAt": "2026-12-27T10:04:47.036Z",
     "createdBy": "bilaljan99a@gmail.com",
-    "updatedAt": "2026-12-29T07:32:04.602Z",
+    "updatedAt": "2026-12-29T07:45:04.300Z",
     "updatedBy": "bilaljan99a@gmail.com"
   },
   {
@@ -728,6 +728,36 @@
     "icon": "category",
     "count": 0,
     "createdAt": "2026-12-29T07:32:04.602Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "sportswear",
+    "slug": "sportswear",
+    "name": "Sportswear",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-29T07:45:04.300Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "shoes-sneakers",
+    "slug": "shoes-sneakers",
+    "name": "Shoes & Sneakers",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-29T07:45:04.300Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "fitness-training",
+    "slug": "fitness-training",
+    "name": "Fitness & Training",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-29T07:45:04.300Z",
     "createdBy": "bilaljan99a@gmail.com"
   }
 ]
