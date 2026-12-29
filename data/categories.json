@@ -690,7 +690,7 @@
     "count": 1,
     "createdAt": "2026-12-27T10:04:47.036Z",
     "createdBy": "bilaljan99a@gmail.com",
-    "updatedAt": "2026-12-29T08:48:47.488Z",
+    "updatedAt": "2026-12-29T09:02:49.048Z",
     "updatedBy": "bilaljan99a@gmail.com"
   },
   {
@@ -828,6 +828,26 @@
     "icon": "category",
     "count": 0,
     "createdAt": "2026-12-29T08:48:47.488Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "esim-mobile-data",
+    "slug": "esim-mobile-data",
+    "name": "eSIM & Mobile Data",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-29T09:02:49.048Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "travel-essentials",
+    "slug": "travel-essentials",
+    "name": "Travel Essentials",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-29T09:02:49.048Z",
     "createdBy": "bilaljan99a@gmail.com"
   }
 ]
