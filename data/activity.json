@@ -13125,5 +13125,13 @@
   "type": "category",
   "id": "travel-essentials",
   "name": "Travel Essentials"
+ },
+ {
+  "at": "2026-12-29T09:02:52.392Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "store",
+  "id": "holafly",
+  "name": "Holafly"
  }
 ]
