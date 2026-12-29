@@ -9145,5 +9145,35 @@
     "isFeatured": false,
     "createdAt": "2026-12-29T07:32:08.036Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "under-armour",
+    "name": "Under Armour",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/under-armour/logo.svg",
+    "website": "https://www.underarmour.sa/en",
+    "storeUrl": "/under-armour-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Sportswear",
+      "Shoes & Sneakers",
+      "Fitness & Training",
+      "Saudi Arabia"
+    ],
+    "about": "Performance sportswear for men, women and kids in Saudi Arabia — training shoes, HeatGear and ColdGear apparel and gym accessories in SAR at underarmour.sa, with sale, newsletter savings and Tabby/Tamara instalments.",
+    "shortDescription": "Performance sportswear for men, women and kids in Saudi Arabia — training shoes, HeatGear and ColdGear apparel and gym accessories in SAR at underarmour.sa, with sale, newsletter savings and Tabby/Tamara instalments.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Under Armour Coupon Code & Sale Saudi Arabia (2026)",
+    "seoDescription": "Save with an Under Armour coupon code in Saudi Arabia — up to 50% off sale styles, extra-off code offers, free delivery deals and Tabby/Tamara instalments at underarmour.sa.",
+    "focusKeyword": "Under Armour coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-29T07:45:07.896Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
