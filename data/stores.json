@@ -9295,5 +9295,35 @@
     "isFeatured": false,
     "createdAt": "2026-12-29T09:02:52.392Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "saptco",
+    "name": "SAPTCO",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/saptco/logo.jpg",
+    "website": "https://satrans.com.sa/en",
+    "storeUrl": "/saptco-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Travel",
+      "Bus Tickets",
+      "Transport in Saudi Arabia",
+      "Saudi Arabia"
+    ],
+    "about": "Saudi intercity bus tickets through SAT (SAPTCO ALSA) — Standard and VIP coaches between Saudi cities, Saver/Value/Regular/Flex fare types, online booking with e-ticket.",
+    "shortDescription": "Saudi intercity bus tickets through SAT (SAPTCO ALSA) — Standard and VIP coaches between Saudi cities, Saver/Value/Regular/Flex fare types, online booking with e-ticket.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "SAPTCO Coupon Code & SAT Bus Ticket Deals in Saudi Arabia | PlayNewApps",
+    "seoDescription": "Check for a SAPTCO coupon code and honest SAT intercity bus ticket deals in Saudi Arabia: Standard and VIP coaches, fare types, Tamara payment, booking steps and luggage rules.",
+    "focusKeyword": "SAPTCO coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-29T09:17:56.543Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
