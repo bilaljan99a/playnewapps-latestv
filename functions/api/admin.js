@@ -106,7 +106,19 @@ async function ghGetFile(env, path) {
   if (r.status === 404) return null;
   if (!r.ok) throw new Error('GitHub read failed: ' + r.status);
   const data = await r.json();
-  return { sha: data.sha, text: decodeURIComponent(escape(atob(data.content.replace(/\n/g, '')))) };
+  if (data.content) {
+    return { sha: data.sha, text: decodeURIComponent(escape(atob(data.content.replace(/\n/g, '')))) };
+  }
+  // GitHub Contents API returns empty content (encoding "none") for files
+  // over 1 MB — data/coupons.json crossed that on 28 Dec 2026, so admin
+  // JSON.parse('') failed with "Unexpected end of JSON input" and showed
+  // Offers/Categories 0. Fetch the raw file via download_url instead.
+  if (!data.download_url) throw new Error('GitHub read failed: no content for ' + path);
+  const raw = await fetch(data.download_url, {
+    headers: { 'Authorization': 'Bearer ' + env.GITHUB_TOKEN, 'User-Agent': 'playnewapps-admin' }
+  });
+  if (!raw.ok) throw new Error('GitHub raw read failed: ' + raw.status);
+  return { sha: data.sha, text: await raw.text() };
 }
 async function ghGetSha(env, path) {
   // SHA only, never decode the body: decoding a binary image as UTF-8 text
