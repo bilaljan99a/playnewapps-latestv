@@ -690,7 +690,7 @@
     "count": 1,
     "createdAt": "2026-12-27T10:04:47.036Z",
     "createdBy": "bilaljan99a@gmail.com",
-    "updatedAt": "2026-12-29T09:57:12.804Z",
+    "updatedAt": "2026-12-30T07:20:12.696Z",
     "updatedBy": "bilaljan99a@gmail.com"
   },
   {
@@ -908,6 +908,26 @@
     "icon": "category",
     "count": 0,
     "createdAt": "2026-12-29T09:57:12.804Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "marketplace",
+    "slug": "marketplace",
+    "name": "Marketplace",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-30T07:20:12.696Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "collectibles",
+    "slug": "collectibles",
+    "name": "Collectibles",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-30T07:20:12.696Z",
     "createdBy": "bilaljan99a@gmail.com"
   }
 ]
