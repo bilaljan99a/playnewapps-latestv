@@ -14781,5 +14781,13 @@
   "type": "page",
   "id": "hotels-com-coupons.html",
   "name": "hotels-com-coupons.html"
+ },
+ {
+  "at": "2026-12-30T10:18:37.773Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "delete",
+  "type": "offer",
+  "id": "1password-individual-annual-25-off",
+  "name": "1Password Individual Plan — Save 25% with Annual Billing (.99/mo)"
  }
 ]
