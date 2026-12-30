@@ -15143,33 +15143,6 @@
     "createdAtEstimated": true
   },
   {
-    "id": "1password-watchtower-passkeys-free",
-    "storeId": "1password",
-    "title": "Watchtower Vulnerability Scanner & Passkeys Suite — Included with All Plans",
-    "description": "Real-time database monitoring for pwned passwords, vulnerable websites, 2FA opportunities, and native passwordless passkey synchronization across all browsers.",
-    "code": "",
-    "discount": "FREE SECURITY SUITE",
-    "type": "deal",
-    "category": "VPN & Security",
-    "verified": true,
-    "featured": false,
-    "isTop": false,
-    "link": "https://1password.com/",
-    "affiliateUrl": "https://1password.com/",
-    "url": "https://1password.com/",
-    "expiryDate": "2026-12-31",
-    "status": "active",
-    "terms": "Active real-time breach detection powered by Have I Been Pwned integration.",
-    "store": {
-      "id": "1password",
-      "name": "1Password",
-      "logo": "/assets/stores/1password/logo.svg"
-    },
-    "createdAt": "2026-03-21T07:00:00.000Z",
-    "createdBy": "bilaljan99a@gmail.com",
-    "createdAtEstimated": true
-  },
-  {
     "id": "1password-student-nonprofit-discount",
     "storeId": "1password",
     "title": "1Password Student & Non-Profit Organization Special Discount Program",
