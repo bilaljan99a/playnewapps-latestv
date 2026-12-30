@@ -9638,5 +9638,59 @@
     "isFeatured": false,
     "createdAt": "2026-12-30T08:09:44.388Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "beluar",
+    "name": "Beluar",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [
+      {
+        "question": "Is beluar-fr.com the official Beluar store?",
+        "answer": "Yes. It is the brand's official online store with SAR pricing, Saudi contact details and a shipping-country selector."
+      },
+      {
+        "question": "Is there a Beluar coupon code right now?",
+        "answer": "No official public code was published on the store when checked on 30 December 2026. Verified savings were gift set pricing at SAR 249 to 275."
+      },
+      {
+        "question": "What does Beluar sell?",
+        "answer": "Niche and luxury perfumes, oud, fragrance oils, hair perfumes, air fresheners, scent diffusers and gift sets."
+      },
+      {
+        "question": "Does Beluar sell scent diffusers?",
+        "answer": "Yes. The official store has a Fragrance Devices category, and the Beluar app manages Bluetooth fragrance devices."
+      },
+      {
+        "question": "Does Beluar ship outside Saudi Arabia?",
+        "answer": "The store's shipping-country selector covers Gulf states and other regions, with currency following your chosen country; confirm delivery at checkout."
+      },
+      {
+        "question": "How do I contact Beluar?",
+        "answer": "Email beluar.perfumes@gmail.com or call +966 59 391 0321, as listed on the official store."
+      }
+    ],
+    "logo": "/assets/stores/beluar/logo.png",
+    "website": "https://beluar-fr.com/en",
+    "storeUrl": "/beluar-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Perfumes & Oud",
+      "Home Fragrance",
+      "Scent Diffusers"
+    ],
+    "about": "Beluar is a Saudi fragrance brand offering niche and luxury perfumes, oud, fragrance oils, hair perfumes, air fresheners and smart scent diffusers.",
+    "shortDescription": "Beluar Saudi niche perfumes, oud, fragrance oils, air fresheners and scent diffusers, with gift sets from SAR 249.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Beluar Coupon Code & Perfume Offers Saudi Arabia (2026)",
+    "seoDescription": "Save with a Beluar coupon code in Saudi Arabia — niche perfumes, oud, fragrance oils, air fresheners and scent diffusers with sets from SAR 249 at beluar-fr.com.",
+    "focusKeyword": "Beluar coupon code Saudi Arabia",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-30T08:25:17.697Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
