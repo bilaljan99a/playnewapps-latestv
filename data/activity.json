@@ -14829,5 +14829,13 @@
   "type": "offer",
   "id": "1password-14day-free-trial-all-plans",
   "name": "1Password 14-Day Free Trial — Full Unrestricted Access on All Plans"
+ },
+ {
+  "at": "2026-12-30T10:25:52.182Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "delete",
+  "type": "offer",
+  "id": "1password-business-free-family-accounts",
+  "name": "1Password Business — Free 1Password Families for Every Employee (0/yr Value)"
  }
 ]
