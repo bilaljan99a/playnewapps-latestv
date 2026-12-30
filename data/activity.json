@@ -14485,5 +14485,21 @@
   "type": "page",
   "id": "hotels-com-coupons.html",
   "name": "Hotels.com Coupon Code & Saudi Arabia Hotel Deals | PlayNewApps"
+ },
+ {
+  "at": "2026-12-30T09:29:30.847Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "category",
+  "id": "car-services",
+  "name": "Car Services"
+ },
+ {
+  "at": "2026-12-30T09:29:30.847Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "hotel-booking",
+  "name": "Hotel Booking"
  }
 ]
