@@ -15143,33 +15143,6 @@
     "createdAtEstimated": true
   },
   {
-    "id": "1password-developer-tools-free",
-    "storeId": "1password",
-    "title": "1Password Developer Tools — Free SSH Key Agent & CLI Integration",
-    "description": "Manage API tokens, infrastructure secrets, and SSH keys securely. Biometric git commit signing, shell environment injection, and VS Code integration included free with all accounts.",
-    "code": "",
-    "discount": "100% FREE DEV TOOLS",
-    "type": "deal",
-    "category": "Software & Apps",
-    "verified": true,
-    "featured": false,
-    "isTop": false,
-    "link": "https://1password.com/developer",
-    "affiliateUrl": "https://1password.com/developer",
-    "url": "https://1password.com/developer",
-    "expiryDate": "2026-12-31",
-    "status": "active",
-    "terms": "Built-in feature available across macOS, Linux, and Windows for all subscribers.",
-    "store": {
-      "id": "1password",
-      "name": "1Password",
-      "logo": "/assets/stores/1password/logo.svg"
-    },
-    "createdAt": "2026-03-20T07:00:00.000Z",
-    "createdBy": "bilaljan99a@gmail.com",
-    "createdAtEstimated": true
-  },
-  {
     "id": "1password-watchtower-passkeys-free",
     "storeId": "1password",
     "title": "Watchtower Vulnerability Scanner & Passkeys Suite — Included with All Plans",
