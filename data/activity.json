@@ -14853,5 +14853,13 @@
   "type": "offer",
   "id": "1password-teams-starter-pack",
   "name": "1Password Teams Starter Pack — Flat 9.95/mo for up to 10 Team Members"
+ },
+ {
+  "at": "2026-12-30T10:48:12.348Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "delete",
+  "type": "offer",
+  "id": "1password-developer-tools-free",
+  "name": "1Password Developer Tools — Free SSH Key Agent & CLI Integration"
  }
 ]
