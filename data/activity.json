@@ -14509,5 +14509,69 @@
   "type": "store",
   "id": "hotels-com",
   "name": "Hotels.com"
+ },
+ {
+  "at": "2026-12-30T09:32:40.994Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "hotels-com-1798623159754-0",
+  "name": "Hotels.com Member Prices Up to 20% Off Select Hotels"
+ },
+ {
+  "at": "2026-12-30T09:32:40.994Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "hotels-com-1798623159754-1",
+  "name": "Join Hotels.com Free for Member Prices"
+ },
+ {
+  "at": "2026-12-30T09:32:40.994Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "hotels-com-1798623159754-2",
+  "name": "One Key Rewards on Hotels.com"
+ },
+ {
+  "at": "2026-12-30T09:32:40.994Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "hotels-com-1798623159754-3",
+  "name": "Free Cancellation on Most Hotels.com Hotels"
+ },
+ {
+  "at": "2026-12-30T09:32:40.994Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "hotels-com-1798623159754-4",
+  "name": "Reserve Now Pay Later on Hotels.com"
+ },
+ {
+  "at": "2026-12-30T09:32:40.994Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "hotels-com-1798623159754-5",
+  "name": "Mobile-Exclusive Hotels.com App Deals"
+ },
+ {
+  "at": "2026-12-30T09:32:40.994Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "hotels-com-1798623159754-6",
+  "name": "Hotels.com Last-Minute Deals"
+ },
+ {
+  "at": "2026-12-30T09:32:40.994Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "hotels-com-1798623159754-7",
+  "name": "500,000+ Properties on Hotels.com Including Saudi Cities"
  }
 ]
