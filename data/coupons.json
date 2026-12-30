@@ -15143,33 +15143,6 @@
     "createdAtEstimated": true
   },
   {
-    "id": "1password-student-nonprofit-discount",
-    "storeId": "1password",
-    "title": "1Password Student & Non-Profit Organization Special Discount Program",
-    "description": "Eligible students, university faculty, and registered 501(c)(3) non-profit teams can claim up to 50% discount on password management security plans.",
-    "code": "",
-    "discount": "SPECIAL DISCOUNTS",
-    "type": "deal",
-    "category": "VPN & Security",
-    "verified": true,
-    "featured": false,
-    "isTop": false,
-    "link": "https://1password.com/",
-    "affiliateUrl": "https://1password.com/",
-    "url": "https://1password.com/",
-    "expiryDate": "2026-12-31",
-    "status": "active",
-    "terms": "Valid upon verification of student email (.edu) or non-profit status documentation.",
-    "store": {
-      "id": "1password",
-      "name": "1Password",
-      "logo": "/assets/stores/1password/logo.svg"
-    },
-    "createdAt": "2026-03-21T07:00:00.000Z",
-    "createdBy": "bilaljan99a@gmail.com",
-    "createdAtEstimated": true
-  },
-  {
     "id": "expressvpn-12month-discount-3mo-free",
     "storeId": "expressvpn",
     "title": "ExpressVPN 12-Month Plan — 49% OFF + 3 Extra Months Free (.67/mo)",
