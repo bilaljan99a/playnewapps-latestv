@@ -9868,5 +9868,68 @@
     "isFeatured": false,
     "createdAt": "2026-12-30T09:29:34.525Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "cleartrip-arabia",
+    "name": "Cleartrip Arabia",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [
+      {
+        "question": "Is Cleartrip Arabia the same as cleartrip.sa?",
+        "answer": "Yes. Cleartrip Arabia for Saudi travellers is the Saudi site cleartrip.sa, with prices in SAR, Arabic and English support, and domestic plus international flights and hotels."
+      },
+      {
+        "question": "How much can I save with a Cleartrip Arabia coupon code?",
+        "answer": "It depends on the live offer. On 30 December 2026 the official offers page listed up to SAR 500 off flights and hotels, up to SAR 100 off app and flight bookings, 20 percent off Saudi stays and up to 15 percent off selected destinations, each with its own terms and expiry."
+      },
+      {
+        "question": "Can I pay with mada or Apple Pay?",
+        "answer": "Yes, mada and Apple Pay are displayed among the official payment methods, alongside Visa, Mastercard, American Express and qitaf by stc; confirm the options shown for your booking at checkout."
+      },
+      {
+        "question": "What is EzCancel?",
+        "answer": "It is Cleartrip's cancellation add-on: on eligible flights you can get up to 90 percent back if you cancel at least 10 hours before departure, under the terms shown when you add it."
+      },
+      {
+        "question": "What is Flexifly?",
+        "answer": "Flexifly lets you reschedule eligible flights paying the fare difference, so you can book early for a lower fare while keeping some freedom to change dates."
+      },
+      {
+        "question": "Can I book Umrah travel on Cleartrip Arabia?",
+        "answer": "You can book flights to Jeddah and Madinah and hotels in Makkah and Madinah on cleartrip.sa; check distance to the Haram, shuttle arrangements and cancellation terms carefully, especially in Ramadan."
+      },
+      {
+        "question": "What if my code does not work?",
+        "answer": "Check you are on cleartrip.sa in SAR, your route, dates and spend match the offer terms, and the offer has not expired; if the discount does not show before payment, do not complete the booking expecting it later."
+      },
+      {
+        "question": "How do I contact Cleartrip Arabia support?",
+        "answer": "Use the official channels: phone or WhatsApp +966 920025959, email customercare@cleartrip.sa, or support inside the app, with your booking reference ready."
+      }
+    ],
+    "logo": "/assets/stores/cleartrip-arabia/logo.png",
+    "website": "https://www.cleartrip.sa/en",
+    "storeUrl": "/cleartrip-arabia-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Travel",
+      "Flights",
+      "Hotels",
+      "Travel Deals in Saudi Arabia"
+    ],
+    "about": "Cleartrip Arabia is an online travel store offering flights and hotels for travellers in Saudi Arabia at prices shown in Saudi riyals.",
+    "shortDescription": "Cleartrip Arabia flights and hotels in SAR for Saudi travellers, with EzCancel, Flexifly and mada payment.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Cleartrip Arabia Coupon Code & Flight and Hotel Deals in SAR | PlayNewApps",
+    "seoDescription": "Find a verified Cleartrip Arabia coupon code and current flight and hotel deals in SAR for Saudi travellers, with EzCancel, Flexifly, mada payment, booking steps and honest tips.",
+    "focusKeyword": "Cleartrip Arabia coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-30T09:44:44.598Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
