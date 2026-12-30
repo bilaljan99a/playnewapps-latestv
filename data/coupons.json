@@ -1,5 +1,181 @@
 [
   {
+    "id": "airbnb-1798622240611-0",
+    "storeId": "airbnb",
+    "store": {
+      "id": "airbnb",
+      "name": "Airbnb",
+      "logo": "/assets/stores/airbnb/logo.jpg"
+    },
+    "type": "deal",
+    "title": "Free Cancellation on Selected Airbnb Stays",
+    "code": "",
+    "discount": "FREE CANCELLATION",
+    "description": "Free cancellation on selected Airbnb stays, deadline shown per listing.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.airbnb.com",
+    "affiliateUrl": "https://www.airbnb.com",
+    "url": "https://www.airbnb.com",
+    "createdAt": "2026-12-30T09:17:21.803Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "airbnb-1798622240611-1",
+    "storeId": "airbnb",
+    "store": {
+      "id": "airbnb",
+      "name": "Airbnb",
+      "logo": "/assets/stores/airbnb/logo.jpg"
+    },
+    "type": "deal",
+    "title": "Weekly Discount for 7+ Night Airbnb Stays",
+    "code": "",
+    "discount": "WEEKLY DISCOUNT",
+    "description": "Weekly discount from hosts for stays of 7+ nights where set.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.airbnb.com",
+    "affiliateUrl": "https://www.airbnb.com",
+    "url": "https://www.airbnb.com",
+    "createdAt": "2026-12-30T09:17:21.803Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "airbnb-1798622240611-2",
+    "storeId": "airbnb",
+    "store": {
+      "id": "airbnb",
+      "name": "Airbnb",
+      "logo": "/assets/stores/airbnb/logo.jpg"
+    },
+    "type": "deal",
+    "title": "Monthly Airbnb Stays of 28+ Nights",
+    "code": "",
+    "discount": "MONTHLY STAYS",
+    "description": "Monthly host discount for stays of 28+ nights where offered.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.airbnb.com",
+    "affiliateUrl": "https://www.airbnb.com",
+    "url": "https://www.airbnb.com",
+    "createdAt": "2026-12-30T09:17:21.803Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "airbnb-1798622240611-3",
+    "storeId": "airbnb",
+    "store": {
+      "id": "airbnb",
+      "name": "Airbnb",
+      "logo": "/assets/stores/airbnb/logo.jpg"
+    },
+    "type": "deal",
+    "title": "Airbnb Prices Include All Fees in Riyadh and Jeddah",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Prices include all fees in Riyadh and Jeddah search results.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.airbnb.com",
+    "affiliateUrl": "https://www.airbnb.com",
+    "url": "https://www.airbnb.com",
+    "createdAt": "2026-12-30T09:17:21.803Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "airbnb-1798622240611-4",
+    "storeId": "airbnb",
+    "store": {
+      "id": "airbnb",
+      "name": "Airbnb",
+      "logo": "/assets/stores/airbnb/logo.jpg"
+    },
+    "type": "deal",
+    "title": "Guest Favourite and Superhost Airbnb Stays",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Guest favourite and Superhost badges with reviews to compare stays.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.airbnb.com",
+    "affiliateUrl": "https://www.airbnb.com",
+    "url": "https://www.airbnb.com",
+    "createdAt": "2026-12-30T09:17:21.803Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "airbnb-1798622240611-5",
+    "storeId": "airbnb",
+    "store": {
+      "id": "airbnb",
+      "name": "Airbnb",
+      "logo": "/assets/stores/airbnb/logo.jpg"
+    },
+    "type": "deal",
+    "title": "Family, Workspace and Pool Stays in Riyadh",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Family, workspace and pool stays in Riyadh, with Wi-Fi properties counted in the thousands.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.airbnb.com",
+    "affiliateUrl": "https://www.airbnb.com",
+    "url": "https://www.airbnb.com",
+    "createdAt": "2026-12-30T09:17:21.803Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "airbnb-1798622240611-6",
+    "storeId": "airbnb",
+    "store": {
+      "id": "airbnb",
+      "name": "Airbnb",
+      "logo": "/assets/stores/airbnb/logo.jpg"
+    },
+    "type": "deal",
+    "title": "Airbnb Experiences and Services in the App",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Experiences and services in the Airbnb app where available.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.airbnb.com",
+    "affiliateUrl": "https://www.airbnb.com",
+    "url": "https://www.airbnb.com",
+    "createdAt": "2026-12-30T09:17:21.803Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "airbnb-1798622240611-7",
+    "storeId": "airbnb",
+    "store": {
+      "id": "airbnb",
+      "name": "Airbnb",
+      "logo": "/assets/stores/airbnb/logo.jpg"
+    },
+    "type": "deal",
+    "title": "Free Airbnb App in Arabic on Saudi App Store",
+    "code": "",
+    "discount": "FREE",
+    "description": "Free Airbnb app on the Saudi App Store in Arabic, with Trips available offline.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.airbnb.com",
+    "affiliateUrl": "https://www.airbnb.com",
+    "url": "https://www.airbnb.com",
+    "createdAt": "2026-12-30T09:17:21.803Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "gathern-1798621317386-0",
     "storeId": "gathern",
     "store": {
