@@ -14405,5 +14405,13 @@
   "type": "category",
   "id": "travel-in-saudi-arabia",
   "name": "Travel in Saudi Arabia"
+ },
+ {
+  "at": "2026-12-30T09:14:20.235Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "store",
+  "id": "airbnb",
+  "name": "Airbnb"
  }
 ]
