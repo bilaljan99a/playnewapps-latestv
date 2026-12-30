@@ -1,5 +1,30 @@
 [
   {
+    "id": "1password-1798634995648",
+    "storeId": "1password",
+    "store": {
+      "id": "1password",
+      "name": "1Password",
+      "logo": "/assets/stores/1password/logo.svg"
+    },
+    "type": "deal",
+    "title": "1Password Families: 25% off first year for 5 users",
+    "description": "Families $4.49/mo billed yearly for the first 12 months (regular $5.99), for 5 users. No code needed.",
+    "code": "",
+    "discount": "25% OFF",
+    "link": "https://1password.com/",
+    "affiliateUrl": "https://1password.com/",
+    "url": "https://1password.com/",
+    "category": "VPN & Security",
+    "terms": "",
+    "status": "active",
+    "image": "",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-30T12:49:56.740Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "1password-1798632438696",
     "storeId": "1password",
     "store": {
