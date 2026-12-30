@@ -1,5 +1,181 @@
 [
   {
+    "id": "gathern-1798621317386-0",
+    "storeId": "gathern",
+    "store": {
+      "id": "gathern",
+      "name": "Gathern",
+      "logo": "/assets/stores/gathern/logo.png"
+    },
+    "type": "deal",
+    "title": "Gathern Last-Minute Holiday Homes Up to 50% Off",
+    "code": "",
+    "discount": "UP TO 50% OFF",
+    "description": "Last-minute offers on holiday homes: up to 50% on chalets, camps, farms, villas and apartments.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://gathern.co/en",
+    "affiliateUrl": "https://gathern.co/en",
+    "url": "https://gathern.co/en",
+    "createdAt": "2026-12-30T09:01:58.510Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "gathern-1798621317386-1",
+    "storeId": "gathern",
+    "store": {
+      "id": "gathern",
+      "name": "Gathern",
+      "logo": "/assets/stores/gathern/logo.png"
+    },
+    "type": "deal",
+    "title": "Discounted Riyadh Apartments 50% Off on Gathern",
+    "code": "",
+    "discount": "50% OFF",
+    "description": "Discounted Riyadh apartments on the offers page, for example Laban 1-bed 597 to 298.50 per night and Granada studio 650 to 325, 30-31 Dec 2026; prices change daily.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://gathern.co/en",
+    "affiliateUrl": "https://gathern.co/en",
+    "url": "https://gathern.co/en",
+    "createdAt": "2026-12-30T09:01:58.510Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "gathern-1798621317386-2",
+    "storeId": "gathern",
+    "store": {
+      "id": "gathern",
+      "name": "Gathern",
+      "logo": "/assets/stores/gathern/logo.png"
+    },
+    "type": "deal",
+    "title": "Gathern Stays in 180+ Saudi Cities",
+    "code": "",
+    "discount": "DEAL",
+    "description": "180+ Saudi cities and governorates searchable on Gathern.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://gathern.co/en",
+    "affiliateUrl": "https://gathern.co/en",
+    "url": "https://gathern.co/en",
+    "createdAt": "2026-12-30T09:01:58.510Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "gathern-1798621317386-3",
+    "storeId": "gathern",
+    "store": {
+      "id": "gathern",
+      "name": "Gathern",
+      "logo": "/assets/stores/gathern/logo.png"
+    },
+    "type": "deal",
+    "title": "50,000+ Properties in the Gathern App",
+    "code": "",
+    "discount": "DEAL",
+    "description": "50,000+ properties in 200+ cities and provinces in the Gathern app.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://gathern.co/en",
+    "affiliateUrl": "https://gathern.co/en",
+    "url": "https://gathern.co/en",
+    "createdAt": "2026-12-30T09:01:58.510Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "gathern-1798621317386-4",
+    "storeId": "gathern",
+    "store": {
+      "id": "gathern",
+      "name": "Gathern",
+      "logo": "/assets/stores/gathern/logo.png"
+    },
+    "type": "deal",
+    "title": "Tabby and Tamara Instalments on Gathern",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Tabby and Tamara instalments where offered, plus mada, Visa, Mastercard, Apple Pay and STC Qitaf.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://gathern.co/en",
+    "affiliateUrl": "https://gathern.co/en",
+    "url": "https://gathern.co/en",
+    "createdAt": "2026-12-30T09:01:58.510Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "gathern-1798621317386-5",
+    "storeId": "gathern",
+    "store": {
+      "id": "gathern",
+      "name": "Gathern",
+      "logo": "/assets/stores/gathern/logo.png"
+    },
+    "type": "deal",
+    "title": "Instant and Guaranteed Reservation on Gathern",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Instant and guaranteed reservation with certified reviews.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://gathern.co/en",
+    "affiliateUrl": "https://gathern.co/en",
+    "url": "https://gathern.co/en",
+    "createdAt": "2026-12-30T09:01:58.510Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "gathern-1798621317386-6",
+    "storeId": "gathern",
+    "store": {
+      "id": "gathern",
+      "name": "Gathern",
+      "logo": "/assets/stores/gathern/logo.png"
+    },
+    "type": "deal",
+    "title": "Daily and Monthly Apartment Rent on Gathern",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Daily and monthly apartment rent filter on Gathern.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://gathern.co/en",
+    "affiliateUrl": "https://gathern.co/en",
+    "url": "https://gathern.co/en",
+    "createdAt": "2026-12-30T09:01:58.510Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "gathern-1798621317386-7",
+    "storeId": "gathern",
+    "store": {
+      "id": "gathern",
+      "name": "Gathern",
+      "logo": "/assets/stores/gathern/logo.png"
+    },
+    "type": "deal",
+    "title": "Free Gathern App in English and Arabic",
+    "code": "",
+    "discount": "FREE",
+    "description": "Free Gathern app in English and Arabic.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://gathern.co/en",
+    "affiliateUrl": "https://gathern.co/en",
+    "url": "https://gathern.co/en",
+    "createdAt": "2026-12-30T09:01:58.510Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "beluar-1798619266863-0",
     "storeId": "beluar",
     "store": {
