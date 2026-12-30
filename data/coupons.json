@@ -15143,33 +15143,6 @@
     "createdAtEstimated": true
   },
   {
-    "id": "1password-14day-free-trial-all-plans",
-    "storeId": "1password",
-    "title": "1Password 14-Day Free Trial — Full Unrestricted Access on All Plans",
-    "description": "Experience zero-knowledge dual-key encryption, unlimited vault items, cross-device auto-fill, and Watchtower breach reports risk-free for 14 full days. No upfront credit card required.",
-    "code": "",
-    "discount": "14-DAY TRIAL",
-    "type": "deal",
-    "category": "VPN & Security",
-    "verified": true,
-    "featured": true,
-    "isTop": true,
-    "link": "https://1password.com/",
-    "affiliateUrl": "https://1password.com/",
-    "url": "https://1password.com/",
-    "expiryDate": "2026-12-31",
-    "status": "active",
-    "terms": "Available for new Individual, Families, Teams, and Business accounts.",
-    "store": {
-      "id": "1password",
-      "name": "1Password",
-      "logo": "/assets/stores/1password/logo.svg"
-    },
-    "createdAt": "2026-03-17T07:00:00.000Z",
-    "createdBy": "bilaljan99a@gmail.com",
-    "createdAtEstimated": true
-  },
-  {
     "id": "1password-business-free-family-accounts",
     "storeId": "1password",
     "title": "1Password Business — Free 1Password Families for Every Employee (0/yr Value)",
