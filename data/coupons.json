@@ -1,5 +1,181 @@
 [
   {
+    "id": "hotels-com-1798623159754-0",
+    "storeId": "hotels-com",
+    "store": {
+      "id": "hotels-com",
+      "name": "Hotels.com",
+      "logo": "/assets/stores/hotels-com/logo.jpg"
+    },
+    "type": "deal",
+    "title": "Hotels.com Member Prices Up to 20% Off Select Hotels",
+    "code": "",
+    "discount": "UP TO 20% OFF",
+    "description": "Member Prices on select hotels, Gold and Platinum for 20%, excluding taxes and fees.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.hotels.com/",
+    "affiliateUrl": "https://www.hotels.com/",
+    "url": "https://www.hotels.com/",
+    "createdAt": "2026-12-30T09:32:40.994Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "hotels-com-1798623159754-1",
+    "storeId": "hotels-com",
+    "store": {
+      "id": "hotels-com",
+      "name": "Hotels.com",
+      "logo": "/assets/stores/hotels-com/logo.jpg"
+    },
+    "type": "deal",
+    "title": "Join Hotels.com Free for Member Prices",
+    "code": "",
+    "discount": "FREE",
+    "description": "Join Hotels.com free to unlock Member Prices and rewards.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.hotels.com/",
+    "affiliateUrl": "https://www.hotels.com/",
+    "url": "https://www.hotels.com/",
+    "createdAt": "2026-12-30T09:32:40.994Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "hotels-com-1798623159754-2",
+    "storeId": "hotels-com",
+    "store": {
+      "id": "hotels-com",
+      "name": "Hotels.com",
+      "logo": "/assets/stores/hotels-com/logo.jpg"
+    },
+    "type": "deal",
+    "title": "One Key Rewards on Hotels.com",
+    "code": "",
+    "discount": "DEAL",
+    "description": "One Key OneKeyCash on eligible bookings across Hotels.com, Expedia and Vrbo; check your account.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.hotels.com/",
+    "affiliateUrl": "https://www.hotels.com/",
+    "url": "https://www.hotels.com/",
+    "createdAt": "2026-12-30T09:32:40.994Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "hotels-com-1798623159754-3",
+    "storeId": "hotels-com",
+    "store": {
+      "id": "hotels-com",
+      "name": "Hotels.com",
+      "logo": "/assets/stores/hotels-com/logo.jpg"
+    },
+    "type": "deal",
+    "title": "Free Cancellation on Most Hotels.com Hotels",
+    "code": "",
+    "discount": "FREE CANCELLATION",
+    "description": "Free cancellation on most hotels, some requiring 24-48 hours before check-in.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.hotels.com/",
+    "affiliateUrl": "https://www.hotels.com/",
+    "url": "https://www.hotels.com/",
+    "createdAt": "2026-12-30T09:32:40.994Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "hotels-com-1798623159754-4",
+    "storeId": "hotels-com",
+    "store": {
+      "id": "hotels-com",
+      "name": "Hotels.com",
+      "logo": "/assets/stores/hotels-com/logo.jpg"
+    },
+    "type": "deal",
+    "title": "Reserve Now Pay Later on Hotels.com",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Reserve now and pay later at many Hotels.com places.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.hotels.com/",
+    "affiliateUrl": "https://www.hotels.com/",
+    "url": "https://www.hotels.com/",
+    "createdAt": "2026-12-30T09:32:40.994Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "hotels-com-1798623159754-5",
+    "storeId": "hotels-com",
+    "store": {
+      "id": "hotels-com",
+      "name": "Hotels.com",
+      "logo": "/assets/stores/hotels-com/logo.jpg"
+    },
+    "type": "deal",
+    "title": "Mobile-Exclusive Hotels.com App Deals",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Mobile-exclusive app deals and price alerts on Hotels.com.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.hotels.com/",
+    "affiliateUrl": "https://www.hotels.com/",
+    "url": "https://www.hotels.com/",
+    "createdAt": "2026-12-30T09:32:40.994Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "hotels-com-1798623159754-6",
+    "storeId": "hotels-com",
+    "store": {
+      "id": "hotels-com",
+      "name": "Hotels.com",
+      "logo": "/assets/stores/hotels-com/logo.jpg"
+    },
+    "type": "deal",
+    "title": "Hotels.com Last-Minute Deals",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Last-Minute Deals section on Hotels.com.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.hotels.com/",
+    "affiliateUrl": "https://www.hotels.com/",
+    "url": "https://www.hotels.com/",
+    "createdAt": "2026-12-30T09:32:40.994Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "hotels-com-1798623159754-7",
+    "storeId": "hotels-com",
+    "store": {
+      "id": "hotels-com",
+      "name": "Hotels.com",
+      "logo": "/assets/stores/hotels-com/logo.jpg"
+    },
+    "type": "deal",
+    "title": "500,000+ Properties on Hotels.com Including Saudi Cities",
+    "code": "",
+    "discount": "DEAL",
+    "description": "500,000+ properties worldwide including Saudi cities on Hotels.com.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.hotels.com/",
+    "affiliateUrl": "https://www.hotels.com/",
+    "url": "https://www.hotels.com/",
+    "createdAt": "2026-12-30T09:32:40.994Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "airbnb-1798622240611-0",
     "storeId": "airbnb",
     "store": {
