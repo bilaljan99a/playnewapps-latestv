@@ -1,5 +1,137 @@
 [
   {
+    "id": "beluar-1798619266863-0",
+    "storeId": "beluar",
+    "store": {
+      "id": "beluar",
+      "name": "Beluar",
+      "logo": "/assets/stores/beluar/logo.png"
+    },
+    "type": "deal",
+    "title": "Beluar Signature and All Elite Sets From SAR 249",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Beluar Signature Set and All Elite Set listed, sets SAR 249-275.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://beluar-fr.com/en",
+    "affiliateUrl": "https://beluar-fr.com/en",
+    "url": "https://beluar-fr.com/en",
+    "createdAt": "2026-12-30T08:27:47.924Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "beluar-1798619266863-1",
+    "storeId": "beluar",
+    "store": {
+      "id": "beluar",
+      "name": "Beluar",
+      "logo": "/assets/stores/beluar/logo.png"
+    },
+    "type": "deal",
+    "title": "Beluar Niche Perfumes Collection",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Niche Perfumes collection live on the official Beluar store.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://beluar-fr.com/en",
+    "affiliateUrl": "https://beluar-fr.com/en",
+    "url": "https://beluar-fr.com/en",
+    "createdAt": "2026-12-30T08:27:47.924Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "beluar-1798619266863-2",
+    "storeId": "beluar",
+    "store": {
+      "id": "beluar",
+      "name": "Beluar",
+      "logo": "/assets/stores/beluar/logo.png"
+    },
+    "type": "deal",
+    "title": "Beluar Fragrance Devices and Scent Diffusers",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Fragrance Devices collection: scent diffusers for home and office.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://beluar-fr.com/en",
+    "affiliateUrl": "https://beluar-fr.com/en",
+    "url": "https://beluar-fr.com/en",
+    "createdAt": "2026-12-30T08:27:47.924Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "beluar-1798619266863-3",
+    "storeId": "beluar",
+    "store": {
+      "id": "beluar",
+      "name": "Beluar",
+      "logo": "/assets/stores/beluar/logo.png"
+    },
+    "type": "deal",
+    "title": "Beluar Air Fresheners Collection",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Air fresheners collection promoted on the Beluar homepage banner.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://beluar-fr.com/en",
+    "affiliateUrl": "https://beluar-fr.com/en",
+    "url": "https://beluar-fr.com/en",
+    "createdAt": "2026-12-30T08:27:47.924Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "beluar-1798619266863-4",
+    "storeId": "beluar",
+    "store": {
+      "id": "beluar",
+      "name": "Beluar",
+      "logo": "/assets/stores/beluar/logo.png"
+    },
+    "type": "deal",
+    "title": "Beluar Shipping to Gulf States",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Shipping-country selector on the official store, Gulf states included.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://beluar-fr.com/en",
+    "affiliateUrl": "https://beluar-fr.com/en",
+    "url": "https://beluar-fr.com/en",
+    "createdAt": "2026-12-30T08:27:47.924Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "beluar-1798619266863-5",
+    "storeId": "beluar",
+    "store": {
+      "id": "beluar",
+      "name": "Beluar",
+      "logo": "/assets/stores/beluar/logo.png"
+    },
+    "type": "deal",
+    "title": "Beluar App for Bluetooth Fragrance Devices",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Beluar app to manage Bluetooth fragrance devices.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://beluar-fr.com/en",
+    "affiliateUrl": "https://beluar-fr.com/en",
+    "url": "https://beluar-fr.com/en",
+    "createdAt": "2026-12-30T08:27:47.924Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "paris-gallery-1798618374542-0",
     "storeId": "paris-gallery",
     "store": {
