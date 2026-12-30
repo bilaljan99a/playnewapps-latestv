@@ -690,7 +690,7 @@
     "count": 1,
     "createdAt": "2026-12-27T10:04:47.036Z",
     "createdBy": "bilaljan99a@gmail.com",
-    "updatedAt": "2026-12-30T09:14:16.176Z",
+    "updatedAt": "2026-12-30T09:29:30.847Z",
     "updatedBy": "bilaljan99a@gmail.com"
   },
   {
@@ -1098,6 +1098,16 @@
     "icon": "category",
     "count": 0,
     "createdAt": "2026-12-30T09:14:16.176Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "hotel-booking",
+    "slug": "hotel-booking",
+    "name": "Hotel Booking",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-30T09:29:30.847Z",
     "createdBy": "bilaljan99a@gmail.com"
   }
 ]
