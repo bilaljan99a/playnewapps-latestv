@@ -14501,5 +14501,13 @@
   "type": "category",
   "id": "hotel-booking",
   "name": "Hotel Booking"
+ },
+ {
+  "at": "2026-12-30T09:29:34.525Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "store",
+  "id": "hotels-com",
+  "name": "Hotels.com"
  }
 ]
