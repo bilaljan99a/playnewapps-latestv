@@ -694,8 +694,8 @@
     "affiliateUrl": "https://1password.com/",
     "affiliateLink": "https://1password.com/",
     "rating": 4.94,
-    "seoTitle": "1Password Coupon Codes & Promo Deals (2026)",
-    "seoDescription": "Save up to 50% on 1Password with 2026 discount codes. Industry-standard zero-knowledge architecture, 128-bit Secret Key, Watchtower breach detection, Passkeys support, and 14-day free trial.",
+    "seoTitle": "كود خصم 1Password | 1Password Coupon Codes &amp; Offers (2026)",
+    "seoDescription": "كود خصم 1Password: save 25% on your first year — Individual $2.99/mo and Families $4.49/mo billed yearly, plus a 14-day free trial. No code needed; discount applies at checkout.",
     "about": "1Password is the world-renowned password manager and digital security platform trusted by over 150,000 businesses and millions of individuals worldwide. Featuring patented dual-key encryption combining a Master Password with a 128-bit client-side Secret Key, 1Password protects credentials, credit cards, software licenses, SSH keys, and passkeys across Windows, macOS, iOS, Android, Linux, and command-line environments.",
     "categories": [
       "VPN & Security",
@@ -738,7 +738,10 @@
     "position": 12,
     "createdAt": "2026-03-15T07:00:00.000Z",
     "createdBy": "bilaljan99a@gmail.com",
-    "createdAtEstimated": true
+    "createdAtEstimated": true,
+    "focusKeyword": "",
+    "updatedAt": "2026-12-30T13:02:24.888Z",
+    "updatedBy": "bilaljan99a@gmail.com"
   },
   {
     "id": "expressvpn",
