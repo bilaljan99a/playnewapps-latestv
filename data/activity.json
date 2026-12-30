@@ -14381,5 +14381,29 @@
   "type": "page",
   "id": "airbnb-coupons.html",
   "name": "Airbnb Coupon Code & Saudi Arabia Stays Deals in Riyadh, Jeddah & Makkah | PlayNewApps"
+ },
+ {
+  "at": "2026-12-30T09:14:16.176Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "category",
+  "id": "car-services",
+  "name": "Car Services"
+ },
+ {
+  "at": "2026-12-30T09:14:16.176Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "hotels-stays",
+  "name": "Hotels & Stays"
+ },
+ {
+  "at": "2026-12-30T09:14:16.176Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "travel-in-saudi-arabia",
+  "name": "Travel in Saudi Arabia"
  }
 ]
