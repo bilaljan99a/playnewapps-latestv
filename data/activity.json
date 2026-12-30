@@ -13813,5 +13813,53 @@
   "type": "store",
   "id": "ebay",
   "name": "eBay"
+ },
+ {
+  "at": "2026-12-30T07:24:04.549Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "ebay-1798615443334-0",
+  "name": "5% Off Eligible Items at eBay Saudi Arabia"
+ },
+ {
+  "at": "2026-12-30T07:24:04.549Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "ebay-1798615443334-1",
+  "name": "eBay Refurbished: Save Up to 50% on Quality-Vetted Products"
+ },
+ {
+  "at": "2026-12-30T07:24:04.549Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "ebay-1798615443334-2",
+  "name": "eBay Certified Open Box: Up to 50% Off Like-New Brands"
+ },
+ {
+  "at": "2026-12-30T07:24:04.549Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "ebay-1798615443334-3",
+  "name": "eBay Money Back Guarantee on Eligible Purchases"
+ },
+ {
+  "at": "2026-12-30T07:24:04.549Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "ebay-1798615443334-4",
+  "name": "eBay International Shipping to Saudi Arabia"
+ },
+ {
+  "at": "2026-12-30T07:24:04.549Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "ebay-1798615443334-5",
+  "name": "eBay Refurbished Warranty Included on Programme Items"
  }
 ]
