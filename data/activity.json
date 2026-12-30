@@ -14885,5 +14885,13 @@
   "type": "offer",
   "id": "1password-student-nonprofit-discount",
   "name": "1Password Student & Non-Profit Organization Special Discount Program"
+ },
+ {
+  "at": "2026-12-30T12:07:19.695Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "1password-1798632438696",
+  "name": "1Password Individual: 25% off first year"
  }
 ]
