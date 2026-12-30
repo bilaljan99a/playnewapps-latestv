@@ -15303,33 +15303,6 @@
     "createdAtEstimated": true
   },
   {
-    "id": "expressvpn-12month-discount-3mo-free",
-    "storeId": "expressvpn",
-    "title": "ExpressVPN 12-Month Plan — 49% OFF + 3 Extra Months Free (.67/mo)",
-    "description": "Lock in 15 months of ExpressVPN for the price of 12 at just .67/mo (billed 9.95 for first 15 months). Includes Lightway protocol, RAM-only servers in 105 countries, Keys password vault, and Threat Manager.",
-    "code": "EXPRESS15MO",
-    "discount": "49% OFF + 3 MO FREE",
-    "type": "code",
-    "category": "VPN & Security",
-    "verified": true,
-    "featured": true,
-    "isTop": true,
-    "link": "https://www.expressvpn.com/",
-    "affiliateUrl": "https://www.expressvpn.com/",
-    "url": "https://www.expressvpn.com/",
-    "expiryDate": "2026-12-31",
-    "status": "active",
-    "terms": "Exclusive promo discount for new and renewing subscribers. 30-day money-back guarantee included.",
-    "store": {
-      "id": "expressvpn",
-      "name": "ExpressVPN",
-      "logo": "/assets/stores/expressvpn/logo.svg"
-    },
-    "createdAt": "2026-03-17T07:00:00.000Z",
-    "createdBy": "bilaljan99a@gmail.com",
-    "createdAtEstimated": true
-  },
-  {
     "id": "expressvpn-multiyear-bundle-deal",
     "storeId": "expressvpn",
     "title": "Exclusive Multi-Year Security Bundle — Save up to 82% on ExpressVPN",
