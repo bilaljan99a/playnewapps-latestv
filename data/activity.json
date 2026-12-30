@@ -14893,5 +14893,13 @@
   "type": "offer",
   "id": "1password-1798632438696",
   "name": "1Password Individual: 25% off first year"
+ },
+ {
+  "at": "2026-12-30T12:49:56.740Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "1password-1798634995648",
+  "name": "1Password Families: 25% off first year for 5 users"
  }
 ]
