@@ -9931,5 +9931,64 @@
     "isFeatured": false,
     "createdAt": "2026-12-30T09:44:44.598Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "rehlat",
+    "name": "Rehlat",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [
+      {
+        "question": "Does Rehlat price Saudi bookings in riyals?",
+        "answer": "Yes. The Saudi website promotes savings in SAR and the Saudi app listing is priced in SAR, with local payment options including mada and SADAD."
+      },
+      {
+        "question": "Which Saudi airlines can I book?",
+        "answer": "Rehlat names Saudia, flyadeal and Flynas for domestic travel, alongside many international airlines for trips abroad."
+      },
+      {
+        "question": "Can I book buses and trains, not just flights?",
+        "answer": "Yes. Rehlat offers Saudi intercity bus booking over 5,000+ routes and train tickets on major Saudi routes, as well as flights and hotels."
+      },
+      {
+        "question": "How does the flight code saving work?",
+        "answer": "Apply the verified code in the promo field before payment and confirm the total drops by up to 60 SAR on screen; if it does not, do not complete payment expecting a later refund."
+      },
+      {
+        "question": "What is Club Karam?",
+        "answer": "It is Rehlat's reward programme: earn Karam rewards and cashback on bookings, invite friends to earn 200 SAR KaramCash, and redeem against shopping, entertainment and lifestyle vouchers."
+      },
+      {
+        "question": "Can I cancel a booking?",
+        "answer": "Flights follow airline fare rules via support or self-help; many hotels offer flexible cancellation, and bus and train bookings can be cancelled in the app under operator terms. Always check conditions before paying."
+      },
+      {
+        "question": "Is there always a Rehlat coupon code?",
+        "answer": "No. Promotions change, so PlayNewApps lists a code only when it is verified on Rehlat's own Saudi pages, and the official checkout total is the final confirmation."
+      }
+    ],
+    "logo": "/assets/stores/rehlat/logo.jpg",
+    "website": "https://www.rehlat.com.sa/",
+    "storeUrl": "/rehlat-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Travel",
+      "Flights",
+      "Hotels",
+      "Buses & Trains"
+    ],
+    "about": "Rehlat is an online travel booking store offering flights, hotels, Saudi intercity buses and train tickets in Saudi Arabia, with SAR pricing, Arabic and English support, and Club Karam rewards.",
+    "shortDescription": "Flights, hotels, intercity buses and trains in Saudi Arabia with SAR pricing and Karam rewards.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Rehlat Coupon Code & Saudi Flight and Hotel Deals | PlayNewApps",
+    "seoDescription": "Find the latest Rehlat coupon code and Saudi Arabia deals on flights, hotels, intercity buses and trains, with SAR savings, Karam rewards, how to book and honest cancellation tips.",
+    "focusKeyword": "Rehlat coupon code Saudi Arabia",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-30T09:59:12.200Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
