@@ -15143,33 +15143,6 @@
     "createdAtEstimated": true
   },
   {
-    "id": "1password-teams-starter-pack",
-    "storeId": "1password",
-    "title": "1Password Teams Starter Pack — Flat 9.95/mo for up to 10 Team Members",
-    "description": "Affordable security designed for small startups and boutique agencies. Unlimited shared vaults, admin controls, 5 guest accounts, and 1GB encrypted document storage per user.",
-    "code": "",
-    "discount": "FLAT RATE DEAL",
-    "type": "deal",
-    "category": "VPN & Security",
-    "verified": true,
-    "featured": false,
-    "isTop": false,
-    "link": "https://1password.com/teams",
-    "affiliateUrl": "https://1password.com/teams",
-    "url": "https://1password.com/teams",
-    "expiryDate": "2026-12-31",
-    "status": "active",
-    "terms": "Fixed pricing covers up to 10 full team members. Billed annually.",
-    "store": {
-      "id": "1password",
-      "name": "1Password",
-      "logo": "/assets/stores/1password/logo.svg"
-    },
-    "createdAt": "2026-03-19T07:00:00.000Z",
-    "createdBy": "bilaljan99a@gmail.com",
-    "createdAtEstimated": true
-  },
-  {
     "id": "1password-developer-tools-free",
     "storeId": "1password",
     "title": "1Password Developer Tools — Free SSH Key Agent & CLI Integration",
