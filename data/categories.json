@@ -690,7 +690,7 @@
     "count": 1,
     "createdAt": "2026-12-27T10:04:47.036Z",
     "createdBy": "bilaljan99a@gmail.com",
-    "updatedAt": "2026-12-30T07:37:51.152Z",
+    "updatedAt": "2026-12-30T07:53:59.611Z",
     "updatedBy": "bilaljan99a@gmail.com"
   },
   {
@@ -958,6 +958,36 @@
     "icon": "category",
     "count": 0,
     "createdAt": "2026-12-30T07:37:51.152Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "body-care",
+    "slug": "body-care",
+    "name": "Body Care",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-30T07:53:59.611Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "candles-home-fragrance",
+    "slug": "candles-home-fragrance",
+    "name": "Candles & Home Fragrance",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-30T07:53:59.611Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "hand-soaps",
+    "slug": "hand-soaps",
+    "name": "Hand Soaps",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-30T07:53:59.611Z",
     "createdBy": "bilaljan99a@gmail.com"
   }
 ]
