@@ -15143,33 +15143,6 @@
     "createdAtEstimated": true
   },
   {
-    "id": "1password-individual-annual-25-off",
-    "storeId": "1password",
-    "title": "1Password Individual Plan — Save 25% with Annual Billing (.99/mo)",
-    "description": "Protect unlimited passwords, credit cards, passkeys, and documents across all devices. Includes 128-bit Secret Key security, Watchtower vulnerability scanner, 1GB encrypted document storage, and 24/7 support.",
-    "code": "SAVE25ANNUAL",
-    "discount": "25% OFF",
-    "type": "code",
-    "category": "VPN & Security",
-    "verified": true,
-    "featured": true,
-    "isTop": true,
-    "link": "https://1password.com/",
-    "affiliateUrl": "https://1password.com/",
-    "url": "https://1password.com/",
-    "expiryDate": "2026-12-31",
-    "status": "active",
-    "terms": "Valid on annual Individual subscriptions. Billed 5.88 annually (.99/mo). Includes 14-day free trial.",
-    "store": {
-      "id": "1password",
-      "name": "1Password",
-      "logo": "/assets/stores/1password/logo.svg"
-    },
-    "createdAt": "2026-03-15T07:00:00.000Z",
-    "createdBy": "bilaljan99a@gmail.com",
-    "createdAtEstimated": true
-  },
-  {
     "id": "1password-families-plan-savings",
     "storeId": "1password",
     "title": "1Password Families Plan — 5 Accounts for .99/mo (Save Over 65%)",
