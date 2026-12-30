@@ -690,7 +690,7 @@
     "count": 1,
     "createdAt": "2026-12-27T10:04:47.036Z",
     "createdBy": "bilaljan99a@gmail.com",
-    "updatedAt": "2026-12-30T09:44:40.858Z",
+    "updatedAt": "2026-12-30T09:59:09.103Z",
     "updatedBy": "bilaljan99a@gmail.com"
   },
   {
@@ -1118,6 +1118,16 @@
     "icon": "category",
     "count": 0,
     "createdAt": "2026-12-30T09:44:40.858Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "buses-trains",
+    "slug": "buses-trains",
+    "name": "Buses & Trains",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-30T09:59:09.103Z",
     "createdBy": "bilaljan99a@gmail.com"
   }
 ]
