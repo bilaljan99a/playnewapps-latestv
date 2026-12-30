@@ -14861,5 +14861,21 @@
   "type": "offer",
   "id": "1password-developer-tools-free",
   "name": "1Password Developer Tools — Free SSH Key Agent & CLI Integration"
+ },
+ {
+  "at": "2026-12-30T10:48:31.591Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "delete",
+  "type": "offer",
+  "id": "1password-developer-tools-free",
+  "name": "1Password Developer Tools — Free SSH Key Agent & CLI Integration"
+ },
+ {
+  "at": "2026-12-30T10:48:31.591Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "delete",
+  "type": "offer",
+  "id": "1password-watchtower-passkeys-free",
+  "name": "Watchtower Vulnerability Scanner & Passkeys Suite — Included with All Plans"
  }
 ]
