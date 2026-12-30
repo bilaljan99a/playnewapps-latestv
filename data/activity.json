@@ -13805,5 +13805,13 @@
   "type": "category",
   "id": "collectibles",
   "name": "Collectibles"
+ },
+ {
+  "at": "2026-12-30T07:20:17.243Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "store",
+  "id": "ebay",
+  "name": "eBay"
  }
 ]
