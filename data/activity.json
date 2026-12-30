@@ -14805,5 +14805,29 @@
   "type": "offer",
   "id": "1password-families-plan-savings",
   "name": "1Password Families Plan — 5 Accounts for .99/mo (Save Over 65%)"
+ },
+ {
+  "at": "2026-12-30T10:19:08.798Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "delete",
+  "type": "offer",
+  "id": "1password-individual-annual-25-off",
+  "name": "1Password Individual Plan — Save 25% with Annual Billing (.99/mo)"
+ },
+ {
+  "at": "2026-12-30T10:19:08.798Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "delete",
+  "type": "offer",
+  "id": "1password-families-plan-savings",
+  "name": "1Password Families Plan — 5 Accounts for .99/mo (Save Over 65%)"
+ },
+ {
+  "at": "2026-12-30T10:19:08.798Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "delete",
+  "type": "offer",
+  "id": "1password-14day-free-trial-all-plans",
+  "name": "1Password 14-Day Free Trial — Full Unrestricted Access on All Plans"
  }
 ]
