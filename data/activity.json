@@ -14165,5 +14165,37 @@
   "type": "page",
   "id": "beluar-coupons.html",
   "name": "Beluar Coupon Code & Perfume Offers Saudi Arabia (2026)"
+ },
+ {
+  "at": "2026-12-30T08:25:14.598Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "category",
+  "id": "car-services",
+  "name": "Car Services"
+ },
+ {
+  "at": "2026-12-30T08:25:14.598Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "perfumes-oud",
+  "name": "Perfumes & Oud"
+ },
+ {
+  "at": "2026-12-30T08:25:14.598Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "home-fragrance",
+  "name": "Home Fragrance"
+ },
+ {
+  "at": "2026-12-30T08:25:14.598Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "scent-diffusers",
+  "name": "Scent Diffusers"
  }
 ]
