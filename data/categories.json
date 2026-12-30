@@ -690,7 +690,7 @@
     "count": 1,
     "createdAt": "2026-12-27T10:04:47.036Z",
     "createdBy": "bilaljan99a@gmail.com",
-    "updatedAt": "2026-12-30T08:09:40.112Z",
+    "updatedAt": "2026-12-30T08:25:14.598Z",
     "updatedBy": "bilaljan99a@gmail.com"
   },
   {
@@ -1018,6 +1018,36 @@
     "icon": "category",
     "count": 0,
     "createdAt": "2026-12-30T08:09:40.112Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "perfumes-oud",
+    "slug": "perfumes-oud",
+    "name": "Perfumes & Oud",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-30T08:25:14.598Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "home-fragrance",
+    "slug": "home-fragrance",
+    "name": "Home Fragrance",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-30T08:25:14.598Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "scent-diffusers",
+    "slug": "scent-diffusers",
+    "name": "Scent Diffusers",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-30T08:25:14.598Z",
     "createdBy": "bilaljan99a@gmail.com"
   }
 ]
