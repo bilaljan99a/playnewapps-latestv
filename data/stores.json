@@ -9421,5 +9421,60 @@
     "isFeatured": false,
     "createdAt": "2026-12-29T09:57:15.953Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "ebay",
+    "name": "eBay",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [
+      {
+        "question": "Does eBay ship to Saudi Arabia?",
+        "answer": "Yes, through sellers who offer shipping to the Kingdom, including eBay International Shipping, which lists Saudi Arabia as eligible. Always confirm on the individual listing before paying."
+      },
+      {
+        "question": "Is there an eBay coupon code for Saudi Arabia right now?",
+        "answer": "On 30 December 2026 eBay's official terms published a 5% code for eligible items, with Saudi Arabia eligible, expiring 31 December 2026 Pacific Time. The code sits behind Show Code on PlayNewApps."
+      },
+      {
+        "question": "What is eBay Refurbished?",
+        "answer": "A programme of quality-vetted refurbished products graded by condition, advertised with savings up to 50% and a one- or two-year Allstate-serviced warranty; check whether warranty and returns apply to Saudi delivery on the listing."
+      },
+      {
+        "question": "Will I pay customs or VAT?",
+        "answer": "Possibly. Checkout may collect import charges upfront on some listings; otherwise Saudi customs or the courier may collect VAT and duties before delivery."
+      },
+      {
+        "question": "Can I pay cash on delivery or with Tabby or Tamara?",
+        "answer": "No. eBay checkout for Saudi shoppers uses online payment methods offered in the account; pay only inside eBay to keep buyer protection."
+      },
+      {
+        "question": "What if my item does not arrive?",
+        "answer": "Use eBay Money Back Guarantee through your purchase history: contact the seller, then escalate to eBay if it is not resolved within the stated period."
+      }
+    ],
+    "logo": "/assets/stores/ebay/logo.png",
+    "website": "https://www.ebay.com",
+    "storeUrl": "/ebay-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Electronics",
+      "Fashion",
+      "Marketplace",
+      "Collectibles"
+    ],
+    "about": "eBay is a global online marketplace offering new, refurbished and pre-owned electronics, fashion, collectibles, home goods and vehicle parts from independent sellers, with international shipping options to Saudi Arabia on eligible listings.",
+    "shortDescription": "eBay marketplace deals, refurbished savings and a coupon code for Saudi Arabia shoppers.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "eBay Coupon Code & Deals Saudi Arabia (2026)",
+    "seoDescription": "Use an eBay coupon code in Saudi Arabia — 5% off eligible items until 31 December 2026, eBay Refurbished savings, Money Back Guarantee and international shipping.",
+    "focusKeyword": "eBay coupon code Saudi Arabia",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-30T07:20:17.243Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
