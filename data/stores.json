@@ -9476,5 +9476,59 @@
     "isFeatured": false,
     "createdAt": "2026-12-30T07:20:17.243Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "patpat",
+    "name": "PatPat",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [
+      {
+        "question": "Does PatPat ship to Saudi Arabia?",
+        "answer": "Yes. The official help centre lists Saudi Arabia on express shipping at $10, free from $99, estimated 5 to 9 days."
+      },
+      {
+        "question": "Is there a PatPat coupon code right now?",
+        "answer": "No official public code was published when checked on 30 December 2026. Verified savings were the extra 15% email signup offer and the app first-order discount issued by PatPat."
+      },
+      {
+        "question": "How do I get free shipping?",
+        "answer": "Reach the $99 threshold for Saudi Arabia after reductions; below it the express fee is $10."
+      },
+      {
+        "question": "Can I exchange a size?",
+        "answer": "Not directly. Return within 30 days of delivery for a refund and place a new order for the correct size."
+      },
+      {
+        "question": "Are sale items returnable?",
+        "answer": "Not always. Official guidance says Mystery Box items and some discounted items are final sale, so check before buying."
+      },
+      {
+        "question": "How do I contact PatPat?",
+        "answer": "Email service@patpat.com or use live chat from the help centre, which PatPat says covers Arabic among other languages."
+      }
+    ],
+    "logo": "/assets/stores/patpat/logo.png",
+    "website": "https://www.patpat.com",
+    "storeUrl": "/patpat-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Baby & Kids Clothing",
+      "Family Matching",
+      "Maternity"
+    ],
+    "about": "PatPat is a baby, kids and family clothing store offering newborn essentials, toddler outfits, matching family sets and licensed character clothing, shipped to Saudi Arabia by express delivery.",
+    "shortDescription": "PatPat baby, kids and matching family clothing offers for Saudi Arabia, with free express shipping over $99.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "PatPat Coupon Code & Kids Clothing Offers Saudi Arabia (2026)",
+    "seoDescription": "Save with a PatPat coupon code in Saudi Arabia — extra 15% off signup, free express shipping over $99, matching family outfits and 30-day returns at patpat.com.",
+    "focusKeyword": "PatPat coupon code Saudi Arabia",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-30T07:37:54.454Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
