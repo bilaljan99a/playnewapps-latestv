@@ -14413,5 +14413,69 @@
   "type": "store",
   "id": "airbnb",
   "name": "Airbnb"
+ },
+ {
+  "at": "2026-12-30T09:17:21.803Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "airbnb-1798622240611-0",
+  "name": "Free Cancellation on Selected Airbnb Stays"
+ },
+ {
+  "at": "2026-12-30T09:17:21.803Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "airbnb-1798622240611-1",
+  "name": "Weekly Discount for 7+ Night Airbnb Stays"
+ },
+ {
+  "at": "2026-12-30T09:17:21.803Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "airbnb-1798622240611-2",
+  "name": "Monthly Airbnb Stays of 28+ Nights"
+ },
+ {
+  "at": "2026-12-30T09:17:21.803Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "airbnb-1798622240611-3",
+  "name": "Airbnb Prices Include All Fees in Riyadh and Jeddah"
+ },
+ {
+  "at": "2026-12-30T09:17:21.803Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "airbnb-1798622240611-4",
+  "name": "Guest Favourite and Superhost Airbnb Stays"
+ },
+ {
+  "at": "2026-12-30T09:17:21.803Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "airbnb-1798622240611-5",
+  "name": "Family, Workspace and Pool Stays in Riyadh"
+ },
+ {
+  "at": "2026-12-30T09:17:21.803Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "airbnb-1798622240611-6",
+  "name": "Airbnb Experiences and Services in the App"
+ },
+ {
+  "at": "2026-12-30T09:17:21.803Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "airbnb-1798622240611-7",
+  "name": "Free Airbnb App in Arabic on Saudi App Store"
  }
 ]
