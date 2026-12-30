@@ -14901,5 +14901,45 @@
   "type": "offer",
   "id": "1password-1798634995648",
   "name": "1Password Families: 25% off first year for 5 users"
+ },
+ {
+  "at": "2026-12-30T13:01:29.616Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "1password-1798635688366-0",
+  "name": "1Password 14-day free trial, no credit card required"
+ },
+ {
+  "at": "2026-12-30T13:01:29.616Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "1password-1798635688366-1",
+  "name": "Save up to 40% with 1Password yearly billing"
+ },
+ {
+  "at": "2026-12-30T13:01:29.616Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "1password-1798635688366-2",
+  "name": "1Password Business includes free Families per employee"
+ },
+ {
+  "at": "2026-12-30T13:01:29.616Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "1password-1798635688366-3",
+  "name": "1Password Teams Starter Pack for up to 10 users"
+ },
+ {
+  "at": "2026-12-30T13:01:29.616Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "1password-1798635688366-4",
+  "name": "Developer tools and Watchtower included with 1Password"
  }
 ]
