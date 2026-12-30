@@ -14941,5 +14941,13 @@
   "type": "offer",
   "id": "1password-1798635688366-4",
   "name": "Developer tools and Watchtower included with 1Password"
+ },
+ {
+  "at": "2026-12-30T13:02:22.768Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "page",
+  "id": "1password-coupons.html",
+  "name": "1password-coupons.html"
  }
 ]
