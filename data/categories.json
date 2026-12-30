@@ -690,7 +690,7 @@
     "count": 1,
     "createdAt": "2026-12-27T10:04:47.036Z",
     "createdBy": "bilaljan99a@gmail.com",
-    "updatedAt": "2026-12-30T07:53:59.611Z",
+    "updatedAt": "2026-12-30T08:09:40.112Z",
     "updatedBy": "bilaljan99a@gmail.com"
   },
   {
@@ -988,6 +988,36 @@
     "icon": "category",
     "count": 0,
     "createdAt": "2026-12-30T07:53:59.611Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "perfumes",
+    "slug": "perfumes",
+    "name": "Perfumes",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-30T08:09:40.112Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "watches",
+    "slug": "watches",
+    "name": "Watches",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-30T08:09:40.112Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "jewellery-luxury-accessories",
+    "slug": "jewellery-luxury-accessories",
+    "name": "Jewellery & Luxury Accessories",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-30T08:09:40.112Z",
     "createdBy": "bilaljan99a@gmail.com"
   }
 ]
