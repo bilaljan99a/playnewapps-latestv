@@ -1,5 +1,115 @@
 [
   {
+    "id": "1password-1798635688366-0",
+    "storeId": "1password",
+    "store": {
+      "id": "1password",
+      "name": "1Password",
+      "logo": "/assets/stores/1password/logo.svg"
+    },
+    "type": "deal",
+    "title": "1Password 14-day free trial, no credit card required",
+    "code": "",
+    "discount": "FREE 14 DAYS",
+    "description": "14-day free trial with no credit card required.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://1password.com/",
+    "affiliateUrl": "https://1password.com/",
+    "url": "https://1password.com/",
+    "createdAt": "2026-12-30T13:01:29.616Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "1password-1798635688366-1",
+    "storeId": "1password",
+    "store": {
+      "id": "1password",
+      "name": "1Password",
+      "logo": "/assets/stores/1password/logo.svg"
+    },
+    "type": "deal",
+    "title": "Save up to 40% with 1Password yearly billing",
+    "code": "",
+    "discount": "SAVE UP TO 40%",
+    "description": "Save up to 40% with yearly billing compared with monthly billing on personal plans.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://1password.com/",
+    "affiliateUrl": "https://1password.com/",
+    "url": "https://1password.com/",
+    "createdAt": "2026-12-30T13:01:29.616Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "1password-1798635688366-2",
+    "storeId": "1password",
+    "store": {
+      "id": "1password",
+      "name": "1Password",
+      "logo": "/assets/stores/1password/logo.svg"
+    },
+    "type": "deal",
+    "title": "1Password Business includes free Families per employee",
+    "code": "",
+    "discount": "FREE FAMILIES",
+    "description": "Business $8.99/user/mo billed annually includes a free Families account for each employee.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://1password.com/",
+    "affiliateUrl": "https://1password.com/",
+    "url": "https://1password.com/",
+    "createdAt": "2026-12-30T13:01:29.616Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "1password-1798635688366-3",
+    "storeId": "1password",
+    "store": {
+      "id": "1password",
+      "name": "1Password",
+      "logo": "/assets/stores/1password/logo.svg"
+    },
+    "type": "deal",
+    "title": "1Password Teams Starter Pack for up to 10 users",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Teams Starter Pack $24.95/mo for up to 10 users billed annually ($29.95 billed monthly).",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://1password.com/",
+    "affiliateUrl": "https://1password.com/",
+    "url": "https://1password.com/",
+    "createdAt": "2026-12-30T13:01:29.616Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "1password-1798635688366-4",
+    "storeId": "1password",
+    "store": {
+      "id": "1password",
+      "name": "1Password",
+      "logo": "/assets/stores/1password/logo.svg"
+    },
+    "type": "deal",
+    "title": "Developer tools and Watchtower included with 1Password",
+    "code": "",
+    "discount": "FREE INCLUDED",
+    "description": "Developer tools including SSH and CLI, plus Watchtower, are included with personal plans.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://1password.com/",
+    "affiliateUrl": "https://1password.com/",
+    "url": "https://1password.com/",
+    "createdAt": "2026-12-30T13:01:29.616Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "1password-1798634995648",
     "storeId": "1password",
     "store": {
