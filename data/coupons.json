@@ -1,5 +1,137 @@
 [
   {
+    "id": "patpat-1798616443878-0",
+    "storeId": "patpat",
+    "store": {
+      "id": "patpat",
+      "name": "PatPat",
+      "logo": "/assets/stores/patpat/logo.png"
+    },
+    "type": "deal",
+    "title": "Extra 15% Off When You Sign Up for PatPat Emails",
+    "code": "",
+    "discount": "15% OFF",
+    "description": "Extra 15% off when you sign up for PatPat emails through the official site signup banner.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.patpat.com",
+    "affiliateUrl": "https://www.patpat.com",
+    "url": "https://www.patpat.com",
+    "createdAt": "2026-12-30T07:40:44.983Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "patpat-1798616443878-1",
+    "storeId": "patpat",
+    "store": {
+      "id": "patpat",
+      "name": "PatPat",
+      "logo": "/assets/stores/patpat/logo.png"
+    },
+    "type": "deal",
+    "title": "Exclusive 15% Off Your First PatPat App Order",
+    "code": "",
+    "discount": "15% OFF",
+    "description": "Exclusive 15% off your first order in the official PatPat app.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.patpat.com",
+    "affiliateUrl": "https://www.patpat.com",
+    "url": "https://www.patpat.com",
+    "createdAt": "2026-12-30T07:40:44.983Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "patpat-1798616443878-2",
+    "storeId": "patpat",
+    "store": {
+      "id": "patpat",
+      "name": "PatPat",
+      "logo": "/assets/stores/patpat/logo.png"
+    },
+    "type": "deal",
+    "title": "Free Express Shipping to Saudi Arabia on Orders From $99",
+    "code": "",
+    "discount": "FREE SHIPPING",
+    "description": "Free express shipping to Saudi Arabia on orders from $99; $10 fee below, 5-9 days estimated.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.patpat.com",
+    "affiliateUrl": "https://www.patpat.com",
+    "url": "https://www.patpat.com",
+    "createdAt": "2026-12-30T07:40:44.983Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "patpat-1798616443878-3",
+    "storeId": "patpat",
+    "store": {
+      "id": "patpat",
+      "name": "PatPat",
+      "logo": "/assets/stores/patpat/logo.png"
+    },
+    "type": "deal",
+    "title": "Free Returns for Eligible PatPat Items",
+    "code": "",
+    "discount": "FREE RETURNS",
+    "description": "Free returns for eligible items under the official return policy; approved return shipping covered or reimbursed.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.patpat.com",
+    "affiliateUrl": "https://www.patpat.com",
+    "url": "https://www.patpat.com",
+    "createdAt": "2026-12-30T07:40:44.983Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "patpat-1798616443878-4",
+    "storeId": "patpat",
+    "store": {
+      "id": "patpat",
+      "name": "PatPat",
+      "logo": "/assets/stores/patpat/logo.png"
+    },
+    "type": "deal",
+    "title": "30-Day Return Window at PatPat",
+    "code": "",
+    "discount": "DEAL",
+    "description": "30-day return window from delivery confirmation for unworn, tagged items.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.patpat.com",
+    "affiliateUrl": "https://www.patpat.com",
+    "url": "https://www.patpat.com",
+    "createdAt": "2026-12-30T07:40:44.983Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "patpat-1798616443878-5",
+    "storeId": "patpat",
+    "store": {
+      "id": "patpat",
+      "name": "PatPat",
+      "logo": "/assets/stores/patpat/logo.png"
+    },
+    "type": "deal",
+    "title": "Free PatPat Membership With Points and Rewards",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Free membership with in-app points and rewards.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.patpat.com",
+    "affiliateUrl": "https://www.patpat.com",
+    "url": "https://www.patpat.com",
+    "createdAt": "2026-12-30T07:40:44.983Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "ebay-1798615443334-0",
     "storeId": "ebay",
     "store": {
