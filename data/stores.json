@@ -9810,5 +9810,63 @@
     "isFeatured": false,
     "createdAt": "2026-12-30T09:14:20.235Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "hotels-com",
+    "name": "Hotels.com",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [
+      {
+        "question": "Is there always a Hotels.com coupon code?",
+        "answer": "No. Public codes come and go; Member Prices, rewards and free-cancellation flexibility are the dependable benefits, and PlayNewApps lists only verified codes."
+      },
+      {
+        "question": "How much can Member Prices save?",
+        "answer": "The official app listing says up to 20% instantly on select hotels for logged-in members, with up to 20% requiring Gold or Platinum status and taxes and fees excluded from the discount."
+      },
+      {
+        "question": "What is One Key?",
+        "answer": "It is the rewards programme described on the official Makkah page: earn and use OneKeyCash on eligible bookings such as hotels, car rentals, flights and vacation rentals on Hotels.com, Expedia and Vrbo. Check the rewards shown in your own account at checkout."
+      },
+      {
+        "question": "Can I cancel a Makkah hotel for free?",
+        "answer": "Free cancellation applies on most hotels and most Makkah hotels offer refundable rates, but some properties require cancelling 24 to 48 hours before check-in; your confirmation shows the exact deadline."
+      },
+      {
+        "question": "Can I reserve now and pay later?",
+        "answer": "Yes, at many places, under the conditions shown for the rate; keep a valid card on file and note when payment will be taken or due at the property."
+      },
+      {
+        "question": "Are Saudi property fees shown in SAR?",
+        "answer": "Property pages show local fees in SAR — for example parking, deposits and breakfast extras at Makkah hotels — while the room total currency depends on the site version and currency you select, so confirm the final total at checkout."
+      },
+      {
+        "question": "Does Hotels.com list hotels in Madinah, Riyadh and Jeddah too?",
+        "answer": "Yes. The official Saudi Arabia pages cover Makkah, Madinah and Riyadh as key areas, with Jeddah and other Saudi cities also bookable in the same search."
+      }
+    ],
+    "logo": "/assets/stores/hotels-com/logo.jpg",
+    "website": "https://www.hotels.com/",
+    "storeUrl": "/hotels-com-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Travel",
+      "Hotels",
+      "Hotel Booking"
+    ],
+    "about": "Hotels.com is a hotel booking store offering rooms in more than 500,000 properties worldwide, including hotels in Makkah, Madinah, Riyadh and Jeddah.",
+    "shortDescription": "Hotels.com Saudi Arabia hotel deals in Makkah, Madinah, Riyadh and Jeddah with Member Prices up to 20% off select hotels.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Hotels.com Coupon Code & Saudi Arabia Hotel Deals | PlayNewApps",
+    "seoDescription": "Find a Hotels.com coupon code and honest Saudi hotel deals: Member Prices up to 20% on select hotels, One Key rewards, free cancellation on most hotels and Makkah, Madinah, Riyadh and Jeddah stays.",
+    "focusKeyword": "Hotels.com coupon code Saudi Arabia",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-30T09:29:34.525Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
