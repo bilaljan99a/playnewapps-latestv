@@ -690,7 +690,7 @@
     "count": 1,
     "createdAt": "2026-12-27T10:04:47.036Z",
     "createdBy": "bilaljan99a@gmail.com",
-    "updatedAt": "2026-12-30T08:58:50.840Z",
+    "updatedAt": "2026-12-30T09:14:16.176Z",
     "updatedBy": "bilaljan99a@gmail.com"
   },
   {
@@ -1078,6 +1078,26 @@
     "icon": "category",
     "count": 0,
     "createdAt": "2026-12-30T08:58:50.840Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "hotels-stays",
+    "slug": "hotels-stays",
+    "name": "Hotels & Stays",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-30T09:14:16.176Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "travel-in-saudi-arabia",
+    "slug": "travel-in-saudi-arabia",
+    "name": "Travel in Saudi Arabia",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2026-12-30T09:14:16.176Z",
     "createdBy": "bilaljan99a@gmail.com"
   }
 ]
