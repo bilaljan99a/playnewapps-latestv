@@ -9751,5 +9751,64 @@
     "isFeatured": false,
     "createdAt": "2026-12-30T08:58:53.762Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "airbnb",
+    "name": "Airbnb",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [
+      {
+        "question": "Is there always an Airbnb coupon code?",
+        "answer": "No. Public codes are not guaranteed for every account or trip; PlayNewApps lists a code only when it is verified through official channels, and weekly, monthly and host-set discounts are often the dependable saving."
+      },
+      {
+        "question": "Does Airbnb have stays in Riyadh, Jeddah and Makkah?",
+        "answer": "Yes. Official Airbnb pages list thousands of Riyadh rentals, over a thousand Jeddah homes in search results, and Makkah Region stays including Mecca apartments near the Haram."
+      },
+      {
+        "question": "What does free cancellation mean on Airbnb?",
+        "answer": "It means that selected listing allows cancellation without the host penalty until the deadline shown on that listing; always read the exact date and refund breakdown before booking or cancelling."
+      },
+      {
+        "question": "How do weekly and monthly discounts work?",
+        "answer": "Hosts can set a weekly discount for seven nights or more and a monthly discount for twenty-eight nights or longer; where offered, the saving appears in search results and the price breakdown."
+      },
+      {
+        "question": "Can I book Experiences and services as well as homes?",
+        "answer": "The official app offers homes, hotels, Experiences hosted by locals and trip services where available; availability varies by destination, so check your city in the app."
+      },
+      {
+        "question": "Should I pay the host outside Airbnb for a discount?",
+        "answer": "No. Keep payment and messages inside Airbnb so your booking, receipts and support options are protected and recorded."
+      },
+      {
+        "question": "Which payment methods can I use?",
+        "answer": "Use the methods shown in the official Airbnb checkout for your account and country; do not assume cash on delivery or a specific instalment service unless Airbnb presents it at payment."
+      }
+    ],
+    "logo": "/assets/stores/airbnb/logo.jpg",
+    "website": "https://www.airbnb.com/riyadh-saudi-arabia/stays",
+    "storeUrl": "/airbnb-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Travel",
+      "Hotels & Stays",
+      "Vacation Rentals",
+      "Travel in Saudi Arabia"
+    ],
+    "about": "Airbnb is a travel booking platform offering homes, apartments, villas, hotels, Experiences and trip services in Saudi Arabia and around the world.",
+    "shortDescription": "Airbnb homes and stays in Riyadh, Jeddah and Makkah with free cancellation on selected stays and weekly discounts.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Airbnb Coupon Code & Saudi Arabia Stays Deals in Riyadh, Jeddah & Makkah | PlayNewApps",
+    "seoDescription": "Find the latest Airbnb coupon code guidance and honest Saudi Arabia stay deals: Riyadh, Jeddah and Makkah homes, free cancellation on selected stays, weekly and monthly discounts, booking steps and cancellation tips.",
+    "focusKeyword": "Airbnb coupon code Saudi Arabia",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-30T09:14:20.235Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
