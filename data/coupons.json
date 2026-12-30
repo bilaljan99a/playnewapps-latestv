@@ -1,5 +1,181 @@
 [
   {
+    "id": "rehlat-1798624946837-0",
+    "storeId": "rehlat",
+    "store": {
+      "id": "rehlat",
+      "name": "Rehlat",
+      "logo": "/assets/stores/rehlat/logo.jpg"
+    },
+    "type": "code",
+    "title": "Rehlat flight bookings: save up to 60 SAR with code",
+    "code": "MARAHABA",
+    "discount": "SAVE UP TO 60 SAR",
+    "description": "Save up to 60 SAR on flight bookings with the verified code behind Show Code.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.rehlat.com.sa/",
+    "affiliateUrl": "https://www.rehlat.com.sa/",
+    "url": "https://www.rehlat.com.sa/",
+    "createdAt": "2026-12-30T10:02:27.972Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "rehlat-1798624946837-1",
+    "storeId": "rehlat",
+    "store": {
+      "id": "rehlat",
+      "name": "Rehlat",
+      "logo": "/assets/stores/rehlat/logo.jpg"
+    },
+    "type": "deal",
+    "title": "Rehlat bookings: save up to 20% in the app",
+    "code": "",
+    "discount": "UP TO 20% OFF",
+    "description": "Save up to 20% on bookings, as described in the official app listing.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.rehlat.com.sa/",
+    "affiliateUrl": "https://www.rehlat.com.sa/",
+    "url": "https://www.rehlat.com.sa/",
+    "createdAt": "2026-12-30T10:02:27.972Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "rehlat-1798624946837-2",
+    "storeId": "rehlat",
+    "store": {
+      "id": "rehlat",
+      "name": "Rehlat",
+      "logo": "/assets/stores/rehlat/logo.jpg"
+    },
+    "type": "deal",
+    "title": "Rehlat hotels: up to 30% off online hotel booking",
+    "code": "",
+    "discount": "UP TO 30% OFF",
+    "description": "Save up to 30% on online hotel booking, with over one million hotels to choose from.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.rehlat.com.sa/",
+    "affiliateUrl": "https://www.rehlat.com.sa/",
+    "url": "https://www.rehlat.com.sa/",
+    "createdAt": "2026-12-30T10:02:27.972Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "rehlat-1798624946837-3",
+    "storeId": "rehlat",
+    "store": {
+      "id": "rehlat",
+      "name": "Rehlat",
+      "logo": "/assets/stores/rehlat/logo.jpg"
+    },
+    "type": "deal",
+    "title": "Rehlat Saudi intercity buses: flat 50% off",
+    "code": "",
+    "discount": "FLAT 50% OFF",
+    "description": "Flat 50% off Saudi intercity bus tickets across 5,000+ routes.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.rehlat.com.sa/",
+    "affiliateUrl": "https://www.rehlat.com.sa/",
+    "url": "https://www.rehlat.com.sa/",
+    "createdAt": "2026-12-30T10:02:27.972Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "rehlat-1798624946837-4",
+    "storeId": "rehlat",
+    "store": {
+      "id": "rehlat",
+      "name": "Rehlat",
+      "logo": "/assets/stores/rehlat/logo.jpg"
+    },
+    "type": "deal",
+    "title": "Rehlat invite friends: earn 200 SAR KaramCash",
+    "code": "",
+    "discount": "200 SAR",
+    "description": "Earn 200 SAR KaramCash when you invite friends.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.rehlat.com.sa/",
+    "affiliateUrl": "https://www.rehlat.com.sa/",
+    "url": "https://www.rehlat.com.sa/",
+    "createdAt": "2026-12-30T10:02:27.972Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "rehlat-1798624946837-5",
+    "storeId": "rehlat",
+    "store": {
+      "id": "rehlat",
+      "name": "Rehlat",
+      "logo": "/assets/stores/rehlat/logo.jpg"
+    },
+    "type": "deal",
+    "title": "Rehlat Price Drop Savings on booked flights",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Price Drop Savings: if your booked flight fare later drops, Rehlat credits or refunds the difference.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.rehlat.com.sa/",
+    "affiliateUrl": "https://www.rehlat.com.sa/",
+    "url": "https://www.rehlat.com.sa/",
+    "createdAt": "2026-12-30T10:02:27.972Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "rehlat-1798624946837-6",
+    "storeId": "rehlat",
+    "store": {
+      "id": "rehlat",
+      "name": "Rehlat",
+      "logo": "/assets/stores/rehlat/logo.jpg"
+    },
+    "type": "deal",
+    "title": "Rehlat Pricelock: lock your fare",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Pricelock lets you lock a fare and book at your convenience without worrying about fare jumps.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.rehlat.com.sa/",
+    "affiliateUrl": "https://www.rehlat.com.sa/",
+    "url": "https://www.rehlat.com.sa/",
+    "createdAt": "2026-12-30T10:02:27.972Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "rehlat-1798624946837-7",
+    "storeId": "rehlat",
+    "store": {
+      "id": "rehlat",
+      "name": "Rehlat",
+      "logo": "/assets/stores/rehlat/logo.jpg"
+    },
+    "type": "deal",
+    "title": "Rehlat flexible stays and Club Karam rewards",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Flexible stays with pay online or at hotel, plus Club Karam rewards and cashback.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.rehlat.com.sa/",
+    "affiliateUrl": "https://www.rehlat.com.sa/",
+    "url": "https://www.rehlat.com.sa/",
+    "createdAt": "2026-12-30T10:02:27.972Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "cleartrip-arabia-1798624119121-0",
     "storeId": "cleartrip-arabia",
     "store": {
