@@ -9530,5 +9530,59 @@
     "isFeatured": false,
     "createdAt": "2026-12-30T07:37:54.454Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "bath-and-body-works",
+    "name": "Bath & Body Works",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [
+      {
+        "question": "Is bathandbodyworks.com.sa the official Saudi store?",
+        "answer": "Yes. It is the BBW Saudi Arabia store, operated in the region by M.H. Alshaya, alongside the Bath & Body Works Arabia app with shipping in KSA."
+      },
+      {
+        "question": "Is there a Bath & Body Works coupon code right now?",
+        "answer": "No official public code was published on the Saudi pages checked on 30 December 2026. Verified savings were collection promotions and Aura points; only one code can be used per transaction when one exists."
+      },
+      {
+        "question": "What is Aura?",
+        "answer": "Alshaya's rewards programme: earn and spend points when you shop at Bath & Body Works and other favourite brands, via the Join AURA link on the Saudi site."
+      },
+      {
+        "question": "Can I pick up my order from a store?",
+        "answer": "The Arabia app offers delivery to your doorstep or pickup from your nearest store; availability for your basket is confirmed at checkout."
+      },
+      {
+        "question": "What is the return window?",
+        "answer": "Fourteen days, and online purchases are returned to any Bath & Body Works store in Saudi Arabia, per the official FAQ."
+      },
+      {
+        "question": "Which scents are best-sellers?",
+        "answer": "The official FAQ names three-wick candles, hand soaps, fragrance mists, body lotions and creams among best-sellers, with Japanese Cherry Blossom and A Thousand Wishes favourite scents."
+      }
+    ],
+    "logo": "/assets/stores/bath-and-body-works/logo.png",
+    "website": "https://www.bathandbodyworks.com.sa/en",
+    "storeUrl": "/bath-and-body-works-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Body Care",
+      "Candles & Home Fragrance",
+      "Hand Soaps"
+    ],
+    "about": "Bath & Body Works is a body care, fragrance and home scent brand in Saudi Arabia, operated by M.H. Alshaya, offering shower gels, lotions, fragrance mists, hand soaps, sanitizers and three-wick candles online and in stores.",
+    "shortDescription": "Bath & Body Works Saudi Arabia offers on body care, hand soaps, candles and home fragrance, with Aura points.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Bath & Body Works Coupon Code & Offers Saudi Arabia (2026)",
+    "seoDescription": "Save with a Bath & Body Works coupon code in Saudi Arabia — Aura points, hand soap offers, fragrance promotions, candles and body care at bathandbodyworks.com.sa.",
+    "focusKeyword": "Bath & Body Works coupon code Saudi Arabia",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-30T07:54:02.762Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
