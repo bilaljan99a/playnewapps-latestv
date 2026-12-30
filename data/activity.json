@@ -14837,5 +14837,21 @@
   "type": "offer",
   "id": "1password-business-free-family-accounts",
   "name": "1Password Business — Free 1Password Families for Every Employee (0/yr Value)"
+ },
+ {
+  "at": "2026-12-30T10:26:10.141Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "delete",
+  "type": "offer",
+  "id": "1password-business-free-family-accounts",
+  "name": "1Password Business — Free 1Password Families for Every Employee (0/yr Value)"
+ },
+ {
+  "at": "2026-12-30T10:26:10.141Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "delete",
+  "type": "offer",
+  "id": "1password-teams-starter-pack",
+  "name": "1Password Teams Starter Pack — Flat 9.95/mo for up to 10 Team Members"
  }
 ]
