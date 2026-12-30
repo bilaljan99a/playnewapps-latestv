@@ -1,5 +1,159 @@
 [
   {
+    "id": "paris-gallery-1798618374542-0",
+    "storeId": "paris-gallery",
+    "store": {
+      "id": "paris-gallery",
+      "name": "Paris Gallery",
+      "logo": "/assets/stores/paris-gallery/logo.png"
+    },
+    "type": "deal",
+    "title": "Aigner Luxury Styles Up to 60% Off at Paris Gallery",
+    "code": "",
+    "discount": "60% OFF",
+    "description": "Aigner offers up to 60% off on luxury styles at Paris Gallery.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.parisgalleryme.com/en",
+    "affiliateUrl": "https://www.parisgalleryme.com/en",
+    "url": "https://www.parisgalleryme.com/en",
+    "createdAt": "2026-12-30T08:12:55.704Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "paris-gallery-1798618374542-1",
+    "storeId": "paris-gallery",
+    "store": {
+      "id": "paris-gallery",
+      "name": "Paris Gallery",
+      "logo": "/assets/stores/paris-gallery/logo.png"
+    },
+    "type": "deal",
+    "title": "Selected Paris Gallery Products Up to 60% Off",
+    "code": "",
+    "discount": "60% OFF",
+    "description": "Selected homepage products reduced up to 60% off, for example SAR 236 was SAR 589.99.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.parisgalleryme.com/en",
+    "affiliateUrl": "https://www.parisgalleryme.com/en",
+    "url": "https://www.parisgalleryme.com/en",
+    "createdAt": "2026-12-30T08:12:55.704Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "paris-gallery-1798618374542-2",
+    "storeId": "paris-gallery",
+    "store": {
+      "id": "paris-gallery",
+      "name": "Paris Gallery",
+      "logo": "/assets/stores/paris-gallery/logo.png"
+    },
+    "type": "deal",
+    "title": "Selected Luxury Item 57% Off at Paris Gallery",
+    "code": "",
+    "discount": "57% OFF",
+    "description": "Selected luxury item SAR 241.79 was SAR 564.99.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.parisgalleryme.com/en",
+    "affiliateUrl": "https://www.parisgalleryme.com/en",
+    "url": "https://www.parisgalleryme.com/en",
+    "createdAt": "2026-12-30T08:12:55.704Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "paris-gallery-1798618374542-3",
+    "storeId": "paris-gallery",
+    "store": {
+      "id": "paris-gallery",
+      "name": "Paris Gallery",
+      "logo": "/assets/stores/paris-gallery/logo.png"
+    },
+    "type": "deal",
+    "title": "Selected Paris Gallery Item 50% Off",
+    "code": "",
+    "discount": "50% OFF",
+    "description": "Selected item SAR 1,194.50 was SAR 2,388.99.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.parisgalleryme.com/en",
+    "affiliateUrl": "https://www.parisgalleryme.com/en",
+    "url": "https://www.parisgalleryme.com/en",
+    "createdAt": "2026-12-30T08:12:55.704Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "paris-gallery-1798618374542-4",
+    "storeId": "paris-gallery",
+    "store": {
+      "id": "paris-gallery",
+      "name": "Paris Gallery",
+      "logo": "/assets/stores/paris-gallery/logo.png"
+    },
+    "type": "deal",
+    "title": "Instalment Payment Options at Paris Gallery",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Instalment payment options for eligible orders, subject to provider terms at checkout.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.parisgalleryme.com/en",
+    "affiliateUrl": "https://www.parisgalleryme.com/en",
+    "url": "https://www.parisgalleryme.com/en",
+    "createdAt": "2026-12-30T08:12:55.704Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "paris-gallery-1798618374542-5",
+    "storeId": "paris-gallery",
+    "store": {
+      "id": "paris-gallery",
+      "name": "Paris Gallery",
+      "logo": "/assets/stores/paris-gallery/logo.png"
+    },
+    "type": "deal",
+    "title": "Luxury Perfume Gift Sets at Paris Gallery",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Luxury perfume gift sets for birthdays, anniversaries and celebrations.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.parisgalleryme.com/en",
+    "affiliateUrl": "https://www.parisgalleryme.com/en",
+    "url": "https://www.parisgalleryme.com/en",
+    "createdAt": "2026-12-30T08:12:55.704Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "paris-gallery-1798618374542-6",
+    "storeId": "paris-gallery",
+    "store": {
+      "id": "paris-gallery",
+      "name": "Paris Gallery",
+      "logo": "/assets/stores/paris-gallery/logo.png"
+    },
+    "type": "deal",
+    "title": "Paris Gallery Delivery Across Saudi Arabia",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Delivery across Saudi Arabia with physical stores to visit in person.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.parisgalleryme.com/en",
+    "affiliateUrl": "https://www.parisgalleryme.com/en",
+    "url": "https://www.parisgalleryme.com/en",
+    "createdAt": "2026-12-30T08:12:55.704Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "bath-and-body-works-1798617434147-0",
     "storeId": "bath-and-body-works",
     "store": {
