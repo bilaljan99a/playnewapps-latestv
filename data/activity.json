@@ -13869,5 +13869,37 @@
   "type": "page",
   "id": "patpat-coupons.html",
   "name": "PatPat Coupon Code & Kids Clothing Offers Saudi Arabia (2026)"
+ },
+ {
+  "at": "2026-12-30T07:37:51.152Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "category",
+  "id": "car-services",
+  "name": "Car Services"
+ },
+ {
+  "at": "2026-12-30T07:37:51.152Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "baby-kids-clothing",
+  "name": "Baby & Kids Clothing"
+ },
+ {
+  "at": "2026-12-30T07:37:51.152Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "family-matching",
+  "name": "Family Matching"
+ },
+ {
+  "at": "2026-12-30T07:37:51.152Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "maternity",
+  "name": "Maternity"
  }
 ]
