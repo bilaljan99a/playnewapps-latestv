@@ -9692,5 +9692,64 @@
     "isFeatured": false,
     "createdAt": "2026-12-30T08:25:17.697Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "gathern",
+    "name": "Gathern",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [
+      {
+        "question": "Is there always a Gathern coupon code?",
+        "answer": "No. Public codes are occasional; the dependable savings are last-minute offers of up to 50% off and comparing total nightly prices, and PlayNewApps lists only verified codes."
+      },
+      {
+        "question": "Is Gathern licensed in Saudi Arabia?",
+        "answer": "Yes. Gathern states it is licensed by the Ministry of Tourism, licence number 73102999, and describes itself as the first licensed peer-to-peer accommodation platform in the Kingdom."
+      },
+      {
+        "question": "What property types can I book?",
+        "answer": "Apartments, studios, villas, chalets, rest houses, farms, resorts, camps and caravans, for daily or monthly rent depending on the listing."
+      },
+      {
+        "question": "Can I pay with Tabby or Tamara?",
+        "answer": "Tabby and Tamara are shown among Gathern's payment methods alongside mada, Visa, Mastercard, Apple Pay and STC Qitaf; confirm the option at checkout for your booking."
+      },
+      {
+        "question": "What is the security deposit?",
+        "answer": "It is an amount set by the host, paid as instructed before or at check-in and returned after check-out once the property is checked; the listing states the amount."
+      },
+      {
+        "question": "Can I cancel my booking?",
+        "answer": "It depends on the host's policy on the unit page: Strict allows no refund, Moderate refunds in full four days before check-in, Flexible two days before, and Free before 12:00 PM on the check-in date."
+      },
+      {
+        "question": "How do I contact the host and Gathern?",
+        "answer": "Host contact and location appear in your confirmed booking in the app; for platform help use the in-platform chat, the contact page on gathern.co or Hello@gathern.co."
+      }
+    ],
+    "logo": "/assets/stores/gathern/logo.png",
+    "website": "https://gathern.co/en",
+    "storeUrl": "/gathern-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Travel",
+      "Vacation Rentals",
+      "Apartments & Chalets",
+      "Saudi Stays"
+    ],
+    "about": "Gathern is a Saudi vacation-rental platform offering apartments, studios, villas, chalets, rest houses, farms, resorts, camps and caravans across Saudi Arabia, licensed by the Ministry of Tourism.",
+    "shortDescription": "Gathern Saudi Arabia apartments, chalets, villas and farms with last-minute offers up to 50% off.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Gathern Coupon Code & Saudi Arabia Apartment and Chalet Deals | PlayNewApps",
+    "seoDescription": "Find a Gathern coupon code and real Saudi Arabia stay deals: up to 50% off last-minute offers, apartments, chalets, villas, farms and camps, Tabby and Tamara payment, and honest cancellation tips.",
+    "focusKeyword": "Gathern coupon code Saudi Arabia",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-30T08:58:53.762Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
