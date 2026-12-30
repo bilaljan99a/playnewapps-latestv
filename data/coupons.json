@@ -1,5 +1,138 @@
 [
   {
+    "id": "ebay-1798615443334-0",
+    "storeId": "ebay",
+    "store": {
+      "id": "ebay",
+      "name": "eBay",
+      "logo": "/assets/stores/ebay/logo.png"
+    },
+    "type": "code",
+    "title": "5% Off Eligible Items at eBay Saudi Arabia",
+    "code": "SAVEONPARTS",
+    "discount": "5% OFF",
+    "description": "5% off eligible items with the official code, capped at $50, no minimum, valid 1-31 December 2026 Pacific Time, Saudi Arabia eligible.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.ebay.com",
+    "affiliateUrl": "https://www.ebay.com",
+    "url": "https://www.ebay.com",
+    "expiryDate": "2026-12-31",
+    "createdAt": "2026-12-30T07:24:04.549Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "ebay-1798615443334-1",
+    "storeId": "ebay",
+    "store": {
+      "id": "ebay",
+      "name": "eBay",
+      "logo": "/assets/stores/ebay/logo.png"
+    },
+    "type": "deal",
+    "title": "eBay Refurbished: Save Up to 50% on Quality-Vetted Products",
+    "code": "",
+    "discount": "50% OFF",
+    "description": "Save up to 50% on quality-vetted refurbished products through eBay Refurbished.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.ebay.com",
+    "affiliateUrl": "https://www.ebay.com",
+    "url": "https://www.ebay.com",
+    "createdAt": "2026-12-30T07:24:04.549Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "ebay-1798615443334-2",
+    "storeId": "ebay",
+    "store": {
+      "id": "ebay",
+      "name": "eBay",
+      "logo": "/assets/stores/ebay/logo.png"
+    },
+    "type": "deal",
+    "title": "eBay Certified Open Box: Up to 50% Off Like-New Brands",
+    "code": "",
+    "discount": "50% OFF",
+    "description": "Up to 50% off favourite brands in like-new condition with eBay Certified Open Box.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.ebay.com",
+    "affiliateUrl": "https://www.ebay.com",
+    "url": "https://www.ebay.com",
+    "createdAt": "2026-12-30T07:24:04.549Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "ebay-1798615443334-3",
+    "storeId": "ebay",
+    "store": {
+      "id": "ebay",
+      "name": "eBay",
+      "logo": "/assets/stores/ebay/logo.png"
+    },
+    "type": "deal",
+    "title": "eBay Money Back Guarantee on Eligible Purchases",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Get the item you ordered or your money back on eligible purchases, covering price plus original shipping.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.ebay.com",
+    "affiliateUrl": "https://www.ebay.com",
+    "url": "https://www.ebay.com",
+    "createdAt": "2026-12-30T07:24:04.549Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "ebay-1798615443334-4",
+    "storeId": "ebay",
+    "store": {
+      "id": "ebay",
+      "name": "eBay",
+      "logo": "/assets/stores/ebay/logo.png"
+    },
+    "type": "deal",
+    "title": "eBay International Shipping to Saudi Arabia",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Saudi Arabia is an eligible destination country for participating sellers through eBay International Shipping.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.ebay.com",
+    "affiliateUrl": "https://www.ebay.com",
+    "url": "https://www.ebay.com",
+    "createdAt": "2026-12-30T07:24:04.549Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "ebay-1798615443334-5",
+    "storeId": "ebay",
+    "store": {
+      "id": "ebay",
+      "name": "eBay",
+      "logo": "/assets/stores/ebay/logo.png"
+    },
+    "type": "deal",
+    "title": "eBay Refurbished Warranty Included on Programme Items",
+    "code": "",
+    "discount": "DEAL",
+    "description": "One- or two-year Allstate-serviced warranty included on programme items; check Saudi eligibility on the listing.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.ebay.com",
+    "affiliateUrl": "https://www.ebay.com",
+    "url": "https://www.ebay.com",
+    "createdAt": "2026-12-30T07:24:04.549Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "elevenlabs-1798541154128-0",
     "storeId": "elevenlabs",
     "store": {
