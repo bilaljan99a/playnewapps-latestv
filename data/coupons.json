@@ -1,5 +1,137 @@
 [
   {
+    "id": "bath-and-body-works-1798617434147-0",
+    "storeId": "bath-and-body-works",
+    "store": {
+      "id": "bath-and-body-works",
+      "name": "Bath & Body Works",
+      "logo": "/assets/stores/bath-and-body-works/logo.png"
+    },
+    "type": "deal",
+    "title": "Aura Rewards at Bath & Body Works Saudi Arabia",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Earn and spend Aura points at Bath & Body Works and favourite Alshaya brands.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.bathandbodyworks.com.sa/en",
+    "affiliateUrl": "https://www.bathandbodyworks.com.sa/en",
+    "url": "https://www.bathandbodyworks.com.sa/en",
+    "createdAt": "2026-12-30T07:57:15.283Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "bath-and-body-works-1798617434147-1",
+    "storeId": "bath-and-body-works",
+    "store": {
+      "id": "bath-and-body-works",
+      "name": "Bath & Body Works",
+      "logo": "/assets/stores/bath-and-body-works/logo.png"
+    },
+    "type": "deal",
+    "title": "Hand Soaps Offers at Bath & Body Works Saudi Arabia",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Hand Soaps Offers collection live on the official Saudi store.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.bathandbodyworks.com.sa/en",
+    "affiliateUrl": "https://www.bathandbodyworks.com.sa/en",
+    "url": "https://www.bathandbodyworks.com.sa/en",
+    "createdAt": "2026-12-30T07:57:15.283Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "bath-and-body-works-1798617434147-2",
+    "storeId": "bath-and-body-works",
+    "store": {
+      "id": "bath-and-body-works",
+      "name": "Bath & Body Works",
+      "logo": "/assets/stores/bath-and-body-works/logo.png"
+    },
+    "type": "deal",
+    "title": "Fragrance Fun Promotion at Bath & Body Works",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Fragrance Fun promotion collection live on the official Saudi store.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.bathandbodyworks.com.sa/en",
+    "affiliateUrl": "https://www.bathandbodyworks.com.sa/en",
+    "url": "https://www.bathandbodyworks.com.sa/en",
+    "createdAt": "2026-12-30T07:57:15.283Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "bath-and-body-works-1798617434147-3",
+    "storeId": "bath-and-body-works",
+    "store": {
+      "id": "bath-and-body-works",
+      "name": "Bath & Body Works",
+      "logo": "/assets/stores/bath-and-body-works/logo.png"
+    },
+    "type": "deal",
+    "title": "Bath & Body Works App Delivery or Store Pickup in KSA",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Delivery to your doorstep or pickup from your nearest store, shipping available in KSA through the app.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.bathandbodyworks.com.sa/en",
+    "affiliateUrl": "https://www.bathandbodyworks.com.sa/en",
+    "url": "https://www.bathandbodyworks.com.sa/en",
+    "createdAt": "2026-12-30T07:57:15.283Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "bath-and-body-works-1798617434147-4",
+    "storeId": "bath-and-body-works",
+    "store": {
+      "id": "bath-and-body-works",
+      "name": "Bath & Body Works",
+      "logo": "/assets/stores/bath-and-body-works/logo.png"
+    },
+    "type": "deal",
+    "title": "Free Gift Bags and Wrapping Help in Bath & Body Works Stores",
+    "code": "",
+    "discount": "FREE",
+    "description": "Gift bags, tissue paper and ribbons in stores, with gift wrapping help and premade gift boxes.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.bathandbodyworks.com.sa/en",
+    "affiliateUrl": "https://www.bathandbodyworks.com.sa/en",
+    "url": "https://www.bathandbodyworks.com.sa/en",
+    "createdAt": "2026-12-30T07:57:15.283Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "bath-and-body-works-1798617434147-5",
+    "storeId": "bath-and-body-works",
+    "store": {
+      "id": "bath-and-body-works",
+      "name": "Bath & Body Works",
+      "logo": "/assets/stores/bath-and-body-works/logo.png"
+    },
+    "type": "deal",
+    "title": "Bath & Body Works Sale Alerts by Email, SMS and App",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Email and SMS signup and app alerts for sales and promotions.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.bathandbodyworks.com.sa/en",
+    "affiliateUrl": "https://www.bathandbodyworks.com.sa/en",
+    "url": "https://www.bathandbodyworks.com.sa/en",
+    "createdAt": "2026-12-30T07:57:15.283Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "patpat-1798616443878-0",
     "storeId": "patpat",
     "store": {
