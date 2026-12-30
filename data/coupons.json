@@ -15143,33 +15143,6 @@
     "createdAtEstimated": true
   },
   {
-    "id": "1password-business-free-family-accounts",
-    "storeId": "1password",
-    "title": "1Password Business — Free 1Password Families for Every Employee (0/yr Value)",
-    "description": "Enterprise-grade password management with SSO integration, custom role-based access, automated audit logs, and a complimentary 1Password Families account for every worker.",
-    "code": "",
-    "discount": "FREE FAMILY PERK",
-    "type": "deal",
-    "category": "VPN & Security",
-    "verified": true,
-    "featured": false,
-    "isTop": false,
-    "link": "https://1password.com/business",
-    "affiliateUrl": "https://1password.com/business",
-    "url": "https://1password.com/business",
-    "expiryDate": "2026-12-31",
-    "status": "active",
-    "terms": "Included free with all active 1Password Business user licenses (.99/user/mo).",
-    "store": {
-      "id": "1password",
-      "name": "1Password",
-      "logo": "/assets/stores/1password/logo.svg"
-    },
-    "createdAt": "2026-03-18T07:00:00.000Z",
-    "createdBy": "bilaljan99a@gmail.com",
-    "createdAtEstimated": true
-  },
-  {
     "id": "1password-teams-starter-pack",
     "storeId": "1password",
     "title": "1Password Teams Starter Pack — Flat 9.95/mo for up to 10 Team Members",
