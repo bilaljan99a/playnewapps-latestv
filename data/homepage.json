@@ -201,7 +201,8 @@
     "puma",
     "babyshop",
     "etihad",
-    "onecard"
+    "onecard",
+    "likecard"
   ],
   "featuredStoreIds": [
     "nordvpn",
