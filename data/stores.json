@@ -9993,5 +9993,34 @@
     "isFeatured": false,
     "createdAt": "2026-12-30T09:59:12.200Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "blooming-wear",
+    "name": "Blooming Wear",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/blooming-wear/logo.png",
+    "website": "https://www.bloomingwear.com/en",
+    "storeUrl": "/blooming-wear-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Women's Fashion",
+      "Athleisure & Lingerie",
+      "Maternity"
+    ],
+    "about": "Blooming Wear is a Saudi women's fashion brand offering lingerie, sleepwear, loungewear, daywear, prayer dresses and maternity essentials at accessible prices.",
+    "shortDescription": "Saudi women's fashion brand for lingerie, sleepwear, prayer dresses and maternity essentials, with sale and bundle offers in Saudi Arabia.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "Blooming Wear Coupon Code & Deals Saudi Arabia (2026)",
+    "seoDescription": "Blooming Wear deals in Saudi Arabia — End of Year Sale up to 70% off, bras from SAR 29, briefs from SAR 15, bundle offers and free delivery over SAR 299.",
+    "focusKeyword": "Blooming Wear coupon code Saudi Arabia",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-31T07:18:14.171Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
