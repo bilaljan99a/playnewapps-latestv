@@ -10022,5 +10022,35 @@
     "isFeatured": false,
     "createdAt": "2026-12-31T07:18:14.171Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "bloomingdales",
+    "name": "Bloomingdale's",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/bloomingdales/logo.png",
+    "website": "https://en.bloomingdales.sa/",
+    "storeUrl": "/bloomingdales-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Jewellery & Luxury Accessories",
+      "Beauty",
+      "Fashion",
+      "Home & Kitchen"
+    ],
+    "about": "Bloomingdale's is a luxury department store offering designer fashion, bags, shoes, beauty, fragrance, jewellery, kids' clothing and home collections in Saudi Arabia.",
+    "shortDescription": "Luxury department store for designer fashion, bags, shoes, beauty and home collections in Saudi Arabia.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "Bloomingdale's Coupon Code & Luxury Offers Saudi Arabia (2026)",
+    "seoDescription": "Save with a Bloomingdale's coupon code in Saudi Arabia — up to 50% off sale fashion, 10% off a first app order, Amber points and Tabby or Tamara at bloomingdales.sa.",
+    "focusKeyword": "Bloomingdale's coupon code Saudi Arabia",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-31T07:32:51.908Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
