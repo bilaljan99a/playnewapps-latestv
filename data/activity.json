@@ -15069,5 +15069,61 @@
   "type": "store",
   "id": "bloomingdales",
   "name": "Bloomingdale's"
+ },
+ {
+  "at": "2026-12-31T07:37:46.521Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "bloomingdales-1798702665571-0",
+  "name": "10% off your first order in the official Bloomingdale's Middle East app"
+ },
+ {
+  "at": "2026-12-31T07:37:46.521Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "bloomingdales-1798702665571-1",
+  "name": "Sale: up to 50% off women's, men's and kids' fashion, shoes and accessories"
+ },
+ {
+  "at": "2026-12-31T07:37:46.521Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "bloomingdales-1798702665571-2",
+  "name": "Free delivery on orders over SAR 500 per official Saudi delivery table, including Riyadh 3-hour/same-day/next-day options"
+ },
+ {
+  "at": "2026-12-31T07:37:46.521Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "bloomingdales-1798702665571-3",
+  "name": "Amber Rewards December 2026: double Amber points on curated gift selection, plus additional 15,000 points buying any four selected gifts, linked Amber required,"
+ },
+ {
+  "at": "2026-12-31T07:37:46.521Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "bloomingdales-1798702665571-4",
+  "name": "Price Difference: item goes on sale within 5 days same size/colour, difference as coupon no exclusions/expiry"
+ },
+ {
+  "at": "2026-12-31T07:37:46.521Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "bloomingdales-1798702665571-5",
+  "name": "Tabby 4 interest-free payments SAR 200–5,000, Tamara also offered"
+ },
+ {
+  "at": "2026-12-31T07:37:46.521Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "bloomingdales-1798702665571-6",
+  "name": "E-Gift Cards SAR 150 to SAR 20,000 by email with PIN, Amber points on e-gift purchases"
  }
 ]
