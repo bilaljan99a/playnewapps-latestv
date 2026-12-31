@@ -1,5 +1,31 @@
 [
   {
+    "id": "protonvpn-1798713789805",
+    "storeId": "protonvpn",
+    "store": {
+      "id": "protonvpn",
+      "name": "Proton VPN",
+      "logo": "/assets/stores/protonvpn/logo.svg"
+    },
+    "type": "deal",
+    "title": "VPN Plus 2 years — $3.49/mo billed $83.76, 10 devices, 140+ countries",
+    "description": "VPN Plus 2 years $3.49/mo billed $83.76 first 24 months, renews $83.88/year; 10 devices, 140+ countries.",
+    "code": "",
+    "discount": "65% OFF",
+    "link": "",
+    "affiliateUrl": "",
+    "url": "",
+    "category": "VPN & Security",
+    "terms": "",
+    "status": "active",
+    "image": "",
+    "expiryDate": "2027-12-31",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-31T10:43:10.601Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "algooru-1798709079854-0",
     "storeId": "algooru",
     "store": {
