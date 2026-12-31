@@ -10229,5 +10229,33 @@
     "isFeatured": false,
     "createdAt": "2026-12-31T08:55:32.163Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "rufoof",
+    "name": "Rufoof",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/rufoof/logo.png",
+    "website": "https://rufoof.com/en",
+    "storeUrl": "/rufoof-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Education",
+      "Entertainment"
+    ],
+    "about": "Rufoof is an Arabic e-book and audiobook platform with thousands of books in Arabic and English for readers in Saudi Arabia.",
+    "shortDescription": "Arabic e-book and audiobook library with 8,000+ free books and subscription plans in Saudi Arabia.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "Rufoof Coupon Code & Offers Saudi Arabia | Arabic E-books & Audiobooks",
+    "seoDescription": "Rufoof Saudi Arabia offers 8,000+ free Arabic e-books, 30,000+ titles, monthly subscription SAR 29.99 and annual SAR 299.99. Check verified Rufoof offers before you subscribe.",
+    "focusKeyword": "Rufoof coupon code Saudi Arabia",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-31T09:08:13.852Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
