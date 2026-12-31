@@ -10199,5 +10199,35 @@
     "isFeatured": false,
     "createdAt": "2026-12-31T08:41:52.571Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "likecard",
+    "name": "LikeCard",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/likecard/logo.png",
+    "website": "https://likecard.com/",
+    "storeUrl": "/likecard-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Gifts",
+      "Gaming",
+      "Entertainment",
+      "eSIM & Mobile Data"
+    ],
+    "about": "LikeCard is a marketplace for prepaid digital cards in Saudi Arabia, with gaming, telecom, entertainment, shopping and food cards.",
+    "shortDescription": "Digital gift cards, game top-ups, telecom recharge and streaming subscriptions with instant delivery in Saudi Arabia.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "LikeCard Saudi Arabia — Gift Cards, Game Top-Ups & Offers",
+    "seoDescription": "Shop LikeCard in Saudi Arabia for 3,000+ digital gift cards, game top-ups, telecom recharge and streaming subscriptions with instant delivery and mada, STC Pay and Tabby payment options.",
+    "focusKeyword": "LikeCard coupon code Saudi Arabia",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-31T08:55:32.163Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
