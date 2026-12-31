@@ -10052,5 +10052,35 @@
     "isFeatured": false,
     "createdAt": "2026-12-31T07:32:51.908Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "booking-com",
+    "name": "Booking.com",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/booking-com/logo.png",
+    "website": "https://www.booking.com",
+    "storeUrl": "/booking-com-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Travel in Saudi Arabia",
+      "Hotels & Stays",
+      "Flights",
+      "Car Rental"
+    ],
+    "about": "Booking.com is a travel booking platform offering hotels, apartments, resorts, flights, car rentals, airport transfers and attractions in Saudi Arabia.",
+    "shortDescription": "Hotels, apartments, flights, car rentals and attractions in Saudi Arabia with Genius and app-only discounts.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "Booking.com Coupon Code & Hotel Deals Saudi Arabia (2026)",
+    "seoDescription": "Save with a Booking.com coupon code in Saudi Arabia — Genius discounts up to 20% on select stays, app-only deals, free cancellation options and hotels in Riyadh, Jeddah, Makkah and Madinah.",
+    "focusKeyword": "Booking.com coupon code Saudi Arabia",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-31T07:48:32.110Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
