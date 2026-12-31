@@ -17293,33 +17293,6 @@
     "createdAtEstimated": true
   },
   {
-    "id": "expressvpn-threat-manager-dns-protection",
-    "storeId": "expressvpn",
-    "title": "Threat Manager DNS Protection — Automatically Block Trackers & Malware",
-    "description": "Block malicious tracker domains, phishing websites, and adult content at the DNS level. Enabled with one click inside all ExpressVPN desktop and mobile apps.",
-    "code": "",
-    "discount": "FREE INCLUDED",
-    "type": "deal",
-    "category": "VPN & Security",
-    "verified": true,
-    "featured": false,
-    "isTop": false,
-    "link": "https://www.expressvpn.com/",
-    "affiliateUrl": "https://www.expressvpn.com/",
-    "url": "https://www.expressvpn.com/",
-    "expiryDate": "2026-12-31",
-    "status": "active",
-    "terms": "Built into Windows, macOS, iOS, Android, and Linux clients.",
-    "store": {
-      "id": "expressvpn",
-      "name": "ExpressVPN",
-      "logo": "/assets/stores/expressvpn/logo.svg"
-    },
-    "createdAt": "2026-03-21T07:00:00.000Z",
-    "createdBy": "bilaljan99a@gmail.com",
-    "createdAtEstimated": true
-  },
-  {
     "id": "protonvpn-2year-plus-discount",
     "storeId": "protonvpn",
     "title": "Proton VPN Plus 2-Year Plan — Up to 70% OFF + 6 Extra Months Free",
