@@ -17347,33 +17347,6 @@
     "createdAtEstimated": true
   },
   {
-    "id": "expressvpn-30day-money-back-guarantee",
-    "storeId": "expressvpn",
-    "title": "30-Day 100% Risk-Free Money-Back Guarantee on All Subscription Tiers",
-    "description": "Test ExpressVPN for 30 days. If you are not 100% satisfied for any reason, request a full instant refund via 24/7 live chat support with no hassle.",
-    "code": "",
-    "discount": "100% REFUND",
-    "type": "deal",
-    "category": "VPN & Security",
-    "verified": true,
-    "featured": false,
-    "isTop": false,
-    "link": "https://www.expressvpn.com/",
-    "affiliateUrl": "https://www.expressvpn.com/",
-    "url": "https://www.expressvpn.com/",
-    "expiryDate": "2026-12-31",
-    "status": "active",
-    "terms": "Valid on all desktop, mobile, and router plans within 30 days of purchase.",
-    "store": {
-      "id": "expressvpn",
-      "name": "ExpressVPN",
-      "logo": "/assets/stores/expressvpn/logo.svg"
-    },
-    "createdAt": "2026-03-23T07:00:00.000Z",
-    "createdBy": "bilaljan99a@gmail.com",
-    "createdAtEstimated": true
-  },
-  {
     "id": "protonvpn-2year-plus-discount",
     "storeId": "protonvpn",
     "title": "Proton VPN Plus 2-Year Plan — Up to 70% OFF + 6 Extra Months Free",
