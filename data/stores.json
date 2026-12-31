@@ -10257,5 +10257,34 @@
     "isFeatured": false,
     "createdAt": "2026-12-31T09:08:13.852Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "algooru",
+    "name": "AlGooru",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/algooru/logo.jpg",
+    "website": "https://algooru.com/en/",
+    "storeUrl": "/algooru-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Education",
+      "Kids",
+      "Back to School"
+    ],
+    "about": "AlGooru is a Saudi private tutoring platform that matches students with vetted private tutors for online and in-person sessions.",
+    "shortDescription": "Saudi private tutoring platform for online and in-person tutors, school follow-up and test preparation.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "AlGooru Coupon Code Saudi Arabia | Private Tutor Offers & Packages",
+    "seoDescription": "Find verified AlGooru offers in Saudi Arabia: online and in-person private tutors, school follow-up, Qudrat, Tahsili and IELTS prep, package prices and a free English assessment.",
+    "focusKeyword": "AlGooru coupon code Saudi Arabia",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-31T09:20:25.869Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
