@@ -15141,5 +15141,69 @@
   "type": "store",
   "id": "booking-com",
   "name": "Booking.com"
+ },
+ {
+  "at": "2026-12-31T07:53:21.482Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "booking-com-1798703600176-0",
+  "name": "Genius Level 1: 10% off select stays and more for signed-in members"
+ },
+ {
+  "at": "2026-12-31T07:53:21.482Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "booking-com-1798703600176-1",
+  "name": "Genius Level 2: 10–15% off select stays and more"
+ },
+ {
+  "at": "2026-12-31T07:53:21.482Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "booking-com-1798703600176-2",
+  "name": "Genius Level 3: 10–20% off select stays and more"
+ },
+ {
+  "at": "2026-12-31T07:53:21.482Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "booking-com-1798703600176-3",
+  "name": "Mobile-only discounts of 10% or more on select properties in official app"
+ },
+ {
+  "at": "2026-12-31T07:53:21.482Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "booking-com-1798703600176-4",
+  "name": "Free cancellation options on many stays where rate allows; check exact rate"
+ },
+ {
+  "at": "2026-12-31T07:53:21.482Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "booking-com-1798703600176-5",
+  "name": "No booking or credit card fees in app, no reservation costs on Saudi hotel bookings"
+ },
+ {
+  "at": "2026-12-31T07:53:21.482Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "booking-com-1798703600176-6",
+  "name": "Genius discounts on select rental cars, free cancellation up to 48 hours before pick-up on most car bookings"
+ },
+ {
+  "at": "2026-12-31T07:53:21.482Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "booking-com-1798703600176-7",
+  "name": "Flights with 300+ airlines, exclusive deals select airlines, no hidden fees, free cancellation many attractions"
  }
 ]
