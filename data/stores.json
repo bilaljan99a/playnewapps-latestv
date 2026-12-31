@@ -10169,5 +10169,35 @@
     "isFeatured": false,
     "createdAt": "2026-12-31T08:28:35.343Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "onecard",
+    "name": "OneCard",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/onecard/logo.png",
+    "website": "https://www.onecard.com/sa-en",
+    "storeUrl": "/onecard-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Gifts",
+      "Gaming",
+      "eSIM & Mobile Data",
+      "Apps"
+    ],
+    "about": "OneCard is a Saudi digital-card marketplace where you buy gift cards, gaming credit, mobile recharge, data bundles and subscription cards online.",
+    "shortDescription": "Saudi digital gift-card marketplace for gaming, shopping, mobile recharge and subscription cards with instant delivery.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "OneCard Coupon Code & Offers in Saudi Arabia | PlayNewApps",
+    "seoDescription": "Find OneCard offers in Saudi Arabia for PlayStation, Noon, Xbox, PUBG, mobile recharge and subscription gift cards, with instant digital delivery in SAR.",
+    "focusKeyword": "OneCard coupon code Saudi Arabia",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-31T08:41:52.571Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
