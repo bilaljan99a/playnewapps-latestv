@@ -10111,5 +10111,34 @@
     "isFeatured": false,
     "createdAt": "2026-12-31T08:02:26.739Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "babyshop",
+    "name": "Babyshop",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/babyshop/logo.jpg",
+    "website": "https://www.babyshopstores.com/sa-en",
+    "storeUrl": "/babyshop-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Baby & Kids",
+      "Baby & Kids Clothing",
+      "Maternity"
+    ],
+    "about": "Babyshop is a baby, kids and maternity store from Landmark Group offering clothing, nursery furniture, strollers, car seats, feeding essentials and toys in Saudi Arabia.",
+    "shortDescription": "Baby, kids and maternity store for clothing, nursery furniture, strollers, feeding essentials and toys in Saudi Arabia.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "Babyshop Coupon Code & Deals Saudi Arabia (2026)",
+    "seoDescription": "Use a Babyshop coupon code in Saudi Arabia — SAR 100 off orders over SAR 600, extra 15–20% voucher offers, free delivery over SAR 200, Click & Collect and Shukran points.",
+    "focusKeyword": "Babyshop coupon code Saudi Arabia",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-31T08:14:44.336Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
