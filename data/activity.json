@@ -15461,5 +15461,77 @@
   "type": "store",
   "id": "onecard",
   "name": "OneCard"
+ },
+ {
+  "at": "2026-12-31T08:46:41.284Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "onecard-1798706800545-0",
+  "name": "Noon GiftCard SAR 200 (KSA Store) SAR 194 instead of SAR 200"
+ },
+ {
+  "at": "2026-12-31T08:46:41.284Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "onecard-1798706800545-1",
+  "name": "Noon GiftCard SAR 500 (KSA Store) SAR 485 instead of SAR 500"
+ },
+ {
+  "at": "2026-12-31T08:46:41.284Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "onecard-1798706800545-2",
+  "name": "Xbox Gift Card SAR 300 (Saudi Arabia) SAR 285 instead of SAR 300; SAR 200 card also 5% off SAR 190"
+ },
+ {
+  "at": "2026-12-31T08:46:41.284Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "onecard-1798706800545-3",
+  "name": "Fortnite SAR 400 (KSA Store) SAR 384 instead of SAR 400"
+ },
+ {
+  "at": "2026-12-31T08:46:41.284Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "onecard-1798706800545-4",
+  "name": "OSN+ Premium 3 Months (KSA Store) SAR 169.80 instead of SAR 182.58; 12-month also 7% off"
+ },
+ {
+  "at": "2026-12-31T08:46:41.284Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "onecard-1798706800545-5",
+  "name": "PlayStation Network $100 PSN Card (United States Store) SAR 360 instead of SAR 375 — US account only"
+ },
+ {
+  "at": "2026-12-31T08:46:41.284Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "onecard-1798706800545-6",
+  "name": "PUBG Mobile 6,000 + Free 2,100 UC (8,100 total) SAR 348.75 instead of SAR 375"
+ },
+ {
+  "at": "2026-12-31T08:46:41.284Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "onecard-1798706800545-7",
+  "name": "Roblox Giftcard SAR 200 (KSA Store) plus 25% extra coins, SAR 192 instead of SAR 200"
+ },
+ {
+  "at": "2026-12-31T08:46:41.284Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "onecard-1798706800545-8",
+  "name": "Quick Net PP 70GB 1 Month SAR 132.48 instead of SAR 138"
  }
 ]
