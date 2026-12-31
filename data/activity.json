@@ -15301,5 +15301,69 @@
   "type": "store",
   "id": "babyshop",
   "name": "Babyshop"
+ },
+ {
+  "at": "2026-12-31T08:19:08.322Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "babyshop-1798705147247-0",
+  "name": "SAR 100 off minimum spend SAR 600 single transaction website/app; excludes Home, Electronics, Best Price; cannot combine"
+ },
+ {
+  "at": "2026-12-31T08:19:08.322Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "babyshop-1798705147247-1",
+  "name": "Extra 20% off, max SAR 75, no minimum, once per customer, online/app only; excludes Electronics, Home, Marketplace, Best Price"
+ },
+ {
+  "at": "2026-12-31T08:19:08.322Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "babyshop-1798705147247-2",
+  "name": "Extra 15% off, max SAR 50, no minimum, once per customer; same exclusions"
+ },
+ {
+  "at": "2026-12-31T08:19:08.322Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "babyshop-1798705147247-3",
+  "name": "Free delivery orders SAR 200+ Saudi; SAR 10 below"
+ },
+ {
+  "at": "2026-12-31T08:19:08.322Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "babyshop-1798705147247-4",
+  "name": "Click & Collect free participating Saudi stores, SMS/email when ready"
+ },
+ {
+  "at": "2026-12-31T08:19:08.322Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "babyshop-1798705147247-5",
+  "name": "Free assembly for nursery furniture (official app listing)"
+ },
+ {
+  "at": "2026-12-31T08:19:08.322Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "babyshop-1798705147247-6",
+  "name": "Shukran loyalty earn/spend, min balance 200 Shukrans slider at checkout"
+ },
+ {
+  "at": "2026-12-31T08:19:08.322Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "babyshop-1798705147247-7",
+  "name": "Pay with Tabby, or instalments select bank cards eligible large orders. Tamara NOT listed"
  }
 ]
