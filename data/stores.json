@@ -10082,5 +10082,34 @@
     "isFeatured": false,
     "createdAt": "2026-12-31T07:48:32.110Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "puma",
+    "name": "Puma",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/puma/logo.png",
+    "website": "https://sa.puma.com/sa/en",
+    "storeUrl": "/puma-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Sportswear",
+      "Shoes & Sneakers",
+      "Kids"
+    ],
+    "about": "Puma is a global sportswear brand offering running shoes, sneakers, football boots, training clothing, lifestyle fashion and kids' styles in Saudi Arabia.",
+    "shortDescription": "Global sportswear brand for running shoes, sneakers, football boots, training clothing and kids' styles in Saudi Arabia.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "Puma Coupon Code & Deals Saudi Arabia (2026)",
+    "seoDescription": "Use a Puma coupon code in Saudi Arabia — End of Season Sale 30%-50% off, 15% off your first purchase with newsletter sign-up, free delivery over SAR 199, Tabby and Tamara.",
+    "focusKeyword": "Puma coupon code Saudi Arabia",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-31T08:02:26.739Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
