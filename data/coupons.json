@@ -1,5 +1,31 @@
 [
   {
+    "id": "protonvpn-1798716782144",
+    "storeId": "protonvpn",
+    "store": {
+      "id": "protonvpn",
+      "name": "Proton VPN",
+      "logo": "/assets/stores/protonvpn/logo.svg"
+    },
+    "type": "deal",
+    "title": "Proton Unlimited 2 years — $7.99/mo billed $191.76",
+    "description": "Proton Unlimited 2 years $7.99/mo billed $191.76, renews $119.88/year; VPN+Mail+Drive 500GB+Pass+Calendar.",
+    "code": "",
+    "discount": "38% OFF",
+    "link": "",
+    "affiliateUrl": "",
+    "url": "",
+    "category": "VPN & Security",
+    "terms": "",
+    "status": "active",
+    "image": "",
+    "expiryDate": "2027-12-31",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-31T11:33:02.635Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "protonvpn-1798715845333",
     "storeId": "protonvpn",
     "store": {
