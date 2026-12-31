@@ -1,5 +1,31 @@
 [
   {
+    "id": "expressvpn-1798714590921",
+    "storeId": "expressvpn",
+    "store": {
+      "id": "expressvpn",
+      "name": "ExpressVPN",
+      "logo": "/assets/stores/expressvpn/logo.svg"
+    },
+    "type": "deal",
+    "title": "Basic 2 years + 4 months — $83.72 for first 28 months ($2.99/mo avg), 10 devices",
+    "description": "Basic 2 years + 4 months, $83.72 first 28 months ($2.99/mo avg), 10 devices, Advanced Protection; renews $99.95/year.",
+    "code": "",
+    "discount": "80% OFF",
+    "link": "",
+    "affiliateUrl": "",
+    "url": "",
+    "category": "VPN & Security",
+    "terms": "",
+    "status": "active",
+    "image": "",
+    "expiryDate": "2027-12-31",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-31T10:56:31.365Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "protonvpn-1798713789805",
     "storeId": "protonvpn",
     "store": {
