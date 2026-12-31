@@ -10140,5 +10140,34 @@
     "isFeatured": false,
     "createdAt": "2026-12-31T08:14:44.336Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "etihad",
+    "name": "Etihad",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/etihad/logo.jpg",
+    "website": "https://www.etihad.com/",
+    "storeUrl": "/etihad-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Flights",
+      "Travel",
+      "Airlines"
+    ],
+    "about": "Etihad Airways is the national airline of the United Arab Emirates, flying through its Abu Dhabi hub to Saudi Arabia and beyond.",
+    "shortDescription": "UAE national airline flying through Abu Dhabi, with stopover hotel nights, Etihad Guest miles and Saudi payment options.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "Etihad Coupon Code & Saudi Arabia Flight Deals | PlayNewApps",
+    "seoDescription": "Find the latest Etihad coupon code and Saudi Arabia flight deals, including Abu Dhabi stopover free hotel nights, Etihad Guest miles, baggage savings, Tamara instalments and honest booking tips.",
+    "focusKeyword": "Etihad coupon code Saudi Arabia",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2026-12-31T08:28:35.343Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
