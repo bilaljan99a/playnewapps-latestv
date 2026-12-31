@@ -17320,33 +17320,6 @@
     "createdAtEstimated": true
   },
   {
-    "id": "expressvpn-aircove-router-hardware-deals",
-    "storeId": "expressvpn",
-    "title": "ExpressVPN Aircove & Aircove Go Wi-Fi 6 Routers — Built-In VPN OS Protection",
-    "description": "Protect unlimited smart TVs, gaming consoles (PS5, Xbox), IoT devices, and smartphones simultaneously with hardware-level VPN routing and 5 device groups.",
-    "code": "",
-    "discount": "HARDWARE DEALS",
-    "type": "deal",
-    "category": "VPN & Security",
-    "verified": true,
-    "featured": false,
-    "isTop": false,
-    "link": "https://www.expressvpn.com/",
-    "affiliateUrl": "https://www.expressvpn.com/",
-    "url": "https://www.expressvpn.com/",
-    "expiryDate": "2026-12-31",
-    "status": "active",
-    "terms": "Wi-Fi 6 hardware routers with native ExpressVPN firmware pre-installed.",
-    "store": {
-      "id": "expressvpn",
-      "name": "ExpressVPN",
-      "logo": "/assets/stores/expressvpn/logo.svg"
-    },
-    "createdAt": "2026-03-22T07:00:00.000Z",
-    "createdBy": "bilaljan99a@gmail.com",
-    "createdAtEstimated": true
-  },
-  {
     "id": "protonvpn-2year-plus-discount",
     "storeId": "protonvpn",
     "title": "Proton VPN Plus 2-Year Plan — Up to 70% OFF + 6 Extra Months Free",
