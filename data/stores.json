@@ -10381,5 +10381,35 @@
     "isFeatured": false,
     "createdAt": "2027-01-01T08:15:06.967Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "tommy-hilfiger",
+    "name": "Tommy Hilfiger",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/tommy-hilfiger/logo.svg",
+    "website": "https://en-sa.tommy.com/",
+    "storeUrl": "/tommy-hilfiger-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Fashion",
+      "Kids",
+      "Footwear",
+      "Accessories"
+    ],
+    "about": "Tommy Hilfiger Saudi Arabia — classic American fashion for women, men and kids: jeans, shirts, jackets, dresses, shoes and accessories in SAR.",
+    "shortDescription": "Tommy Hilfiger Saudi Arabia sale: up to 50% off selected jeans, free delivery over SAR 450, standard shipping SAR 20 and 14-day returns.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "Tommy Hilfiger Coupon Code & Deals Saudi Arabia (2027)",
+    "seoDescription": "Save with Tommy Hilfiger offers in Saudi Arabia — up to 50% off selected jeans, sale styles for women, men and kids, free delivery over SAR 450 and 14-day returns.",
+    "focusKeyword": "Tommy Hilfiger coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2027-01-01T08:30:56.942Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
