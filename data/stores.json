@@ -10439,5 +10439,33 @@
     "isFeatured": false,
     "createdAt": "2027-01-01T08:46:02.533Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "obeikan",
+    "name": "Obeikan",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/obeikan/logo.png",
+    "website": "https://obeikanpub.com/",
+    "storeUrl": "/obeikan-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Education",
+      "Kids"
+    ],
+    "about": "Obeikan Publishing Saudi Arabia — Arabic books online in SAR: children's books, self-development, business, literature and education titles with Aramex delivery.",
+    "shortDescription": "Obeikan Publishing deals: up to 67% off 380 discounted Arabic titles, children's books from SAR 7, Aramex delivery SAR 40, mada payment.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "Obeikan Coupon Code & Book Deals in Saudi Arabia | PlayNewApps",
+    "seoDescription": "Find the latest Obeikan coupon code and book deals in Saudi Arabia, with up to 67% off selected Arabic titles, children's books from SAR 7, Aramex delivery and mada payment.",
+    "focusKeyword": "Obeikan coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2027-01-01T08:59:31.279Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
