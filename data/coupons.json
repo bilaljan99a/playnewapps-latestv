@@ -1,5 +1,197 @@
 [
   {
+    "id": "bershka-1798790583892-0",
+    "storeId": "bershka",
+    "store": {
+      "id": "bershka",
+      "name": "Bershka",
+      "logo": "/assets/stores/bershka/logo.svg"
+    },
+    "type": "deal",
+    "title": "Bershka Women Sale — 20% to 75% Off",
+    "code": "",
+    "discount": "20%-75% OFF",
+    "description": "Official Saudi women's sale, valid from 16/12/2026 while stocks last; not valid for gift cards. Reduced prices shown in sale section, no code needed.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.bershka.com/sa/en/",
+    "affiliateUrl": "https://www.bershka.com/sa/en/",
+    "url": "https://www.bershka.com/sa/en/",
+    "createdAt": "2027-01-01T08:03:05.292Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "bershka-1798790583892-1",
+    "storeId": "bershka",
+    "store": {
+      "id": "bershka",
+      "name": "Bershka",
+      "logo": "/assets/stores/bershka/logo.svg"
+    },
+    "type": "deal",
+    "title": "Bershka Men Sale — 20% to 75% Off",
+    "code": "",
+    "discount": "20%-75% OFF",
+    "description": "Official Saudi men's sale, same terms: from 16/12/2026 while stocks last; not valid for gift cards.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.bershka.com/sa/en/",
+    "affiliateUrl": "https://www.bershka.com/sa/en/",
+    "url": "https://www.bershka.com/sa/en/",
+    "createdAt": "2027-01-01T08:03:05.292Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "bershka-1798790583892-2",
+    "storeId": "bershka",
+    "store": {
+      "id": "bershka",
+      "name": "Bershka",
+      "logo": "/assets/stores/bershka/logo.svg"
+    },
+    "type": "deal",
+    "title": "Everything at -50% — Women's Sale Edit",
+    "code": "",
+    "discount": "50% OFF",
+    "description": "Dedicated women's sale edit labelled Everything at -50% inside the official Saudi sale section.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.bershka.com/sa/en/",
+    "affiliateUrl": "https://www.bershka.com/sa/en/",
+    "url": "https://www.bershka.com/sa/en/",
+    "createdAt": "2027-01-01T08:03:05.292Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "bershka-1798790583892-3",
+    "storeId": "bershka",
+    "store": {
+      "id": "bershka",
+      "name": "Bershka",
+      "logo": "/assets/stores/bershka/logo.svg"
+    },
+    "type": "deal",
+    "title": "Get 10% Off by Subscribing to the Bershka Newsletter",
+    "code": "",
+    "discount": "10% OFF",
+    "description": "Official Saudi homepage: subscribe to newsletter and get 10% off your next shop. Follow instructions Bershka sends; no public code shown.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.bershka.com/sa/en/",
+    "affiliateUrl": "https://www.bershka.com/sa/en/",
+    "url": "https://www.bershka.com/sa/en/",
+    "createdAt": "2027-01-01T08:03:05.292Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "bershka-1798790583892-4",
+    "storeId": "bershka",
+    "store": {
+      "id": "bershka",
+      "name": "Bershka",
+      "logo": "/assets/stores/bershka/logo.svg"
+    },
+    "type": "deal",
+    "title": "Women's Jackets and Coats in the Bershka Sale",
+    "code": "",
+    "discount": "SALE",
+    "description": "Jackets and coats named category inside women's 20% to 75% off sale.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.bershka.com/sa/en/",
+    "affiliateUrl": "https://www.bershka.com/sa/en/",
+    "url": "https://www.bershka.com/sa/en/",
+    "createdAt": "2027-01-01T08:03:05.292Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "bershka-1798790583892-5",
+    "storeId": "bershka",
+    "store": {
+      "id": "bershka",
+      "name": "Bershka",
+      "logo": "/assets/stores/bershka/logo.svg"
+    },
+    "type": "deal",
+    "title": "Women's Trousers and Jeans in the Bershka Sale",
+    "code": "",
+    "discount": "SALE",
+    "description": "Trousers and jeans named category in women's sale; check each product page for reduced price.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.bershka.com/sa/en/",
+    "affiliateUrl": "https://www.bershka.com/sa/en/",
+    "url": "https://www.bershka.com/sa/en/",
+    "createdAt": "2027-01-01T08:03:05.292Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "bershka-1798790583892-6",
+    "storeId": "bershka",
+    "store": {
+      "id": "bershka",
+      "name": "Bershka",
+      "logo": "/assets/stores/bershka/logo.svg"
+    },
+    "type": "deal",
+    "title": "Women's Shoes and Accessories in the Bershka Sale",
+    "code": "",
+    "discount": "SALE",
+    "description": "Shoes and accessories named categories in women's 20% to 75% off sale.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.bershka.com/sa/en/",
+    "affiliateUrl": "https://www.bershka.com/sa/en/",
+    "url": "https://www.bershka.com/sa/en/",
+    "createdAt": "2027-01-01T08:03:05.292Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "bershka-1798790583892-7",
+    "storeId": "bershka",
+    "store": {
+      "id": "bershka",
+      "name": "Bershka",
+      "logo": "/assets/stores/bershka/logo.svg"
+    },
+    "type": "deal",
+    "title": "Men's Trousers, Jackets, Sweatshirts and Shoes in the Sale",
+    "code": "",
+    "discount": "SALE",
+    "description": "Men's homepage highlights these categories within the 20% to 75% off sale.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://www.bershka.com/sa/en/",
+    "affiliateUrl": "https://www.bershka.com/sa/en/",
+    "url": "https://www.bershka.com/sa/en/",
+    "createdAt": "2027-01-01T08:03:05.292Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "pizza-hut-1798789755252-0",
     "storeId": "pizza-hut",
     "store": {
