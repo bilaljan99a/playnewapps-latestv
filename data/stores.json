@@ -10352,5 +10352,34 @@
     "isFeatured": false,
     "createdAt": "2027-01-01T07:58:30.079Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "trip-com",
+    "name": "Trip.com",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/trip-com/logo.png",
+    "website": "https://www.trip.com/?locale=en-SA&curr=SAR",
+    "storeUrl": "/trip-com-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Travel",
+      "Flights",
+      "Hotels"
+    ],
+    "about": "Trip.com Saudi Arabia — hotels, flights, trains, car rentals, attractions and flight+hotel packages with SAR pricing for trips in and from the Kingdom.",
+    "shortDescription": "Trip.com deals for Saudi Arabia: hotel welcome discount, app savings in SAR, car rental and attractions offers, flights and member perks.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "Trip.com Coupon Code & Saudi Arabia Travel Deals (2027)",
+    "seoDescription": "Save on Trip.com hotels, flights, car rentals and attractions for Saudi Arabia trips, with SAR pricing, app offers, booking guidance and cancellation tips.",
+    "focusKeyword": "Trip.com coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2027-01-01T08:15:06.967Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
