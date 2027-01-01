@@ -10467,5 +10467,34 @@
     "isFeatured": false,
     "createdAt": "2027-01-01T08:59:31.279Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "lenskart",
+    "name": "Lenskart",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/lenskart/logo.png",
+    "website": "https://www.lenskart.com/en-sa",
+    "storeUrl": "/lenskart-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Kids",
+      "Fashion",
+      "Health & Wellness"
+    ],
+    "about": "Lenskart Saudi Arabia — eyeglasses, sunglasses, prescription glasses and contact lenses in SAR, online and in stores across Riyadh, Jeddah, Dammam and more, with free eye tests.",
+    "shortDescription": "Lenskart Saudi Arabia deals: eyeglasses from SAR 180 with lenses, sunglasses SAR 240, Lensme contacts, free shipping, COD and free eye tests.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "Lenskart Coupon Code & Eyewear Deals in Saudi Arabia | PlayNewApps",
+    "seoDescription": "Find the latest Lenskart coupon code and Saudi Arabia eyewear deals on eyeglasses, sunglasses and contact lenses in SAR, with free shipping, COD and free in-store eye tests.",
+    "focusKeyword": "Lenskart coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2027-01-01T09:16:07.598Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
