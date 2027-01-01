@@ -16469,5 +16469,77 @@
   "type": "store",
   "id": "trip-com",
   "name": "Trip.com"
+ },
+ {
+  "at": "2027-01-01T08:21:13.484Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "trip-com-1798791671169-0",
+  "name": "Welcome Discount on Hotel Stays"
+ },
+ {
+  "at": "2027-01-01T08:21:13.484Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "trip-com-1798791671169-1",
+  "name": "Extra App Saving on Stays, Max SAR 26"
+ },
+ {
+  "at": "2027-01-01T08:21:13.484Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "trip-com-1798791671169-2",
+  "name": "Register as a Member in the Trip.com App"
+ },
+ {
+  "at": "2027-01-01T08:21:13.484Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "trip-com-1798791671169-3",
+  "name": "Car Rentals on Trip.com — 8% Off"
+ },
+ {
+  "at": "2027-01-01T08:21:13.484Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "trip-com-1798791671169-4",
+  "name": "Attractions and Tours — 5% Off"
+ },
+ {
+  "at": "2027-01-01T08:21:13.484Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "trip-com-1798791671169-5",
+  "name": "Go Japan Super Sale for New Users"
+ },
+ {
+  "at": "2027-01-01T08:21:13.484Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "trip-com-1798791671169-6",
+  "name": "Invite Friends in the Trip.com App"
+ },
+ {
+  "at": "2027-01-01T08:21:13.484Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "trip-com-1798791671169-7",
+  "name": "Student Flight Discount for Enrolled Students"
+ },
+ {
+  "at": "2027-01-01T08:21:13.484Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "trip-com-1798791671169-8",
+  "name": "Trip.com Rewards Tiers and Member-Only Deals"
  }
 ]
