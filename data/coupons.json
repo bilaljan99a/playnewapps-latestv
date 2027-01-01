@@ -1,5 +1,222 @@
 [
   {
+    "id": "trip-com-1798791671169-0",
+    "storeId": "trip-com",
+    "store": {
+      "id": "trip-com",
+      "name": "Trip.com",
+      "logo": "/assets/stores/trip-com/logo.png"
+    },
+    "type": "deal",
+    "title": "Welcome Discount on Hotel Stays",
+    "code": "",
+    "discount": "10% OFF",
+    "description": "Official hotels page (SAR): Welcome aboard, enjoy 10% discount on stays. Claim promo on Trip.com, apply to eligible stay.",
+    "category": "Travel",
+    "categories": [
+      "Travel"
+    ],
+    "status": "active",
+    "link": "https://www.trip.com/?locale=en-SA&curr=SAR",
+    "affiliateUrl": "https://www.trip.com/?locale=en-SA&curr=SAR",
+    "url": "https://www.trip.com/?locale=en-SA&curr=SAR",
+    "createdAt": "2027-01-01T08:21:13.484Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "trip-com-1798791671169-1",
+    "storeId": "trip-com",
+    "store": {
+      "id": "trip-com",
+      "name": "Trip.com",
+      "logo": "/assets/stores/trip-com/logo.png"
+    },
+    "type": "deal",
+    "title": "Extra App Saving on Stays, Max SAR 26",
+    "code": "",
+    "discount": "5% OFF",
+    "description": "Download app for another promo to save 5% (max SAR 26). App claim required, cap applies.",
+    "category": "Travel",
+    "categories": [
+      "Travel"
+    ],
+    "status": "active",
+    "link": "https://www.trip.com/?locale=en-SA&curr=SAR",
+    "affiliateUrl": "https://www.trip.com/?locale=en-SA&curr=SAR",
+    "url": "https://www.trip.com/?locale=en-SA&curr=SAR",
+    "createdAt": "2027-01-01T08:21:13.484Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "trip-com-1798791671169-2",
+    "storeId": "trip-com",
+    "store": {
+      "id": "trip-com",
+      "name": "Trip.com",
+      "logo": "/assets/stores/trip-com/logo.png"
+    },
+    "type": "deal",
+    "title": "Register as a Member in the Trip.com App",
+    "code": "",
+    "discount": "UP TO 10% OFF",
+    "description": "Up to 10% off when you register as member by downloading app, while stocks last.",
+    "category": "Travel",
+    "categories": [
+      "Travel"
+    ],
+    "status": "active",
+    "link": "https://www.trip.com/?locale=en-SA&curr=SAR",
+    "affiliateUrl": "https://www.trip.com/?locale=en-SA&curr=SAR",
+    "url": "https://www.trip.com/?locale=en-SA&curr=SAR",
+    "createdAt": "2027-01-01T08:21:13.484Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "trip-com-1798791671169-3",
+    "storeId": "trip-com",
+    "store": {
+      "id": "trip-com",
+      "name": "Trip.com",
+      "logo": "/assets/stores/trip-com/logo.png"
+    },
+    "type": "code",
+    "title": "Car Rentals on Trip.com — 8% Off",
+    "code": "TRIPCAR8",
+    "discount": "8% OFF",
+    "description": "Official promo page lists 8% off car rentals. Check eligible locations/dates/terms at checkout.",
+    "category": "Travel",
+    "categories": [
+      "Travel"
+    ],
+    "status": "active",
+    "link": "https://www.trip.com/?locale=en-SA&curr=SAR",
+    "affiliateUrl": "https://www.trip.com/?locale=en-SA&curr=SAR",
+    "url": "https://www.trip.com/?locale=en-SA&curr=SAR",
+    "createdAt": "2027-01-01T08:21:13.484Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "trip-com-1798791671169-4",
+    "storeId": "trip-com",
+    "store": {
+      "id": "trip-com",
+      "name": "Trip.com",
+      "logo": "/assets/stores/trip-com/logo.png"
+    },
+    "type": "deal",
+    "title": "Attractions and Tours — 5% Off",
+    "code": "",
+    "discount": "5% OFF",
+    "description": "Official promo page lists 5% off attractions. Eligible activities/terms shown before payment.",
+    "category": "Travel",
+    "categories": [
+      "Travel"
+    ],
+    "status": "active",
+    "link": "https://www.trip.com/?locale=en-SA&curr=SAR",
+    "affiliateUrl": "https://www.trip.com/?locale=en-SA&curr=SAR",
+    "url": "https://www.trip.com/?locale=en-SA&curr=SAR",
+    "createdAt": "2027-01-01T08:21:13.484Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "trip-com-1798791671169-5",
+    "storeId": "trip-com",
+    "store": {
+      "id": "trip-com",
+      "name": "Trip.com",
+      "logo": "/assets/stores/trip-com/logo.png"
+    },
+    "type": "deal",
+    "title": "Go Japan Super Sale for New Users",
+    "code": "",
+    "discount": "UP TO 20% OFF",
+    "description": "Promo codes on hotels, car rentals, airport transfers, Japan Rail, up to 20% off new users, period until 31 Dec 2027.",
+    "category": "Travel",
+    "categories": [
+      "Travel"
+    ],
+    "status": "active",
+    "link": "https://www.trip.com/?locale=en-SA&curr=SAR",
+    "affiliateUrl": "https://www.trip.com/?locale=en-SA&curr=SAR",
+    "url": "https://www.trip.com/?locale=en-SA&curr=SAR",
+    "expiryDate": "2027-12-31",
+    "createdAt": "2027-01-01T08:21:13.484Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "trip-com-1798791671169-6",
+    "storeId": "trip-com",
+    "store": {
+      "id": "trip-com",
+      "name": "Trip.com",
+      "logo": "/assets/stores/trip-com/logo.png"
+    },
+    "type": "deal",
+    "title": "Invite Friends in the Trip.com App",
+    "code": "",
+    "discount": "UP TO $100",
+    "description": "Refer friends, they get welcome deals, you earn $10 per referral up to $100, long-term offer.",
+    "category": "Travel",
+    "categories": [
+      "Travel"
+    ],
+    "status": "active",
+    "link": "https://www.trip.com/?locale=en-SA&curr=SAR",
+    "affiliateUrl": "https://www.trip.com/?locale=en-SA&curr=SAR",
+    "url": "https://www.trip.com/?locale=en-SA&curr=SAR",
+    "createdAt": "2027-01-01T08:21:13.484Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "trip-com-1798791671169-7",
+    "storeId": "trip-com",
+    "store": {
+      "id": "trip-com",
+      "name": "Trip.com",
+      "logo": "/assets/stores/trip-com/logo.png"
+    },
+    "type": "deal",
+    "title": "Student Flight Discount for Enrolled Students",
+    "code": "",
+    "discount": "STUDENT DEAL",
+    "description": "Discounted fares for students enrolled at degree-granting college/university. No percentage stated.",
+    "category": "Travel",
+    "categories": [
+      "Travel"
+    ],
+    "status": "active",
+    "link": "https://www.trip.com/?locale=en-SA&curr=SAR",
+    "affiliateUrl": "https://www.trip.com/?locale=en-SA&curr=SAR",
+    "url": "https://www.trip.com/?locale=en-SA&curr=SAR",
+    "createdAt": "2027-01-01T08:21:13.484Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "trip-com-1798791671169-8",
+    "storeId": "trip-com",
+    "store": {
+      "id": "trip-com",
+      "name": "Trip.com",
+      "logo": "/assets/stores/trip-com/logo.png"
+    },
+    "type": "deal",
+    "title": "Trip.com Rewards Tiers and Member-Only Deals",
+    "code": "",
+    "discount": "MEMBER PERKS",
+    "description": "Member perks, member-only deals, priority services, tiers Silver to Black Diamond.",
+    "category": "Travel",
+    "categories": [
+      "Travel"
+    ],
+    "status": "active",
+    "link": "https://www.trip.com/?locale=en-SA&curr=SAR",
+    "affiliateUrl": "https://www.trip.com/?locale=en-SA&curr=SAR",
+    "url": "https://www.trip.com/?locale=en-SA&curr=SAR",
+    "createdAt": "2027-01-01T08:21:13.484Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "bershka-1798790583892-0",
     "storeId": "bershka",
     "store": {
