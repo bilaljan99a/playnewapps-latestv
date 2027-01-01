@@ -1,5 +1,173 @@
 [
   {
+    "id": "expressvpn-1798788243182-0",
+    "storeId": "expressvpn",
+    "store": {
+      "id": "expressvpn",
+      "name": "ExpressVPN",
+      "logo": "/assets/stores/expressvpn/logo.svg"
+    },
+    "type": "deal",
+    "title": "Advanced 2 years + 4 months — $125.72 for first 28 months, 12 devices",
+    "code": "",
+    "discount": "73% OFF",
+    "description": "Advanced plan billed $125.72 for the first 28 months (2 years + 4 extra months), then renews at $119.95/year. 12 simultaneous devices, dedicated IP available as add-on, 30-day money-back guarantee for new users. No code needed; price applies automatically at checkout.",
+    "category": "VPN & Security",
+    "categories": [
+      "VPN & Security"
+    ],
+    "status": "active",
+    "link": "https://www.expressvpn.com/",
+    "affiliateUrl": "https://www.expressvpn.com/",
+    "url": "https://www.expressvpn.com/",
+    "createdAt": "2027-01-01T07:24:05.039Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "expressvpn-1798788243182-1",
+    "storeId": "expressvpn",
+    "store": {
+      "id": "expressvpn",
+      "name": "ExpressVPN",
+      "logo": "/assets/stores/expressvpn/logo.svg"
+    },
+    "type": "deal",
+    "title": "Express Pro 2 years + 4 months — $209.72 for first 28 months, 14 devices",
+    "code": "",
+    "discount": "67% OFF",
+    "description": "Express Pro billed $209.72 for the first 28 months, then renews at $199.95/year. 14 devices and a dedicated IP included. No code needed.",
+    "category": "VPN & Security",
+    "categories": [
+      "VPN & Security"
+    ],
+    "status": "active",
+    "link": "https://www.expressvpn.com/",
+    "affiliateUrl": "https://www.expressvpn.com/",
+    "url": "https://www.expressvpn.com/",
+    "createdAt": "2027-01-01T07:24:05.039Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "expressvpn-1798788243182-2",
+    "storeId": "expressvpn",
+    "store": {
+      "id": "expressvpn",
+      "name": "ExpressVPN",
+      "logo": "/assets/stores/expressvpn/logo.svg"
+    },
+    "type": "deal",
+    "title": "4 extra months included on 2-year plans",
+    "code": "",
+    "discount": "+4 MONTHS FREE",
+    "description": "Every 2-year plan (Basic, Advanced, Pro) includes 4 extra months in the first term — 28 months total for the prices shown. Already included in the checkout total, no code to enter.",
+    "category": "VPN & Security",
+    "categories": [
+      "VPN & Security"
+    ],
+    "status": "active",
+    "link": "https://www.expressvpn.com/",
+    "affiliateUrl": "https://www.expressvpn.com/",
+    "url": "https://www.expressvpn.com/",
+    "createdAt": "2027-01-01T07:24:05.039Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "expressvpn-1798788243182-3",
+    "storeId": "expressvpn",
+    "store": {
+      "id": "expressvpn",
+      "name": "ExpressVPN",
+      "logo": "/assets/stores/expressvpn/logo.svg"
+    },
+    "type": "deal",
+    "title": "30-day money-back guarantee for new users",
+    "code": "",
+    "discount": "30-DAY GUARANTEE",
+    "description": "First-time users who subscribe on expressvpn.com can request a full refund within 30 days. App Store / Google Play purchases are excluded and follow Apple/Google refund rules.",
+    "category": "VPN & Security",
+    "categories": [
+      "VPN & Security"
+    ],
+    "status": "active",
+    "link": "https://www.expressvpn.com/",
+    "affiliateUrl": "https://www.expressvpn.com/",
+    "url": "https://www.expressvpn.com/",
+    "createdAt": "2027-01-01T07:24:05.039Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "expressvpn-1798788243182-4",
+    "storeId": "expressvpn",
+    "store": {
+      "id": "expressvpn",
+      "name": "ExpressVPN",
+      "logo": "/assets/stores/expressvpn/logo.svg"
+    },
+    "type": "deal",
+    "title": "3-day free trial on iOS and Android apps",
+    "code": "",
+    "discount": "3-DAY FREE TRIAL",
+    "description": "Sign up inside the iOS or Android app to start a 3-day free trial. A valid App Store/Google Play payment method is required; cancel before it ends to avoid being charged.",
+    "category": "VPN & Security",
+    "categories": [
+      "VPN & Security"
+    ],
+    "status": "active",
+    "link": "https://www.expressvpn.com/",
+    "affiliateUrl": "https://www.expressvpn.com/",
+    "url": "https://www.expressvpn.com/",
+    "createdAt": "2027-01-01T07:24:05.039Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "expressvpn-1798788243182-5",
+    "storeId": "expressvpn",
+    "store": {
+      "id": "expressvpn",
+      "name": "ExpressVPN",
+      "logo": "/assets/stores/expressvpn/logo.svg"
+    },
+    "type": "deal",
+    "title": "Refer a Friend — both sides get 30 days free",
+    "code": "",
+    "discount": "30 DAYS FREE",
+    "description": "Existing subscribers billed directly by ExpressVPN (not Apple/Google) get 30 free days for each friend who signs up through their referral link; the friend also gets 30 days free.",
+    "category": "VPN & Security",
+    "categories": [
+      "VPN & Security"
+    ],
+    "status": "active",
+    "link": "https://www.expressvpn.com/",
+    "affiliateUrl": "https://www.expressvpn.com/",
+    "url": "https://www.expressvpn.com/",
+    "createdAt": "2027-01-01T07:24:05.039Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "expressvpn-1798788243182-6",
+    "storeId": "expressvpn",
+    "store": {
+      "id": "expressvpn",
+      "name": "ExpressVPN",
+      "logo": "/assets/stores/expressvpn/logo.svg"
+    },
+    "type": "deal",
+    "title": "ExpressVPN for Teams — save up to 50% as your team grows",
+    "code": "",
+    "discount": "UP TO 50% OFF",
+    "description": "Business volume pricing with a 5-license minimum. Discount grows with team size; see official Teams page for per-license prices.",
+    "category": "VPN & Security",
+    "categories": [
+      "VPN & Security"
+    ],
+    "status": "active",
+    "link": "https://www.expressvpn.com/",
+    "affiliateUrl": "https://www.expressvpn.com/",
+    "url": "https://www.expressvpn.com/",
+    "createdAt": "2027-01-01T07:24:05.039Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "protonvpn-1798716782144",
     "storeId": "protonvpn",
     "store": {
