@@ -1,5 +1,125 @@
 [
   {
+    "id": "protonvpn-1798788966687-0",
+    "storeId": "protonvpn",
+    "store": {
+      "id": "protonvpn",
+      "name": "Proton VPN",
+      "logo": "/assets/stores/protonvpn/logo.svg"
+    },
+    "type": "deal",
+    "title": "Proton Free — $0 plan, 1 device, 10 countries",
+    "code": "",
+    "discount": "FREE FOREVER",
+    "description": "Free plan with no credit card required: 1 device at a time, medium speed, servers in 10 countries (randomly selected), no ads and no logs.",
+    "category": "VPN & Security",
+    "categories": [
+      "VPN & Security"
+    ],
+    "status": "active",
+    "link": "https://ntzgd.com/g/px9exodsjkb68b264a7608612d8f27/",
+    "affiliateUrl": "https://ntzgd.com/g/px9exodsjkb68b264a7608612d8f27/",
+    "url": "https://ntzgd.com/g/px9exodsjkb68b264a7608612d8f27/",
+    "createdAt": "2027-01-01T07:36:07.967Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "protonvpn-1798788966687-1",
+    "storeId": "protonvpn",
+    "store": {
+      "id": "protonvpn",
+      "name": "Proton VPN",
+      "logo": "/assets/stores/protonvpn/logo.svg"
+    },
+    "type": "deal",
+    "title": "VPN Plus special — $1.00 for the first month",
+    "code": "",
+    "discount": "$1 FIRST MONTH",
+    "description": "Intro offer shown on Proton pricing pages: first month of VPN Plus for $1.00, then renews at $9.99/month. Cancel anytime; check eligibility at checkout as it may not show for every visitor.",
+    "category": "VPN & Security",
+    "categories": [
+      "VPN & Security"
+    ],
+    "status": "active",
+    "link": "https://ntzgd.com/g/px9exodsjkb68b264a7608612d8f27/",
+    "affiliateUrl": "https://ntzgd.com/g/px9exodsjkb68b264a7608612d8f27/",
+    "url": "https://ntzgd.com/g/px9exodsjkb68b264a7608612d8f27/",
+    "createdAt": "2027-01-01T07:36:07.967Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "protonvpn-1798788966687-2",
+    "storeId": "protonvpn",
+    "store": {
+      "id": "protonvpn",
+      "name": "Proton VPN",
+      "logo": "/assets/stores/protonvpn/logo.svg"
+    },
+    "type": "deal",
+    "title": "30-day money-back guarantee on paid plans",
+    "code": "",
+    "discount": "30-DAY GUARANTEE",
+    "description": "Cancel within the first 30 days for a refund under Proton refund policy. App-store purchases follow store rules.",
+    "category": "VPN & Security",
+    "categories": [
+      "VPN & Security"
+    ],
+    "status": "active",
+    "link": "https://ntzgd.com/g/px9exodsjkb68b264a7608612d8f27/",
+    "affiliateUrl": "https://ntzgd.com/g/px9exodsjkb68b264a7608612d8f27/",
+    "url": "https://ntzgd.com/g/px9exodsjkb68b264a7608612d8f27/",
+    "createdAt": "2027-01-01T07:36:07.967Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "protonvpn-1798788966687-3",
+    "storeId": "protonvpn",
+    "store": {
+      "id": "protonvpn",
+      "name": "Proton VPN",
+      "logo": "/assets/stores/protonvpn/logo.svg"
+    },
+    "type": "deal",
+    "title": "Proton VPN for Business — 14-day free trial",
+    "code": "",
+    "discount": "FREE 14 DAYS",
+    "description": "Business plans start with a 14-day free trial; VPN Essentials is $6.99/user/month billed yearly (22% off, minimum 2 users), 140+ countries, central control panel, Stealth protocol.",
+    "category": "VPN & Security",
+    "categories": [
+      "VPN & Security"
+    ],
+    "status": "active",
+    "link": "https://ntzgd.com/g/px9exodsjkb68b264a7608612d8f27/",
+    "affiliateUrl": "https://ntzgd.com/g/px9exodsjkb68b264a7608612d8f27/",
+    "url": "https://ntzgd.com/g/px9exodsjkb68b264a7608612d8f27/",
+    "createdAt": "2027-01-01T07:36:07.967Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "protonvpn-1798788966687-4",
+    "storeId": "protonvpn",
+    "store": {
+      "id": "protonvpn",
+      "name": "Proton VPN",
+      "logo": "/assets/stores/protonvpn/logo.svg"
+    },
+    "type": "deal",
+    "title": "NetShield, Secure Core and Stealth included with VPN Plus",
+    "code": "",
+    "discount": "FREE INCLUDED",
+    "description": "VPN Plus includes NetShield ad/tracker/malware blocking, Secure Core multi-hop servers and the Stealth protocol at no extra cost, on up to 10 devices.",
+    "category": "VPN & Security",
+    "categories": [
+      "VPN & Security"
+    ],
+    "status": "active",
+    "link": "https://ntzgd.com/g/px9exodsjkb68b264a7608612d8f27/",
+    "affiliateUrl": "https://ntzgd.com/g/px9exodsjkb68b264a7608612d8f27/",
+    "url": "https://ntzgd.com/g/px9exodsjkb68b264a7608612d8f27/",
+    "createdAt": "2027-01-01T07:36:07.967Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "expressvpn-1798788243182-0",
     "storeId": "expressvpn",
     "store": {
