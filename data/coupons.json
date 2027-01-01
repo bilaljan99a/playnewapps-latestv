@@ -1,5 +1,221 @@
 [
   {
+    "id": "al-fardan-1798797717992-0",
+    "storeId": "al-fardan",
+    "store": {
+      "id": "al-fardan",
+      "name": "Al Fardan",
+      "logo": "/assets/stores/al-fardan/logo.png"
+    },
+    "type": "deal",
+    "title": "Delivery to Saudi Arabia 5-7 Working Days",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Insured, shipping fee at checkout, duties/VAT extra, some sizes 3 weeks.",
+    "category": "Jewellery & Luxury Accessories",
+    "categories": [
+      "Jewellery & Luxury Accessories"
+    ],
+    "status": "active",
+    "link": "https://www.alfardanfinejewellery.com/",
+    "affiliateUrl": "https://www.alfardanfinejewellery.com/",
+    "url": "https://www.alfardanfinejewellery.com/",
+    "createdAt": "2027-01-01T10:01:59.617Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "al-fardan-1798797717992-1",
+    "storeId": "al-fardan",
+    "store": {
+      "id": "al-fardan",
+      "name": "Al Fardan",
+      "logo": "/assets/stores/al-fardan/logo.png"
+    },
+    "type": "deal",
+    "title": "Earn Skywards Miles on Purchases",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Skywards Everyday app, official header announcement.",
+    "category": "Jewellery & Luxury Accessories",
+    "categories": [
+      "Jewellery & Luxury Accessories"
+    ],
+    "status": "active",
+    "link": "https://www.alfardanfinejewellery.com/",
+    "affiliateUrl": "https://www.alfardanfinejewellery.com/",
+    "url": "https://www.alfardanfinejewellery.com/",
+    "createdAt": "2027-01-01T10:01:59.617Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "al-fardan-1798797717992-2",
+    "storeId": "al-fardan",
+    "store": {
+      "id": "al-fardan",
+      "name": "Al Fardan",
+      "logo": "/assets/stores/al-fardan/logo.png"
+    },
+    "type": "deal",
+    "title": "Instalments via Tabby/Tamara Widgets",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Eligibility at checkout, Saudi eligibility not stated officially — confirm first.",
+    "category": "Jewellery & Luxury Accessories",
+    "categories": [
+      "Jewellery & Luxury Accessories"
+    ],
+    "status": "active",
+    "link": "https://www.alfardanfinejewellery.com/",
+    "affiliateUrl": "https://www.alfardanfinejewellery.com/",
+    "url": "https://www.alfardanfinejewellery.com/",
+    "createdAt": "2027-01-01T10:01:59.617Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "al-fardan-1798797717992-3",
+    "storeId": "al-fardan",
+    "store": {
+      "id": "al-fardan",
+      "name": "Al Fardan",
+      "logo": "/assets/stores/al-fardan/logo.png"
+    },
+    "type": "deal",
+    "title": "Gift Wrapping on Eligible Pieces",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Add-on listed AED 0.00, confirm in bag.",
+    "category": "Jewellery & Luxury Accessories",
+    "categories": [
+      "Jewellery & Luxury Accessories"
+    ],
+    "status": "active",
+    "link": "https://www.alfardanfinejewellery.com/",
+    "affiliateUrl": "https://www.alfardanfinejewellery.com/",
+    "url": "https://www.alfardanfinejewellery.com/",
+    "createdAt": "2027-01-01T10:01:59.617Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "al-fardan-1798797717992-4",
+    "storeId": "al-fardan",
+    "store": {
+      "id": "al-fardan",
+      "name": "Al Fardan",
+      "logo": "/assets/stores/al-fardan/logo.png"
+    },
+    "type": "deal",
+    "title": "Lifetime Warranty on Al Fardan Pieces",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Other brands follow their own warranty.",
+    "category": "Jewellery & Luxury Accessories",
+    "categories": [
+      "Jewellery & Luxury Accessories"
+    ],
+    "status": "active",
+    "link": "https://www.alfardanfinejewellery.com/",
+    "affiliateUrl": "https://www.alfardanfinejewellery.com/",
+    "url": "https://www.alfardanfinejewellery.com/",
+    "createdAt": "2027-01-01T10:01:59.617Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "al-fardan-1798797717992-5",
+    "storeId": "al-fardan",
+    "store": {
+      "id": "al-fardan",
+      "name": "Al Fardan",
+      "logo": "/assets/stores/al-fardan/logo.png"
+    },
+    "type": "deal",
+    "title": "Bespoke Design Studio",
+    "code": "",
+    "discount": "DEAL",
+    "description": "One-of-a-kind piece by appointment, 2-3 weeks crafting after full payment.",
+    "category": "Jewellery & Luxury Accessories",
+    "categories": [
+      "Jewellery & Luxury Accessories"
+    ],
+    "status": "active",
+    "link": "https://www.alfardanfinejewellery.com/",
+    "affiliateUrl": "https://www.alfardanfinejewellery.com/",
+    "url": "https://www.alfardanfinejewellery.com/",
+    "createdAt": "2027-01-01T10:01:59.617Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "al-fardan-1798797717992-6",
+    "storeId": "al-fardan",
+    "store": {
+      "id": "al-fardan",
+      "name": "Al Fardan",
+      "logo": "/assets/stores/al-fardan/logo.png"
+    },
+    "type": "deal",
+    "title": "Newsletter Sale Alerts and Early Access",
+    "code": "",
+    "discount": "DEAL",
+    "description": "No welcome discount promised.",
+    "category": "Jewellery & Luxury Accessories",
+    "categories": [
+      "Jewellery & Luxury Accessories"
+    ],
+    "status": "active",
+    "link": "https://www.alfardanfinejewellery.com/",
+    "affiliateUrl": "https://www.alfardanfinejewellery.com/",
+    "url": "https://www.alfardanfinejewellery.com/",
+    "createdAt": "2027-01-01T10:01:59.617Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "al-fardan-1798797717992-7",
+    "storeId": "al-fardan",
+    "store": {
+      "id": "al-fardan",
+      "name": "Al Fardan",
+      "logo": "/assets/stores/al-fardan/logo.png"
+    },
+    "type": "deal",
+    "title": "Insured Packaging with Tracking",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Full refund if order not arrived within 30 days of confirmation per shipping policy.",
+    "category": "Jewellery & Luxury Accessories",
+    "categories": [
+      "Jewellery & Luxury Accessories"
+    ],
+    "status": "active",
+    "link": "https://www.alfardanfinejewellery.com/",
+    "affiliateUrl": "https://www.alfardanfinejewellery.com/",
+    "url": "https://www.alfardanfinejewellery.com/",
+    "createdAt": "2027-01-01T10:01:59.617Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "al-fardan-1798797717992-8",
+    "storeId": "al-fardan",
+    "store": {
+      "id": "al-fardan",
+      "name": "Al Fardan",
+      "logo": "/assets/stores/al-fardan/logo.png"
+    },
+    "type": "deal",
+    "title": "Entry Pieces from AED 650",
+    "code": "",
+    "discount": "FROM AED 650",
+    "description": "Fragrances AED 650, pearl bracelet Chic Blanc YG AED 2,250; AED prices exclude Saudi duties/VAT.",
+    "category": "Jewellery & Luxury Accessories",
+    "categories": [
+      "Jewellery & Luxury Accessories"
+    ],
+    "status": "active",
+    "link": "https://www.alfardanfinejewellery.com/",
+    "affiliateUrl": "https://www.alfardanfinejewellery.com/",
+    "url": "https://www.alfardanfinejewellery.com/",
+    "createdAt": "2027-01-01T10:01:59.617Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "al-hussaini-1798796724860-0",
     "storeId": "al-hussaini",
     "store": {
