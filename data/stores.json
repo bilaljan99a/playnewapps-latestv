@@ -10321,5 +10321,36 @@
     "isFeatured": false,
     "createdAt": "2027-01-01T07:44:26.306Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "bershka",
+    "name": "Bershka",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/bershka/logo.svg",
+    "website": "https://www.bershka.com/sa/en/",
+    "storeUrl": "/bershka-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Fashion",
+      "Women's Fashion",
+      "Men",
+      "Footwear",
+      "Accessories"
+    ],
+    "about": "Bershka Saudi Arabia — trend-led women's and men's fashion, denim, footwear and accessories from the Inditex group, with seasonal sale and newsletter offers.",
+    "shortDescription": "Bershka Saudi Arabia sale 20% to 75% off women's and men's fashion, plus 10% off newsletter signup. No public code — real offers only.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "Bershka Coupon Code & Sale Offers Saudi Arabia (2027) | PlayNewApps",
+    "seoDescription": "Shop Bershka Saudi Arabia women's and men's fashion, denim, shoes and accessories. See the current sale, newsletter offer, how to use a Bershka coupon code, delivery, payment and returns guidance.",
+    "focusKeyword": "Bershka coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2027-01-01T07:58:30.079Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
