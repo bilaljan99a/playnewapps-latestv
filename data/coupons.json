@@ -1,5 +1,245 @@
 [
   {
+    "id": "lenskart-1798795293730-0",
+    "storeId": "lenskart",
+    "store": {
+      "id": "lenskart",
+      "name": "Lenskart",
+      "logo": "/assets/stores/lenskart/logo.png"
+    },
+    "type": "code",
+    "title": "Eyeglasses with Lenses — 40% Off in Saudi Arabia",
+    "code": "HOLIDAY",
+    "discount": "40% OFF",
+    "description": "E.g. SAR 180 instead of SAR 300, Hindamme styles SAR 360 instead of SAR 600, official coupon on product page.",
+    "category": "Health & Wellness",
+    "categories": [
+      "Health & Wellness"
+    ],
+    "status": "active",
+    "link": "https://www.lenskart.com/en-sa",
+    "affiliateUrl": "https://www.lenskart.com/en-sa",
+    "url": "https://www.lenskart.com/en-sa",
+    "createdAt": "2027-01-01T09:21:36.079Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "lenskart-1798795293730-1",
+    "storeId": "lenskart",
+    "store": {
+      "id": "lenskart",
+      "name": "Lenskart",
+      "logo": "/assets/stores/lenskart/logo.png"
+    },
+    "type": "code",
+    "title": "Sunglasses Onyx Collection — 40% Off",
+    "code": "HOLIDAY",
+    "discount": "40% OFF",
+    "description": "SAR 240 instead of SAR 400, official coupon on category page.",
+    "category": "Health & Wellness",
+    "categories": [
+      "Health & Wellness"
+    ],
+    "status": "active",
+    "link": "https://www.lenskart.com/en-sa",
+    "affiliateUrl": "https://www.lenskart.com/en-sa",
+    "url": "https://www.lenskart.com/en-sa",
+    "createdAt": "2027-01-01T09:21:36.079Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "lenskart-1798795293730-2",
+    "storeId": "lenskart",
+    "store": {
+      "id": "lenskart",
+      "name": "Lenskart",
+      "logo": "/assets/stores/lenskart/logo.png"
+    },
+    "type": "code",
+    "title": "Lensme Contact Lenses — 50% Off End of Year Sale",
+    "code": "LKLM50",
+    "discount": "50% OFF",
+    "description": "Listed SAR 150 (2 lens/box plano) and SAR 80 (1 lens/box), official code on category page.",
+    "category": "Health & Wellness",
+    "categories": [
+      "Health & Wellness"
+    ],
+    "status": "active",
+    "link": "https://www.lenskart.com/en-sa",
+    "affiliateUrl": "https://www.lenskart.com/en-sa",
+    "url": "https://www.lenskart.com/en-sa",
+    "createdAt": "2027-01-01T09:21:36.079Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "lenskart-1798795293730-3",
+    "storeId": "lenskart",
+    "store": {
+      "id": "lenskart",
+      "name": "Lenskart",
+      "logo": "/assets/stores/lenskart/logo.png"
+    },
+    "type": "deal",
+    "title": "LK Tints Sunglasses Buy Any 3 at SAR 150",
+    "code": "",
+    "discount": "BUY 3 AT SAR 150",
+    "description": "Listed SAR 100 each was SAR 400, buy-any-3 bundle on official sunglasses page.",
+    "category": "Health & Wellness",
+    "categories": [
+      "Health & Wellness"
+    ],
+    "status": "active",
+    "link": "https://www.lenskart.com/en-sa",
+    "affiliateUrl": "https://www.lenskart.com/en-sa",
+    "url": "https://www.lenskart.com/en-sa",
+    "createdAt": "2027-01-01T09:21:36.079Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "lenskart-1798795293730-4",
+    "storeId": "lenskart",
+    "store": {
+      "id": "lenskart",
+      "name": "Lenskart",
+      "logo": "/assets/stores/lenskart/logo.png"
+    },
+    "type": "deal",
+    "title": "Free Shipping on Saudi Orders",
+    "code": "",
+    "discount": "FREE SHIPPING",
+    "description": "Official product pages state free shipping with COD.",
+    "category": "Health & Wellness",
+    "categories": [
+      "Health & Wellness"
+    ],
+    "status": "active",
+    "link": "https://www.lenskart.com/en-sa",
+    "affiliateUrl": "https://www.lenskart.com/en-sa",
+    "url": "https://www.lenskart.com/en-sa",
+    "createdAt": "2027-01-01T09:21:36.079Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "lenskart-1798795293730-5",
+    "storeId": "lenskart",
+    "store": {
+      "id": "lenskart",
+      "name": "Lenskart",
+      "logo": "/assets/stores/lenskart/logo.png"
+    },
+    "type": "deal",
+    "title": "Cash on Delivery Available",
+    "code": "",
+    "discount": "COD AVAILABLE",
+    "description": "Stated on official Saudi product pages; COD orders not available for refunds per returns page.",
+    "category": "Health & Wellness",
+    "categories": [
+      "Health & Wellness"
+    ],
+    "status": "active",
+    "link": "https://www.lenskart.com/en-sa",
+    "affiliateUrl": "https://www.lenskart.com/en-sa",
+    "url": "https://www.lenskart.com/en-sa",
+    "createdAt": "2027-01-01T09:21:36.079Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "lenskart-1798795293730-6",
+    "storeId": "lenskart",
+    "store": {
+      "id": "lenskart",
+      "name": "Lenskart",
+      "logo": "/assets/stores/lenskart/logo.png"
+    },
+    "type": "deal",
+    "title": "Free Eye Test Appointment in Saudi Stores",
+    "code": "",
+    "discount": "FREE EYE TEST",
+    "description": "Riyadh, Jeddah, Dammam, Khobar, Qatif, Taif, Yanbu via store locator.",
+    "category": "Health & Wellness",
+    "categories": [
+      "Health & Wellness"
+    ],
+    "status": "active",
+    "link": "https://www.lenskart.com/en-sa",
+    "affiliateUrl": "https://www.lenskart.com/en-sa",
+    "url": "https://www.lenskart.com/en-sa",
+    "createdAt": "2027-01-01T09:21:36.079Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "lenskart-1798795293730-7",
+    "storeId": "lenskart",
+    "store": {
+      "id": "lenskart",
+      "name": "Lenskart",
+      "logo": "/assets/stores/lenskart/logo.png"
+    },
+    "type": "deal",
+    "title": "14 Days Free Exchange",
+    "code": "",
+    "discount": "14 DAYS EXCHANGE",
+    "description": "Incl prescription lenses, 1-year warranty; confirm terms with Lenskart Saudi.",
+    "category": "Health & Wellness",
+    "categories": [
+      "Health & Wellness"
+    ],
+    "status": "active",
+    "link": "https://www.lenskart.com/en-sa",
+    "affiliateUrl": "https://www.lenskart.com/en-sa",
+    "url": "https://www.lenskart.com/en-sa",
+    "createdAt": "2027-01-01T09:21:36.079Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "lenskart-1798795293730-8",
+    "storeId": "lenskart",
+    "store": {
+      "id": "lenskart",
+      "name": "Lenskart",
+      "logo": "/assets/stores/lenskart/logo.png"
+    },
+    "type": "deal",
+    "title": "Voucher for Free Lens Replacement SAR 50",
+    "code": "",
+    "discount": "SAR 50",
+    "description": "On any frame, delivery 5-7 days listed.",
+    "category": "Health & Wellness",
+    "categories": [
+      "Health & Wellness"
+    ],
+    "status": "active",
+    "link": "https://www.lenskart.com/en-sa",
+    "affiliateUrl": "https://www.lenskart.com/en-sa",
+    "url": "https://www.lenskart.com/en-sa",
+    "createdAt": "2027-01-01T09:21:36.079Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "lenskart-1798795293730-9",
+    "storeId": "lenskart",
+    "store": {
+      "id": "lenskart",
+      "name": "Lenskart",
+      "logo": "/assets/stores/lenskart/logo.png"
+    },
+    "type": "deal",
+    "title": "Lenskart x Hindamme Collection SAR 360",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Eyeglasses with lenses instead of SAR 600.",
+    "category": "Health & Wellness",
+    "categories": [
+      "Health & Wellness"
+    ],
+    "status": "active",
+    "link": "https://www.lenskart.com/en-sa",
+    "affiliateUrl": "https://www.lenskart.com/en-sa",
+    "url": "https://www.lenskart.com/en-sa",
+    "createdAt": "2027-01-01T09:21:36.079Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "obeikan-1798794204662-0",
     "storeId": "obeikan",
     "store": {
