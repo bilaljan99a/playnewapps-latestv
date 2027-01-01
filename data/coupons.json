@@ -1,5 +1,197 @@
 [
   {
+    "id": "pizza-hut-1798789755252-0",
+    "storeId": "pizza-hut",
+    "store": {
+      "id": "pizza-hut",
+      "name": "Pizza Hut",
+      "logo": "/assets/stores/pizza-hut/logo.png"
+    },
+    "type": "deal",
+    "title": "3 Large Pizzas for SAR 124 at Pizza Hut Jeddah",
+    "code": "",
+    "discount": "SAR 124",
+    "description": "Three large pizzas, any topping, pan/thin/stuffed-crust options; stuffed crust and cheesy bites crust add SAR 15 each. Verified on official Jeddah menu 1 Jan 2027.",
+    "category": "Pizza",
+    "categories": [
+      "Pizza"
+    ],
+    "status": "active",
+    "link": "https://saudi.pizzahut.me/en",
+    "affiliateUrl": "https://saudi.pizzahut.me/en",
+    "url": "https://saudi.pizzahut.me/en",
+    "createdAt": "2027-01-01T07:49:16.592Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "pizza-hut-1798789755252-1",
+    "storeId": "pizza-hut",
+    "store": {
+      "id": "pizza-hut",
+      "name": "Pizza Hut",
+      "logo": "/assets/stores/pizza-hut/logo.png"
+    },
+    "type": "deal",
+    "title": "3 Medium Pizzas for SAR 100 at Pizza Hut Jeddah",
+    "code": "",
+    "discount": "SAR 100",
+    "description": "Three medium pizzas, any topping; stuffed crust and cheesy bites crust add SAR 15 each.",
+    "category": "Pizza",
+    "categories": [
+      "Pizza"
+    ],
+    "status": "active",
+    "link": "https://saudi.pizzahut.me/en",
+    "affiliateUrl": "https://saudi.pizzahut.me/en",
+    "url": "https://saudi.pizzahut.me/en",
+    "createdAt": "2027-01-01T07:49:16.592Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "pizza-hut-1798789755252-2",
+    "storeId": "pizza-hut",
+    "store": {
+      "id": "pizza-hut",
+      "name": "Pizza Hut",
+      "logo": "/assets/stores/pizza-hut/logo.png"
+    },
+    "type": "deal",
+    "title": "2 Medium Pizzas and Wedges for SAR 69",
+    "code": "",
+    "discount": "SAR 69",
+    "description": "Two medium pizzas, any topping, with potato wedges, on the official Jeddah menu.",
+    "category": "Pizza",
+    "categories": [
+      "Pizza"
+    ],
+    "status": "active",
+    "link": "https://saudi.pizzahut.me/en",
+    "affiliateUrl": "https://saudi.pizzahut.me/en",
+    "url": "https://saudi.pizzahut.me/en",
+    "createdAt": "2027-01-01T07:49:16.592Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "pizza-hut-1798789755252-3",
+    "storeId": "pizza-hut",
+    "store": {
+      "id": "pizza-hut",
+      "name": "Pizza Hut",
+      "logo": "/assets/stores/pizza-hut/logo.png"
+    },
+    "type": "deal",
+    "title": "Limo 1 Metre Pizza for SAR 98",
+    "code": "",
+    "discount": "SAR 98",
+    "description": "Described as 3 Sicilian pizzas, any topping, plus any 3 sauces (TID/BBQ/ketchup).",
+    "category": "Pizza",
+    "categories": [
+      "Pizza"
+    ],
+    "status": "active",
+    "link": "https://saudi.pizzahut.me/en",
+    "affiliateUrl": "https://saudi.pizzahut.me/en",
+    "url": "https://saudi.pizzahut.me/en",
+    "createdAt": "2027-01-01T07:49:16.592Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "pizza-hut-1798789755252-4",
+    "storeId": "pizza-hut",
+    "store": {
+      "id": "pizza-hut",
+      "name": "Pizza Hut",
+      "logo": "/assets/stores/pizza-hut/logo.png"
+    },
+    "type": "deal",
+    "title": "Pizza Hut Melts for SAR 25 Each in Jeddah",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Melts Chicken Spicy Ranch, Melts Meat Lovers and Melts Pepperoni Lovers listed at SAR 25.",
+    "category": "Pizza",
+    "categories": [
+      "Pizza"
+    ],
+    "status": "active",
+    "link": "https://saudi.pizzahut.me/en",
+    "affiliateUrl": "https://saudi.pizzahut.me/en",
+    "url": "https://saudi.pizzahut.me/en",
+    "createdAt": "2027-01-01T07:49:16.592Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "pizza-hut-1798789755252-5",
+    "storeId": "pizza-hut",
+    "store": {
+      "id": "pizza-hut",
+      "name": "Pizza Hut",
+      "logo": "/assets/stores/pizza-hut/logo.png"
+    },
+    "type": "deal",
+    "title": "Margarita Pizza from SAR 29 in Jeddah",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Size and crust prices shown when you customise; large options priced higher at checkout.",
+    "category": "Pizza",
+    "categories": [
+      "Pizza"
+    ],
+    "status": "active",
+    "link": "https://saudi.pizzahut.me/en",
+    "affiliateUrl": "https://saudi.pizzahut.me/en",
+    "url": "https://saudi.pizzahut.me/en",
+    "createdAt": "2027-01-01T07:49:16.592Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "pizza-hut-1798789755252-6",
+    "storeId": "pizza-hut",
+    "store": {
+      "id": "pizza-hut",
+      "name": "Pizza Hut",
+      "logo": "/assets/stores/pizza-hut/logo.png"
+    },
+    "type": "deal",
+    "title": "Sides from SAR 11 in Jeddah",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Garlic Bread Plain SAR 11, Garlic Bread Supreme SAR 16, Potato Wedges SAR 17.",
+    "category": "Pizza",
+    "categories": [
+      "Pizza"
+    ],
+    "status": "active",
+    "link": "https://saudi.pizzahut.me/en",
+    "affiliateUrl": "https://saudi.pizzahut.me/en",
+    "url": "https://saudi.pizzahut.me/en",
+    "createdAt": "2027-01-01T07:49:16.592Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "pizza-hut-1798789755252-7",
+    "storeId": "pizza-hut",
+    "store": {
+      "id": "pizza-hut",
+      "name": "Pizza Hut",
+      "logo": "/assets/stores/pizza-hut/logo.png"
+    },
+    "type": "deal",
+    "title": "Pasta Dishes at SAR 37 in Jeddah",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Chicken Alfredo Bake, Beef Lasagna, Spaghetti Bolognaise and Vegetable Baked Pasta at SAR 37.",
+    "category": "Pizza",
+    "categories": [
+      "Pizza"
+    ],
+    "status": "active",
+    "link": "https://saudi.pizzahut.me/en",
+    "affiliateUrl": "https://saudi.pizzahut.me/en",
+    "url": "https://saudi.pizzahut.me/en",
+    "createdAt": "2027-01-01T07:49:16.592Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "protonvpn-1798788966687-0",
     "storeId": "protonvpn",
     "store": {
