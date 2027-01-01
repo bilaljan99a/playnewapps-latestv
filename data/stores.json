@@ -10551,5 +10551,33 @@
     "isFeatured": false,
     "createdAt": "2027-01-01T09:41:26.041Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "al-fardan",
+    "name": "Al Fardan",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/al-fardan/logo.png",
+    "website": "https://www.alfardanfinejewellery.com/",
+    "storeUrl": "/al-fardan-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Jewellery & Luxury Accessories",
+      "Gifts"
+    ],
+    "about": "Al Fardan Fine Jewellery — luxury jewellery and pearls since 1954, online shop delivering to Saudi Arabia in 5-7 working days, AED pricing.",
+    "shortDescription": "Al Fardan fine jewellery delivered to Saudi Arabia in 5-7 working days. AED prices, duties/VAT extra, gift wrapping, bespoke design, Skywards miles.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "Al Fardan Jewellery Saudi Arabia Delivery, Offers & Shopping Guide | PlayNewApps",
+    "seoDescription": "Shop Al Fardan fine jewellery and pearls with delivery to Saudi Arabia in 5–7 working days, Skywards miles, gift wrapping, bespoke design and honest AED pricing, duties and returns guidance.",
+    "focusKeyword": "Al Fardan coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2027-01-01T09:57:44.103Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
