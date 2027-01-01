@@ -1,5 +1,197 @@
 [
   {
+    "id": "toys-r-us-1798793435909-0",
+    "storeId": "toys-r-us",
+    "store": {
+      "id": "toys-r-us",
+      "name": "Toys R Us",
+      "logo": "/assets/stores/toys-r-us/logo.png"
+    },
+    "type": "deal",
+    "title": "Summer Sale — Up to 50% Off Selected Items",
+    "code": "",
+    "discount": "UP TO 50% OFF",
+    "description": "Official homepage banner 1 Jan 2027, no code, check reduced price per product, no end date shown.",
+    "category": "Baby & Kids",
+    "categories": [
+      "Baby & Kids"
+    ],
+    "status": "active",
+    "link": "https://www.toysrus.com.sa/",
+    "affiliateUrl": "https://www.toysrus.com.sa/",
+    "url": "https://www.toysrus.com.sa/",
+    "createdAt": "2027-01-01T08:50:37.521Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "toys-r-us-1798793435909-1",
+    "storeId": "toys-r-us",
+    "store": {
+      "id": "toys-r-us",
+      "name": "Toys R Us",
+      "logo": "/assets/stores/toys-r-us/logo.png"
+    },
+    "type": "deal",
+    "title": "Great Discounts on Selected Best-Selling Toys",
+    "code": "",
+    "discount": "SALE",
+    "description": "Official banner, limited time, amount varies by item.",
+    "category": "Baby & Kids",
+    "categories": [
+      "Baby & Kids"
+    ],
+    "status": "active",
+    "link": "https://www.toysrus.com.sa/",
+    "affiliateUrl": "https://www.toysrus.com.sa/",
+    "url": "https://www.toysrus.com.sa/",
+    "createdAt": "2027-01-01T08:50:37.521Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "toys-r-us-1798793435909-2",
+    "storeId": "toys-r-us",
+    "store": {
+      "id": "toys-r-us",
+      "name": "Toys R Us",
+      "logo": "/assets/stores/toys-r-us/logo.png"
+    },
+    "type": "deal",
+    "title": "Delivery Only SAR 10",
+    "code": "",
+    "discount": "SAR 10",
+    "description": "Official banner for online orders Saudi Arabia, conditions at checkout.",
+    "category": "Baby & Kids",
+    "categories": [
+      "Baby & Kids"
+    ],
+    "status": "active",
+    "link": "https://www.toysrus.com.sa/",
+    "affiliateUrl": "https://www.toysrus.com.sa/",
+    "url": "https://www.toysrus.com.sa/",
+    "createdAt": "2027-01-01T08:50:37.521Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "toys-r-us-1798793435909-3",
+    "storeId": "toys-r-us",
+    "store": {
+      "id": "toys-r-us",
+      "name": "Toys R Us",
+      "logo": "/assets/stores/toys-r-us/logo.png"
+    },
+    "type": "deal",
+    "title": "Same-Day Delivery Within Riyadh",
+    "code": "",
+    "discount": "SAME-DAY",
+    "description": "Except Fridays, cut-off/eligibility at checkout.",
+    "category": "Baby & Kids",
+    "categories": [
+      "Baby & Kids"
+    ],
+    "status": "active",
+    "link": "https://www.toysrus.com.sa/",
+    "affiliateUrl": "https://www.toysrus.com.sa/",
+    "url": "https://www.toysrus.com.sa/",
+    "createdAt": "2027-01-01T08:50:37.521Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "toys-r-us-1798793435909-4",
+    "storeId": "toys-r-us",
+    "store": {
+      "id": "toys-r-us",
+      "name": "Toys R Us",
+      "logo": "/assets/stores/toys-r-us/logo.png"
+    },
+    "type": "deal",
+    "title": "Free Gift Wrapping",
+    "code": "",
+    "discount": "FREE",
+    "description": "Official banner + FAQ free gift wrapping with any product.",
+    "category": "Baby & Kids",
+    "categories": [
+      "Baby & Kids"
+    ],
+    "status": "active",
+    "link": "https://www.toysrus.com.sa/",
+    "affiliateUrl": "https://www.toysrus.com.sa/",
+    "url": "https://www.toysrus.com.sa/",
+    "createdAt": "2027-01-01T08:50:37.521Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "toys-r-us-1798793435909-5",
+    "storeId": "toys-r-us",
+    "store": {
+      "id": "toys-r-us",
+      "name": "Toys R Us",
+      "logo": "/assets/stores/toys-r-us/logo.png"
+    },
+    "type": "deal",
+    "title": "Star Card — Earn 1 Point for Every SAR 1",
+    "code": "",
+    "discount": "1 PT / SAR 1",
+    "description": "Earn/spend online and stores, points do not expire until redeemed, check account for redemption value.",
+    "category": "Baby & Kids",
+    "categories": [
+      "Baby & Kids"
+    ],
+    "status": "active",
+    "link": "https://www.toysrus.com.sa/",
+    "affiliateUrl": "https://www.toysrus.com.sa/",
+    "url": "https://www.toysrus.com.sa/",
+    "createdAt": "2027-01-01T08:50:37.521Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "toys-r-us-1798793435909-6",
+    "storeId": "toys-r-us",
+    "store": {
+      "id": "toys-r-us",
+      "name": "Toys R Us",
+      "logo": "/assets/stores/toys-r-us/logo.png"
+    },
+    "type": "deal",
+    "title": "Exclusive Toys Made by Toys R Us",
+    "code": "",
+    "discount": "EXCLUSIVE",
+    "description": "Exclusive range only at Toys R Us app and stores.",
+    "category": "Baby & Kids",
+    "categories": [
+      "Baby & Kids"
+    ],
+    "status": "active",
+    "link": "https://www.toysrus.com.sa/",
+    "affiliateUrl": "https://www.toysrus.com.sa/",
+    "url": "https://www.toysrus.com.sa/",
+    "createdAt": "2027-01-01T08:50:37.521Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "toys-r-us-1798793435909-7",
+    "storeId": "toys-r-us",
+    "store": {
+      "id": "toys-r-us",
+      "name": "Toys R Us",
+      "logo": "/assets/stores/toys-r-us/logo.png"
+    },
+    "type": "deal",
+    "title": "Toys R Us Saudi App with Gift Finder",
+    "code": "",
+    "discount": "APP",
+    "description": "Gift ideas by occasion/price, best sellers, offer notifications, exclusive app toys.",
+    "category": "Baby & Kids",
+    "categories": [
+      "Baby & Kids"
+    ],
+    "status": "active",
+    "link": "https://www.toysrus.com.sa/",
+    "affiliateUrl": "https://www.toysrus.com.sa/",
+    "url": "https://www.toysrus.com.sa/",
+    "createdAt": "2027-01-01T08:50:37.521Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "tommy-hilfiger-1798792545663-0",
     "storeId": "tommy-hilfiger",
     "store": {
