@@ -10411,5 +10411,33 @@
     "isFeatured": false,
     "createdAt": "2027-01-01T08:30:56.942Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "toys-r-us",
+    "name": "Toys R Us",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/toys-r-us/logo.png",
+    "website": "https://www.toysrus.com.sa/",
+    "storeUrl": "/toys-r-us-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Baby & Kids",
+      "Kids"
+    ],
+    "about": "Toys R Us Saudi Arabia — toys, games, baby and kids products online and in 17 stores across the Kingdom, operated by Tasweeq since 1996.",
+    "shortDescription": "Toys R Us Saudi Arabia: up to 50% off selected items, delivery SAR 10, same-day Riyadh, free gift wrapping and Star Card points.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "Toys R Us Coupon Code & Toy Offers Saudi Arabia (2027) | PlayNewApps",
+    "seoDescription": "Shop Toys R Us Saudi Arabia for action figures, dolls, building sets, games, outdoor play and baby toys in SAR. See the current sale, SAR 10 delivery, free gift wrapping, Star Card points, how to use a Toys R Us coupon code, returns and contact details.",
+    "focusKeyword": "Toys R Us coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2027-01-01T08:46:02.533Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
