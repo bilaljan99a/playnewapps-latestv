@@ -10292,5 +10292,34 @@
     "isFeatured": false,
     "createdAt": "2026-12-31T09:20:25.869Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "pizza-hut",
+    "name": "Pizza Hut",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/pizza-hut/logo.png",
+    "website": "https://saudi.pizzahut.me/en",
+    "storeUrl": "/pizza-hut-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Pizza",
+      "Restaurants",
+      "Food Delivery"
+    ],
+    "about": "Pizza Hut Saudi Arabia — pizzas, Melts, sides, wings, pastas, salads, sandwiches, desserts and drinks with delivery, takeaway and dine-in. Jeddah is served separately via jeddah.pizzahut.me.",
+    "shortDescription": "Pizza Hut deals in Saudi Arabia: 3 large pizzas SAR 124, 3 medium SAR 100 in Jeddah, plus Melts, sides and pastas with delivery, takeaway and dine-in.",
+    "network": "direct",
+    "status": "active",
+    "seoTitle": "Pizza Hut Coupon Code & Pizza Deals in Saudi Arabia | PlayNewApps",
+    "seoDescription": "Find Pizza Hut coupon code offers and real pizza deals in Saudi Arabia — 3 large pizzas for SAR 124, 3 medium for SAR 100, delivery, takeaway and dine-in ordering.",
+    "focusKeyword": "Pizza Hut coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2027-01-01T07:44:26.306Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
