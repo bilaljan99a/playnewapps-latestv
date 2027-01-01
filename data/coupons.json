@@ -1,5 +1,221 @@
 [
   {
+    "id": "tommy-hilfiger-1798792545663-0",
+    "storeId": "tommy-hilfiger",
+    "store": {
+      "id": "tommy-hilfiger",
+      "name": "Tommy Hilfiger",
+      "logo": "/assets/stores/tommy-hilfiger/logo.svg"
+    },
+    "type": "deal",
+    "title": "Selected Jeans Up to 50% Off",
+    "code": "",
+    "discount": "UP TO 50% OFF",
+    "description": "Example Mid Rise Slim Jeans SAR 370 down from SAR 740 on official Saudi jeans page.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://en-sa.tommy.com/",
+    "affiliateUrl": "https://en-sa.tommy.com/",
+    "url": "https://en-sa.tommy.com/",
+    "createdAt": "2027-01-01T08:35:47.306Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "tommy-hilfiger-1798792545663-1",
+    "storeId": "tommy-hilfiger",
+    "store": {
+      "id": "tommy-hilfiger",
+      "name": "Tommy Hilfiger",
+      "logo": "/assets/stores/tommy-hilfiger/logo.svg"
+    },
+    "type": "deal",
+    "title": "Women's Styles Marked -50%",
+    "code": "",
+    "discount": "50% OFF",
+    "description": "Claire Faded High Rise Wide Leg Jeans and other women's styles marked -50%.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://en-sa.tommy.com/",
+    "affiliateUrl": "https://en-sa.tommy.com/",
+    "url": "https://en-sa.tommy.com/",
+    "createdAt": "2027-01-01T08:35:47.306Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "tommy-hilfiger-1798792545663-2",
+    "storeId": "tommy-hilfiger",
+    "store": {
+      "id": "tommy-hilfiger",
+      "name": "Tommy Hilfiger",
+      "logo": "/assets/stores/tommy-hilfiger/logo.svg"
+    },
+    "type": "deal",
+    "title": "Mom High Rise Tapered Black Jeans SAR 420",
+    "code": "",
+    "discount": "30% OFF",
+    "description": "Down from SAR 600 (-30%) official Saudi jeans page.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://en-sa.tommy.com/",
+    "affiliateUrl": "https://en-sa.tommy.com/",
+    "url": "https://en-sa.tommy.com/",
+    "createdAt": "2027-01-01T08:35:47.306Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "tommy-hilfiger-1798792545663-3",
+    "storeId": "tommy-hilfiger",
+    "store": {
+      "id": "tommy-hilfiger",
+      "name": "Tommy Hilfiger",
+      "logo": "/assets/stores/tommy-hilfiger/logo.svg"
+    },
+    "type": "deal",
+    "title": "Selected Men's Jeans -25%",
+    "code": "",
+    "discount": "25% OFF",
+    "description": "Ryan Slim Straight Black Jeans and Harlem Regular Tapered Faded Jeans marked -25%.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://en-sa.tommy.com/",
+    "affiliateUrl": "https://en-sa.tommy.com/",
+    "url": "https://en-sa.tommy.com/",
+    "createdAt": "2027-01-01T08:35:47.306Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "tommy-hilfiger-1798792545663-4",
+    "storeId": "tommy-hilfiger",
+    "store": {
+      "id": "tommy-hilfiger",
+      "name": "Tommy Hilfiger",
+      "logo": "/assets/stores/tommy-hilfiger/logo.svg"
+    },
+    "type": "deal",
+    "title": "TH x Cadillac F1 Team Logo Coach Jacket SAR 845",
+    "code": "",
+    "discount": "35% OFF",
+    "description": "Down from SAR 1,300 (-35%) Fanware collection.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://en-sa.tommy.com/",
+    "affiliateUrl": "https://en-sa.tommy.com/",
+    "url": "https://en-sa.tommy.com/",
+    "createdAt": "2027-01-01T08:35:47.306Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "tommy-hilfiger-1798792545663-5",
+    "storeId": "tommy-hilfiger",
+    "store": {
+      "id": "tommy-hilfiger",
+      "name": "Tommy Hilfiger",
+      "logo": "/assets/stores/tommy-hilfiger/logo.svg"
+    },
+    "type": "deal",
+    "title": "TH x Cadillac F1 Team Varsity Jacket SAR 840",
+    "code": "",
+    "discount": "40% OFF",
+    "description": "Down from SAR 1,400 (-40%).",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://en-sa.tommy.com/",
+    "affiliateUrl": "https://en-sa.tommy.com/",
+    "url": "https://en-sa.tommy.com/",
+    "createdAt": "2027-01-01T08:35:47.306Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "tommy-hilfiger-1798792545663-6",
+    "storeId": "tommy-hilfiger",
+    "store": {
+      "id": "tommy-hilfiger",
+      "name": "Tommy Hilfiger",
+      "logo": "/assets/stores/tommy-hilfiger/logo.svg"
+    },
+    "type": "deal",
+    "title": "TH x Cadillac F1 Team Raglan T-Shirt SAR 210",
+    "code": "",
+    "discount": "30% OFF",
+    "description": "Down from SAR 300 (-30%).",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://en-sa.tommy.com/",
+    "affiliateUrl": "https://en-sa.tommy.com/",
+    "url": "https://en-sa.tommy.com/",
+    "createdAt": "2027-01-01T08:35:47.306Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "tommy-hilfiger-1798792545663-7",
+    "storeId": "tommy-hilfiger",
+    "store": {
+      "id": "tommy-hilfiger",
+      "name": "Tommy Hilfiger",
+      "logo": "/assets/stores/tommy-hilfiger/logo.svg"
+    },
+    "type": "deal",
+    "title": "Free Standard Delivery Over SAR 450",
+    "code": "",
+    "discount": "FREE DELIVERY",
+    "description": "Standard shipping SAR 20 below threshold, official Saudi FAQ.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://en-sa.tommy.com/",
+    "affiliateUrl": "https://en-sa.tommy.com/",
+    "url": "https://en-sa.tommy.com/",
+    "createdAt": "2027-01-01T08:35:47.306Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "tommy-hilfiger-1798792545663-8",
+    "storeId": "tommy-hilfiger",
+    "store": {
+      "id": "tommy-hilfiger",
+      "name": "Tommy Hilfiger",
+      "logo": "/assets/stores/tommy-hilfiger/logo.svg"
+    },
+    "type": "deal",
+    "title": "14-Day Returns from Delivery",
+    "code": "",
+    "discount": "14-DAY RETURNS",
+    "description": "Return eligible items within 14 days, promoted with free delivery threshold.",
+    "category": "Fashion",
+    "categories": [
+      "Fashion"
+    ],
+    "status": "active",
+    "link": "https://en-sa.tommy.com/",
+    "affiliateUrl": "https://en-sa.tommy.com/",
+    "url": "https://en-sa.tommy.com/",
+    "createdAt": "2027-01-01T08:35:47.306Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "trip-com-1798791671169-0",
     "storeId": "trip-com",
     "store": {
