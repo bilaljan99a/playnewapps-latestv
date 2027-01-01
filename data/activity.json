@@ -16309,5 +16309,69 @@
   "type": "store",
   "id": "pizza-hut",
   "name": "Pizza Hut"
+ },
+ {
+  "at": "2027-01-01T07:49:16.592Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "pizza-hut-1798789755252-0",
+  "name": "3 Large Pizzas for SAR 124 at Pizza Hut Jeddah"
+ },
+ {
+  "at": "2027-01-01T07:49:16.592Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "pizza-hut-1798789755252-1",
+  "name": "3 Medium Pizzas for SAR 100 at Pizza Hut Jeddah"
+ },
+ {
+  "at": "2027-01-01T07:49:16.592Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "pizza-hut-1798789755252-2",
+  "name": "2 Medium Pizzas and Wedges for SAR 69"
+ },
+ {
+  "at": "2027-01-01T07:49:16.592Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "pizza-hut-1798789755252-3",
+  "name": "Limo 1 Metre Pizza for SAR 98"
+ },
+ {
+  "at": "2027-01-01T07:49:16.592Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "pizza-hut-1798789755252-4",
+  "name": "Pizza Hut Melts for SAR 25 Each in Jeddah"
+ },
+ {
+  "at": "2027-01-01T07:49:16.592Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "pizza-hut-1798789755252-5",
+  "name": "Margarita Pizza from SAR 29 in Jeddah"
+ },
+ {
+  "at": "2027-01-01T07:49:16.592Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "pizza-hut-1798789755252-6",
+  "name": "Sides from SAR 11 in Jeddah"
+ },
+ {
+  "at": "2027-01-01T07:49:16.592Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "pizza-hut-1798789755252-7",
+  "name": "Pasta Dishes at SAR 37 in Jeddah"
  }
 ]
