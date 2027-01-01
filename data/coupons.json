@@ -1,5 +1,197 @@
 [
   {
+    "id": "obeikan-1798794204662-0",
+    "storeId": "obeikan",
+    "store": {
+      "id": "obeikan",
+      "name": "Obeikan",
+      "logo": "/assets/stores/obeikan/logo.png"
+    },
+    "type": "deal",
+    "title": "380 Discounted Titles in Obeikan On-Sale Section",
+    "code": "",
+    "discount": "UP TO 67% OFF",
+    "description": "Official discounted listing checked 1 Jan 2027.",
+    "category": "Education",
+    "categories": [
+      "Education"
+    ],
+    "status": "active",
+    "link": "https://obeikanpub.com/",
+    "affiliateUrl": "https://obeikanpub.com/",
+    "url": "https://obeikanpub.com/",
+    "createdAt": "2027-01-01T09:03:26.351Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "obeikan-1798794204662-1",
+    "storeId": "obeikan",
+    "store": {
+      "id": "obeikan",
+      "name": "Obeikan",
+      "logo": "/assets/stores/obeikan/logo.png"
+    },
+    "type": "deal",
+    "title": "A Scream from the Depths of the Gulf — SAR 8",
+    "code": "",
+    "discount": "67% OFF",
+    "description": "Was SAR 24, official discounted listing. صرخة من أعماق الخليج",
+    "category": "Education",
+    "categories": [
+      "Education"
+    ],
+    "status": "active",
+    "link": "https://obeikanpub.com/",
+    "affiliateUrl": "https://obeikanpub.com/",
+    "url": "https://obeikanpub.com/",
+    "createdAt": "2027-01-01T09:03:26.351Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "obeikan-1798794204662-2",
+    "storeId": "obeikan",
+    "store": {
+      "id": "obeikan",
+      "name": "Obeikan",
+      "logo": "/assets/stores/obeikan/logo.png"
+    },
+    "type": "deal",
+    "title": "Children's Architecture Books SAR 20",
+    "code": "",
+    "discount": "50% OFF",
+    "description": "Adventures in the World of Architecture for Children and Architect Activity Book, was SAR 40.",
+    "category": "Education",
+    "categories": [
+      "Education"
+    ],
+    "status": "active",
+    "link": "https://obeikanpub.com/",
+    "affiliateUrl": "https://obeikanpub.com/",
+    "url": "https://obeikanpub.com/",
+    "createdAt": "2027-01-01T09:03:26.351Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "obeikan-1798794204662-3",
+    "storeId": "obeikan",
+    "store": {
+      "id": "obeikan",
+      "name": "Obeikan",
+      "logo": "/assets/stores/obeikan/logo.png"
+    },
+    "type": "deal",
+    "title": "Children's Science Series from SAR 7",
+    "code": "",
+    "discount": "50% OFF",
+    "description": "Was SAR 14, titles incl The Sun and the Moon, Global Warming, Rainbow of Colours.",
+    "category": "Education",
+    "categories": [
+      "Education"
+    ],
+    "status": "active",
+    "link": "https://obeikanpub.com/",
+    "affiliateUrl": "https://obeikanpub.com/",
+    "url": "https://obeikanpub.com/",
+    "createdAt": "2027-01-01T09:03:26.351Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "obeikan-1798794204662-4",
+    "storeId": "obeikan",
+    "store": {
+      "id": "obeikan",
+      "name": "Obeikan",
+      "logo": "/assets/stores/obeikan/logo.png"
+    },
+    "type": "deal",
+    "title": "Design Challenges Electrical Work SAR 12",
+    "code": "",
+    "discount": "50% OFF",
+    "description": "Was SAR 24.",
+    "category": "Education",
+    "categories": [
+      "Education"
+    ],
+    "status": "active",
+    "link": "https://obeikanpub.com/",
+    "affiliateUrl": "https://obeikanpub.com/",
+    "url": "https://obeikanpub.com/",
+    "createdAt": "2027-01-01T09:03:26.351Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "obeikan-1798794204662-5",
+    "storeId": "obeikan",
+    "store": {
+      "id": "obeikan",
+      "name": "Obeikan",
+      "logo": "/assets/stores/obeikan/logo.png"
+    },
+    "type": "deal",
+    "title": "Entrepreneurship Book SAR 72.45",
+    "code": "",
+    "discount": "30% OFF",
+    "description": "Was SAR 103.50.",
+    "category": "Education",
+    "categories": [
+      "Education"
+    ],
+    "status": "active",
+    "link": "https://obeikanpub.com/",
+    "affiliateUrl": "https://obeikanpub.com/",
+    "url": "https://obeikanpub.com/",
+    "createdAt": "2027-01-01T09:03:26.351Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "obeikan-1798794204662-6",
+    "storeId": "obeikan",
+    "store": {
+      "id": "obeikan",
+      "name": "Obeikan",
+      "logo": "/assets/stores/obeikan/logo.png"
+    },
+    "type": "deal",
+    "title": "Business Administration Book SAR 88.40",
+    "code": "",
+    "discount": "10% OFF",
+    "description": "Was SAR 98.00.",
+    "category": "Education",
+    "categories": [
+      "Education"
+    ],
+    "status": "active",
+    "link": "https://obeikanpub.com/",
+    "affiliateUrl": "https://obeikanpub.com/",
+    "url": "https://obeikanpub.com/",
+    "createdAt": "2027-01-01T09:03:26.351Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "obeikan-1798794204662-7",
+    "storeId": "obeikan",
+    "store": {
+      "id": "obeikan",
+      "name": "Obeikan",
+      "logo": "/assets/stores/obeikan/logo.png"
+    },
+    "type": "deal",
+    "title": "2,891 Arabic Titles with Aramex Delivery SAR 40",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Well-known titles incl La Tahzan SAR 55.20, Start with the Most Important SAR 18.40; mada/Visa/Mastercard/Samsung Pay/bank transfer, no COD.",
+    "category": "Education",
+    "categories": [
+      "Education"
+    ],
+    "status": "active",
+    "link": "https://obeikanpub.com/",
+    "affiliateUrl": "https://obeikanpub.com/",
+    "url": "https://obeikanpub.com/",
+    "createdAt": "2027-01-01T09:03:26.351Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "toys-r-us-1798793435909-0",
     "storeId": "toys-r-us",
     "store": {
