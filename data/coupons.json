@@ -1,5 +1,245 @@
 [
   {
+    "id": "al-hussaini-1798796724860-0",
+    "storeId": "al-hussaini",
+    "store": {
+      "id": "al-hussaini",
+      "name": "Al Hussaini",
+      "logo": "/assets/stores/al-hussaini/logo.png"
+    },
+    "type": "deal",
+    "title": "Free Shipping on All Saudi Orders",
+    "code": "",
+    "discount": "FREE SHIPPING",
+    "description": "Delivery usually 2-5 working days per FAQ; confirm the city estimate at checkout.",
+    "category": "Jewellery & Luxury Accessories",
+    "categories": [
+      "Jewellery & Luxury Accessories"
+    ],
+    "status": "active",
+    "link": "https://alhussainitrading.com/",
+    "affiliateUrl": "https://alhussainitrading.com/",
+    "url": "https://alhussainitrading.com/",
+    "createdAt": "2027-01-01T09:45:26.451Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "al-hussaini-1798796724860-1",
+    "storeId": "al-hussaini",
+    "store": {
+      "id": "al-hussaini",
+      "name": "Al Hussaini",
+      "logo": "/assets/stores/al-hussaini/logo.png"
+    },
+    "type": "deal",
+    "title": "Price Match on Same Watch",
+    "code": "",
+    "discount": "PRICE MATCH",
+    "description": "Same brand/model/warranty/box/documentation cheaper at an official retailer — request from the product page; approved match via payment link.",
+    "category": "Jewellery & Luxury Accessories",
+    "categories": [
+      "Jewellery & Luxury Accessories"
+    ],
+    "status": "active",
+    "link": "https://alhussainitrading.com/",
+    "affiliateUrl": "https://alhussainitrading.com/",
+    "url": "https://alhussainitrading.com/",
+    "createdAt": "2027-01-01T09:45:26.451Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "al-hussaini-1798796724860-2",
+    "storeId": "al-hussaini",
+    "store": {
+      "id": "al-hussaini",
+      "name": "Al Hussaini",
+      "logo": "/assets/stores/al-hussaini/logo.png"
+    },
+    "type": "deal",
+    "title": "Special Offer Accessories Up to 60% Off",
+    "code": "",
+    "discount": "UP TO 60% OFF",
+    "description": "Aigner Fashion Bracelet SAR 228 was SAR 569.",
+    "category": "Jewellery & Luxury Accessories",
+    "categories": [
+      "Jewellery & Luxury Accessories"
+    ],
+    "status": "active",
+    "link": "https://alhussainitrading.com/",
+    "affiliateUrl": "https://alhussainitrading.com/",
+    "url": "https://alhussainitrading.com/",
+    "createdAt": "2027-01-01T09:45:26.451Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "al-hussaini-1798796724860-3",
+    "storeId": "al-hussaini",
+    "store": {
+      "id": "al-hussaini",
+      "name": "Al Hussaini",
+      "logo": "/assets/stores/al-hussaini/logo.png"
+    },
+    "type": "deal",
+    "title": "Aigner Fashion Pen SAR 330",
+    "code": "",
+    "discount": "50% OFF",
+    "description": "Was SAR 659.",
+    "category": "Jewellery & Luxury Accessories",
+    "categories": [
+      "Jewellery & Luxury Accessories"
+    ],
+    "status": "active",
+    "link": "https://alhussainitrading.com/",
+    "affiliateUrl": "https://alhussainitrading.com/",
+    "url": "https://alhussainitrading.com/",
+    "createdAt": "2027-01-01T09:45:26.451Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "al-hussaini-1798796724860-4",
+    "storeId": "al-hussaini",
+    "store": {
+      "id": "al-hussaini",
+      "name": "Al Hussaini",
+      "logo": "/assets/stores/al-hussaini/logo.png"
+    },
+    "type": "deal",
+    "title": "Breitling Endurance Pro 44 SAR 12,559",
+    "code": "",
+    "discount": "15% OFF",
+    "description": "Was SAR 14,775.",
+    "category": "Jewellery & Luxury Accessories",
+    "categories": [
+      "Jewellery & Luxury Accessories"
+    ],
+    "status": "active",
+    "link": "https://alhussainitrading.com/",
+    "affiliateUrl": "https://alhussainitrading.com/",
+    "url": "https://alhussainitrading.com/",
+    "createdAt": "2027-01-01T09:45:26.451Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "al-hussaini-1798796724860-5",
+    "storeId": "al-hussaini",
+    "store": {
+      "id": "al-hussaini",
+      "name": "Al Hussaini",
+      "logo": "/assets/stores/al-hussaini/logo.png"
+    },
+    "type": "deal",
+    "title": "Charriol St-Tropez SAR 8,181",
+    "code": "",
+    "discount": "15% OFF",
+    "description": "Was SAR 9,625.",
+    "category": "Jewellery & Luxury Accessories",
+    "categories": [
+      "Jewellery & Luxury Accessories"
+    ],
+    "status": "active",
+    "link": "https://alhussainitrading.com/",
+    "affiliateUrl": "https://alhussainitrading.com/",
+    "url": "https://alhussainitrading.com/",
+    "createdAt": "2027-01-01T09:45:26.451Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "al-hussaini-1798796724860-6",
+    "storeId": "al-hussaini",
+    "store": {
+      "id": "al-hussaini",
+      "name": "Al Hussaini",
+      "logo": "/assets/stores/al-hussaini/logo.png"
+    },
+    "type": "deal",
+    "title": "Omega Seamaster Aqua Terra SAR 25,650",
+    "code": "",
+    "discount": "10% OFF",
+    "description": "Was SAR 28,500.",
+    "category": "Jewellery & Luxury Accessories",
+    "categories": [
+      "Jewellery & Luxury Accessories"
+    ],
+    "status": "active",
+    "link": "https://alhussainitrading.com/",
+    "affiliateUrl": "https://alhussainitrading.com/",
+    "url": "https://alhussainitrading.com/",
+    "createdAt": "2027-01-01T09:45:26.451Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "al-hussaini-1798796724860-7",
+    "storeId": "al-hussaini",
+    "store": {
+      "id": "al-hussaini",
+      "name": "Al Hussaini",
+      "logo": "/assets/stores/al-hussaini/logo.png"
+    },
+    "type": "deal",
+    "title": "Grand Seiko Snowfall SAR 30,213",
+    "code": "",
+    "discount": "10% OFF",
+    "description": "Was SAR 33,570.",
+    "category": "Jewellery & Luxury Accessories",
+    "categories": [
+      "Jewellery & Luxury Accessories"
+    ],
+    "status": "active",
+    "link": "https://alhussainitrading.com/",
+    "affiliateUrl": "https://alhussainitrading.com/",
+    "url": "https://alhussainitrading.com/",
+    "createdAt": "2027-01-01T09:45:26.451Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "al-hussaini-1798796724860-8",
+    "storeId": "al-hussaini",
+    "store": {
+      "id": "al-hussaini",
+      "name": "Al Hussaini",
+      "logo": "/assets/stores/al-hussaini/logo.png"
+    },
+    "type": "deal",
+    "title": "Longines HydroConquest SAR 17,670",
+    "code": "",
+    "discount": "5% OFF",
+    "description": "Was SAR 18,600.",
+    "category": "Jewellery & Luxury Accessories",
+    "categories": [
+      "Jewellery & Luxury Accessories"
+    ],
+    "status": "active",
+    "link": "https://alhussainitrading.com/",
+    "affiliateUrl": "https://alhussainitrading.com/",
+    "url": "https://alhussainitrading.com/",
+    "createdAt": "2027-01-01T09:45:26.451Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "al-hussaini-1798796724860-9",
+    "storeId": "al-hussaini",
+    "store": {
+      "id": "al-hussaini",
+      "name": "Al Hussaini",
+      "logo": "/assets/stores/al-hussaini/logo.png"
+    },
+    "type": "deal",
+    "title": "Tabby/Tamara Instalments and Loyalty Points",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Qitaf 1 point per SAR 20, Mukafaa 10 points per SAR 1 up to 50,000 per transaction, credited within 14 days.",
+    "category": "Jewellery & Luxury Accessories",
+    "categories": [
+      "Jewellery & Luxury Accessories"
+    ],
+    "status": "active",
+    "link": "https://alhussainitrading.com/",
+    "affiliateUrl": "https://alhussainitrading.com/",
+    "url": "https://alhussainitrading.com/",
+    "createdAt": "2027-01-01T09:45:26.451Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "ahmed-seddiqi-1798795932195-0",
     "storeId": "ahmed-seddiqi",
     "store": {
