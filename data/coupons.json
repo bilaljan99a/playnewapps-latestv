@@ -1,5 +1,197 @@
 [
   {
+    "id": "ahmed-seddiqi-1798795932195-0",
+    "storeId": "ahmed-seddiqi",
+    "store": {
+      "id": "ahmed-seddiqi",
+      "name": "Ahmed Seddiqi",
+      "logo": "/assets/stores/ahmed-seddiqi/logo.png"
+    },
+    "type": "deal",
+    "title": "Now Open in Riyadh — Tahlia Street Boutique",
+    "code": "",
+    "discount": "DEAL",
+    "description": "First Saudi boutique, watch/jewellery floors, custom straps, hospitality area.",
+    "category": "Jewellery & Luxury Accessories",
+    "categories": [
+      "Jewellery & Luxury Accessories"
+    ],
+    "status": "active",
+    "link": "https://www.seddiqi.com/en-sa",
+    "affiliateUrl": "https://www.seddiqi.com/en-sa",
+    "url": "https://www.seddiqi.com/en-sa",
+    "createdAt": "2027-01-01T09:32:14.267Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "ahmed-seddiqi-1798795932195-1",
+    "storeId": "ahmed-seddiqi",
+    "store": {
+      "id": "ahmed-seddiqi",
+      "name": "Ahmed Seddiqi",
+      "logo": "/assets/stores/ahmed-seddiqi/logo.png"
+    },
+    "type": "deal",
+    "title": "Authorised Pieces Only",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Fully authorised, traceable to maison, brand-backed support.",
+    "category": "Jewellery & Luxury Accessories",
+    "categories": [
+      "Jewellery & Luxury Accessories"
+    ],
+    "status": "active",
+    "link": "https://www.seddiqi.com/en-sa",
+    "affiliateUrl": "https://www.seddiqi.com/en-sa",
+    "url": "https://www.seddiqi.com/en-sa",
+    "createdAt": "2027-01-01T09:32:14.267Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "ahmed-seddiqi-1798795932195-2",
+    "storeId": "ahmed-seddiqi",
+    "store": {
+      "id": "ahmed-seddiqi",
+      "name": "Ahmed Seddiqi",
+      "logo": "/assets/stores/ahmed-seddiqi/logo.png"
+    },
+    "type": "deal",
+    "title": "Over 20 Global Brands in Saudi Arabia",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Girard-Perregaux, Ulysse Nardin, H. Moser, Ressence, Bremont and more; confirm reference in boutique.",
+    "category": "Jewellery & Luxury Accessories",
+    "categories": [
+      "Jewellery & Luxury Accessories"
+    ],
+    "status": "active",
+    "link": "https://www.seddiqi.com/en-sa",
+    "affiliateUrl": "https://www.seddiqi.com/en-sa",
+    "url": "https://www.seddiqi.com/en-sa",
+    "createdAt": "2027-01-01T09:32:14.267Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "ahmed-seddiqi-1798795932195-3",
+    "storeId": "ahmed-seddiqi",
+    "store": {
+      "id": "ahmed-seddiqi",
+      "name": "Ahmed Seddiqi",
+      "logo": "/assets/stores/ahmed-seddiqi/logo.png"
+    },
+    "type": "deal",
+    "title": "In-Boutique Watch Servicing in Riyadh",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Bracelet adjustments, battery replacements, light cleaning, quick diagnostics while you wait.",
+    "category": "Jewellery & Luxury Accessories",
+    "categories": [
+      "Jewellery & Luxury Accessories"
+    ],
+    "status": "active",
+    "link": "https://www.seddiqi.com/en-sa",
+    "affiliateUrl": "https://www.seddiqi.com/en-sa",
+    "url": "https://www.seddiqi.com/en-sa",
+    "createdAt": "2027-01-01T09:32:14.267Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "ahmed-seddiqi-1798795932195-4",
+    "storeId": "ahmed-seddiqi",
+    "store": {
+      "id": "ahmed-seddiqi",
+      "name": "Ahmed Seddiqi",
+      "logo": "/assets/stores/ahmed-seddiqi/logo.png"
+    },
+    "type": "deal",
+    "title": "Full Overhaul Support",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Polishing/movement repair via Dubai service centre or maison workshop, detailed estimate, return tracking.",
+    "category": "Jewellery & Luxury Accessories",
+    "categories": [
+      "Jewellery & Luxury Accessories"
+    ],
+    "status": "active",
+    "link": "https://www.seddiqi.com/en-sa",
+    "affiliateUrl": "https://www.seddiqi.com/en-sa",
+    "url": "https://www.seddiqi.com/en-sa",
+    "createdAt": "2027-01-01T09:32:14.267Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "ahmed-seddiqi-1798795932195-5",
+    "storeId": "ahmed-seddiqi",
+    "store": {
+      "id": "ahmed-seddiqi",
+      "name": "Ahmed Seddiqi",
+      "logo": "/assets/stores/ahmed-seddiqi/logo.png"
+    },
+    "type": "deal",
+    "title": "Jewellery Care in Boutique",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Inspections, clasp tightening, gentle cleaning; resizing/stone setting via Dubai experts.",
+    "category": "Jewellery & Luxury Accessories",
+    "categories": [
+      "Jewellery & Luxury Accessories"
+    ],
+    "status": "active",
+    "link": "https://www.seddiqi.com/en-sa",
+    "affiliateUrl": "https://www.seddiqi.com/en-sa",
+    "url": "https://www.seddiqi.com/en-sa",
+    "createdAt": "2027-01-01T09:32:14.267Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "ahmed-seddiqi-1798795932195-6",
+    "storeId": "ahmed-seddiqi",
+    "store": {
+      "id": "ahmed-seddiqi",
+      "name": "Ahmed Seddiqi",
+      "logo": "/assets/stores/ahmed-seddiqi/logo.png"
+    },
+    "type": "deal",
+    "title": "Festive Gifting Help",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Festive wrapping and cards with festive collection.",
+    "category": "Jewellery & Luxury Accessories",
+    "categories": [
+      "Jewellery & Luxury Accessories"
+    ],
+    "status": "active",
+    "link": "https://www.seddiqi.com/en-sa",
+    "affiliateUrl": "https://www.seddiqi.com/en-sa",
+    "url": "https://www.seddiqi.com/en-sa",
+    "createdAt": "2027-01-01T09:32:14.267Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "ahmed-seddiqi-1798795932195-7",
+    "storeId": "ahmed-seddiqi",
+    "store": {
+      "id": "ahmed-seddiqi",
+      "name": "Ahmed Seddiqi",
+      "logo": "/assets/stores/ahmed-seddiqi/logo.png"
+    },
+    "type": "deal",
+    "title": "Personal Advice Before You Buy",
+    "code": "",
+    "discount": "DEAL",
+    "description": "Advisors for gifting/collecting/commissioning, rare launches; WhatsApp +966 548607479.",
+    "category": "Jewellery & Luxury Accessories",
+    "categories": [
+      "Jewellery & Luxury Accessories"
+    ],
+    "status": "active",
+    "link": "https://www.seddiqi.com/en-sa",
+    "affiliateUrl": "https://www.seddiqi.com/en-sa",
+    "url": "https://www.seddiqi.com/en-sa",
+    "createdAt": "2027-01-01T09:32:14.267Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "lenskart-1798795293730-0",
     "storeId": "lenskart",
     "store": {
