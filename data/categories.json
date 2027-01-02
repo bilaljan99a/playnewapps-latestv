@@ -690,7 +690,7 @@
     "count": 1,
     "createdAt": "2026-12-27T10:04:47.036Z",
     "createdBy": "bilaljan99a@gmail.com",
-    "updatedAt": "2027-01-02T10:12:51.883Z",
+    "updatedAt": "2027-01-02T10:44:53.417Z",
     "updatedBy": "bilaljan99a@gmail.com"
   },
   {
@@ -1318,6 +1318,46 @@
     "icon": "category",
     "count": 0,
     "createdAt": "2027-01-02T10:12:51.883Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "gold-jewellery",
+    "slug": "gold-jewellery",
+    "name": "Gold Jewellery",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2027-01-02T10:44:53.417Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "gold-sets",
+    "slug": "gold-sets",
+    "name": "Gold Sets",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2027-01-02T10:44:53.417Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "children-s-gold",
+    "slug": "children-s-gold",
+    "name": "Children's Gold",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2027-01-02T10:44:53.417Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "gold-bars",
+    "slug": "gold-bars",
+    "name": "Gold Bars",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2027-01-02T10:44:53.417Z",
     "createdBy": "bilaljan99a@gmail.com"
   }
 ]
