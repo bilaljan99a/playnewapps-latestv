@@ -17461,5 +17461,13 @@
   "type": "offer",
   "id": "sitpack-1798873831234-6",
   "name": "Pay with Klarna, PayPal, Shop Pay, Apple/Google Pay or card"
+ },
+ {
+  "at": "2027-01-02T07:14:03.176Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "page",
+  "id": "sitpack-coupons.html",
+  "name": "sitpack-coupons.html"
  }
 ]
