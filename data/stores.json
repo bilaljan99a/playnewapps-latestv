@@ -10694,7 +10694,7 @@
     "faqs": [],
     "logo": "/assets/stores/jahez/logo.png",
     "website": "https://jahez.net/index-en.html",
-    "storeUrl": "/jahez-sa-coupons",
+    "storeUrl": "/jahez-coupons",
     "affiliateLink": "",
     "affiliateUrl": "",
     "categories": [
@@ -10714,6 +10714,8 @@
     "featured": false,
     "isFeatured": false,
     "createdAt": "2027-01-02T09:42:59.088Z",
-    "createdBy": "bilaljan99a@gmail.com"
+    "createdBy": "bilaljan99a@gmail.com",
+    "updatedAt": "2027-01-02T09:43:10.547Z",
+    "updatedBy": "bilaljan99a@gmail.com"
   }
 ]
