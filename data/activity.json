@@ -18205,5 +18205,53 @@
   "type": "page",
   "id": "justlife-coupons.html",
   "name": "Justlife Coupon Code & Home Cleaning Deals in Saudi Arabia | PlayNewApps"
+ },
+ {
+  "at": "2027-01-02T09:22:34.701Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "category",
+  "id": "car-services",
+  "name": "Car Services"
+ },
+ {
+  "at": "2027-01-02T09:22:34.701Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "home-services",
+  "name": "Home Services"
+ },
+ {
+  "at": "2027-01-02T09:22:34.701Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "home-cleaning",
+  "name": "Home Cleaning"
+ },
+ {
+  "at": "2027-01-02T09:22:34.701Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "pest-control",
+  "name": "Pest Control"
+ },
+ {
+  "at": "2027-01-02T09:22:34.701Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "beauty-spa-at-home",
+  "name": "Beauty & Spa at Home"
+ },
+ {
+  "at": "2027-01-02T09:22:34.701Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "category",
+  "id": "laundry",
+  "name": "Laundry"
  }
 ]
