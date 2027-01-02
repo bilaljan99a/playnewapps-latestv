@@ -690,7 +690,7 @@
     "count": 1,
     "createdAt": "2026-12-27T10:04:47.036Z",
     "createdBy": "bilaljan99a@gmail.com",
-    "updatedAt": "2027-01-02T10:44:53.417Z",
+    "updatedAt": "2027-01-02T10:53:01.613Z",
     "updatedBy": "bilaljan99a@gmail.com"
   },
   {
@@ -1358,6 +1358,56 @@
     "icon": "category",
     "count": 0,
     "createdAt": "2027-01-02T10:44:53.417Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "women-s-bags",
+    "slug": "women-s-bags",
+    "name": "Women's Bags",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2027-01-02T10:53:01.613Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "wallets",
+    "slug": "wallets",
+    "name": "Wallets",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2027-01-02T10:53:01.613Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "scarves",
+    "slug": "scarves",
+    "name": "Scarves",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2027-01-02T10:53:01.613Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "hats",
+    "slug": "hats",
+    "name": "Hats",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2027-01-02T10:53:01.613Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "dresses",
+    "slug": "dresses",
+    "name": "Dresses",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2027-01-02T10:53:01.613Z",
     "createdBy": "bilaljan99a@gmail.com"
   }
 ]
