@@ -1,5 +1,181 @@
 [
   {
+    "id": "jahez-1798883148776-0",
+    "storeId": "jahez",
+    "store": {
+      "id": "jahez",
+      "name": "Jahez",
+      "logo": "/assets/stores/jahez/logo.png"
+    },
+    "type": "deal",
+    "title": "Jahez Prime — Free Delivery for Subscribers",
+    "code": "",
+    "discount": "FREE DELIVERY*",
+    "description": "Free delivery for Jahez Prime subscribers at participating stores; conditions in the app.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://jahez.net/index-en.html",
+    "affiliateUrl": "https://jahez.net/index-en.html",
+    "url": "https://jahez.net/index-en.html",
+    "createdAt": "2027-01-02T09:45:50.349Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "jahez-1798883148776-1",
+    "storeId": "jahez",
+    "store": {
+      "id": "jahez",
+      "name": "Jahez",
+      "logo": "/assets/stores/jahez/logo.png"
+    },
+    "type": "deal",
+    "title": "Prime Benefits Work Across Jahez and noon",
+    "code": "",
+    "discount": "FREE DELIVERY*",
+    "description": "Jahez Prime and noon One free delivery on both platforms under the partnership.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://jahez.net/index-en.html",
+    "affiliateUrl": "https://jahez.net/index-en.html",
+    "url": "https://jahez.net/index-en.html",
+    "createdAt": "2027-01-02T09:45:50.349Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "jahez-1798883148776-2",
+    "storeId": "jahez",
+    "store": {
+      "id": "jahez",
+      "name": "Jahez",
+      "logo": "/assets/stores/jahez/logo.png"
+    },
+    "type": "deal",
+    "title": "Order noon Minutes Without Leaving Jahez",
+    "code": "",
+    "discount": "IN-APP",
+    "description": "Quick-commerce tile inside Jahez; phased availability.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://jahez.net/index-en.html",
+    "affiliateUrl": "https://jahez.net/index-en.html",
+    "url": "https://jahez.net/index-en.html",
+    "createdAt": "2027-01-02T09:45:50.349Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "jahez-1798883148776-3",
+    "storeId": "jahez",
+    "store": {
+      "id": "jahez",
+      "name": "Jahez",
+      "logo": "/assets/stores/jahez/logo.png"
+    },
+    "type": "deal",
+    "title": "Food Delivery From Restaurants Near You",
+    "code": "",
+    "discount": "54+ CITIES",
+    "description": "Restaurants near you in 54+ Saudi cities; around 30-minute delivery estimate.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://jahez.net/index-en.html",
+    "affiliateUrl": "https://jahez.net/index-en.html",
+    "url": "https://jahez.net/index-en.html",
+    "createdAt": "2027-01-02T09:45:50.349Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "jahez-1798883148776-4",
+    "storeId": "jahez",
+    "store": {
+      "id": "jahez",
+      "name": "Jahez",
+      "logo": "/assets/stores/jahez/logo.png"
+    },
+    "type": "deal",
+    "title": "Groceries Delivered With Your Food Orders",
+    "code": "",
+    "discount": "IN-APP",
+    "description": "Grocery ordering inside the Jahez app.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://jahez.net/index-en.html",
+    "affiliateUrl": "https://jahez.net/index-en.html",
+    "url": "https://jahez.net/index-en.html",
+    "createdAt": "2027-01-02T09:45:50.349Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "jahez-1798883148776-5",
+    "storeId": "jahez",
+    "store": {
+      "id": "jahez",
+      "name": "Jahez",
+      "logo": "/assets/stores/jahez/logo.png"
+    },
+    "type": "deal",
+    "title": "Shop Retail Stores Through Jahez",
+    "code": "",
+    "discount": "IN-APP",
+    "description": "Retail stores through the Jahez Shops vertical.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://jahez.net/index-en.html",
+    "affiliateUrl": "https://jahez.net/index-en.html",
+    "url": "https://jahez.net/index-en.html",
+    "createdAt": "2027-01-02T09:45:50.349Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "jahez-1798883148776-6",
+    "storeId": "jahez",
+    "store": {
+      "id": "jahez",
+      "name": "Jahez",
+      "logo": "/assets/stores/jahez/logo.png"
+    },
+    "type": "deal",
+    "title": "Home-Cooked Food From Home Chefs",
+    "code": "",
+    "discount": "HOME FOOD",
+    "description": "Home-cooked food from home chefs through the Nine Tenths partnership.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://jahez.net/index-en.html",
+    "affiliateUrl": "https://jahez.net/index-en.html",
+    "url": "https://jahez.net/index-en.html",
+    "createdAt": "2027-01-02T09:45:50.349Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "jahez-1798883148776-7",
+    "storeId": "jahez",
+    "store": {
+      "id": "jahez",
+      "name": "Jahez",
+      "logo": "/assets/stores/jahez/logo.png"
+    },
+    "type": "deal",
+    "title": "Schedule Ahead and Track Your Driver",
+    "code": "",
+    "discount": "SCHEDULE",
+    "description": "Select a delivery time and track your driver live.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://jahez.net/index-en.html",
+    "affiliateUrl": "https://jahez.net/index-en.html",
+    "url": "https://jahez.net/index-en.html",
+    "createdAt": "2027-01-02T09:45:50.349Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "gap-1798880944403-0",
     "storeId": "gap",
     "store": {
