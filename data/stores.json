@@ -10659,7 +10659,7 @@
     "faqs": [],
     "logo": "/assets/stores/gap/logo.svg",
     "website": "https://www.gap.sa/",
-    "storeUrl": "/gap-ksa-coupons",
+    "storeUrl": "/gap-coupons",
     "affiliateLink": "",
     "affiliateUrl": "",
     "categories": [
@@ -10682,6 +10682,8 @@
     "featured": false,
     "isFeatured": false,
     "createdAt": "2027-01-02T09:05:43.388Z",
-    "createdBy": "bilaljan99a@gmail.com"
+    "createdBy": "bilaljan99a@gmail.com",
+    "updatedAt": "2027-01-02T09:05:59.633Z",
+    "updatedBy": "bilaljan99a@gmail.com"
   }
 ]
