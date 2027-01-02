@@ -690,7 +690,7 @@
     "count": 1,
     "createdAt": "2026-12-27T10:04:47.036Z",
     "createdBy": "bilaljan99a@gmail.com",
-    "updatedAt": "2027-01-02T07:57:00.571Z",
+    "updatedAt": "2027-01-02T08:30:13.251Z",
     "updatedBy": "bilaljan99a@gmail.com"
   },
   {
@@ -1158,6 +1158,26 @@
     "icon": "category",
     "count": 0,
     "createdAt": "2027-01-02T07:57:00.571Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "baby-toddler",
+    "slug": "baby-toddler",
+    "name": "Baby & Toddler",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2027-01-02T08:30:13.251Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "denim",
+    "slug": "denim",
+    "name": "Denim",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2027-01-02T08:30:13.251Z",
     "createdBy": "bilaljan99a@gmail.com"
   }
 ]
