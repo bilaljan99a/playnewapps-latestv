@@ -1,5 +1,181 @@
 [
   {
+    "id": "chicme-1798874515950-0",
+    "storeId": "chicme",
+    "store": {
+      "id": "chicme",
+      "name": "ChicMe",
+      "logo": "/assets/stores/chicme/logo.svg"
+    },
+    "type": "deal",
+    "title": "Free shipping on orders over $69",
+    "code": "",
+    "discount": "FREE SHIPPING",
+    "description": "Threshold shown on the official site banner (not $59).",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
+    "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
+    "url": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
+    "createdAt": "2027-01-02T07:21:57.343Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "chicme-1798874515950-1",
+    "storeId": "chicme",
+    "store": {
+      "id": "chicme",
+      "name": "ChicMe",
+      "logo": "/assets/stores/chicme/logo.svg"
+    },
+    "type": "deal",
+    "title": "$10 off orders of $99 or more",
+    "code": "",
+    "discount": "$10 OFF $99+",
+    "description": "Tier shown in the official promo bar.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
+    "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
+    "url": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
+    "createdAt": "2027-01-02T07:21:57.343Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "chicme-1798874515950-2",
+    "storeId": "chicme",
+    "store": {
+      "id": "chicme",
+      "name": "ChicMe",
+      "logo": "/assets/stores/chicme/logo.svg"
+    },
+    "type": "deal",
+    "title": "$15 off orders of $129 or more",
+    "code": "",
+    "discount": "$15 OFF $129+",
+    "description": "Same official tier promo.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
+    "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
+    "url": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
+    "createdAt": "2027-01-02T07:21:57.343Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "chicme-1798874515950-3",
+    "storeId": "chicme",
+    "store": {
+      "id": "chicme",
+      "name": "ChicMe",
+      "logo": "/assets/stores/chicme/logo.svg"
+    },
+    "type": "deal",
+    "title": "10% off with newsletter signup",
+    "code": "",
+    "discount": "10% OFF",
+    "description": "Official signup offer; discount delivered by email, no code printed here.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
+    "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
+    "url": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
+    "createdAt": "2027-01-02T07:21:57.343Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "chicme-1798874515950-4",
+    "storeId": "chicme",
+    "store": {
+      "id": "chicme",
+      "name": "ChicMe",
+      "logo": "/assets/stores/chicme/logo.svg"
+    },
+    "type": "deal",
+    "title": "15% off app-exclusive offer",
+    "code": "",
+    "discount": "15% OFF APP",
+    "description": "Promoted on the official homepage; terms in the app.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
+    "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
+    "url": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
+    "createdAt": "2027-01-02T07:21:57.343Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "chicme-1798874515950-5",
+    "storeId": "chicme",
+    "store": {
+      "id": "chicme",
+      "name": "ChicMe",
+      "logo": "/assets/stores/chicme/logo.svg"
+    },
+    "type": "deal",
+    "title": "2 for 10% off, 3 for 15% off collection",
+    "code": "",
+    "discount": "3 FOR 15% OFF",
+    "description": "Official multi-buy collection, eligible styles only.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
+    "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
+    "url": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
+    "createdAt": "2027-01-02T07:21:57.343Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "chicme-1798874515950-6",
+    "storeId": "chicme",
+    "store": {
+      "id": "chicme",
+      "name": "ChicMe",
+      "logo": "/assets/stores/chicme/logo.svg"
+    },
+    "type": "deal",
+    "title": "Buy 3, get 1 free collection",
+    "code": "",
+    "discount": "BUY 3 GET 1 FREE",
+    "description": "Official collection, eligible styles only.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
+    "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
+    "url": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
+    "createdAt": "2027-01-02T07:21:57.343Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "chicme-1798874515950-7",
+    "storeId": "chicme",
+    "store": {
+      "id": "chicme",
+      "name": "ChicMe",
+      "logo": "/assets/stores/chicme/logo.svg"
+    },
+    "type": "deal",
+    "title": "15-day return window",
+    "code": "",
+    "discount": "15-DAY RETURNS",
+    "description": "Contact ChicMe within 15 days of receiving items; unused, original packaging; return shipping at buyer's cost unless ChicMe made the mistake; some categories non-returnable.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
+    "affiliateUrl": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
+    "url": "https://rzekl.com/g/gf807z8tarb68b264a76312b8f391a/",
+    "createdAt": "2027-01-02T07:21:57.343Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "sitpack-1798873831234-0",
     "storeId": "sitpack",
     "store": {
