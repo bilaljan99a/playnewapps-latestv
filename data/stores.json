@@ -10685,5 +10685,35 @@
     "createdBy": "bilaljan99a@gmail.com",
     "updatedAt": "2027-01-02T09:05:59.633Z",
     "updatedBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "jahez",
+    "name": "Jahez",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/jahez/logo.png",
+    "website": "https://jahez.net/index-en.html",
+    "storeUrl": "/jahez-sa-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Food Delivery",
+      "Restaurants",
+      "Grocery & Food",
+      "Saudi Arabia"
+    ],
+    "about": "Jahez is a Saudi delivery platform operating in more than 54 cities, covering restaurant food, groceries, retail shops and noon Minutes quick commerce in one app.",
+    "shortDescription": "Jahez food, grocery and shops delivery in 54+ Saudi cities, with Jahez Prime free delivery for subscribers.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "Jahez Coupon Code & Food Delivery Deals in Saudi Arabia | PlayNewApps",
+    "seoDescription": "Find Jahez coupon code offers and real food delivery deals in Saudi Arabia — Jahez Prime free delivery, noon Minutes, grocery and shops ordering in the Jahez app.",
+    "focusKeyword": "Jahez coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2027-01-02T09:42:59.088Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
