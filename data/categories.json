@@ -690,7 +690,7 @@
     "count": 1,
     "createdAt": "2026-12-27T10:04:47.036Z",
     "createdBy": "bilaljan99a@gmail.com",
-    "updatedAt": "2027-01-02T09:22:34.701Z",
+    "updatedAt": "2027-01-02T09:56:46.639Z",
     "updatedBy": "bilaljan99a@gmail.com"
   },
   {
@@ -1228,6 +1228,56 @@
     "icon": "category",
     "count": 0,
     "createdAt": "2027-01-02T09:22:34.701Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "jewellery",
+    "slug": "jewellery",
+    "name": "Jewellery",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2027-01-02T09:56:46.639Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "rings",
+    "slug": "rings",
+    "name": "Rings",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2027-01-02T09:56:46.639Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "bracelets",
+    "slug": "bracelets",
+    "name": "Bracelets",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2027-01-02T09:56:46.639Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "necklaces",
+    "slug": "necklaces",
+    "name": "Necklaces",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2027-01-02T09:56:46.639Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "earrings",
+    "slug": "earrings",
+    "name": "Earrings",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2027-01-02T09:56:46.639Z",
     "createdBy": "bilaljan99a@gmail.com"
   }
 ]
