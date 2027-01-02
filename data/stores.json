@@ -10585,5 +10585,35 @@
     "isFeatured": false,
     "createdAt": "2027-01-01T09:57:44.103Z",
     "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "toyou",
+    "name": "ToYou",
+    "icon": "storefront",
+    "coupons": [],
+    "faqs": [],
+    "logo": "/assets/stores/toyou/logo.svg",
+    "website": "https://toyou.io/en/riyadh/",
+    "storeUrl": "/toyou-coupons",
+    "affiliateLink": "",
+    "affiliateUrl": "",
+    "categories": [
+      "Food Delivery",
+      "Restaurants",
+      "Saudi Arabia",
+      "Grocery Delivery"
+    ],
+    "about": "ToYou is a Saudi delivery app operating in more than 60 cities with over 27,000 merchants, offering restaurant food, ToMart groceries, courier services and Deliver to Friend, with 24/7 in-app support.",
+    "shortDescription": "Saudi food and grocery delivery app with restaurant, ToMart grocery, courier and free-delivery subscription offers.",
+    "network": "",
+    "status": "active",
+    "seoTitle": "ToYou Coupon Code & Food Delivery Deals in Saudi Arabia | PlayNewApps",
+    "seoDescription": "Find ToYou coupon code offers and real delivery deals in Saudi Arabia — up to 51% off gathering bundles, value meals from SAR 19, ToMart groceries and free-delivery subscriptions.",
+    "focusKeyword": "ToYou coupon code",
+    "region": "Saudi Arabia",
+    "featured": false,
+    "isFeatured": false,
+    "createdAt": "2027-01-02T07:48:38.549Z",
+    "createdBy": "bilaljan99a@gmail.com"
   }
 ]
