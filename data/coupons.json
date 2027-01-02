@@ -1,5 +1,181 @@
 [
   {
+    "id": "toyou-1798876351315-0",
+    "storeId": "toyou",
+    "store": {
+      "id": "toyou",
+      "name": "ToYou",
+      "logo": "/assets/stores/toyou/logo.svg"
+    },
+    "type": "code",
+    "title": "Up to 51% Off Gathering Bundles with Free Delivery on ToYou",
+    "code": "GFD",
+    "discount": "51% OFF",
+    "description": "Gatherings section in app, up to 51% off gathering bundles plus free delivery with official code at checkout.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://toyou.io/en/riyadh/",
+    "affiliateUrl": "https://toyou.io/en/riyadh/",
+    "url": "https://toyou.io/en/riyadh/",
+    "createdAt": "2027-01-02T07:52:32.907Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "toyou-1798876351315-1",
+    "storeId": "toyou",
+    "store": {
+      "id": "toyou",
+      "name": "ToYou",
+      "logo": "/assets/stores/toyou/logo.svg"
+    },
+    "type": "code",
+    "title": "ToYou Value Meals Starting from SAR 19 with SAR 5 Delivery",
+    "code": "VM5",
+    "discount": "SAR 19",
+    "description": "Value Meals section, meals from SAR 19, delivery SAR 5 with official code.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://toyou.io/en/riyadh/",
+    "affiliateUrl": "https://toyou.io/en/riyadh/",
+    "url": "https://toyou.io/en/riyadh/",
+    "createdAt": "2027-01-02T07:52:32.907Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "toyou-1798876351315-2",
+    "storeId": "toyou",
+    "store": {
+      "id": "toyou",
+      "name": "ToYou",
+      "logo": "/assets/stores/toyou/logo.svg"
+    },
+    "type": "deal",
+    "title": "50% Off 1-Year ToYou Club Premium Subscription",
+    "code": "",
+    "discount": "50% OFF",
+    "description": "Unlimited free delivery from all merchants for SAR 12.5/month; subscribe in the app.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://toyou.io/en/riyadh/",
+    "affiliateUrl": "https://toyou.io/en/riyadh/",
+    "url": "https://toyou.io/en/riyadh/",
+    "createdAt": "2027-01-02T07:52:32.907Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "toyou-1798876351315-3",
+    "storeId": "toyou",
+    "store": {
+      "id": "toyou",
+      "name": "ToYou",
+      "logo": "/assets/stores/toyou/logo.svg"
+    },
+    "type": "deal",
+    "title": "ToYou 1-Year Free-Delivery Subscription for SAR 9",
+    "code": "",
+    "discount": "SAR 9",
+    "description": "Limited time; unlimited free delivery from select merchants for one year.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://toyou.io/en/riyadh/",
+    "affiliateUrl": "https://toyou.io/en/riyadh/",
+    "url": "https://toyou.io/en/riyadh/",
+    "createdAt": "2027-01-02T07:52:32.907Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "toyou-1798876351315-4",
+    "storeId": "toyou",
+    "store": {
+      "id": "toyou",
+      "name": "ToYou",
+      "logo": "/assets/stores/toyou/logo.svg"
+    },
+    "type": "deal",
+    "title": "Up to 50% Off Select Merchants in End of Year Section",
+    "code": "",
+    "discount": "50% OFF",
+    "description": "End of Year section in the app; discount varies by merchant.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://toyou.io/en/riyadh/",
+    "affiliateUrl": "https://toyou.io/en/riyadh/",
+    "url": "https://toyou.io/en/riyadh/",
+    "createdAt": "2027-01-02T07:52:32.907Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "toyou-1798876351315-5",
+    "storeId": "toyou",
+    "store": {
+      "id": "toyou",
+      "name": "ToYou",
+      "logo": "/assets/stores/toyou/logo.svg"
+    },
+    "type": "deal",
+    "title": "Up to 50% Off Groceries at ToMart on ToYou",
+    "code": "",
+    "discount": "50% OFF",
+    "description": "ToMart groceries and home essentials, 7,000+ items in the app.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://toyou.io/en/riyadh/",
+    "affiliateUrl": "https://toyou.io/en/riyadh/",
+    "url": "https://toyou.io/en/riyadh/",
+    "createdAt": "2027-01-02T07:52:32.907Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "toyou-1798876351315-6",
+    "storeId": "toyou",
+    "store": {
+      "id": "toyou",
+      "name": "ToYou",
+      "logo": "/assets/stores/toyou/logo.svg"
+    },
+    "type": "deal",
+    "title": "30 Days Free Delivery and SAR 10 Wallet Credit for New Users",
+    "code": "",
+    "discount": "FREE",
+    "description": "Per official app listing; new-user terms apply.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://toyou.io/en/riyadh/",
+    "affiliateUrl": "https://toyou.io/en/riyadh/",
+    "url": "https://toyou.io/en/riyadh/",
+    "createdAt": "2027-01-02T07:52:32.907Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "toyou-1798876351315-7",
+    "storeId": "toyou",
+    "store": {
+      "id": "toyou",
+      "name": "ToYou",
+      "logo": "/assets/stores/toyou/logo.svg"
+    },
+    "type": "deal",
+    "title": "Earn SAR 15 Wallet Credit for Every Friend You Invite",
+    "code": "",
+    "discount": "SAR 15",
+    "description": "Friend places a first order with your referral code; both of you get SAR 15 wallet credit.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://toyou.io/en/riyadh/",
+    "affiliateUrl": "https://toyou.io/en/riyadh/",
+    "url": "https://toyou.io/en/riyadh/",
+    "createdAt": "2027-01-02T07:52:32.907Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "chicme-1798874515950-0",
     "storeId": "chicme",
     "store": {
