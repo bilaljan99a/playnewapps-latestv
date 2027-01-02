@@ -1,5 +1,181 @@
 [
   {
+    "id": "ted-baker-1798879805770-0",
+    "storeId": "ted-baker",
+    "store": {
+      "id": "ted-baker",
+      "name": "Ted Baker",
+      "logo": "/assets/stores/ted-baker/content-1798876532767.svg"
+    },
+    "type": "code",
+    "title": "10% Off Your First Order at Ted Baker Saudi Arabia",
+    "code": "WELCOME10",
+    "discount": "10% OFF",
+    "description": "Official homepage banner; terms not stated, check your bag before paying.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://tedbaker.sa/",
+    "affiliateUrl": "https://tedbaker.sa/",
+    "url": "https://tedbaker.sa/",
+    "createdAt": "2027-01-02T08:50:07.311Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "ted-baker-1798879805770-1",
+    "storeId": "ted-baker",
+    "store": {
+      "id": "ted-baker",
+      "name": "Ted Baker",
+      "logo": "/assets/stores/ted-baker/content-1798876532767.svg"
+    },
+    "type": "deal",
+    "title": "End of Season Sale 30-50% Off Selected Lines",
+    "code": "",
+    "discount": "30%-50% OFF",
+    "description": "Sale collection of 724 items on 2 January at tedbaker.sa/collections/sale.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://tedbaker.sa/",
+    "affiliateUrl": "https://tedbaker.sa/",
+    "url": "https://tedbaker.sa/",
+    "createdAt": "2027-01-02T08:50:07.311Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "ted-baker-1798879805770-2",
+    "storeId": "ted-baker",
+    "store": {
+      "id": "ted-baker",
+      "name": "Ted Baker",
+      "logo": "/assets/stores/ted-baker/content-1798876532767.svg"
+    },
+    "type": "deal",
+    "title": "Free Delivery on Orders Over SAR 499",
+    "code": "",
+    "discount": "FREE DELIVERY",
+    "description": "Free delivery on orders over SAR 499; SAR 20 below that.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://tedbaker.sa/",
+    "affiliateUrl": "https://tedbaker.sa/",
+    "url": "https://tedbaker.sa/",
+    "createdAt": "2027-01-02T08:50:07.311Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "ted-baker-1798879805770-3",
+    "storeId": "ted-baker",
+    "store": {
+      "id": "ted-baker",
+      "name": "Ted Baker",
+      "logo": "/assets/stores/ted-baker/content-1798876532767.svg"
+    },
+    "type": "deal",
+    "title": "Women's Sale — 564 Items",
+    "code": "",
+    "discount": "SALE",
+    "description": "564 items; examples Pahloma dress SAR 597 was 1,195, Oskana SAR 772 was 1,545, Rennea tote SAR 522 was 1,045.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://tedbaker.sa/",
+    "affiliateUrl": "https://tedbaker.sa/",
+    "url": "https://tedbaker.sa/",
+    "createdAt": "2027-01-02T08:50:07.311Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "ted-baker-1798879805770-4",
+    "storeId": "ted-baker",
+    "store": {
+      "id": "ted-baker",
+      "name": "Ted Baker",
+      "logo": "/assets/stores/ted-baker/content-1798876532767.svg"
+    },
+    "type": "deal",
+    "title": "Men's Sale — 224 Items",
+    "code": "",
+    "discount": "SALE",
+    "description": "224 items; examples Lin sunglasses SAR 330 was 550, Keeith holdall SAR 417 was 695.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://tedbaker.sa/",
+    "affiliateUrl": "https://tedbaker.sa/",
+    "url": "https://tedbaker.sa/",
+    "createdAt": "2027-01-02T08:50:07.311Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "ted-baker-1798879805770-5",
+    "storeId": "ted-baker",
+    "store": {
+      "id": "ted-baker",
+      "name": "Ted Baker",
+      "logo": "/assets/stores/ted-baker/content-1798876532767.svg"
+    },
+    "type": "deal",
+    "title": "Ted Baker Outlet — 70 Items",
+    "code": "",
+    "discount": "OUTLET",
+    "description": "70 items; example Jozef shirt SAR 154 was 515.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://tedbaker.sa/",
+    "affiliateUrl": "https://tedbaker.sa/",
+    "url": "https://tedbaker.sa/",
+    "createdAt": "2027-01-02T08:50:07.311Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "ted-baker-1798879805770-6",
+    "storeId": "ted-baker",
+    "store": {
+      "id": "ted-baker",
+      "name": "Ted Baker",
+      "logo": "/assets/stores/ted-baker/content-1798876532767.svg"
+    },
+    "type": "deal",
+    "title": "Free Click & Collect at Granada Centre",
+    "code": "",
+    "discount": "FREE COLLECT",
+    "description": "Free Click & Collect at Granada Centre; collect within 14 days with confirmation and National ID.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://tedbaker.sa/",
+    "affiliateUrl": "https://tedbaker.sa/",
+    "url": "https://tedbaker.sa/",
+    "createdAt": "2027-01-02T08:50:07.311Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "ted-baker-1798879805770-7",
+    "storeId": "ted-baker",
+    "store": {
+      "id": "ted-baker",
+      "name": "Ted Baker",
+      "logo": "/assets/stores/ted-baker/content-1798876532767.svg"
+    },
+    "type": "deal",
+    "title": "Interest-Free Instalments with Tabby",
+    "code": "",
+    "discount": "INSTALLMENTS",
+    "description": "Interest-free instalments with Tabby at checkout.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://tedbaker.sa/",
+    "affiliateUrl": "https://tedbaker.sa/",
+    "url": "https://tedbaker.sa/",
+    "createdAt": "2027-01-02T08:50:07.311Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "toyou-1798876351315-0",
     "storeId": "toyou",
     "store": {
