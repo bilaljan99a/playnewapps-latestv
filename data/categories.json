@@ -690,7 +690,7 @@
     "count": 1,
     "createdAt": "2026-12-27T10:04:47.036Z",
     "createdBy": "bilaljan99a@gmail.com",
-    "updatedAt": "2027-01-02T07:48:35.198Z",
+    "updatedAt": "2027-01-02T07:57:00.571Z",
     "updatedBy": "bilaljan99a@gmail.com"
   },
   {
@@ -1138,6 +1138,26 @@
     "icon": "category",
     "count": 0,
     "createdAt": "2027-01-02T07:48:35.198Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "men-s-fashion",
+    "slug": "men-s-fashion",
+    "name": "Men's Fashion",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2027-01-02T07:57:00.571Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "bags",
+    "slug": "bags",
+    "name": "Bags",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2027-01-02T07:57:00.571Z",
     "createdBy": "bilaljan99a@gmail.com"
   }
 ]
