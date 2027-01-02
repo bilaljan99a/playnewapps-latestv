@@ -1,5 +1,203 @@
 [
   {
+    "id": "gap-1798880944403-0",
+    "storeId": "gap",
+    "store": {
+      "id": "gap",
+      "name": "GAP",
+      "logo": "/assets/stores/gap/logo.svg"
+    },
+    "type": "code",
+    "title": "15% Off First GAP App Order",
+    "code": "APP15",
+    "discount": "15% OFF",
+    "description": "First order in the GAP app, full-price items only.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.gap.sa/",
+    "affiliateUrl": "https://www.gap.sa/",
+    "url": "https://www.gap.sa/",
+    "createdAt": "2027-01-02T09:09:05.992Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "gap-1798880944403-1",
+    "storeId": "gap",
+    "store": {
+      "id": "gap",
+      "name": "GAP",
+      "logo": "/assets/stores/gap/logo.svg"
+    },
+    "type": "deal",
+    "title": "End of Season Sale Up to 50% Off Selected Styles",
+    "code": "",
+    "discount": "UP TO 50% OFF",
+    "description": "Selected styles, 955 items at gap.sa/en/sale.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.gap.sa/",
+    "affiliateUrl": "https://www.gap.sa/",
+    "url": "https://www.gap.sa/",
+    "createdAt": "2027-01-02T09:09:05.992Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "gap-1798880944403-2",
+    "storeId": "gap",
+    "store": {
+      "id": "gap",
+      "name": "GAP",
+      "logo": "/assets/stores/gap/logo.svg"
+    },
+    "type": "deal",
+    "title": "Women's Sale — 367 Items",
+    "code": "",
+    "discount": "SALE",
+    "description": "Women's sale section with 367 items.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.gap.sa/",
+    "affiliateUrl": "https://www.gap.sa/",
+    "url": "https://www.gap.sa/",
+    "createdAt": "2027-01-02T09:09:05.992Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "gap-1798880944403-3",
+    "storeId": "gap",
+    "store": {
+      "id": "gap",
+      "name": "GAP",
+      "logo": "/assets/stores/gap/logo.svg"
+    },
+    "type": "deal",
+    "title": "Men's Sale — 154 Items",
+    "code": "",
+    "discount": "SALE",
+    "description": "Men's sale section with 154 items.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.gap.sa/",
+    "affiliateUrl": "https://www.gap.sa/",
+    "url": "https://www.gap.sa/",
+    "createdAt": "2027-01-02T09:09:05.992Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "gap-1798880944403-4",
+    "storeId": "gap",
+    "store": {
+      "id": "gap",
+      "name": "GAP",
+      "logo": "/assets/stores/gap/logo.svg"
+    },
+    "type": "deal",
+    "title": "Kids Sale — Boys and Girls",
+    "code": "",
+    "discount": "SALE",
+    "description": "Boys 77 items and girls 88 items; kids hoodie SAR 167.40 was 279.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.gap.sa/",
+    "affiliateUrl": "https://www.gap.sa/",
+    "url": "https://www.gap.sa/",
+    "createdAt": "2027-01-02T09:09:05.992Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "gap-1798880944403-5",
+    "storeId": "gap",
+    "store": {
+      "id": "gap",
+      "name": "GAP",
+      "logo": "/assets/stores/gap/logo.svg"
+    },
+    "type": "deal",
+    "title": "Baby & Toddler Sale — 269 Items",
+    "code": "",
+    "discount": "SALE",
+    "description": "269 items; bear sweat set SAR 109.50 was 219.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.gap.sa/",
+    "affiliateUrl": "https://www.gap.sa/",
+    "url": "https://www.gap.sa/",
+    "createdAt": "2027-01-02T09:09:05.992Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "gap-1798880944403-6",
+    "storeId": "gap",
+    "store": {
+      "id": "gap",
+      "name": "GAP",
+      "logo": "/assets/stores/gap/logo.svg"
+    },
+    "type": "deal",
+    "title": "Free Same-Day and Next-Day Delivery Options",
+    "code": "",
+    "discount": "FREE DELIVERY",
+    "description": "Free same-day/next-day options and Riyadh 2-hour on selected items; confirm fee at checkout.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.gap.sa/",
+    "affiliateUrl": "https://www.gap.sa/",
+    "url": "https://www.gap.sa/",
+    "createdAt": "2027-01-02T09:09:05.992Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "gap-1798880944403-7",
+    "storeId": "gap",
+    "store": {
+      "id": "gap",
+      "name": "GAP",
+      "logo": "/assets/stores/gap/logo.svg"
+    },
+    "type": "deal",
+    "title": "Buy Now Pay Later with Tabby & Tamara",
+    "code": "",
+    "discount": "BNPL",
+    "description": "Buy now, pay later with Tabby and Tamara.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.gap.sa/",
+    "affiliateUrl": "https://www.gap.sa/",
+    "url": "https://www.gap.sa/",
+    "createdAt": "2027-01-02T09:09:05.992Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "gap-1798880944403-8",
+    "storeId": "gap",
+    "store": {
+      "id": "gap",
+      "name": "GAP",
+      "logo": "/assets/stores/gap/logo.svg"
+    },
+    "type": "deal",
+    "title": "Earn MUSE Points on Every Order",
+    "code": "",
+    "discount": "LOYALTY",
+    "description": "MUSE loyalty points at 1 point per SAR base rate.",
+    "category": "Shopping",
+    "categories": [],
+    "status": "active",
+    "link": "https://www.gap.sa/",
+    "affiliateUrl": "https://www.gap.sa/",
+    "url": "https://www.gap.sa/",
+    "createdAt": "2027-01-02T09:09:05.992Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
     "id": "ted-baker-1798879805770-0",
     "storeId": "ted-baker",
     "store": {
