@@ -690,7 +690,7 @@
     "count": 1,
     "createdAt": "2026-12-27T10:04:47.036Z",
     "createdBy": "bilaljan99a@gmail.com",
-    "updatedAt": "2026-12-30T09:59:09.103Z",
+    "updatedAt": "2027-01-02T07:48:35.198Z",
     "updatedBy": "bilaljan99a@gmail.com"
   },
   {
@@ -1128,6 +1128,16 @@
     "icon": "category",
     "count": 0,
     "createdAt": "2026-12-30T09:59:09.103Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "grocery-delivery",
+    "slug": "grocery-delivery",
+    "name": "Grocery Delivery",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2027-01-02T07:48:35.198Z",
     "createdBy": "bilaljan99a@gmail.com"
   }
 ]
