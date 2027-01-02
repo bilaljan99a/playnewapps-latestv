@@ -690,7 +690,7 @@
     "count": 1,
     "createdAt": "2026-12-27T10:04:47.036Z",
     "createdBy": "bilaljan99a@gmail.com",
-    "updatedAt": "2027-01-02T10:04:43.601Z",
+    "updatedAt": "2027-01-02T10:12:51.883Z",
     "updatedBy": "bilaljan99a@gmail.com"
   },
   {
@@ -1288,6 +1288,36 @@
     "icon": "category",
     "count": 0,
     "createdAt": "2027-01-02T10:04:43.601Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "gold",
+    "slug": "gold",
+    "name": "Gold",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2027-01-02T10:12:51.883Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "diamond",
+    "slug": "diamond",
+    "name": "Diamond",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2027-01-02T10:12:51.883Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "pearl",
+    "slug": "pearl",
+    "name": "Pearl",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2027-01-02T10:12:51.883Z",
     "createdBy": "bilaljan99a@gmail.com"
   }
 ]
