@@ -18117,5 +18117,77 @@
   "type": "store",
   "id": "gap",
   "name": "GAP"
+ },
+ {
+  "at": "2027-01-02T09:09:05.992Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "gap-1798880944403-0",
+  "name": "15% Off First GAP App Order"
+ },
+ {
+  "at": "2027-01-02T09:09:05.992Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "gap-1798880944403-1",
+  "name": "End of Season Sale Up to 50% Off Selected Styles"
+ },
+ {
+  "at": "2027-01-02T09:09:05.992Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "gap-1798880944403-2",
+  "name": "Women's Sale — 367 Items"
+ },
+ {
+  "at": "2027-01-02T09:09:05.992Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "gap-1798880944403-3",
+  "name": "Men's Sale — 154 Items"
+ },
+ {
+  "at": "2027-01-02T09:09:05.992Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "gap-1798880944403-4",
+  "name": "Kids Sale — Boys and Girls"
+ },
+ {
+  "at": "2027-01-02T09:09:05.992Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "gap-1798880944403-5",
+  "name": "Baby & Toddler Sale — 269 Items"
+ },
+ {
+  "at": "2027-01-02T09:09:05.992Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "gap-1798880944403-6",
+  "name": "Free Same-Day and Next-Day Delivery Options"
+ },
+ {
+  "at": "2027-01-02T09:09:05.992Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "gap-1798880944403-7",
+  "name": "Buy Now Pay Later with Tabby & Tamara"
+ },
+ {
+  "at": "2027-01-02T09:09:05.992Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "add",
+  "type": "offer",
+  "id": "gap-1798880944403-8",
+  "name": "Earn MUSE Points on Every Order"
  }
 ]
