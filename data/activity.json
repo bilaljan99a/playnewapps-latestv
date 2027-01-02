@@ -17789,5 +17789,13 @@
   "type": "offer",
   "id": "chicme-1798874515950-7",
   "name": "15-day return window"
+ },
+ {
+  "at": "2027-01-02T07:25:44.486Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "page",
+  "id": "chicme-coupons.html",
+  "name": "chicme-coupons.html"
  }
 ]
