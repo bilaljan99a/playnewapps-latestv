@@ -18005,5 +18005,13 @@
   "type": "store",
   "id": "ted-baker",
   "name": "Ted Baker"
+ },
+ {
+  "at": "2027-01-02T08:46:58.998Z",
+  "user": "bilaljan99a@gmail.com",
+  "action": "update",
+  "type": "page",
+  "id": "ted-baker-coupons.html",
+  "name": "ted-baker-coupons.html"
  }
 ]
