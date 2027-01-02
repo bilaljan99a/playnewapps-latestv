@@ -690,7 +690,7 @@
     "count": 1,
     "createdAt": "2026-12-27T10:04:47.036Z",
     "createdBy": "bilaljan99a@gmail.com",
-    "updatedAt": "2027-01-02T08:30:13.251Z",
+    "updatedAt": "2027-01-02T09:22:34.701Z",
     "updatedBy": "bilaljan99a@gmail.com"
   },
   {
@@ -1178,6 +1178,56 @@
     "icon": "category",
     "count": 0,
     "createdAt": "2027-01-02T08:30:13.251Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "home-services",
+    "slug": "home-services",
+    "name": "Home Services",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2027-01-02T09:22:34.701Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "home-cleaning",
+    "slug": "home-cleaning",
+    "name": "Home Cleaning",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2027-01-02T09:22:34.701Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "pest-control",
+    "slug": "pest-control",
+    "name": "Pest Control",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2027-01-02T09:22:34.701Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "beauty-spa-at-home",
+    "slug": "beauty-spa-at-home",
+    "name": "Beauty & Spa at Home",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2027-01-02T09:22:34.701Z",
+    "createdBy": "bilaljan99a@gmail.com"
+  },
+  {
+    "id": "laundry",
+    "slug": "laundry",
+    "name": "Laundry",
+    "description": "",
+    "icon": "category",
+    "count": 0,
+    "createdAt": "2027-01-02T09:22:34.701Z",
     "createdBy": "bilaljan99a@gmail.com"
   }
 ]
